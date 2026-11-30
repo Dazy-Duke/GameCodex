@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Große Bilddateien nur im Container-Image (Release-ZIP), nicht im Repository
+content/witcher3/gwint/**/*.webp
+content/witcher3/karte/kacheln/

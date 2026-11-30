@@ -1,0 +1,42 @@
+"""Erzeugt die Modulseiten (Leitfaden, Sammeln, Bildkarte) für ein Spiel aus einer gemeinsamen Vorlage."""
+def page(sid, css, titel, crumb, body, scripts, extra_head=''):
+    return f'''<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{titel} – GameCodex</title>
+<link rel="icon" href="/shared/icon-128.png">
+{extra_head}<link rel="stylesheet" href="{css}">
+<link rel="stylesheet" href="/shared/module.css">
+</head>
+<body data-spiel="{sid}">
+<header class="w-top">
+  <a class="back" href="./"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>{crumb}</a>
+  <span class="crumb">/ {titel}</span>
+  <span class="sp"></span>
+  <a class="back" href="/">GameCodex</a>
+</header>
+{body}
+<footer class="w-foot"><span>Copyright (c) 2026 by: Sascha Pick</span><span>GameCodex</span></footer>
+<script src="/shared/gc.js"></script>
+{scripts}
+</body>
+</html>
+'''
+def leitfaden(sid, css, crumb):
+    return page(sid, css, 'Trophäenleitfaden', crumb, '<main class="mx-main" id="tr"><div class="mx-panel mx-muted">Lade Leitfaden …</div></main>', '<script src="/shared/trophaeen.js"></script>')
+def sammeln(sid, css, crumb):
+    return page(sid, css, 'Sammelobjekte', crumb, '<main class="mx-main" id="co"><div class="mx-panel mx-muted">Lade Checkliste …</div></main>', '<script src="/shared/sammeln.js"></script>')
+def bildkarte(sid, css, crumb):
+    return page(sid, css, 'Interaktive Karte', crumb, '<div class="bk"><aside class="bk-side" id="bkSide"></aside><div id="bkMap" style="position:relative"></div></div>',
+                '<script src="/shared/lib/leaflet.js"></script>\n<script src="/shared/bildkarte.js"></script>', '<link rel="stylesheet" href="/shared/lib/leaflet.css">\n').replace('<footer class="w-foot"><span>Copyright (c) 2026 by: Sascha Pick</span><span>GameCodex</span></footer>\n', '')
+if __name__ == '__main__':
+    import pathlib
+    B = pathlib.Path(__file__).resolve().parent.parent / 'app' / 'static' / 'spiele'
+    (B / 'witcher3' / 'trophaeen.html').write_text(leitfaden('witcher3', 'witcher.css', 'The Witcher 3'), 'utf-8')
+    g = B / 'gothic_remake'; g.mkdir(exist_ok=True)
+    (g / 'trophaeen.html').write_text(leitfaden('gothic_remake', 'gothic.css', 'Gothic Remake'), 'utf-8')
+    (g / 'sammeln.html').write_text(sammeln('gothic_remake', 'gothic.css', 'Gothic Remake'), 'utf-8')
+    (g / 'karte.html').write_text(bildkarte('gothic_remake', 'gothic.css', 'Gothic Remake'), 'utf-8')
+    print('Seiten erzeugt')

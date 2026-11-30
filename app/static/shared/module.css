@@ -1,0 +1,90 @@
+/* GameCodex – gemeinsame Bausteine der Spielmodule (Leitfaden, Sammeln, Bildkarte).
+   Farben/Schriften kommen aus dem Theme des Spiels (--bg, --panel, --card, --card2, --line, --text, --muted, --gold, --gold-ink, --head). */
+.mx-main{max-width:1440px;margin:0 auto;padding:24px 32px 48px;display:flex;flex-direction:column;gap:22px}
+.mx-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mx-panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.mx-h{font-family:var(--head,serif);margin:0;font-size:22px}
+.mx-muted{color:var(--muted)}
+.mx-input{height:42px;border-radius:10px;border:1px solid var(--line);background:var(--card2);padding:0 12px;min-width:220px}
+.mx-sel{height:42px;border-radius:10px;border:1px solid var(--line);background:var(--card2);padding:0 10px}
+.mx-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.mx-stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.mx-stat small{color:var(--muted);font-size:12px}.mx-stat b{font-size:22px}
+.mx-bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.mx-bar i{display:block;height:100%;background:var(--gold)}
+/* Trophäen */
+.tr-list{display:flex;flex-direction:column;gap:10px}
+.tr{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.tr.done{border-color:color-mix(in srgb,var(--gold) 55%,var(--line));background:color-mix(in srgb,var(--gold) 7%,var(--card))}
+.tr .ic{width:64px;height:64px;border-radius:10px;background:var(--card2);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.tr .ic img{width:100%;height:100%;object-fit:cover}
+.tr.done .ic::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 2px var(--gold);border-radius:10px}
+.tr .nm{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.tr .nm b{font-size:17px}
+.tr .ds{color:var(--text);opacity:.9;margin:4px 0 0;line-height:1.45}
+.tr .tp{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--gold);background:var(--card2);border-radius:0 8px 8px 0;line-height:1.55;color:var(--text)}
+.tr .tp p{margin:0 0 6px}.tr .tp p:last-child{margin:0}
+.tr .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--card2);color:var(--muted);border:1px solid var(--line)}
+.tag.warn{color:#f3c39b;border-color:#7a4a28;background:#2b1f16}
+.tag.psn{color:#9cc8ff;border-color:#2b4c78;background:#14213a}
+.tier{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.3px}
+.tier.platin{background:#c9d6e8;color:#1d2633}.tier.gold{background:#d6aa3a;color:#2a1d02}.tier.silber{background:#b9bec6;color:#20242a}.tier.bronze{background:#b9784a;color:#24140a}.tier.gs{background:#2d6a2d;color:#e9ffe0}
+.tbadge{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.tbadge.platin{background:radial-gradient(circle at 35% 30%,#fff,#9fb3cc 60%,#5b6e86)}.tbadge.gold{background:radial-gradient(circle at 35% 30%,#fff3c4,#d6aa3a 60%,#8a6416)}
+.tbadge.silber{background:radial-gradient(circle at 35% 30%,#fff,#bfc4cc 60%,#7d838c)}.tbadge.bronze{background:radial-gradient(circle at 35% 30%,#ffd9b8,#b9784a 60%,#6e3f1e)}
+.ck{display:flex;align-items:center;gap:8px;height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:transparent;cursor:pointer;white-space:nowrap}
+.ck .box{width:22px;height:22px;border-radius:6px;border:2px solid var(--muted);display:flex;align-items:center;justify-content:center}
+.ck[aria-pressed=true] .box{background:var(--gold);border-color:var(--gold)}
+.ck:disabled{cursor:default;opacity:.95}
+.rm{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;counter-reset:rm}
+.rm div{background:var(--card2);border-radius:12px;padding:14px 16px;position:relative;line-height:1.5}
+.rm div b{display:block;margin-bottom:4px}
+.rm div::before{counter-increment:rm;content:counter(rm);position:absolute;top:12px;right:14px;font-family:var(--head,serif);font-size:22px;color:var(--gold);opacity:.6}
+.psnbox{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.psnres{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;max-height:56vh;overflow:auto;margin-top:12px}
+.psnres button{display:flex;gap:10px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px;cursor:pointer}
+.psnres button:hover{border-color:var(--gold)}
+.psnres img{width:54px;height:54px;border-radius:8px;object-fit:cover;background:var(--card2)}
+/* Sammeln */
+.co-wrap{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+.co-nav{position:sticky;top:12px;display:flex;flex-direction:column;gap:6px}
+.co-nav button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.co-nav button[aria-current=true]{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,var(--card))}
+.co-nav small{color:var(--muted)}
+.co-it{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.co-it.done{opacity:.72}
+.co-it .t{font-weight:600;font-size:16px}
+.co-it .o{margin-top:4px;line-height:1.5}
+.co-it .h{margin-top:6px;color:var(--muted);line-height:1.5;font-size:14px}
+.cnt{display:flex;align-items:center;gap:8px}
+.cnt button{width:38px;height:38px;border-radius:9px;border:1px solid var(--line);background:var(--card2);cursor:pointer;font-size:18px}
+.cnt b{min-width:70px;text-align:center}
+.lk{background:none;border:0;color:var(--gold);cursor:pointer;padding:0;font-size:14px}
+/* Bildkarte */
+.bk{display:grid;grid-template-columns:380px 1fr;height:calc(100vh - 71px)}
+.bk-side{border-right:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;min-height:0}
+.bk-side .hd{padding:14px;display:flex;flex-direction:column;gap:10px;border-bottom:1px solid var(--line)}
+.bk-list{overflow:auto;flex:1;padding:8px}
+.bk-list .grp{margin:12px 6px 6px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--gold)}
+.bk-item{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:9px;cursor:pointer}
+.bk-item:hover{background:var(--card)}
+.bk-item.sel{background:color-mix(in srgb,var(--gold) 16%,var(--card))}
+.bk-item.done .n{text-decoration:line-through;opacity:.6}
+.bk-item .n{line-height:1.3}
+.bk-item small{color:var(--muted);font-size:12px}
+.dot{width:14px;height:14px;border-radius:50%;border:2px solid #0008}
+#bkMap{background:#0d0d0d}
+.bk-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:40px;height:100%}
+.bk-empty .mx-panel{max-width:640px;text-align:left;line-height:1.6}
+.bk-pin{width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid #000a;box-shadow:0 2px 6px #000a;display:flex;align-items:center;justify-content:center}
+.bk-pin span{transform:rotate(45deg);font-size:12px;font-weight:800;color:#111}
+.bk-pin.done{opacity:.45;filter:grayscale(.6)}
+.bk-pin.sel{outline:3px solid #fff;outline-offset:2px}
+.leaflet-container{font:inherit}
+.leaflet-popup-content-wrapper{background:var(--panel);color:var(--text);font-family:inherit;border-radius:12px;border:1px solid var(--line)}
+.leaflet-popup-tip{background:var(--panel)}
+.leaflet-popup-content{margin:14px 16px;line-height:1.5;min-width:240px}
+.leaflet-popup-content h3{margin:0 0 6px;font-family:var(--head,serif)}
+.bk-mode{position:absolute;z-index:500;top:12px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--gold-ink);padding:10px 16px;border-radius:999px;font-weight:700;box-shadow:0 6px 18px #000a;display:flex;gap:12px;align-items:center}
+.bk-mode button{background:#0003;border:0;border-radius:999px;padding:4px 10px;cursor:pointer;color:inherit;font-weight:700}
+.leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:256.6px!important;height:256.6px!important}

@@ -1,0 +1,32 @@
+name: Release
+
+# Ein gepushter Tag vX.Y.Z erzeugt ein GitHub-Release mit den Änderungen aus CHANGELOG.md.
+# GameCodex fragt dieses Release über „Updates“ ab.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version prüfen
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          test "$(cat VERSION)" = "$V" || { echo "VERSION-Datei ($(cat VERSION)) passt nicht zum Tag $V"; exit 1; }
+      - name: Paket und Notizen erstellen
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          git archive --format=zip --prefix=GameCodex/ -o "GameCodex_${V}_update.zip" HEAD
+          awk -v v="$V" '$0 ~ "^## "v {f=1; next} /^## / {f=0} f' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "GameCodex $V" > notes.md
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" "GameCodex_${V}_update.zip" --title "GameCodex $V" --notes-file notes.md

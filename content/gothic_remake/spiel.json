@@ -1,0 +1,118 @@
+{
+ "id": "gothic_remake",
+ "titel": "Gothic 1 Remake",
+ "kurztitel": "Gothic Remake",
+ "theme": "gothic",
+ "genre": "Action-Rollenspiel",
+ "entwickler": "Alkimia Interactive · THQ Nordic",
+ "release": "Erschienen am 05.06.2026",
+ "plattformen": [
+  "PS5",
+  "Xbox Series X|S",
+  "PC"
+ ],
+ "dlc": [],
+ "beschreibung": "Die Neuauflage des Klassikers von 2001: Als namenloser Held wirst du in die Minenkolonie von Khorinis geworfen – gefangen unter einer magischen Barriere. Du schließt dich dem Alten Lager, dem Neuen Lager oder der Bruderschaft im Sumpf an, sammelst die Fokussteine und stellst dich dem Schläfer. Ohne Kompass und Minikarte: Karten musst du dir erst kaufen.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   41,
+   "1 Platin · 2 Gold · 20 Silber · 18 Bronze"
+  ],
+  [
+   "Xbox-Erfolge",
+   41,
+   "1000 Gamerscore"
+  ],
+  [
+   "Durchgänge",
+   "mind. 4",
+   "Altes Lager · Sumpflager · Permadeath · ohne Schlafen"
+  ],
+  [
+   "Verpassbar",
+   "viele",
+   "Fraktionen, Mud, Gomez, Lektionen"
+  ],
+  [
+   "Spielzeit",
+   "50+ Std.",
+   "pro gründlichem Durchgang"
+  ],
+  [
+   "Online",
+   0
+  ]
+ ],
+ "hinweis": "Plane mindestens vier Durchgänge: Die Lager schließen sich gegenseitig aus, „Der eifrigste Schüler“ verlangt alle Lektionen in EINEM Durchgang, dazu ein Permadeath-Durchgang und einer ohne Schlafen. Speichere vor Diegos Vorratsliste in Kapitel 1 und zu Beginn jedes Kapitels.",
+ "cover": {
+  "steam_appid": 1297900,
+  "igdb_suche": "Gothic 1 Remake"
+ },
+ "igdb_suche": "Gothic 1 Remake",
+ "versionen": [
+  {
+   "id": "ps5",
+   "name": "PS5",
+   "info": "Eigene Trophäenliste · 41 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "xseries",
+   "name": "Xbox Series X|S",
+   "info": "Eigene Erfolgsliste · 41 Erfolge · 1000 G",
+   "art": "erfolge",
+   "gamerscore": 1000
+  }
+ ],
+ "bildkarten": [
+  {
+   "id": "kolonie",
+   "name": "Kolonie",
+   "anleitung": "Lade ein Bild der Karte der Kolonie hoch – am besten ein Screenshot der Spielkarte in voller Größe (PS5: Taste „Create“ → Screenshot; in den Aufnahme-Einstellungen PNG und 4K wählen) oder ein anderes hochauflösendes Bild der Originalkarte. GameCodex erzeugt daraus eine stufenlos zoombare Karte."
+  },
+  {
+   "id": "altes_lager",
+   "name": "Altes Lager"
+  },
+  {
+   "id": "neues_lager",
+   "name": "Neues Lager"
+  },
+  {
+   "id": "sumpflager",
+   "name": "Sumpflager"
+  },
+  {
+   "id": "orkstadt",
+   "name": "Orkstadt"
+  },
+  {
+   "id": "tempel",
+   "name": "Tempel des Schläfers"
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Trophäenleitfaden",
+   "kicker": "Leitfaden",
+   "text": "Roadmap für vier Durchgänge und alle 41 Trophäen mit Tipps – Fortschritt automatisch aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Sammelobjekte",
+   "kicker": "Checkliste",
+   "text": "Karten, Fokussteine, Bestiarium, Chromanin, Verwandlungen, Lektionen und Zähler für die Fleiß-Trophäen.",
+   "url": "sammeln.html"
+  },
+  {
+   "id": "bildkarte",
+   "titel": "Interaktive Karte",
+   "kicker": "Karte",
+   "text": "Die Spielkarte als zoombare Karte – Fundorte, Lager, Händler und Lehrer platzieren und abhaken.",
+   "url": "karte.html"
+  }
+ ]
+}

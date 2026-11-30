@@ -1,0 +1,32 @@
+@font-face{font-family:Grenze;font-weight:600;src:url(/shared/lib/GrenzeGotisch-600.woff2) format('woff2')}
+@font-face{font-family:Alegreya;src:url(/shared/lib/AlegreyaSans-400.woff2) format('woff2')}
+@font-face{font-family:Alegreya;font-weight:700;src:url(/shared/lib/AlegreyaSans-700.woff2) format('woff2')}
+:root{--head:Grenze,serif;--bg:#0e0c0a;--panel:#15120e;--card:#1b1712;--card2:#251f18;--line:#3a3127;--text:#ece4d6;--muted:#a69a87;--gold:#d08a3c;--gold-ink:#1b0f04;--warn:#f0a070}
+*{box-sizing:border-box}
+html,body{font-variant-numeric:lining-nums;margin:0;background:var(--bg);color:var(--text);font-family:Alegreya,'Segoe UI',system-ui,sans-serif;font-size:16px}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--gold);text-decoration:none}
+.w-top{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 32px;border-bottom:1px solid var(--line);background:var(--panel)}
+.w-top h1{margin:0;font-family:var(--head);font-weight:600;font-size:22px}
+.back{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 14px;border-radius:10px;border:1px solid var(--line);color:var(--text)}
+.back:hover{border-color:#4a4f56}
+.crumb{color:var(--muted)}
+.sp{flex:1}
+.btn{height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--gold-ink);font-weight:600}
+.btn:disabled{opacity:.5;cursor:default}
+.chip{height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{background:var(--gold);color:var(--gold-ink);border-color:var(--gold);font-weight:600}
+.chip small{opacity:.8}
+.w-foot{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding:16px 32px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+dialog{background:var(--panel);color:var(--text);border:1px solid #3a3f45;border-radius:14px;max-width:min(920px,94vw);width:100%}
+dialog::backdrop{background:#000b}
+dialog h2{font-family:var(--head);font-weight:600;margin:0 0 8px}
+.gc-toast{position:fixed;right:24px;bottom:24px;z-index:99999;background:#23262a;border:1px solid var(--line);padding:12px 16px;border-radius:10px;box-shadow:0 10px 30px #0008;transition:opacity .5s}
+.gc-toast.err{border-color:#a3424a}.gc-toast.out{opacity:0}
+.bar{height:9px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+
+/* Gothic: rauer Hintergrund mit Erz-Schimmer */
+body{background:radial-gradient(1200px 600px at 80% -10%,#3a1e0c55,transparent 60%),radial-gradient(900px 500px at -10% 110%,#1d2a3a40,transparent 60%),var(--bg);background-attachment:fixed}
+.w-top{background:linear-gradient(180deg,#1b1611,#13100c)}
+.mx-h{font-size:26px;font-weight:600}

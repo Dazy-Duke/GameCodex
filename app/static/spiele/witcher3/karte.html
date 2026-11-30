@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Witcher 3 – Interaktive Karte</title>
+<link rel="icon" href="/shared/icon.png">
+<link rel="stylesheet" href="/shared/lib/leaflet.css">
+<style>
+@font-face{font-family:Cinzel;src:url(/shared/lib/Cinzel.ttf)}
+@font-face{font-family:FiraC;src:url(/shared/lib/FiraSansCondensed-Regular.ttf)}
+@font-face{font-family:FiraC;font-weight:600;src:url(/shared/lib/FiraSansCondensed-SemiBold.ttf)}
+:root{--bg:#111214;--panel:#15171a;--card:#1a1c1f;--line:#2e3237;--text:#ece8e1;--muted:#a3a09a;--gold:#d4af5a;--gold-ink:#1a1408}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:FiraC,'Segoe UI',system-ui,sans-serif;font-size:15px}
+button,input,select{font:inherit;color:inherit}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{margin:0;font-family:Cinzel,serif;font-size:20px;letter-spacing:.5px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{height:40px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:transparent;cursor:pointer;display:flex;align-items:center;gap:8px}
+.tab[aria-pressed=true]{background:var(--gold);color:var(--gold-ink);border-color:var(--gold);font-weight:600}
+.tab small{opacity:.8}
+.spacer{flex:1}
+.prog{display:flex;align-items:center;gap:10px;min-width:260px}
+.bar{flex:1;height:9px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+main{display:flex;height:calc(100% - 61px - 34px)}
+aside{width:380px;min-width:300px;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column}
+.stabs{display:flex;border-bottom:1px solid var(--line)}
+.stab{flex:1;height:44px;border:0;background:transparent;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent}
+.stab[aria-selected=true]{color:var(--text);border-bottom-color:var(--gold);font-weight:600}
+.pane{flex:1;overflow:auto;padding:14px}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--gold);color:var(--gold-ink);border-color:var(--gold);font-weight:600}
+.grp{margin:14px 0 6px;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--gold);font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.grp button{background:none;border:0;color:var(--muted);cursor:pointer;font-size:12px;letter-spacing:0;text-transform:none}
+.cat{display:flex;align-items:center;gap:10px;padding:6px 6px;border-radius:8px;cursor:pointer}
+.cat:hover{background:#1f2226}
+.cat input{width:18px;height:18px;accent-color:var(--gold)}
+.cat .n{margin-left:auto;color:var(--muted);font-size:13px}
+.dot{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#111;flex:0 0 auto;border:1.5px solid #0008}
+.toggle{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:8px;border:1px dashed var(--line);border-radius:8px;cursor:pointer}
+.toggle input{width:18px;height:18px;accent-color:var(--gold)}
+.lf{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.lf input[type=search],.lf select{height:40px;border-radius:9px;border:1px solid var(--line);background:#1f2125;padding:0 12px}
+.row{display:flex;align-items:flex-start;gap:10px;padding:9px 6px;border-bottom:1px solid #23262a}
+.row.done{opacity:.55}
+.row input{width:20px;height:20px;margin-top:2px;accent-color:var(--gold);flex:0 0 auto;cursor:pointer}
+.row .t{flex:1;cursor:pointer;min-width:0}
+.row .t b{font-weight:600;display:block}
+.row .t span{color:var(--muted);font-size:13px}
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:2px 7px;border-radius:999px;margin:3px 4px 0 0;background:#2a2414;color:var(--gold)}
+.badge.s{background:#231b2e;color:#c9a6f0}
+.count{color:var(--muted);font-size:13px;margin:4px 0 8px}
+#map{flex:1;background:#14181b}
+/* stufenloser Zoom ohne Haarlinien: Kacheln minimal überlappen, normale Mischung statt plus-lighter */
+.leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:256.6px!important;height:256.6px!important}
+
+footer{height:34px;display:flex;align-items:center;gap:16px;padding:0 18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;background:var(--panel)}
+footer button{background:none;border:0;color:var(--gold);cursor:pointer;font-size:13px;padding:0}
+.leaflet-popup-content-wrapper{background:#15171a;color:var(--text);border:1px solid #3a3f45;border-radius:12px}
+.leaflet-popup-tip{background:#15171a}
+.leaflet-popup-content{margin:14px 16px;min-width:240px;font-family:FiraC,system-ui,sans-serif;font-size:14px;line-height:1.45}
+.pp h3{margin:0 0 2px;font-family:Cinzel,serif;font-size:17px}
+.pp .k{color:var(--gold);font-size:12px;letter-spacing:1px;text-transform:uppercase}
+.pp .u{color:#cfcbc3;margin-top:2px}
+.pp p{margin:8px 0}
+.pp .lv{color:#e6a07a;font-size:13px}
+.pp button{width:100%;height:40px;border-radius:9px;cursor:pointer;margin-top:6px;font-weight:600}
+.pp button.on{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.pp button.off{background:var(--gold);border:1px solid var(--gold);color:var(--gold-ink)}
+.mk{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:600 12px FiraC,sans-serif;color:#111;border:2px solid #000b;box-shadow:0 1px 4px #000a}
+.mk.g{box-shadow:0 0 0 3px var(--gold),0 1px 4px #000a}
+.mk.done{filter:grayscale(1) brightness(.6);}
+.mk.done::after{content:'✓';position:absolute;right:-6px;top:-8px;color:#7fe08f;font-size:15px;font-weight:700;text-shadow:0 0 3px #000}
+.leaflet-container a.leaflet-popup-close-button{color:var(--muted)}
+.gc-toast{position:fixed;right:24px;bottom:50px;z-index:99999;background:#23262a;border:1px solid var(--line);padding:12px 16px;border-radius:10px}.gc-toast.err{border-color:#a3424a}.gc-toast.out{opacity:0;transition:opacity .5s}
+dialog{background:#15171a;color:var(--text);border:1px solid #3a3f45;border-radius:14px;max-width:560px;line-height:1.5}
+dialog::backdrop{background:#000a}
+dialog h2{font-family:Cinzel,serif;margin-top:0}
+dialog a{color:var(--gold)}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{height:38px;padding:0 14px;border-radius:9px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <a href="./" style="display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 12px;border-radius:9px;border:1px solid var(--line);color:var(--text);text-decoration:none">&#8249; The Witcher 3</a>
+  <h1>Interaktive Karte</h1>
+  <nav class="tabs" id="regions" aria-label="Regionen"></nav>
+  <div class="spacer"></div>
+  <div class="prog" title="Gwint-Orte (Spieler, Händler und Wirte mit Gwint) über alle Regionen">
+    <span>Gwint-Orte besucht</span><div class="bar"><i id="gbar"></i></div><b id="gtxt"></b>
+  </div>
+</header>
+<main>
+  <aside>
+    <div class="stabs" role="tablist">
+      <button class="stab" role="tab" id="t-list" aria-selected="true">Liste: Händler, Schmiede, Wirte &amp; Gwint</button>
+      <button class="stab" role="tab" id="t-lay" aria-selected="false">Ebenen</button>
+    </div>
+    <div class="pane" id="p-list">
+      <div class="lf">
+        <input type="search" id="q" placeholder="Suchen: Name, Ort, Ware …" aria-label="Liste durchsuchen">
+        <select id="lscope" aria-label="Regionen"><option value="cur">Nur aktuelle Region</option><option value="all">Alle Regionen</option></select>
+        <div class="presets" id="ltype"></div>
+        <div class="presets" id="lstat"></div>
+      </div>
+      <div class="count" id="lcount"></div>
+      <div id="list"></div>
+      <div class="btnrow"><button class="btn" id="csv">Liste als CSV (Excel)</button></div>
+    </div>
+    <div class="pane" id="p-lay" hidden>
+      <div class="presets" id="presets"></div>
+      <label class="toggle"><input type="checkbox" id="hideDone"> Erledigte Orte auf der Karte ausblenden</label>
+      <div id="cats"></div>
+    </div>
+  </aside>
+  <div id="map"></div>
+</main>
+<footer>
+  <span>Copyright (c) 2026 by: Sascha Pick</span>
+  <span class="spacer"></span>
+  <button id="exp">Fortschritt sichern</button>
+  <button id="imp">Fortschritt laden</button>
+  <button id="about">Über</button>
+  <input type="file" id="impf" accept=".json,application/json" hidden>
+</footer>
+<dialog id="dlg">
+  <h2>Über diese Karte</h2>
+  <p>Modul der Game-Companion-App (GameCodex)</p>
+  <p><b>Karten:</b> Originalkarten aus dem Spiel in hoher Auflösung (Kachelstufe 5). <b>Markerdaten:</b> Open-Source-Projekt witcher3map.com, ins Deutsche übertragen. Gwint-Spieler, die am selben Ort wie ein Händler oder Wirt stehen, sind zu einem Ort zusammengefasst.</p>
+  <p><b>Fortschritt</b> wird auf deinem Server gespeichert. „Fortschritt laden“ übernimmt auch Sicherungen aus der Offline-Version der Karte.</p>
+  <p style="color:#a3a09a;font-size:13px">Ortsnamen mit offiziellem deutschem Namen sind übernommen, die übrigen sinngemäß übersetzt. Kartengrafiken © CD PROJEKT RED – nur für private Nutzung.</p>
+  <div class="btnrow"><button class="btn" id="dlgx">Schließen</button></div>
+</dialog>
+<script src="/shared/lib/leaflet.js"></script>
+<script src="/shared/gc.js"></script>
+<script>
+GC.api('/inhalt/witcher3/karte/karte_daten.json').then(function (daten) {
+  window.KARTE = daten;
+  var st = GC.store('witcher3', 'karte');
+  return st.load().then(function () { start(st); });
+}).catch(function (e) { GC.toast('Karte konnte nicht geladen werden: ' + e.message, true); });
+function start(st) {
+  'use strict';
+  var D = window.KARTE;
+  var KEY = 'w3karte_besucht_v1';
+  var COL = { gwent: '#d4af5a', innkeep: '#e8894a', shopkeeper: '#6fa8dc', blacksmith: '#b8c0c8', armourer: '#9fb0c4', herbalist: '#7cc08a', alchemy: '#8fd0a0',
+    barber: '#c9b79c', brothel: '#e07bb0', hidden: '#b48cdb', guarded: '#9b6fd6', smugglers: '#c7a3ef', spoils: '#a98fd0', poi: '#5cc6c0',
+    pop: '#7fb2e5', signpost: '#e9e4d8', harbor: '#6aa5c8', entrance: '#9aa0a6', notice: '#d8c48f', banditcamp: '#d9534f', monsternest: '#c0392b',
+    monsterden: '#b03a2e', abandoned: '#a0522d', pid: '#e67e22', hansebase: '#c0392b', signalfire: '#e74c3c', vineyardinfestation: '#a93226',
+    grindstone: '#8d8d8d', armourerstable: '#8d8d8d', sidequests: '#f1c40f', contracts: '#e5a50a', kid: '#f5b7b1' };
+  var GLYPH = { gwent: 'G', innkeep: 'W', shopkeeper: 'H', blacksmith: 'S', armourer: 'R', herbalist: 'K', alchemy: 'A', barber: 'B', brothel: 'F',
+    hidden: '✦', guarded: '✦', smugglers: '✦', spoils: '✦', poi: '⚔', pop: '◈', signpost: '⌂', harbor: '⚓', entrance: '▼', notice: '!', banditcamp: '☠',
+    monsternest: '☠', monsterden: '☠', abandoned: '⌂', pid: '?', hansebase: '☠', signalfire: '▲', vineyardinfestation: '☠', grindstone: '◎', armourerstable: '◎',
+    sidequests: '!', contracts: '!', kid: '?' };
+  var LISTCATS = { gwent: 1, innkeep: 1, shopkeeper: 1, blacksmith: 1, armourer: 1 };
+  var done = st.all();
+  function save() { st.replace(done); }
+
+  var regionKeys = Object.keys(D.regionen);
+  var cur = 'velen';
+  try { cur = localStorage.getItem(KEY + '_region') || 'velen'; } catch (e) {}
+  if (!D.regionen[cur]) cur = 'velen';
+  var on = {}; Object.keys(D.kategorien).forEach(function (k) { on[k] = D.kategorien[k].gruppe === 'gwint' || D.kategorien[k].gruppe === 'haendler' || D.kategorien[k].gruppe === 'schaetze'; });
+  var hideDone = false, ltype = 'alle', lstat = 'alle';
+
+  var map = L.map('map', { crs: L.CRS.Simple, minZoom: 1, maxZoom: 6, zoomSnap: 0, zoomDelta: 0.5, wheelPxPerZoomLevel: 90, wheelDebounceTime: 20, attributionControl: false });
+  window.w3map = map;
+  var tileLayer = null, layer = L.layerGroup().addTo(map), mk = {};
+  function ll(x, y) { return L.latLng(-y / 32, x / 32); }
+  function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  function popupHtml(m) {
+    var d = !!done[m.id];
+    var lv = (m.stufen || []).map(function (s) { return 'Stufe ' + esc(s.stufe) + (s.gegner ? ' – ' + esc(s.gegner) : ''); }).join(', ');
+    var b = '';
+    if (m.spielt_gwint && m.kat !== 'gwent') b += '<span class="badge">spielt Gwint</span>';
+    if (m.verkauft_karten) b += '<span class="badge">verkauft Gwint-Karten</span>';
+    if (m.skellige_karte) b += '<span class="badge s">Skellige-Karte</span>';
+    return '<div class="pp"><div class="k">' + esc(m.kat_de) + '</div><h3>' + esc(m.titel) + '</h3>' +
+      (m.untertitel ? '<div class="u">' + esc(m.untertitel) + '</div>' : '') + (m.ort && m.kat !== 'signpost' ? '<div class="u" style="color:#a3a09a">bei ' + esc(m.ort) + '</div>' : '') + (b ? '<div>' + b + '</div>' : '') +
+      (m.text ? '<p>' + esc(m.text) + '</p>' : '') + (m.gwint_hinweis && m.gwint_hinweis !== m.text ? '<p>' + esc(m.gwint_hinweis) + '</p>' : '') +
+      (lv ? '<div class="lv">' + lv + '</div>' : '') +
+      '<button class="' + (d ? 'on' : 'off') + '" data-id="' + esc(m.id) + '">' + (d ? '✓ Besucht – rückgängig' : 'Als besucht markieren') + '</button></div>';
+  }
+  function icon(m) {
+    var c = 'mk' + (m.spielt_gwint && m.kat !== 'gwent' ? ' g' : '') + (done[m.id] ? ' done' : '');
+    return L.divIcon({ className: '', iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -12],
+      html: '<div class="' + c + '" style="position:relative;background:' + (COL[m.kat] || '#ccc') + '">' + (GLYPH[m.kat] || '•') + '</div>' });
+  }
+  function toggle(id) {
+    if (done[id]) delete done[id]; else done[id] = Date.now();
+    save(); refreshMarker(id); renderList(); renderProgress(); renderCats();
+  }
+  function refreshMarker(id) {
+    var e = mk[id]; if (!e) return;
+    if (hideDone && done[id]) { layer.removeLayer(e.mk); return; }
+    if (!layer.hasLayer(e.mk) && on[e.m.kat]) layer.addLayer(e.mk);
+    e.mk.setIcon(icon(e.m));
+    if (e.mk.isPopupOpen()) e.mk.setPopupContent(popupHtml(e.m));
+  }
+  map.on('popupopen', function (ev) {
+    var btn = ev.popup.getElement().querySelector('button[data-id]');
+    if (btn) btn.onclick = function () { toggle(btn.getAttribute('data-id')); };
+  });
+
+  function loadRegion(r, keepView) {
+    cur = r; try { localStorage.setItem(KEY + '_region', r); } catch (e) {}
+    var g = D.regionen[r];
+    var b = L.latLngBounds(ll(0, g.h), ll(g.w, 0));
+    if (tileLayer) map.removeLayer(tileLayer);
+    tileLayer = L.tileLayer('/inhalt/witcher3/karte/kacheln/' + r + '/{z}/{x}/{y}.webp', { minZoom: 1, maxZoom: 6, maxNativeZoom: 5, noWrap: true, bounds: b, tileSize: 256 }).addTo(map);
+    tileLayer.bringToBack();
+    map.setMaxBounds(b.pad(0.15));
+    if (!keepView) map.fitBounds(b);
+    renderMarkers(); renderTabs(); renderCats(); renderList();
+  }
+  function renderMarkers() {
+    layer.clearLayers(); mk = {};
+    D.marker.forEach(function (m) {
+      if (m.region !== cur) return;
+      var mm = L.marker(ll(m.x, m.y), { icon: icon(m), title: m.titel, riseOnHover: true }).bindPopup(function () { return popupHtml(m); }, { maxWidth: 320 });
+      mk[m.id] = { mk: mm, m: m };
+      if (on[m.kat] && !(hideDone && done[m.id])) layer.addLayer(mm);
+    });
+  }
+  function renderTabs() {
+    var el = document.getElementById('regions'); el.innerHTML = '';
+    regionKeys.forEach(function (r) {
+      var n = D.marker.filter(function (m) { return m.region === r && m.gwint_relevant; });
+      var d = n.filter(function (m) { return done[m.id]; }).length;
+      var b = document.createElement('button'); b.className = 'tab'; b.setAttribute('aria-pressed', r === cur);
+      b.innerHTML = esc(D.regionen[r].name) + (n.length ? ' <small>' + d + '/' + n.length + '</small>' : '');
+      b.title = n.length ? 'Gwint-Orte besucht: ' + d + ' von ' + n.length : '';
+      b.onclick = function () { loadRegion(r); };
+      el.appendChild(b);
+    });
+  }
+  function renderProgress() {
+    var g = D.marker.filter(function (m) { return m.gwint_relevant; });
+    var d = g.filter(function (m) { return done[m.id]; }).length;
+    document.getElementById('gbar').style.width = (g.length ? 100 * d / g.length : 0) + '%';
+    document.getElementById('gtxt').textContent = d + ' / ' + g.length;
+    renderTabs();
+  }
+  var PRE = [['Nur Gwint', function (k) { return k === 'gwent'; }, true], ['Händler & Wirte', function (k, g) { return g === 'haendler' || g === 'gwint'; }],
+    ['Schätze', function (k, g) { return g === 'schaetze'; }], ['Standard', function (k, g) { return g === 'gwint' || g === 'haendler' || g === 'schaetze'; }],
+    ['Alles', function () { return true; }], ['Nichts', function () { return false; }]];
+  var gwintOnly = false;
+  function renderCats() {
+    var pe = document.getElementById('presets'); pe.innerHTML = '';
+    PRE.forEach(function (p) {
+      var b = document.createElement('button'); b.className = 'chip'; b.textContent = p[0];
+      b.onclick = function () {
+        gwintOnly = !!p[2];
+        Object.keys(on).forEach(function (k) { on[k] = p[1](k, D.kategorien[k].gruppe); });
+        if (gwintOnly) Object.keys(on).forEach(function (k) { on[k] = D.kategorien[k].gruppe === 'gwint' || D.kategorien[k].gruppe === 'haendler'; });
+        renderMarkersGwint(); renderCats();
+      };
+      pe.appendChild(b);
+    });
+    var c = document.getElementById('cats'); c.innerHTML = '';
+    Object.keys(D.gruppen).forEach(function (g) {
+      var ks = Object.keys(D.kategorien).filter(function (k) { return D.kategorien[k].gruppe === g; });
+      var cnt = {}; D.marker.forEach(function (m) { if (m.region === cur) cnt[m.kat] = (cnt[m.kat] || 0) + 1; });
+      ks = ks.filter(function (k) { return cnt[k]; });
+      if (!ks.length) return;
+      var h = document.createElement('div'); h.className = 'grp';
+      h.innerHTML = '<span>' + esc(D.gruppen[g]) + '</span>';
+      var all = document.createElement('button'); var allOn = ks.every(function (k) { return on[k]; });
+      all.textContent = allOn ? 'alle aus' : 'alle an';
+      all.onclick = function () { ks.forEach(function (k) { on[k] = !allOn; }); gwintOnly = false; renderMarkersGwint(); renderCats(); };
+      h.appendChild(all); c.appendChild(h);
+      ks.forEach(function (k) {
+        var dn = D.marker.filter(function (m) { return m.region === cur && m.kat === k && done[m.id]; }).length;
+        var l = document.createElement('label'); l.className = 'cat';
+        l.innerHTML = '<input type="checkbox"' + (on[k] ? ' checked' : '') + '><span class="dot" style="background:' + COL[k] + '">' + GLYPH[k] + '</span>' +
+          esc(D.kategorien[k].name) + '<span class="n">' + dn + '/' + cnt[k] + '</span>';
+        l.querySelector('input').onchange = function (e) { on[k] = e.target.checked; gwintOnly = false; renderMarkersGwint(); };
+        c.appendChild(l);
+      });
+    });
+  }
+  function renderMarkersGwint() {
+    layer.clearLayers();
+    Object.keys(mk).forEach(function (id) {
+      var e = mk[id];
+      var vis = on[e.m.kat] && !(hideDone && done[id]) && (!gwintOnly || e.m.gwint_relevant);
+      if (vis) layer.addLayer(e.mk);
+    });
+  }
+  document.getElementById('hideDone').onchange = function (e) { hideDone = e.target.checked; renderMarkersGwint(); };
+
+  // ---------- Liste ----------
+  var LT = [['alle', 'Alle'], ['gwint', 'Gwint'], ['innkeep', 'Wirte'], ['shopkeeper', 'Händler'], ['schmied', 'Schmiede']];
+  var LS = [['alle', 'Alle'], ['offen', 'Offen'], ['erledigt', 'Besucht']];
+  function chips(id, arr, get, set) {
+    var el = document.getElementById(id); el.innerHTML = '';
+    arr.forEach(function (a) {
+      var b = document.createElement('button'); b.className = 'chip'; b.textContent = a[1]; b.setAttribute('aria-pressed', get() === a[0]);
+      b.onclick = function () { set(a[0]); renderList(); }; el.appendChild(b);
+    });
+  }
+  function listItems() {
+    var q = document.getElementById('q').value.trim().toLowerCase();
+    var scope = document.getElementById('lscope').value;
+    return D.marker.filter(function (m) {
+      if (!LISTCATS[m.kat] && !m.gwint_relevant) return false;
+      if (scope === 'cur' && m.region !== cur) return false;
+      if (ltype === 'gwint' && !m.gwint_relevant) return false;
+      if (ltype === 'innkeep' && m.kat !== 'innkeep') return false;
+      if (ltype === 'shopkeeper' && m.kat !== 'shopkeeper') return false;
+      if (ltype === 'schmied' && m.kat !== 'blacksmith' && m.kat !== 'armourer') return false;
+      if (lstat === 'offen' && done[m.id]) return false;
+      if (lstat === 'erledigt' && !done[m.id]) return false;
+      if (q) { var s = (m.titel + ' ' + (m.ort || '') + ' ' + m.untertitel + ' ' + m.text + ' ' + m.kat_de + ' ' + D.regionen[m.region].name).toLowerCase(); if (s.indexOf(q) < 0) return false; }
+      return true;
+    }).sort(function (a, b) { return (b.gwint_relevant - a.gwint_relevant) || a.region.localeCompare(b.region) || a.kat.localeCompare(b.kat) || a.titel.localeCompare(b.titel, 'de'); });
+  }
+  function renderList() {
+    chips('ltype', LT, function () { return ltype; }, function (v) { ltype = v; });
+    chips('lstat', LS, function () { return lstat; }, function (v) { lstat = v; });
+    var items = listItems(), el = document.getElementById('list'); el.innerHTML = '';
+    var dn = items.filter(function (m) { return done[m.id]; }).length;
+    document.getElementById('lcount').textContent = items.length + ' Einträge · ' + dn + ' besucht';
+    items.forEach(function (m) {
+      var r = document.createElement('div'); r.className = 'row' + (done[m.id] ? ' done' : '');
+      var b = '';
+      if (m.kat === 'gwent') b += '<span class="badge">Gwint-Spieler</span>';
+      else if (m.spielt_gwint) b += '<span class="badge">spielt Gwint</span>';
+      if (m.verkauft_karten) b += '<span class="badge">verkauft Karten</span>';
+      if (m.skellige_karte) b += '<span class="badge s">Skellige-Karte</span>';
+      r.innerHTML = '<input type="checkbox" aria-label="Besucht"' + (done[m.id] ? ' checked' : '') + '><div class="t"><b>' + esc(m.titel) + '</b><span>' +
+        esc(m.untertitel || m.kat_de) + (m.ort ? ' · bei ' + esc(m.ort) : '') + ' · ' + esc(D.regionen[m.region].name) + '</span><br>' + b + '</div>' +
+        '<span class="dot" style="background:' + COL[m.kat] + '">' + GLYPH[m.kat] + '</span>';
+      r.querySelector('input').onchange = function () { toggle(m.id); };
+      r.querySelector('.t').onclick = function () { goTo(m); };
+      el.appendChild(r);
+    });
+  }
+  function goTo(m) {
+    var open = function () { var e = mk[m.id]; if (!e) return; if (!layer.hasLayer(e.mk)) layer.addLayer(e.mk); map.setView(e.mk.getLatLng(), 5); e.mk.openPopup(); };
+    if (m.region !== cur) { loadRegion(m.region, true); }
+    setTimeout(open, 50);
+  }
+  document.getElementById('q').oninput = renderList;
+  document.getElementById('lscope').onchange = renderList;
+  document.getElementById('csv').onclick = function () {
+    var rows = [['Region', 'Nähe (Wegweiser)', 'Kategorie', 'Name', 'Beschreibung', 'Spielt Gwint', 'Verkauft Gwint-Karten', 'Skellige-Karte', 'Besucht', 'ID']];
+    D.marker.filter(function (m) { return LISTCATS[m.kat] || m.gwint_relevant; }).forEach(function (m) {
+      rows.push([D.regionen[m.region].name, m.ort || '', m.kat_de, m.titel + (m.untertitel ? ' (' + m.untertitel + ')' : ''), m.text, m.spielt_gwint ? 'ja' : 'nein',
+        m.verkauft_karten ? 'ja' : 'nein', m.skellige_karte ? 'ja' : 'nein', done[m.id] ? 'ja' : 'nein', m.id]);
+    });
+    var csv = '﻿' + rows.map(function (r) { return r.map(function (c) { return '"' + String(c).replace(/"/g, '""') + '"'; }).join(';'); }).join('\r\n');
+    dl('Witcher3_Haendler_Wirte_Gwint.csv', csv, 'text/csv');
+  };
+  function dl(name, data, type) { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: type })); a.download = name; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000); }
+
+  // ---------- Tabs, Sichern, Laden, Über ----------
+  function stab(which) {
+    var l = which === 'list';
+    document.getElementById('t-list').setAttribute('aria-selected', l); document.getElementById('t-lay').setAttribute('aria-selected', !l);
+    document.getElementById('p-list').hidden = !l; document.getElementById('p-lay').hidden = l;
+  }
+  document.getElementById('t-list').onclick = function () { stab('list'); };
+  document.getElementById('t-lay').onclick = function () { stab('lay'); };
+  document.getElementById('exp').onclick = function () { dl('Witcher3_Karte_Fortschritt.json', JSON.stringify({ version: 1, besucht: done }, null, 1), 'application/json'); };
+  document.getElementById('imp').onclick = function () { document.getElementById('impf').click(); };
+  document.getElementById('impf').onchange = function (e) {
+    var f = e.target.files[0]; if (!f) return;
+    f.text().then(function (t) { try { var j = JSON.parse(t); done = j.besucht || {}; save(); loadRegion(cur, true); renderProgress(); } catch (x) { alertBox('Die Datei konnte nicht gelesen werden.'); } });
+  };
+  function alertBox(t) { var d = document.getElementById('dlg'); d.querySelector('p').textContent = t; d.showModal(); }
+  document.getElementById('about').onclick = function () { document.getElementById('dlg').showModal(); };
+  document.getElementById('dlgx').onclick = function () { document.getElementById('dlg').close(); };
+
+  loadRegion(cur); renderProgress();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+{
+ "kategorien": [
+  {
+   "id": "orte",
+   "name": "Lager & Orte",
+   "kurz": "⌂",
+   "farbe": "#d9d2c3",
+   "orte": [
+    {
+     "id": "o_altes_lager",
+     "name": "Altes Lager",
+     "text": "Gomez, Erzbarone, Schatten und Gardisten.",
+     "region": ""
+    },
+    {
+     "id": "o_neues_lager",
+     "name": "Neues Lager",
+     "text": "Lee, Söldner, Banditen und Wassermagier.",
+     "region": ""
+    },
+    {
+     "id": "o_sumpflager",
+     "name": "Sumpflager",
+     "text": "Bruderschaft des Schläfers, Y’Berion.",
+     "region": ""
+    },
+    {
+     "id": "o_austausch",
+     "name": "Austauschplatz",
+     "text": "Startpunkt des Spiels.",
+     "region": ""
+    },
+    {
+     "id": "o_alte_mine",
+     "name": "Alte Mine",
+     "text": "",
+     "region": ""
+    },
+    {
+     "id": "o_freie_mine",
+     "name": "Freie Mine",
+     "text": "Südlich des Neuen Lagers – hier lässt sich „Der tiefe Fall“ an Okyl erledigen.",
+     "region": ""
+    },
+    {
+     "id": "o_nebelturm",
+     "name": "Nebelturm",
+     "text": "Küste nordöstlich des Alten Lagers – Chromanin 1 und 6.",
+     "region": ""
+    },
+    {
+     "id": "o_bergfestung",
+     "name": "Bergfestung",
+     "text": "Südwestlicher Kartenrand.",
+     "region": ""
+    },
+    {
+     "id": "o_kastell",
+     "name": "Altes Kastell",
+     "text": "Bei der Bergfestung – Chromanin 5.",
+     "region": ""
+    },
+    {
+     "id": "o_kloster",
+     "name": "Klosterruine",
+     "text": "",
+     "region": ""
+    },
+    {
+     "id": "o_trollschlucht",
+     "name": "Trollschlucht",
+     "text": "",
+     "region": ""
+    },
+    {
+     "id": "o_steinkreis",
+     "name": "Steinkreis",
+     "text": "Westen der Karte.",
+     "region": ""
+    },
+    {
+     "id": "o_orkfriedhof",
+     "name": "Orkfriedhof",
+     "text": "",
+     "region": ""
+    },
+    {
+     "id": "o_xardas",
+     "name": "Xardas’ Turm",
+     "text": "",
+     "region": ""
+    },
+    {
+     "id": "o_orkstadt",
+     "name": "Orkstadt / Tempel des Schläfers",
+     "text": "",
+     "region": ""
+    },
+    {
+     "id": "o_fischerdorf",
+     "name": "Fischerdorf am See (Jan)",
+     "text": "",
+     "region": ""
+    },
+    {
+     "id": "o_goblinhoehle",
+     "name": "Goblinhöhle",
+     "text": "",
+     "region": ""
+    }
+   ]
+  },
+  {
+   "id": "haendler",
+   "name": "Händler",
+   "kurz": "€",
+   "farbe": "#f2c14e",
+   "orte": [
+    {
+     "id": "h_graham",
+     "name": "Graham",
+     "text": "Karten (Kolonie, Altes Lager) – rechts vom Eingang des Alten Lagers.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "h_dexter",
+     "name": "Dexter",
+     "text": "Marktplatz – Karte der Kolonie (teurer).",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "h_fisk",
+     "name": "Fisk",
+     "text": "Bestiarium I für 9 Erz.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "h_torrez",
+     "name": "Torrez",
+     "text": "Runen, Spruchrollen, Verwandlungen, Bücher.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "h_cronos",
+     "name": "Cronos",
+     "text": "Karte des Neuen Lagers, Spruchrollen, Verwandlungen, Bücher, Mana-Lehrer.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "h_baal_cadar",
+     "name": "Baal Cadar",
+     "text": "Karte des Sumpflagers, Spruchrollen, Inskribieren, Mana.",
+     "region": "Sumpflager"
+    }
+   ]
+  },
+  {
+   "id": "lehrer",
+   "name": "Lehrer",
+   "kurz": "L",
+   "farbe": "#9ad0c2",
+   "orte": [
+    {
+     "id": "l_diego",
+     "name": "Diego",
+     "text": "Stärke & Geschick.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "l_scatty",
+     "name": "Scatty",
+     "text": "Einhand.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "l_fingers",
+     "name": "Fingers",
+     "text": "Taschendiebstahl, Schlösserknacken.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "l_huno",
+     "name": "Huno",
+     "text": "Schmieden II.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "l_stone",
+     "name": "Stone",
+     "text": "Schmieden III.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "l_thorus",
+     "name": "Thorus",
+     "text": "Stärke/Geschick, Zweihand.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "l_damarok",
+     "name": "Damarok",
+     "text": "Alchemie.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "l_corristo",
+     "name": "Corristo",
+     "text": "Magiekreise 1–4.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "l_scorpio",
+     "name": "Scorpio",
+     "text": "Armbrust.",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "l_lares",
+     "name": "Lares",
+     "text": "Stärke & Geschick.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_lee",
+     "name": "Lee",
+     "text": "Stärke/Geschick, Zweihand.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_cord",
+     "name": "Cord",
+     "text": "Einhand.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_wedge",
+     "name": "Wedge",
+     "text": "Schlösserknacken.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_wolf",
+     "name": "Wolf",
+     "text": "Bogen.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_riordan",
+     "name": "Riordan",
+     "text": "Alchemie.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_saturas",
+     "name": "Saturas",
+     "text": "Magiekreise 1–5.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_buster",
+     "name": "Buster",
+     "text": "Akrobatik.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_homer",
+     "name": "Homer",
+     "text": "Tauchen.",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_horatio",
+     "name": "Horatio",
+     "text": "Einmalig +5 Stärke (Gerücht aus Jeremiahs Taverne).",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "l_jan",
+     "name": "Jan",
+     "text": "Faustkampf.",
+     "region": "Fischerdorf"
+    },
+    {
+     "id": "l_cor_angar",
+     "name": "Cor Angar",
+     "text": "Stärke/Geschick, Zweihand.",
+     "region": "Sumpflager"
+    },
+    {
+     "id": "l_theron",
+     "name": "Theron",
+     "text": "Klettern.",
+     "region": "Sumpflager"
+    },
+    {
+     "id": "l_cavalorn",
+     "name": "Cavalorn",
+     "text": "Bogen, Bestiarium-Quests.",
+     "region": "Zwischen den Lagern"
+    },
+    {
+     "id": "l_aidan",
+     "name": "Aidan",
+     "text": "Jagdwissen.",
+     "region": "Zwischen den Lagern"
+    },
+    {
+     "id": "l_cohsel",
+     "name": "Cohsel",
+     "text": "Scavenger-Reiten.",
+     "region": "Zwischen den Lagern"
+    },
+    {
+     "id": "l_chokta",
+     "name": "Chokta",
+     "text": "Ork-Waffen (Kapitel 5).",
+     "region": "Ork-Enklave"
+    }
+   ]
+  }
+ ]
+}

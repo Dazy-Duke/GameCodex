@@ -1,0 +1,136 @@
+{
+  "id": "witcher3",
+  "titel": "The Witcher 3: Wild Hunt",
+  "kurztitel": "The Witcher 3",
+  "theme": "witcher",
+  "genre": "Action-Rollenspiel",
+  "entwickler": "CD Projekt Red",
+  "plattformen": [
+    "PS4",
+    "PS5",
+    "Xbox One",
+    "Xbox Series X|S"
+  ],
+  "dlc": [
+    "Hearts of Stone",
+    "Blood and Wine"
+  ],
+  "beschreibung": "Als Hexer Geralt von Riva suchst du in einer offenen, vom Krieg gezeichneten Welt nach Ciri, die von der Wilden Jagd verfolgt wird. Velen, Novigrad, Skellige und Kaer Morhen bieten Hunderte Nebenaufträge, Hexeraufträge – und das Kartenspiel Gwint, dessen Sammlung zu den zeitintensivsten Trophäen gehört.",
+  "kennzahlen": {
+    "schwierigkeit": "5,2 / 10",
+    "zeitaufwand": "ca. 200 Std.",
+    "trophaeen": 53,
+    "verteilung": "1 Platin · 2 Gold · 8 Silber · 42 Bronze",
+    "verpassbar": 12,
+    "online": 0,
+    "durchgaenge": "1 (mit Todesmarsch)",
+    "quelle": "Bewertungen laut trophies.de-Leitfaden",
+    "gamerscore": 2000,
+    "erfolge": 78
+  },
+  "hinweis": "Vor dem Start „Todesmarsch“ wählen und nie ändern – sonst sind zwei Trophäen nicht mehr erreichbar. „Kartensammler“ ist verpassbar und verbuggt.",
+  "versionen": [
+    {
+      "id": "ps4",
+      "name": "PS4",
+      "info": "Grundversion · eigene Trophäenliste",
+      "art": "platin"
+    },
+    {
+      "id": "goty",
+      "name": "PS4 Game of the Year Edition",
+      "info": "Eigene Trophäenliste",
+      "art": "platin",
+      "igdb_zusatz": "Game of the Year"
+    },
+    {
+      "id": "ce_us",
+      "name": "PS4 Complete Edition (US)",
+      "info": "Nur US-Store / US-Disc",
+      "art": "platin",
+      "igdb_zusatz": "Complete Edition"
+    },
+    {
+      "id": "ps5",
+      "name": "PS5",
+      "info": "Next-Gen/Remastered · eigene Trophäenliste. Achtung: Mods deaktivieren Trophäen.",
+      "art": "platin",
+      "igdb_zusatz": "Complete Edition"
+    },
+    {
+      "id": "xone",
+      "name": "Xbox One",
+      "info": "Eigene Erfolgsliste · 78 Erfolge · 2000 G inkl. DLC",
+      "art": "erfolge",
+      "gamerscore": 2000
+    },
+    {
+      "id": "xseries",
+      "name": "Xbox Series X|S",
+      "info": "Next-Gen/Remastered · eigene Erfolgsliste. Achtung: Mods deaktivieren Erfolge · 78 Erfolge · 2000 G inkl. DLC",
+      "art": "erfolge",
+      "gamerscore": 2000,
+      "igdb_zusatz": "Complete Edition"
+    }
+  ],
+  "cover": {
+    "steam_appid": 292030,
+    "igdb_suche": "The Witcher 3: Wild Hunt"
+  },
+  "module": [
+    {
+      "id": "gwint",
+      "titel": "Gwint-Karten",
+      "kicker": "Sammlung",
+      "text": "Alle Karten mit Motiv, deutschem Text und jeder einzelnen Kopie zum Abhaken.",
+      "url": "gwint.html"
+    },
+    {
+      "id": "karte",
+      "titel": "Interaktive Karte",
+      "kicker": "Karte",
+      "text": "Originalkarten aller Regionen mit Händlern, Wirten, Gwint-Spielern und Schätzen.",
+      "url": "karte.html"
+    },
+    {
+      "id": "trophaeen",
+      "titel": "Trophäenleitfaden",
+      "kicker": "Leitfaden",
+      "text": "Roadmap, alle 79 Trophäen mit Tipps – Fortschritt automatisch aus deiner PSN API.",
+      "url": "trophaeen.html"
+    }
+  ],
+  "kennzahlen_liste": [
+    [
+      "Schwierigkeit",
+      "5,2 / 10"
+    ],
+    [
+      "Zeitaufwand",
+      "ca. 200 Std."
+    ],
+    [
+      "PS-Trophäen",
+      53,
+      "1 Platin · 2 Gold · 8 Silber · 42 Bronze"
+    ],
+    [
+      "Xbox-Erfolge",
+      78,
+      "2000 Gamerscore inkl. DLC"
+    ],
+    [
+      "Verpassbar",
+      12
+    ],
+    [
+      "Online",
+      0
+    ],
+    [
+      "Durchgänge",
+      "1 (mit Todesmarsch)"
+    ]
+  ],
+  "igdb_suche": "The Witcher 3: Wild Hunt"
+}

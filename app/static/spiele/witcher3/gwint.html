@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gwint-Karten – The Witcher 3</title>
+<link rel="icon" href="/shared/icon.png">
+<link rel="stylesheet" href="witcher.css">
+<style>
+main{max-width:1500px;margin:0 auto;padding:22px 32px 48px;display:flex;flex-direction:column;gap:16px}
+.prog{display:flex;flex-wrap:wrap;gap:14px}
+.pc{flex:1 1 260px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.pc small{color:var(--muted)}.pc b{font-size:20px}
+.cats,.flt{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.flt input[type=search]{height:42px;border-radius:10px;border:1px solid var(--line);background:#1f2125;padding:0 14px;flex:1 1 260px;max-width:420px}
+.flt label{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:8px}
+.card .im{position:relative;border:0;padding:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden;aspect-ratio:1704/3222}
+.card .im.dlc{aspect-ratio:auto}.card .im.dlc img{height:auto}
+.card .im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
+.card .im:hover img{transform:scale(1.03)}
+.card.all .im img{opacity:.55}
+.card .ok{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px #000a}
+.card .nm{font-weight:600;line-height:1.25}
+.card .sub{font-size:12px;color:var(--muted)}
+.cps{display:flex;flex-wrap:wrap;gap:6px}
+.cp{height:36px;min-width:36px;padding:0 10px;border-radius:9px;border:1px solid var(--line);background:transparent;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:13px}
+.cp[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--gold-ink);font-weight:600}
+.tr{font-size:11px;font-weight:700;color:var(--gold);letter-spacing:.5px}
+.empty{color:var(--muted);padding:30px 0}
+#lb{max-width:min(1100px,96vw);padding:18px}
+.lbw{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}
+.lbw img{height:min(80vh,900px);width:auto;border-radius:12px}
+.lbt{flex:1 1 280px;display:flex;flex-direction:column;gap:10px;line-height:1.5}
+.lbt h2{margin:0}
+.lbt .q{color:#cfcbc3;font-style:italic}
+</style>
+</head>
+<body>
+<header class="w-top">
+  <a class="back" href="./"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>The Witcher 3</a>
+  <h1>Gwint-Karten</h1>
+  <span class="sp"></span>
+  <a class="btn" href="karte.html" style="display:inline-flex;align-items:center">Händler &amp; Spieler auf der Karte</a>
+</header>
+<main>
+  <section class="prog" id="prog"></section>
+  <nav class="cats" id="cats" aria-label="Kategorien"></nav>
+  <div class="flt">
+    <input type="search" id="q" placeholder="Karte suchen (deutsch oder englisch) …" aria-label="Karte suchen">
+    <span id="stat"></span>
+    <label><input type="checkbox" id="onlyMissing"> nur fehlende</label>
+  </div>
+  <section class="grid" id="grid"></section>
+</main>
+<footer class="w-foot"><span>Copyright (c) 2026 by: Sascha Pick</span><span>Kartenbilder: deine Druckbögen (hochskaliert), DLC: offizielle deutsche Karten</span></footer>
+<dialog id="lb"><div class="lbw"><img id="lbi" alt=""><div class="lbt" id="lbt"></div></div><div style="display:flex;justify-content:flex-end;margin-top:10px"><button class="btn" onclick="this.closest('dialog').close()">Schließen</button></div></dialog>
+<script src="/shared/gc.js"></script>
+<script>
+(function(){
+  'use strict';
+  var SID='witcher3', B='/inhalt/witcher3/gwint/', st=GC.store(SID,'gwint'), K=[], cat='alle';
+  var CATS=['Neutrale Karten','Nördliche Königreiche','Nilfgaard',"Scoia'tael",'Monster','Anführer','Hearts of Stone (DLC)','Skellige-Deck (Blood and Wine DLC)'];
+  var SHORT={'Hearts of Stone (DLC)':'Hearts of Stone','Skellige-Deck (Blood and Wine DLC)':'Skellige (B&W)'};
+  var chk='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a1408" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+  function nrDone(k){return K.some(function(x){return x.karte_nr===k&&st.get(x.id);});}
+  function progress(){
+    var base=K.filter(function(x){return !x.dlc;}), nrs={}, dn={};
+    base.forEach(function(x){nrs[x.karte_nr]=1; if(st.get(x.id)) dn[x.karte_nr]=1;});
+    var cop=K.filter(function(x){return st.get(x.id);}).length;
+    function d(n){var a={},b={};K.filter(function(x){return x.dlc===n;}).forEach(function(x){a[x.id]=1;if(st.get(x.id))b[x.id]=1;});return [Object.keys(b).length,Object.keys(a).length];}
+    var h=d('Hearts of Stone'), s=d('Blood and Wine'), a=Object.keys(dn).length, t=Object.keys(nrs).length;
+    function pc(t1,v,p,sub){return '<div class="pc"><small>'+t1+'</small><b>'+v+'</b><div class="bar"><i style="width:'+p+'%"></i></div>'+(sub?'<small>'+sub+'</small>':'')+'</div>';}
+    document.getElementById('prog').innerHTML=pc('Kartensammler (Trophäe)',a+' / '+t,100*a/t,'zählt je Kartenname einmal')+pc('Alle Kopien',cop+' / '+K.length,100*cop/K.length,'inkl. Mehrfachkarten und DLC')+pc('Hearts of Stone',h[0]+' / '+h[1],h[1]?100*h[0]/h[1]:0)+pc('Skellige-Deck',s[0]+' / '+s[1],s[1]?100*s[0]/s[1]:0);
+  }
+  function renderCats(){
+    var el=document.getElementById('cats'); el.innerHTML='';
+    [['alle','Alle']].concat(CATS.map(function(c){return [c,SHORT[c]||c];})).forEach(function(c){
+      var items=K.filter(function(x){return c[0]==='alle'||x.kategorie===c[0];});
+      var nrs={},dn={}; items.forEach(function(x){nrs[x.karte_nr]=1;if(st.get(x.id))dn[x.karte_nr]=1;});
+      var b=document.createElement('button'); b.className='chip'; b.setAttribute('aria-pressed',cat===c[0]);
+      b.innerHTML=GC.esc(c[1])+' <small>'+Object.keys(dn).length+'/'+Object.keys(nrs).length+'</small>';
+      b.onclick=function(){cat=c[0];renderCats();renderGrid();}; el.appendChild(b);
+    });
+  }
+  function renderGrid(){
+    var q=document.getElementById('q').value.trim().toLowerCase(), miss=document.getElementById('onlyMissing').checked;
+    var imgs={}, order=[];
+    K.forEach(function(x){
+      if(cat!=='alle'&&x.kategorie!==cat) return;
+      if(q&&(x.name_de+' '+x.titel_de+' '+x.name_en).toLowerCase().indexOf(q)<0) return;
+      if(!imgs[x.bild]){imgs[x.bild]=[];order.push(x.bild);} imgs[x.bild].push(x);
+    });
+    var el=document.getElementById('grid'); el.innerHTML=''; var shown=0;
+    order.forEach(function(bild){
+      var cs=imgs[bild], f=cs[0], all=cs.every(function(x){return st.get(x.id);});
+      if(miss&&all) return; shown++;
+      var d=document.createElement('div'); d.className='card'+(all?' all':'');
+      var nm=f.name_de+(f.titel_de?' – '+f.titel_de:'');
+      var sub=f.fraktion+(f.motive_gesamt>1?' · Motiv '+f.motiv+' von '+f.motive_gesamt:'')+(f.kopien_gesamt>1?' · '+f.kopien_gesamt+' Kopien im Spiel':'');
+      var counts=cs.some(function(x){return x.zaehlt_fuer_kartensammler;});
+      d.innerHTML='<button class="im'+(f.dlc?' dlc':'')+'" aria-label="'+GC.esc(nm)+' vergrößern"><img src="'+B+'vorschau/'+GC.esc(bild)+'" alt="" loading="lazy">'+(all?'<span class="ok">'+chk+'</span>':'')+'</button>'+
+        '<div><div class="nm">'+GC.esc(nm)+'</div><div class="sub">'+GC.esc(sub)+'</div>'+(counts?'<div class="tr">ZÄHLT FÜR KARTENSAMMLER</div>':'')+'</div><div class="cps"></div>';
+      var cps=d.querySelector('.cps');
+      cs.forEach(function(x){
+        var on=!!st.get(x.id), b=document.createElement('button'); b.className='cp'; b.setAttribute('aria-pressed',on);
+        b.innerHTML=(on?chk:'')+(x.kopien_gesamt>1?'Kopie '+x.kopie+'/'+x.kopien_gesamt:'Gesammelt');
+        b.title=x.quelle||'';
+        b.onclick=function(){st.set(x.id,on?null:Date.now());progress();renderCats();renderGrid();};
+        cps.appendChild(b);
+      });
+      d.querySelector('.im').onclick=function(){
+        document.getElementById('lbi').src=B+bild;
+        document.getElementById('lbt').innerHTML='<h2>'+GC.esc(nm)+'</h2><div>'+GC.esc(f.kategorie)+' · '+GC.esc(f.fraktion)+(f.name_en?' · englisch: '+GC.esc(f.name_en):'')+'</div>'+
+          (f.faehigkeit_de?'<div>'+GC.esc(f.faehigkeit_de)+'</div>':'')+(f.zitat_de?'<div class="q">»'+GC.esc(f.zitat_de)+'«</div>':'')+
+          '<div style="color:#a3a09a;font-size:13px">'+GC.esc(f.kopien_gesamt>1?f.kopien_gesamt+' Kopien im Spiel':'1 Kopie im Spiel')+(f.dlc?' · DLC '+GC.esc(f.dlc):'')+'</div>';
+        document.getElementById('lb').showModal();
+      };
+      el.appendChild(d);
+    });
+    if(!shown) el.innerHTML='<div class="empty">Keine Karten für diese Auswahl.</div>';
+    document.getElementById('stat').textContent=shown+' Motive';
+  }
+  document.getElementById('q').oninput=renderGrid;
+  document.getElementById('onlyMissing').onchange=renderGrid;
+  Promise.all([GC.api(B+'karten.json'),st.load()]).then(function(r){K=r[0].karten;progress();renderCats();renderGrid();}).catch(function(e){GC.toast('Laden fehlgeschlagen: '+e.message,true);});
+})();
+</script>
+</body>
+</html>

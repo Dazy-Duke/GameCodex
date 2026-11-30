@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>GameCodex</Name>
+  <Repository>gamecodex:latest</Repository>
+  <Registry/>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support/>
+  <Project>https://github.com/Dazy-Duke/GameCodex</Project>
+  <Overview>GameCodex – Companion-App für Trophäenleitfäden, interaktive Karten und Sammel-Checklisten – The Witcher 3, Gothic 1 Remake; Updates über GitHub (Dazy-Duke/GameCodex). Copyright (c) 2026 by: Sascha Pick</Overview>
+  <Category>Tools: Other:</Category>
+  <WebUI>http://[IP]:[PORT:8765]/</WebUI>
+  <TemplateURL/>
+  <Icon>/boot/config/plugins/dockerMan/images/GameCodex-icon.png</Icon>
+  <ExtraParams>--restart unless-stopped</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI-Port" Target="8765" Default="8765" Mode="tcp" Description="Port der Weboberfläche" Type="Port" Display="always" Required="true" Mask="false">8765</Config>
+  <Config Name="Daten (appdata)" Target="/data" Default="/mnt/user/appdata/gamecodex" Mode="rw" Description="Fortschritt, Cover, Einstellungen und Logs" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/gamecodex</Config>
+  <Config Name="Zeitzone" Target="TZ" Default="Europe/Berlin" Mode="" Description="" Type="Variable" Display="advanced" Required="false" Mask="false">Europe/Berlin</Config>
+</Container>

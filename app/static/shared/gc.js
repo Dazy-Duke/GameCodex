@@ -1,0 +1,45 @@
+// GameCodex – gemeinsame Helfer (Hub + Spielmodule)
+window.GC = (function () {
+  'use strict';
+  function api(path, opt) {
+    opt = opt || {};
+    var o = { method: opt.method || 'GET', headers: {} };
+    if (opt.json !== undefined) { o.body = JSON.stringify(opt.json); o.headers['Content-Type'] = 'application/json'; }
+    if (opt.form) o.body = opt.form;
+    return fetch(path, o).then(function (r) {
+      if (!r.ok) return r.json().catch(function () { return {}; }).then(function (j) { throw new Error(j.detail || j.fehler || ('HTTP ' + r.status)); });
+      var ct = r.headers.get('content-type') || '';
+      return ct.indexOf('json') >= 0 ? r.json() : r;
+    });
+  }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  // Fortschritt: Server, mit Entprellung beim Speichern
+  function store(spiel, key) {
+    var data = {}, timer = null, listeners = [];
+    var s = {
+      load: function () { return api('/api/fortschritt/' + spiel + '/' + key).then(function (j) { data = j || {}; return data; }); },
+      get: function (id) { return data[id]; },
+      all: function () { return data; },
+      set: function (id, v) { if (v) data[id] = v; else delete data[id]; s.save(); },
+      replace: function (obj) { data = obj || {}; s.save(); },
+      save: function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          api('/api/fortschritt/' + spiel + '/' + key, { method: 'PUT', json: data }).then(function () { listeners.forEach(function (f) { f(true); }); })
+            .catch(function (e) { listeners.forEach(function (f) { f(false, e); }); toast('Speichern fehlgeschlagen: ' + e.message, true); });
+        }, 250);
+      },
+      onSave: function (f) { listeners.push(f); }
+    };
+    return s;
+  }
+  function toast(msg, err) {
+    var t = document.createElement('div');
+    t.className = 'gc-toast' + (err ? ' err' : '');
+    t.textContent = msg;
+    document.body.appendChild(t);
+    setTimeout(function () { t.classList.add('out'); }, 2600);
+    setTimeout(function () { t.remove(); }, 3200);
+  }
+  return { api: api, esc: esc, store: store, toast: toast };
+})();

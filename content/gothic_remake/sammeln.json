@@ -1,0 +1,820 @@
+{
+ "spiel": "gothic_remake",
+ "kategorien": [
+  {
+   "id": "karten",
+   "name": "Karten",
+   "kurz": "K",
+   "farbe": "#e0b04a",
+   "trophaee": "Ich weiß, wo es langgeht!",
+   "quelle": "GamePro",
+   "beschreibung": "Es gibt keine Karte von Anfang an – du musst sie kaufen oder finden. Die Trophäe zählt 10 Karten: sechs eigenständige Karten und vier Markierungen, die im Story-Verlauf auf deine Karte kommen.",
+   "eintraege": [
+    {
+     "id": "karte_kolonie",
+     "name": "Karte der Kolonie",
+     "ort": "Graham im Alten Lager (rechts vom Eingang) für 34 Erz – kann ihm auch gestohlen werden. Dexter auf dem Marktplatz verkauft sie teurer.",
+     "hinweis": "",
+     "marker": true,
+     "kapitel": "1",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "karte_altes_lager",
+     "name": "Karte des Alten Lagers",
+     "ort": "Graham im Alten Lager für 35 Erz.",
+     "hinweis": "",
+     "marker": true,
+     "kapitel": "1",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "karte_neues_lager",
+     "name": "Karte des Neuen Lagers",
+     "ort": "Cronos in der Wohnhöhle des Neuen Lagers für 37 Erz. Weg: vom Alten Lager am Fluss entlang nach Westen – oder Mordrag (Bank im Alten Lager) bringt dich hin.",
+     "hinweis": "",
+     "marker": true,
+     "kapitel": "1",
+     "region": "Neues Lager"
+    },
+    {
+     "id": "karte_sumpflager",
+     "name": "Karte des Sumpflagers",
+     "ort": "Baal Cadar (Mitte des Lagers, im Osten) für 41 Erz. Vorher einen seiner Novizen mit einem Schlafzauber belegen. Baal Parvez auf dem Marktplatz des Alten Lagers führt dich hin.",
+     "hinweis": "",
+     "marker": true,
+     "kapitel": "1",
+     "region": "Sumpflager"
+    },
+    {
+     "id": "karte_orkstadt",
+     "name": "Karte der Orkstadt",
+     "ort": "Erhältst du automatisch im Story-Verlauf.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "karte_tempel",
+     "name": "Karte des Tempels des Schläfers",
+     "ort": "Liegt im Tempel des Schläfers, den du in der Story betrittst.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "karte_m_mine",
+     "name": "Markierung: Weg zur Alten Mine",
+     "ort": "Von Graham, nachdem Diego dir die Quest „Prüfung des Vertrauens“ gegeben hat. Unter Druck gibt Graham sie kostenlos.",
+     "hinweis": "",
+     "marker": false,
+     "kapitel": "1"
+    },
+    {
+     "id": "karte_m_fokus1",
+     "name": "Markierung: Weg zum ersten Fokus",
+     "ort": "Automatisch von Y’Berion, wenn er dich nach dem Fokus schickt.",
+     "hinweis": "",
+     "marker": false,
+     "kapitel": "2"
+    },
+    {
+     "id": "karte_m_fokus",
+     "name": "Markierung: Alle Fokussteine",
+     "ort": "Wird ergänzt, sobald du die übrigen Fokussteine suchen sollst.",
+     "hinweis": "",
+     "marker": false,
+     "kapitel": "3"
+    },
+    {
+     "id": "karte_m_nebelturm",
+     "name": "Markierung: Treffpunkt der vier Freunde am Nebelturm",
+     "ort": "Automatisch, bevor du alle Fokussteine gesammelt hast.",
+     "hinweis": "",
+     "marker": false,
+     "kapitel": "3"
+    }
+   ]
+  },
+  {
+   "id": "fokus",
+   "name": "Fokussteine",
+   "kurz": "F",
+   "farbe": "#6fb7ff",
+   "untertitel": "Story · Kapitel 2 und 3",
+   "quelle": "PC Games, wikily.gg",
+   "beschreibung": "Die fünf Fokussteine der Wassermagier. Den ersten holst du in Kapitel 2 für Y’Berion, die übrigen vier in Kapitel 3 für Saturas (Trophäe „Fokussiert!“ für Kapitel 3).",
+   "eintraege": [
+    {
+     "id": "fokus_klippe",
+     "name": "Fokus auf der Klippe",
+     "ort": "Y’Berion schickt dich mit Nyras los, den Fokusstein von der Klippe zu holen. Nyras dreht durch und greift dich an.",
+     "hinweis": "",
+     "marker": true,
+     "kapitel": "2"
+    },
+    {
+     "id": "fokus_kloster",
+     "name": "Fokus in der Klosterruine",
+     "ort": "Vom Nebelturm durch den Wald bis zur kleinen Brücke – dort wartet Gorn. Gemeinsam das Snapper-Nest in den Höhlen unter dem Kloster ausräuchern. Im alten Lagerraum die Truhe leeren (Spruchrollen und Klosterschlüssel). Am Abflussloch unter den lila Blumen (linke Mauer) als Fleischwanze durchschlüpfen und das Tor von innen öffnen. Durch die Tür hinten rechts in die Höhle zum oberen Rang – der Stein liegt an der Klippe.",
+     "hinweis": "Gegner: Snapper, ein Schattenläufer, im Hof ein junger Troll.",
+     "marker": true,
+     "kapitel": "3"
+    },
+    {
+     "id": "fokus_troll",
+     "name": "Fokus in der Trollschlucht",
+     "ort": "Zwischen Altem und Neuem Lager; Milten wartet am Rand der Schlucht. Drei Trollfelle rund um die Steinsäule sammeln (für Miltens Schrumpf-Spruchrolle), zusammen beide Hebel zu den Katakomben ziehen. Mit Telekinese die lila-blauen Kristalle aktivieren – ein Steg führt zum Stein.",
+     "hinweis": "Gegner: ausgewachsener Troll (wird geschrumpft), Harpyien.",
+     "marker": true,
+     "kapitel": "3"
+    },
+    {
+     "id": "fokus_steinkreis",
+     "name": "Fokus unter dem Steinkreis (Krypta)",
+     "ort": "Steinkreis im Westen der Karte, Diego wartet dort. Die vier Säulen entzünden – vier Skelettkrieger erscheinen, danach öffnet sich die Krypta. Die drei Siegel an der Wand mit Bogen oder Magie treffen, damit die Blitzfalle den unverwundbaren Zombie dreimal trifft. Der Stein schwebt über dem Gitter in der Kammermitte.",
+     "hinweis": "",
+     "marker": true,
+     "kapitel": "3"
+    },
+    {
+     "id": "fokus_festung",
+     "name": "Fokus in der Bergfestung",
+     "ort": "Südwestlicher Kartenrand, Lester wartet an der Brücke. Den Steingolem mit einer stumpfen Waffe besiegen. Geheimtür im Kamin des großen Forschungszimmers: Bücher in der Reihenfolge Sumpfhai, Wolf, Molerat ziehen (steht auf dem Gemälde im Speisesaal). Oben warten Harpyien.",
+     "hinweis": "",
+     "marker": true,
+     "kapitel": "3"
+    }
+   ]
+  },
+  {
+   "id": "bestiarium",
+   "name": "Bestiarium",
+   "kurz": "B",
+   "farbe": "#b8e07a",
+   "trophaee": "Kenner von Fleisch und Blut",
+   "quelle": "GIGA, GameStar",
+   "beschreibung": "Fünf Bestiarium-Bücher starten die Questreihe „Bestien von Khorinis“. Bring jedes Buch zu Cavalorn (Hütte am Weg zwischen Altem und Neuem Lager) – er lehrt dir dafür Jagdlektionen.",
+   "eintraege": [
+    {
+     "id": "best_1",
+     "name": "Bestiarium I – Scavenger",
+     "ort": "Jans Hütte im Fischerdorf am See südlich des Neuen Lagers (Tisch). Jan ist tagsüber am Steg. Alternativ bei Fisk im Alten Lager für 9 Erz.",
+     "hinweis": "Cavalorns Fragen: entlang der oberen Wirbelsäule · sie verstärken ihre Schreie · um ihren Futterplatz besser zu verteidigen. Belohnung: Schädelpanzerung entnehmen.",
+     "marker": true,
+     "region": "Neues Lager"
+    },
+    {
+     "id": "best_2",
+     "name": "Bestiarium II – Minecrawler",
+     "ort": "Wolfs Hütte im Neuen Lager (oben links vom Haupteingang) auf einer Holzkiste hinter dem Bett – oder in einer Truhe im Seitengang bei Aleph in der Alten Mine.",
+     "hinweis": "Aufgabe: Drüse der Minecrawler-Königin (Hauptquest „Das Nest der Minecrawler“, Kapitel 2 – erst Cor Kalom zeigen). Belohnung: Organe entnehmen.",
+     "marker": true,
+     "region": "Neues Lager"
+    },
+    {
+     "id": "best_3",
+     "name": "Bestiarium III – Warane",
+     "ort": "Orkgebiet südlich des Alten Lagers: am Tor nahe dem Südtor vorbei, der linken Felswand bis zum kaputten Karren folgen, kleine Höhle – zweite Truhe. Ab Kapitel 4 verkauft Scorpio es bei Cavalorns Hütte.",
+     "hinweis": "Aufgabe: drei Knochenpanzer von Waranen (auch im versunkenen Turm im Süden). Belohnung: Hornschuppen entnehmen.",
+     "marker": true,
+     "region": "Orkgebiet"
+    },
+    {
+     "id": "best_4",
+     "name": "Bestiarium IV – Sumpfhaie",
+     "ort": "Shrats Hütte am Südrand des Sumpflagers: an der Südgrenze am Templer vorbei, durch einen hohlen Baumstamm, Holzpfad zu Virans Aussichtspunkt, rechts halten und hochklettern – Tisch.",
+     "hinweis": "Aufgabe: Sumpfhaihaut und Sumpfhai-Platte (Stärke 50–60 oder Kugelblitz-Spruchrollen). Belohnung: Haihaut abziehen.",
+     "marker": true,
+     "region": "Sumpflager"
+    },
+    {
+     "id": "best_5",
+     "name": "Bestiarium V – Frost-Schattenläufer",
+     "ort": "Xardas’ Turm (Kapitel 4, Hauptquest „Xardas“): ganz oben auf dem runden Tisch hinter Xardas.",
+     "hinweis": "Aufgabe: Fell eines Frost-Schattenläufers – Wand links vom Eingang der Alten Mine hochklettern, durch die Goblinhöhle in das verschneite Gebiet mit Tundrawölfen. Belohnung: Wirbelsäule entnehmen.",
+     "marker": true,
+     "kapitel": "4",
+     "region": "Xardas’ Turm"
+    }
+   ]
+  },
+  {
+   "id": "chromanin",
+   "name": "Chromanin",
+   "kurz": "C",
+   "farbe": "#c48cff",
+   "trophaee": "Der Fremde",
+   "quelle": "GIGA, allthings.how",
+   "beschreibung": "Versteckte Questreihe: Jedes Buch erscheint erst, nachdem du das vorige gelesen hast – unbedingt der Reihe nach. Die Fundorte unterscheiden sich vom Original. Belohnungstruhe (nach Band 6, gegenüber im Nebelturm-Gewölbe): Feuersturm-Rune, Ring der Unbesiegbarkeit, Formel „Verwandlung in Schattenläufer“, Spruchrolle „Skelette beschwören“, Elixier der Magie, 5 leere Spruchrollen.",
+   "eintraege": [
+    {
+     "id": "chrom_1",
+     "name": "Chromanin 1",
+     "ort": "Gewölbe unter dem Nebelturm (Küste nordöstlich des Alten Lagers): rechte Treppe hinab, Leiter in den Schacht, links halten in die Katakomben – der Skelettmagier trägt das Buch. Lesen startet die Quest.",
+     "hinweis": "Viele Skelette – stumpfe Waffe und Heilung mitnehmen.",
+     "marker": true,
+     "region": "Nebelturm"
+    },
+    {
+     "id": "chrom_2",
+     "name": "Chromanin 2",
+     "ort": "Kleiner See vor dem Neuen Lager (bei Faustkämpfer Jan): Hütte auf der anderen Seeseite, auf dem Tisch.",
+     "hinweis": "500 EP",
+     "marker": true,
+     "region": "Neues Lager"
+    },
+    {
+     "id": "chrom_3",
+     "name": "Chromanin 3",
+     "ort": "Bergfestung (Kapitel 3, beim Fokus): Geheimtür im Kaminzimmer öffnen, Leiter zum Dachboden, in den nächsten Raum springen, Tür hinter dir – Lesepult im hinteren Raum (neben der Truhe mit der Königsgarde-Rüstung).",
+     "hinweis": "700 EP · Schlüssel auf der Turmspitze oder Schloss knacken",
+     "marker": true,
+     "kapitel": "3",
+     "region": "Bergfestung"
+    },
+    {
+     "id": "chrom_4",
+     "name": "Chromanin 4",
+     "ort": "Folterkeller unter der Innenburg des Alten Lagers: Leiter gegenüber von Syras Küche, links durch die Tür, an der nächsten Kreuzung rechts, Treppe hinab – Tisch links von der Streckbank.",
+     "hinweis": "850 EP · Als Nicht-Mitglied über den Geheimweg zum Weinkeller (Quest „Besondere Stücke“)",
+     "marker": true,
+     "region": "Altes Lager"
+    },
+    {
+     "id": "chrom_5",
+     "name": "Chromanin 5",
+     "ort": "Altes Kastell (bei der Bergfestung): statt der linken Brücke geradeaus über die kaputte Brücke zur Ruine, südlich des Bereichs mit der großen Glocke hochklettern, Glocke herunterstoßen und ins Loch springen – Golemraum, kleiner Tisch vorne links.",
+     "hinweis": "1000 EP · Steingolem: stumpfe Waffe · laut allthings.how in Kapitel 4",
+     "marker": true,
+     "kapitel": "4",
+     "region": "Altes Kastell"
+    },
+    {
+     "id": "chrom_6",
+     "name": "Chromanin 6",
+     "ort": "Zurück zum Skelettmagier-Raum unter dem Nebelturm: die Barrieren sind weg – rechter Nebenraum, Lesepult. Danach erscheinen drei Skelette.",
+     "hinweis": "Abschluss der Quest und Trophäe. Belohnungstruhe im anderen Nebenraum.",
+     "marker": true,
+     "region": "Nebelturm"
+    }
+   ]
+  },
+  {
+   "id": "verwandlung",
+   "name": "Verwandlungen",
+   "kurz": "V",
+   "farbe": "#ff9a6b",
+   "trophaee": "Verwandlungskünstler",
+   "quelle": "GIGA, colony-guide.com",
+   "beschreibung": "Jede Verwandlung muss einmal BENUTZT werden – Besitz der Spruchrolle reicht nicht. Die Quellen nennen 15–17 Formen; diese Liste folgt GIGA (17). Verkauft werden die Rollen vor allem von Torrez (Altes Lager), Cronos (Neues Lager) und Baal Cadar (Sumpflager), das Angebot wechselt je Kapitel.",
+   "eintraege": [
+    {
+     "id": "vw_fleischwanze",
+     "name": "Fleischwanze",
+     "ort": "Baal Cadar, Cronos, Torrez; Funde in der Burg des Alten Lagers und im Nebelturm. Wird in der Hauptquest ohnehin gebraucht.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_molerat",
+     "name": "Molerat",
+     "ort": "Cronos, Torrez; Funde in der Goblinhöhle und der Klosterruine.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_scavenger",
+     "name": "Scavenger",
+     "ort": "Cronos, Torrez; Belohnung der Quest „Ein Brief von den Feuermagiern“.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_wolf",
+     "name": "Wolf",
+     "ort": "Cronos, Torrez; Fund in der Alten Mine.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_blutfliege",
+     "name": "Blutfliege",
+     "ort": "Cronos, Torrez. Auch nützlich für „Der Dämonenbeschwörer“.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_waran",
+     "name": "Waran",
+     "ort": "Cronos, Torrez (kapitelabhängig).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_lurker",
+     "name": "Lurker",
+     "ort": "Cronos, Torrez; Truhe auf dem Dach der Taverne am See im Neuen Lager.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_crawler",
+     "name": "Minecrawler",
+     "ort": "Cronos, Torrez; Fund im Tempel des Schläfers.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_orkhund",
+     "name": "Orkhund",
+     "ort": "Cronos (kapitelabhängig).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_beisser",
+     "name": "Beißer",
+     "ort": "Cronos; Fund in Xardas’ Turm.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_snapper",
+     "name": "Snapper",
+     "ort": "Torrez (kapitelabhängig).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_feuerwaran",
+     "name": "Feuerwaran",
+     "ort": "Cronos, Torrez (kapitelabhängig).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_razor",
+     "name": "Razor",
+     "ort": "Torrez (kapitelabhängig).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_harpyie",
+     "name": "Harpyie",
+     "ort": "Ab Kapitel 5 – laut Leitfäden ebenfalls über Händler/Truhen. Nützlich für „Der Dämonenbeschwörer“.",
+     "hinweis": "",
+     "marker": false,
+     "kapitel": "5"
+    },
+    {
+     "id": "vw_sumpfhai",
+     "name": "Sumpfhai",
+     "ort": "Späte Kapitel – Händler und Truhen prüfen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_bluthund",
+     "name": "Bluthund",
+     "ort": "Späte Kapitel – Händler und Truhen prüfen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "vw_schattenlaeufer",
+     "name": "Schattenläufer",
+     "ort": "Formel aus der Belohnungstruhe der Chromanin-Quest (Katakomben unter dem Nebelturm).",
+     "hinweis": "",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "syra",
+   "name": "Syras Fluchtplan",
+   "kurz": "S",
+   "farbe": "#ff6b8a",
+   "trophaee": "Ausgetrickst",
+   "quelle": "GIGA, GameStar",
+   "beschreibung": "Neue Questreihe im Remake: Syra in der Innenburg des Alten Lagers hat genug von Gomez. Alle vier Teile erledigen.",
+   "eintraege": [
+    {
+     "id": "syra_1",
+     "name": "Kloppe für Bullit",
+     "ort": "Syra in der Burg besuchen und ihr einen Gefallen tun.",
+     "hinweis": "",
+     "marker": false,
+     "kapitel": "1–2",
+     "region": "Altes Lager"
+    },
+    {
+     "id": "syra_2",
+     "name": "Gespräch mit Chani",
+     "ort": "Chani im Tempel des Sumpflagers ansprechen.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Sumpflager"
+    },
+    {
+     "id": "syra_3",
+     "name": "Geheimnisse",
+     "ort": "Fortsetzung der Questreihe.",
+     "hinweis": "",
+     "marker": false,
+     "kapitel": "3"
+    },
+    {
+     "id": "syra_4",
+     "name": "Fluchtplan",
+     "ort": "Abschluss – schaltet die Trophäe frei.",
+     "hinweis": "",
+     "marker": false,
+     "kapitel": "4"
+    }
+   ]
+  },
+  {
+   "id": "lektionen",
+   "name": "Lektionen",
+   "kurz": "L",
+   "farbe": "#9ad0c2",
+   "trophaee": "Der eifrigste Schüler",
+   "quelle": "GIGA (Lehrer-Übersicht)",
+   "beschreibung": "Alle Lektionen in EINEM Durchgang – laut GIGA 49; diese Checkliste umfasst die 46 bekannten Fertigkeitsstufen (Attribute wie Stärke, Geschick und Mana zählen dort ggf. mit). Maßgeblich ist der Zähler im Spiel bzw. auf PSN. Im Sumpflager nicht möglich (max. Kreis 4).",
+   "eintraege": [
+    {
+     "id": "lek_faust2",
+     "name": "Faustkampf II",
+     "ort": "Jan (Haus am See vor dem Neuen Lager) · 5 LP",
+     "hinweis": "Quest „Harte Bandagen“ – Heilsalbe bei Cronos kaufen.",
+     "marker": false
+    },
+    {
+     "id": "lek_faust3",
+     "name": "Faustkampf III",
+     "ort": "Jan · 10 LP",
+     "hinweis": "Jan im Faustkampf besiegen.",
+     "marker": false
+    },
+    {
+     "id": "lek_einh2",
+     "name": "Einhand II",
+     "ort": "Scatty (Arena, Altes Lager) oder Cord (Neues Lager) · 10 LP, 50 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_einh3",
+     "name": "Einhand III",
+     "ort": "Scatty oder Cord · 20 LP, 200 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_zweih2",
+     "name": "Zweihand II",
+     "ort": "Thorus, Lee oder Cor Angar (Lagermitglied, ab Kapitel 3) · 30 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_zweih3",
+     "name": "Zweihand III",
+     "ort": "Thorus, Lee oder Cor Angar · 40 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_bogen2",
+     "name": "Bogen II",
+     "ort": "Wolf (Neues Lager) oder Cavalorn · 10 LP, 50 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_bogen3",
+     "name": "Bogen III",
+     "ort": "Wolf oder Cavalorn · 20 LP, 150 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_armbrust2",
+     "name": "Armbrust II",
+     "ort": "Scorpio (Gardist ab Kapitel 3; ab Kapitel 4 bei Cavalorns Hütte) · 10 LP, 200 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_orkw2",
+     "name": "Ork-Waffen II",
+     "ort": "Chokta (Ork-Enklave, ab Kapitel 5, Quest „Kriegerehre“)",
+     "hinweis": "Ohne Rüstung einen Beißer mit einer Ork-Waffe töten.",
+     "marker": false
+    },
+    {
+     "id": "lek_orkw3",
+     "name": "Ork-Waffen III",
+     "ort": "Chokta",
+     "hinweis": "Ohne Rüstung einen Feuerwaran mit einer Ork-Waffe töten.",
+     "marker": false
+    },
+    {
+     "id": "lek_schmied2",
+     "name": "Schmieden II (Einhandwaffen)",
+     "ort": "Huno (Altes Lager, nahe der Arena) · 10 LP, 50 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_schmied3",
+     "name": "Schmieden III (Zweihandwaffen)",
+     "ort": "Stone (Schmiede in der Innenburg, Gardist) · 15 LP, 150 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_alchemie",
+     "name": "Alchemie",
+     "ort": "Damarok (Feuermagier) oder Riordan (Wassermagier) · 10 LP, 100 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_inskr",
+     "name": "Inskribieren",
+     "ort": "Baal Cadar (Sumpflager) oder Torrez (ab Kapitel 3) · 10 LP, 100 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_tasche2",
+     "name": "Taschendiebstahl II",
+     "ort": "Fingers (Altes Lager, Quest „Ein Ring für Fingers“) · 10 LP, 80 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_tasche3",
+     "name": "Taschendiebstahl III",
+     "ort": "Fingers · 20 LP, 160 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_schloss2",
+     "name": "Schlösserknacken II",
+     "ort": "Fingers oder Wedge (Neues Lager) · 10 LP, 100 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_schloss3",
+     "name": "Schlösserknacken III",
+     "ort": "Fingers oder Wedge · 20 LP, 200 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_rune",
+     "name": "Runenmagie (Magier-Novize)",
+     "ort": "Torrez (Marktplatz Altes Lager, Quest „Der Preis der Magie“) · 5 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_kreis1",
+     "name": "1. Magiekreis",
+     "ort": "Corristo (Feuermagier, bis Kreis 4) oder Saturas (Wassermagier, bis Kreis 5) · 10 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_kreis2",
+     "name": "2. Magiekreis",
+     "ort": "Corristo (Feuermagier, bis Kreis 4) oder Saturas (Wassermagier, bis Kreis 5) · 15 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_kreis3",
+     "name": "3. Magiekreis",
+     "ort": "Corristo (Feuermagier, bis Kreis 4) oder Saturas (Wassermagier, bis Kreis 5) · 20 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_kreis4",
+     "name": "4. Magiekreis",
+     "ort": "Corristo (Feuermagier, bis Kreis 4) oder Saturas (Wassermagier, bis Kreis 5) · 25 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_kreis5",
+     "name": "5. Magiekreis",
+     "ort": "Corristo (Feuermagier, bis Kreis 4) oder Saturas (Wassermagier, bis Kreis 5) · 30 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_kreis6",
+     "name": "6. Magiekreis",
+     "ort": "Xardas (Kapitel 4/5) · 35 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd0",
+     "name": "Jagd: Zähne ziehen",
+     "ort": "Aidan · 1 LP, 175 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd1",
+     "name": "Jagd: Fell abziehen",
+     "ort": "Aidan · 1 LP, 250 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd2",
+     "name": "Jagd: Krallen ziehen",
+     "ort": "Aidan · 1 LP, 150 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd3",
+     "name": "Jagd: Haut abziehen",
+     "ort": "Aidan · 1 LP, 250 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd4",
+     "name": "Jagd: Stachel ziehen",
+     "ort": "Buch „Die Blutfliegen“ lesen (Wolf oder Baal Cadar)",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd5",
+     "name": "Jagd: Schädelpanzerung entnehmen",
+     "ort": "Bestiarium I → Cavalorn",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd6",
+     "name": "Jagd: Organe entnehmen",
+     "ort": "Bestiarium II → Cavalorn",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd7",
+     "name": "Jagd: Hornschuppen entnehmen",
+     "ort": "Bestiarium III → Cavalorn",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd8",
+     "name": "Jagd: Haihaut abziehen",
+     "ort": "Bestiarium IV → Cavalorn",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd9",
+     "name": "Jagd: Wirbelsäule entnehmen",
+     "ort": "Bestiarium V → Cavalorn",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd10",
+     "name": "Jagd: Flossen entnehmen",
+     "ort": "Buch „Über die Feuerwarane“ (Höhle nördlich des Sumpflagers)",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd11",
+     "name": "Jagd: Sekret entnehmen",
+     "ort": "Automatisch von Cor Angar („Das Nest der Minecrawler“)",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd12",
+     "name": "Jagd: Ulu-Mulu entnehmen",
+     "ort": "Automatisch von Ur-Shak („Das Banner der Banner“, Kapitel 4)",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_jagd13",
+     "name": "Jagd: Platten entnehmen",
+     "ort": "Automatisch von Wolf in Kapitel 4 („Die Minecrawler-Rüstung“)",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_reiten",
+     "name": "Scavenger-Reiten",
+     "ort": "Cohsel (Hütte am Weg zwischen den Lagern) – dreimal ansprechen, Quest „Grünschnabel“",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_akro2",
+     "name": "Akrobatik II",
+     "ort": "Buster (Neues Lager) · 10 LP, 60 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_klettern2",
+     "name": "Klettern II",
+     "ort": "Theron (Strand östlich des Tempels im Sumpflager, Quest „Hoch hinaus“) · 5 LP",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_tauchen2",
+     "name": "Tauchen II",
+     "ort": "Homer (Brücke Reisfelder/Wohnhöhle, Neues Lager) · 5 LP, 30 Erz",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_orkisch1",
+     "name": "Orkisch Stufe 1",
+     "ort": "Xardas (Kapitel 4) – kostenlos",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "lek_orkisch2",
+     "name": "Orkisch Stufe 2",
+     "ort": "Ur-Shak („Ein ausgestoßener Schamane“) – kostenlos",
+     "hinweis": "",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "zaehler",
+   "name": "Zähler",
+   "typ": "zaehler",
+   "untertitel": "Fleiß-Trophäen hochzählen",
+   "beschreibung": "Für Trophäen mit Zielwert – mit + und − mitzählen.",
+   "eintraege": [
+    {
+     "id": "z_mud",
+     "name": "Wahnsinn – Dialoge mit Mud",
+     "ziel": 24,
+     "hinweis": "Bis 21 sammeln, dann wie im Leitfaden beschrieben vorgehen."
+    },
+    {
+     "id": "z_tasche",
+     "name": "Langfinger – Personen bestohlen",
+     "ziel": 20
+    },
+    {
+     "id": "z_schloss",
+     "name": "Schlossknacker – Schlösser geknackt",
+     "ziel": 20
+    },
+    {
+     "id": "z_buecher",
+     "name": "Bücherwurm – Bücher gelesen",
+     "ziel": 10
+    },
+    {
+     "id": "z_faust",
+     "name": "Eisenfaust – Gegner mit Fäusten besiegt",
+     "ziel": 10
+    },
+    {
+     "id": "z_kopf",
+     "name": "Adlerauge – Kopfschuss-Kills",
+     "ziel": 10
+    },
+    {
+     "id": "z_traenke",
+     "name": "Braumeister – Tränke gebraut",
+     "ziel": 10
+    },
+    {
+     "id": "z_waffen",
+     "name": "Feuer, Stahl und Wille – Waffen geschmiedet",
+     "ziel": 5
+    }
+   ]
+  }
+ ]
+}

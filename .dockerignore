@@ -1,0 +1,4 @@
+unraid
+*.md
+install.sh
+docker-compose.yml

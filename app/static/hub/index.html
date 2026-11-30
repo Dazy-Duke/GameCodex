@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameCodex</title>
+<link rel="icon" href="/shared/icon-128.png">
+<style>
+@font-face{font-family:Inter;src:url(/shared/Inter.ttf);font-weight:100 900}
+:root{--bg:#090b10;--s1:#11141b;--s2:#181c25;--line:#242a36;--text:#f3f5f9;--muted:#98a1b2;--acc:#2f8bff;--acc2:#7be03a;--grad:linear-gradient(90deg,#2f8bff,#7be03a);--ink:#0b0c0f;--r:18px}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:15px;-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:16px 40px;background:rgba(11,12,15,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:-.3px}
+.logo img{width:44px;height:44px;filter:drop-shadow(0 0 10px #2f8bff55)}
+.logo span b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.search{flex:1 1 260px;max-width:520px;display:flex;align-items:center;gap:10px;height:44px;padding:0 16px;border-radius:12px;background:var(--s1);border:1px solid var(--line)}
+.search input{flex:1;border:0;background:transparent;outline:none}
+.sp{flex:1}
+.ib{height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--s1);cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:500}
+.ib:hover{border-color:#3a3f4b}
+main{max-width:1480px;margin:0 auto;padding:36px 40px 60px}
+.hello{display:flex;align-items:center;gap:28px;padding:22px 26px;border-radius:24px;border:1px solid var(--line);background:radial-gradient(600px 220px at 0% 50%,#2f8bff22,transparent 70%),radial-gradient(600px 220px at 100% 50%,#7be03a1c,transparent 70%),var(--s1)}
+.hello img{width:150px;height:150px;flex:0 0 auto;filter:drop-shadow(0 0 22px #2f8bff44) drop-shadow(0 0 22px #7be03a33)}
+.hello h1{margin:0;font-size:34px;letter-spacing:-.8px;font-weight:800}
+.hello p{margin:8px 0 0;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:26px 0 38px}
+.stat{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.stat small{display:block;color:var(--muted);font-size:13px;font-weight:500}
+.stat b{display:block;font-size:28px;font-weight:800;letter-spacing:-.5px;margin-top:6px}
+.stat i{display:block;height:6px;border-radius:3px;background:var(--line);margin-top:12px;overflow:hidden}
+.stat i u{display:block;height:100%;background:var(--grad)}
+.sec{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.sec h2{margin:0;font-size:22px;font-weight:700;letter-spacing:-.3px}
+.sec span{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px}
+.game{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:var(--text)}
+.cov{position:relative;aspect-ratio:2/3;border-radius:var(--r);overflow:hidden;background:var(--s2);border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.game:hover .cov,.game:focus-visible .cov{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.cov img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;background:#20232b}
+.ph b{font-size:20px;line-height:1.15}
+.ph small{color:var(--muted);margin-top:6px}
+.pl{position:absolute;top:10px;left:10px;right:10px;display:flex;flex-wrap:wrap;gap:5px}
+.pill{font-size:11.5px;font-weight:700;padding:4px 9px;white-space:nowrap;border-radius:999px;background:rgba(11,12,15,.78);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12)}
+.pill.a{color:var(--acc2)}
+.meta b{display:block;font-weight:700}
+.meta span{color:var(--muted);font-size:13px}
+.bar2{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:8px}.bar2 u{display:block;height:100%;background:var(--grad)}
+.add{border:1.5px dashed #343946;border-radius:var(--r);aspect-ratio:2/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--muted);text-align:center;padding:20px}
+footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding:18px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer button{background:none;border:0;color:var(--text);cursor:pointer;padding:0}
+dialog{width:min(640px,94vw);background:var(--s1);color:var(--text);border:1px solid var(--line);border-radius:20px;padding:26px}
+dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(3px)}
+dialog h2{margin:0 0 4px;font-size:22px}
+dialog h3{margin:22px 0 8px;font-size:15px}
+dialog p{color:var(--muted);line-height:1.5}
+dialog label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+dialog input[type=text],dialog input[type=password],dialog input[type=url]{width:100%;height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn{height:42px;padding:0 16px;border-radius:11px;border:1px solid var(--line);background:var(--s2);cursor:pointer;font-weight:600}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:disabled{opacity:.5;cursor:default}
+.prog{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:14px 0 6px}.prog u{display:block;height:100%;width:0;background:var(--grad);transition:width .3s}
+.notes{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-height:240px;overflow:auto;font-size:13px;color:#cfd5df}
+.ok{color:var(--acc2)}.bad{color:#ff7b7b}
+code{background:var(--bg);padding:2px 6px;border-radius:6px}
+.gc-toast{position:fixed;right:24px;bottom:24px;z-index:99;background:#20232b;border:1px solid var(--line);padding:12px 16px;border-radius:12px;box-shadow:0 10px 30px #0008;transition:opacity .5s}
+.gc-toast.err{border-color:#a3424a}.gc-toast.out{opacity:0}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="logo"><img src="/shared/icon-128.png" alt="GameCodex-Logo"><span>Game<b>Codex</b></span></div>
+  <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9aa1ad" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Spiel suchen …" aria-label="Spiel suchen"></label>
+  <div class="sp"></div>
+  <button class="ib" id="bSet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>Einstellungen</button>
+</header>
+<main>
+  <section class="hello"><img src="/shared/logo.webp" alt=""><div><h1 id="gruss">Willkommen zurück</h1><p>Deine Begleiter für Trophäen, Karten und Sammlungen – PlayStation und Xbox.</p><p id="sysline" style="font-size:13px"></p></div></section>
+  <section class="stats" id="stats"></section>
+  <div class="sec"><h2>Meine Spiele</h2><span id="cnt"></span></div>
+  <section class="grid" id="grid"></section>
+</main>
+<footer>
+  <span>Copyright (c) 2026 by: Sascha Pick</span>
+  <span style="display:flex;gap:18px"><button id="fAbout">Über</button><button id="fUpd">Updates</button><button id="fLogs">Logs</button><button id="fBak">Sicherung</button></span>
+</footer>
+
+<dialog id="dSet">
+  <h2>Einstellungen</h2>
+  <p>Alle Daten liegen im appdata-Ordner des Containers.</p>
+  <h3>PSN API (Trophäen automatisch abgleichen)</h3>
+  <p style="margin:0">Adresse deines PSN-Trophy-Containers auf Unraid, z. B. <code>http://192.168.1.10:8484</code>. Der App-Schlüssel ist nur nötig, wenn die API über einen Reverse Proxy läuft.</p>
+  <label for="purl">Adresse der PSN API</label><input type="url" id="purl" placeholder="http://IP:8484">
+  <label for="pkey">App-Schlüssel (optional)</label><input type="password" id="pkey" autocomplete="new-password">
+  <div class="row"><button class="btn" id="pTest">Verbindung testen</button><span id="pRes" style="align-self:center"></span></div>
+  <h3>Coversuche über IGDB</h3>
+  <p style="margin:0">Kostenlos: auf dev.twitch.tv eine Anwendung anlegen und Client-ID sowie Secret hier eintragen.</p>
+  <label for="cid">Client-ID</label><input type="text" id="cid" autocomplete="off">
+  <label for="csec">Client-Secret</label><input type="password" id="csec" autocomplete="new-password" placeholder="unverändert lassen">
+  <h3>Updates von GitHub</h3>
+  <label for="urepo">Repository (Besitzer/Name)</label><input type="text" id="urepo" placeholder="Dazy-Duke/GameCodex">
+  <label for="utok">GitHub-Token (nur bei privatem Repository, Leserechte genügen)</label><input type="password" id="utok" autocomplete="new-password">
+  <h3>Sicherung</h3>
+  <div class="row"><a class="btn" href="/api/sicherung" style="display:inline-flex;align-items:center;text-decoration:none">Fortschritt sichern</a><button class="btn" id="bRestore">Sicherung einspielen</button><input type="file" id="fRestore" accept=".json" hidden></div>
+  <div class="row" style="justify-content:flex-end;margin-top:22px"><button class="btn" id="setX">Schließen</button><button class="btn p" id="setS">Speichern</button></div>
+</dialog>
+<dialog id="dUpd">
+  <h2>Updates</h2>
+  <div id="uB"><p>Prüfe GitHub …</p></div>
+  <div id="uP" hidden><div class="prog"><u id="uBar"></u></div><p id="uMsg"></p></div>
+  <div class="row" style="justify-content:space-between;margin-top:18px"><span class="row" style="margin:0" id="uAlt"></span><span class="row" style="margin:0"><button class="btn" id="uX">Schließen</button><button class="btn p" id="uGo" hidden>Jetzt installieren</button></span></div>
+</dialog>
+<dialog id="dInfo"><h2 id="iT"></h2><div id="iB"></div><div class="row" style="justify-content:flex-end"><button class="btn" onclick="this.closest('dialog').close()">Schließen</button></div></dialog>
+
+<script src="/shared/gc.js"></script>
+<script>
+(function(){
+  'use strict';
+  var games=[], tries=0;
+  var h=new Date().getHours();
+  document.getElementById('gruss').textContent = h<11?'Guten Morgen':h<18?'Willkommen zurück':'Guten Abend';
+  function render(){
+    var q=document.getElementById('q').value.trim().toLowerCase();
+    var list=games.filter(function(g){return !q||g.titel.toLowerCase().indexOf(q)>=0;});
+    var el=document.getElementById('grid'); el.innerHTML='';
+    list.forEach(function(g){
+      var a=document.createElement('a'); a.className='game'; a.href='/spiel/'+g.id+'/';
+      var pv=g.versionen.length?'<span class="pill">Platin/G '+g.platin_anzahl+'/'+g.versionen.length+'</span>':'';
+      var gw=g.gwint?'<span class="pill a">Gwint '+g.gwint.gesammelt+'/'+g.gwint.gesamt+'</span>':(g.sammeln?'<span class="pill a">Sammeln '+g.sammeln.erledigt+'/'+g.sammeln.gesamt+'</span>':'');
+      var tr=g.trophaeen?'<span class="pill">🏆 '+g.trophaeen.erledigt+'/'+g.trophaeen.gesamt+'</span>':'';
+      var pct=g.trophaeen?Math.round(100*g.trophaeen.erledigt/g.trophaeen.gesamt):(g.gwint?Math.round(100*g.gwint.gesammelt/g.gwint.gesamt):0);
+      a.innerHTML='<div class="cov">'+(g.cover?'<img src="'+GC.esc(g.cover)+'" alt="Cover '+GC.esc(g.titel)+'" loading="lazy">':'<div class="ph"><b>'+GC.esc(g.titel)+'</b><small>Cover wird geladen …</small></div>')+
+        '<div class="pl">'+pv+tr+gw+'</div></div><div class="meta"><b>'+GC.esc(g.titel)+'</b><span>'+GC.esc((g.plattformen||[]).join(' · '))+' · '+GC.esc(g.genre||'')+'</span><div class="bar2"><u style="width:'+pct+'%"></u></div></div>';
+      el.appendChild(a);
+    });
+    var add=document.createElement('div'); add.className='add';
+    add.innerHTML='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><b>Nächstes Spiel</b><span style="font-size:13px">Neue Spiele kommen als Inhaltspaket dazu</span>';
+    el.appendChild(add);
+    document.getElementById('cnt').textContent=games.length+(games.length===1?' Spiel':' Spiele');
+    var pl=0,plt=0,gw=0,gwt=0,tr=0,trt=0,co=0,cot=0;
+    games.forEach(function(g){pl+=g.platin_anzahl;plt+=g.versionen.length;if(g.gwint){gw+=g.gwint.gesammelt;gwt+=g.gwint.gesamt;} if(g.trophaeen){tr+=g.trophaeen.erledigt;trt+=g.trophaeen.gesamt;} if(g.sammeln){co+=g.sammeln.erledigt;cot+=g.sammeln.gesamt;}});
+    function st(t,v,p){return '<div class="stat"><small>'+t+'</small><b>'+v+'</b>'+(p!=null?'<i><u style="width:'+p+'%"></u></i>':'')+'</div>';}
+    document.getElementById('stats').innerHTML=st('Spiele',games.length)+st('Platin & voller Gamerscore',pl+' / '+plt,plt?100*pl/plt:0)+st('Trophäen laut Leitfäden',tr+' / '+trt,trt?100*tr/trt:0)+st('Gwint-Karten (Kartensammler)',gw+' / '+gwt,gwt?100*gw/gwt:0)+st('Sammelobjekte',co+' / '+cot,cot?100*co/cot:0);
+  }
+  function load(){GC.api('/api/spiele').then(function(j){games=j;render(); if(games.some(function(g){return !g.cover;})&&++tries<6) setTimeout(load,4000); else if(tries>=6) render();}).catch(function(e){GC.toast('Laden fehlgeschlagen: '+e.message,true);});}
+  document.getElementById('q').oninput=render;
+  // Einstellungen
+  var dS=document.getElementById('dSet');
+  function $(i){return document.getElementById(i);}
+  $('bSet').onclick=function(){GC.api('/api/einstellungen').then(function(s){$('cid').value=s.igdb_client_id||'';$('csec').value='';$('csec').placeholder=s.igdb_secret_gesetzt?'gespeichert – unverändert lassen':'Secret eintragen';
+    $('urepo').value=s.update_repo||'';$('utok').value='';$('utok').placeholder=s.github_token_gesetzt?'gespeichert – unverändert lassen':'nur bei privatem Repository';
+    $('purl').value=s.psn_url||'';$('pkey').value='';$('pkey').placeholder=s.psn_key_gesetzt?'gespeichert – unverändert lassen':'leer lassen im Heimnetz';$('pRes').textContent='';dS.showModal();});};
+  $('setX').onclick=function(){dS.close();};
+  function saveSet(){return GC.api('/api/einstellungen',{method:'PUT',json:{igdb_client_id:$('cid').value,igdb_client_secret:$('csec').value,update_repo:$('urepo').value,github_token:$('utok').value,psn_url:$('purl').value,psn_key:$('pkey').value}});}
+  $('setS').onclick=function(){saveSet().then(function(){dS.close();GC.toast('Einstellungen gespeichert');}).catch(function(e){GC.toast(e.message,true);});};
+  $('pTest').onclick=function(){$('pRes').textContent='Teste …';saveSet().then(function(){return GC.api('/api/psn/status');}).then(function(j){$('pRes').innerHTML='<span class="ok">Verbunden – PSN API '+GC.esc(j.version||'')+(j.profil&&j.profil.online_id?' · '+GC.esc(j.profil.online_id):'')+'</span>';}).catch(function(e){$('pRes').innerHTML='<span class="bad">'+GC.esc(e.message)+'</span>';});};
+  document.getElementById('bRestore').onclick=function(){document.getElementById('fRestore').click();};
+  document.getElementById('fRestore').onchange=function(e){var f=e.target.files[0];if(!f)return;var fd=new FormData();fd.append('datei',f);GC.api('/api/sicherung',{method:'POST',form:fd}).then(function(j){GC.toast(j.eintraege+' Einträge wiederhergestellt');load();}).catch(function(x){GC.toast(x.message,true);});};
+  // Fußzeile
+  var dI=document.getElementById('dInfo');
+  function info(t,b){document.getElementById('iT').textContent=t;document.getElementById('iB').innerHTML=b;dI.showModal();}
+  document.getElementById('fAbout').onclick=function(){GC.api('/api/system').then(function(v){info('Über GameCodex','<p style="display:flex;align-items:center;gap:16px"><img src="/shared/logo.webp" alt="" style="width:84px"><span>Version '+GC.esc(v.version)+' ('+GC.esc(v.quelle)+')</span></p><p>Companion-App für Trophäenleitfäden, interaktive Karten und Sammel-Checklisten – läuft als Docker-Container auf Unraid.</p><p>Copyright (c) 2026 by: Sascha Pick</p><p style="font-size:13px">Kartendaten The Witcher 3: witcher3map.com (Open Source), Gwint-Referenz: PeterNaggschga/Gwent. Leitfäden: eigene Zusammenfassungen öffentlicher Guides (Quellen je Modul). Schriften unter SIL Open Font License. Spielgrafiken und Marken © der jeweiligen Rechteinhaber – nur private Nutzung.</p><p style="font-size:13px">Updates: github.com/Dazy-Duke/GameCodex</p>');});};
+  var dU=$('dUpd');
+  function upd(){
+    $('uB').innerHTML='<p>Prüfe GitHub …</p>';$('uP').hidden=true;$('uGo').hidden=true;$('uAlt').innerHTML='';dU.showModal();
+    GC.api('/api/update').then(function(u){
+      var h='<p>Installiert: <b>'+GC.esc(u.aktuell)+'</b> <span style="color:var(--muted)">('+GC.esc(u.quelle)+(u.quelle!=='Container-Image'?', Image: '+GC.esc(u.image_version):'')+')</span></p>';
+      if(u.neu){h+='<p>Neueste Version auf GitHub: <b>'+GC.esc(u.neu)+'</b> <span style="color:var(--muted)">'+GC.esc(u.repo+' · '+u.quelle)+'</span> – '+(u.update?'<span class="ok">Update verfügbar</span>':'du bist aktuell.')+'</p>'+(u.notizen?'<div class="notes">'+GC.esc(u.notizen)+'</div>':'');}
+      else h+='<p class="bad">'+GC.esc(u.hinweis||'Keine Information')+'</p>';
+      h+='<p style="font-size:13px;color:var(--muted)">Das Update wird in appdata gespeichert und beim Neustart des Containers geladen – deine Daten bleiben erhalten.</p>';
+      $('uB').innerHTML=h; $('uGo').hidden=!u.update;
+      var alt='';
+      if(u.vorherige) alt+='<button class="btn" data-z="vorherige">Zurück zu '+GC.esc(u.vorherige)+'</button>';
+      if(u.quelle!=='Container-Image') alt+='<button class="btn" data-z="image">Image-Version '+GC.esc(u.image_version)+' nutzen</button>';
+      $('uAlt').innerHTML=alt;
+      $('uAlt').querySelectorAll('button').forEach(function(b){b.onclick=function(){if(!confirm('Version wechseln und GameCodex neu starten?'))return;GC.api('/api/update/zuruecksetzen',{method:'POST',json:{ziel:b.getAttribute('data-z')}}).then(function(){wait('Neustart …');});};});
+    }).catch(function(e){$('uB').innerHTML='<p class="bad">'+GC.esc(e.message)+'</p>';});
+  }
+  function wait(msg,target){
+    $('uP').hidden=false;$('uMsg').textContent=msg;$('uGo').hidden=true;var n=0;
+    var t=setInterval(function(){fetch('/api/version',{cache:'no-store'}).then(function(r){return r.json();}).then(function(v){if(++n>2&&(!target||v.version===target)){clearInterval(t);$('uMsg').innerHTML='<span class="ok">GameCodex '+GC.esc(v.version)+' läuft – Seite wird neu geladen …</span>';setTimeout(function(){location.reload();},1200);}}).catch(function(){$('uMsg').textContent='Container startet neu …';});},1500);
+  }
+  $('uGo').onclick=function(){
+    $('uGo').disabled=true;$('uP').hidden=false;
+    GC.api('/api/update/installieren',{method:'POST',json:{}}).then(function(){
+      var t=setInterval(function(){GC.api('/api/update/status').then(function(s){$('uBar').style.width=(s.prozent||0)+'%';$('uMsg').textContent=s.fehler?('Fehler: '+s.fehler):s.meldung;
+        if(s.fehler){clearInterval(t);$('uGo').disabled=false;}
+        if(s.fertig){clearInterval(t);wait(s.meldung,s.neu);}}).catch(function(){});},700);
+    }).catch(function(e){$('uMsg').textContent=e.message;$('uGo').disabled=false;});
+  };
+  $('uX').onclick=function(){dU.close();};
+  $('fUpd').onclick=upd;
+  GC.api('/api/update').then(function(u){if(u.update){$('sysline').innerHTML='<button class="btn p" id="updHint" style="height:34px">Update auf '+GC.esc(u.neu)+' verfügbar</button>';$('updHint').onclick=upd;}}).catch(function(){});
+  document.getElementById('fLogs').onclick=function(){location.href='/api/logs';};
+  document.getElementById('fBak').onclick=function(){location.href='/api/sicherung';};
+  load();
+})();
+</script>
+</body>
+</html>

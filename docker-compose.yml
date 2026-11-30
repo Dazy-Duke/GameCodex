@@ -1,0 +1,13 @@
+# Alternative zu install.sh (z. B. mit dem Compose-Plugin von Unraid)
+services:
+  gamecodex:
+    build: .
+    image: gamecodex:latest
+    container_name: GameCodex
+    restart: unless-stopped
+    ports:
+      - "8765:8765"
+    environment:
+      - TZ=Europe/Berlin
+    volumes:
+      - /mnt/user/appdata/gamecodex:/data

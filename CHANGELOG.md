@@ -1,0 +1,15 @@
+# Änderungen
+
+## 1.1.0 – 30.11.2026
+- Neues Logo im Hub, als Favicon und als Unraid-Icon.
+- Updates direkt aus GitHub (Dazy-Duke/GameCodex): Prüfen, Änderungen anzeigen, installieren, Neustart, Rückkehr zur Vorversion.
+- Trophäenleitfaden-Modul mit Anbindung an die eigene PSN API (offizielle Texte, Symbole, Seltenheit, automatisch abgehakt).
+- The Witcher 3: Trophäenleitfaden mit allen 79 Trophäen inkl. Hearts of Stone und Blood and Wine.
+- Neues Spiel: Gothic 1 Remake – Infoseite, Leitfaden mit Roadmap, Sammel-Checklisten und interaktive Karte auf Basis eines eigenen Kartenbilds.
+- Einstellungen: PSN API (mit Verbindungstest), GitHub-Repository und Token.
+
+## 1.0.1
+- Xbox One und Xbox Series X|S als Versionen von The Witcher 3 mit Gamerscore-Anzeige.
+
+## 1.0.0
+- Erste Version: Hub, The Witcher 3 mit Gwint-Karten und interaktiver Karte, Cover über Steam/IGDB/Upload.
