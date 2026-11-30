@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.2.3 – 30.11.2026
+- Fehler behoben: Nach einem Update konnte der Browser alte und neue Skripte mischen – der Hub zeigte dann keine Spiele mehr. Seiten, Skripte und Daten werden jetzt immer beim Server geprüft; nach dem Update lädt der Hub ohne Cache neu.
+
 ## 1.2.2 – 30.11.2026
 - Offizielle Trophäensymbole (Platin, Gold, Silber, Bronze) aus der eigenen PSN API in Leitfäden, Infoseiten und Hub; einmal geladen und in appdata/psn_icons zwischengespeichert. Ohne PSN API erscheinen weiterhin die gezeichneten Symbole.
 - Einstellungen: „Trophäensymbole neu laden“.

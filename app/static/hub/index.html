@@ -119,6 +119,8 @@ code{background:var(--bg);padding:2px 6px;border-radius:6px}
 
 <script src="/shared/gc.js"></script>
 <script>
+if(!GC.ticon)GC.ticon=function(){return '';}; // falls der Browser noch eine ältere gc.js im Cache hat
+
 (function(){
   'use strict';
   var games=[], tries=0;
@@ -184,7 +186,7 @@ code{background:var(--bg);padding:2px 6px;border-radius:6px}
   }
   function wait(msg,target){
     $('uP').hidden=false;$('uMsg').textContent=msg;$('uGo').hidden=true;var n=0;
-    var t=setInterval(function(){fetch('/api/version',{cache:'no-store'}).then(function(r){return r.json();}).then(function(v){if(++n>2&&(!target||v.version===target)){clearInterval(t);$('uMsg').innerHTML='<span class="ok">GameCodex '+GC.esc(v.version)+' läuft – Seite wird neu geladen …</span>';setTimeout(function(){location.reload();},1200);}}).catch(function(){$('uMsg').textContent='Container startet neu …';});},1500);
+    var t=setInterval(function(){fetch('/api/version',{cache:'no-store'}).then(function(r){return r.json();}).then(function(v){if(++n>2&&(!target||v.version===target)){clearInterval(t);$('uMsg').innerHTML='<span class="ok">GameCodex '+GC.esc(v.version)+' läuft – Seite wird neu geladen …</span>';setTimeout(function(){location.replace('/?v='+encodeURIComponent(v.version));},1200);}}).catch(function(){$('uMsg').textContent='Container startet neu …';});},1500);
   }
   $('uGo').onclick=function(){
     $('uGo').disabled=true;$('uP').hidden=false;

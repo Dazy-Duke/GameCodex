@@ -174,6 +174,11 @@ async def logreq(request: Request, call_next):
     except Exception:
         log.exception('Fehler bei %s %s', request.method, request.url.path)
         return JSONResponse({'fehler': 'Interner Fehler – Details im Log'}, 500)
+    # Seiten, Skripte, Styles und Daten immer beim Server nachfragen (ETag) – sonst mischt der Browser
+    # nach einem Update alte und neue Dateien. Bilder, Kacheln, Videos und Schriften dürfen im Cache bleiben.
+    pth = request.url.path
+    if 'cache-control' not in resp.headers and (pth.endswith(('/', '.html', '.js', '.css', '.json')) or pth.startswith('/api/')):
+        resp.headers['Cache-Control'] = 'no-cache'
     if request.url.path.startswith('/api/') and request.method != 'GET':
         log.info('%s %s -> %s (%.0f ms)', request.method, request.url.path, resp.status_code, (time.time() - t) * 1000)
     return resp
