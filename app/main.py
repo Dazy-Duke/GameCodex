@@ -500,7 +500,7 @@ def _install_job():
         UPD.mkdir(parents=True)
         st.update(phase='laden', prozent=5, meldung=f'Lade GameCodex {n["version"]} von GitHub …')
         pkg = UPD / 'paket.zip'
-        with gh_open(n['paket'], 120, accept='application/octet-stream') as r, open(pkg, 'wb') as f:
+        with gh_open(n['paket'], 120, accept='*/*') as r, open(pkg, 'wb') as f:
             total = int(r.headers.get('Content-Length') or 0)
             done = 0
             while True:
