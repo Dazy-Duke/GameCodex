@@ -1,10 +1,13 @@
 name: Release
 
-# Ein gepushter Tag vX.Y.Z erzeugt ein GitHub-Release mit den Änderungen aus CHANGELOG.md.
-# GameCodex fragt dieses Release über „Updates“ ab.
+# Wird die Datei VERSION auf main geändert (oder der Workflow manuell gestartet), legt GitHub
+# automatisch Tag + Release vX.Y.Z mit den Änderungen aus CHANGELOG.md an. GameCodex fragt dieses
+# Release über „Updates“ ab. Bereits vorhandene Releases werden übersprungen.
 on:
   push:
-    tags: ['v*']
+    branches: [main]
+    paths: ['VERSION', '.github/workflows/release.yml']
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -14,19 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Version prüfen
-        run: |
-          V="${GITHUB_REF_NAME#v}"
-          test "$(cat VERSION)" = "$V" || { echo "VERSION-Datei ($(cat VERSION)) passt nicht zum Tag $V"; exit 1; }
-      - name: Paket und Notizen erstellen
-        run: |
-          V="${GITHUB_REF_NAME#v}"
-          git archive --format=zip --prefix=GameCodex/ -o "GameCodex_${V}_update.zip" HEAD
-          awk -v v="$V" '$0 ~ "^## "v {f=1; next} /^## / {f=0} f' CHANGELOG.md > notes.md
-          [ -s notes.md ] || echo "GameCodex $V" > notes.md
-      - name: Release anlegen
+      - name: Release anlegen (falls neu)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          V="${GITHUB_REF_NAME#v}"
-          gh release create "$GITHUB_REF_NAME" "GameCodex_${V}_update.zip" --title "GameCodex $V" --notes-file notes.md
+          V="$(tr -d ' \n\r' < VERSION)"
+          if gh release view "v$V" >/dev/null 2>&1; then echo "Release v$V existiert bereits"; exit 0; fi
+          git archive --format=zip --prefix=GameCodex/ -o "GameCodex_${V}_update.zip" HEAD
+          awk -v v="$V" '$0 ~ "^## "v {f=1; next} /^## / {f=0} f' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "GameCodex $V" > notes.md
+          gh release create "v$V" "GameCodex_${V}_update.zip" --target "$GITHUB_SHA" --title "GameCodex $V" --notes-file notes.md
