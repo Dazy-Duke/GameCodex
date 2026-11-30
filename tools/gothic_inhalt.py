@@ -29,16 +29,18 @@ spiel = {
         {'id': 'xseries', 'name': 'Xbox Series X|S', 'info': 'Eigene Erfolgsliste · 41 Erfolge · 1000 G', 'art': 'erfolge', 'gamerscore': 1000},
     ],
     'bildkarten': [
-        {'id': 'kolonie', 'name': 'Kolonie', 'anleitung': 'Lade ein Bild der Karte der Kolonie hoch – am besten ein Screenshot der Spielkarte in voller Größe (PS5: Taste „Create“ → Screenshot; in den Aufnahme-Einstellungen PNG und 4K wählen) oder ein anderes hochauflösendes Bild der Originalkarte. GameCodex erzeugt daraus eine stufenlos zoombare Karte.'},
+        {'id': 'kolonie', 'name': 'Kolonie'},
         {'id': 'altes_lager', 'name': 'Altes Lager'},
         {'id': 'neues_lager', 'name': 'Neues Lager'},
         {'id': 'sumpflager', 'name': 'Sumpflager'},
         {'id': 'orkstadt', 'name': 'Orkstadt'},
         {'id': 'tempel', 'name': 'Tempel des Schläfers'},
+        {'id': 'orkgebiet', 'name': 'Orkgebiet (Ausschnitt)'},
     ],
     'module': [
         {'id': 'trophaeen', 'titel': 'Trophäenleitfaden', 'kicker': 'Leitfaden', 'text': 'Roadmap für vier Durchgänge und alle 41 Trophäen mit Tipps – Fortschritt automatisch aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Sammelobjekte', 'kicker': 'Checkliste', 'text': 'Karten, Fokussteine, Bestiarium, Chromanin, Verwandlungen, Lektionen und Zähler für die Fleiß-Trophäen.', 'url': 'sammeln.html'},
+        {'id': 'truhen', 'titel': 'Truhenschloss-Löser', 'kicker': 'Werkzeug', 'text': 'Schloss einstellen, Kopplungen setzen – kürzeste Zugfolge berechnen, Schritt für Schritt nachspielen und Truhen speichern.', 'url': 'truhen.html'},
         {'id': 'bildkarte', 'titel': 'Interaktive Karte', 'kicker': 'Karte', 'text': 'Die Spielkarte als zoombare Karte – Fundorte, Lager, Händler und Lehrer platzieren und abhaken.', 'url': 'karte.html'},
     ],
 }
@@ -284,6 +286,23 @@ orte = {'kategorien': [
         O('l_cohsel', 'Cohsel', 'Scavenger-Reiten.', 'Zwischen den Lagern'), O('l_chokta', 'Chokta', 'Ork-Waffen (Kapitel 5).', 'Ork-Enklave'),
     ]},
 ]}
+
+POS = {  # x, y relativ zur Koloniekarte (0–1)
+    'o_altes_lager': (.527, .49), 'o_neues_lager': (.234, .339), 'o_sumpflager': (.811, .625), 'o_nebelturm': (.709, .347),
+    'o_alte_mine': (.363, .215), 'o_kloster': (.67, .194), 'o_trollschlucht': (.421, .13), 'o_steinkreis': (.355, .609),
+    'o_bergfestung': (.676, .896),
+    'fokus_kloster': (.67, .194), 'fokus_troll': (.421, .13), 'fokus_steinkreis': (.355, .609), 'fokus_festung': (.676, .896), 'fokus_klippe': (.844, .469),
+    'chrom_1': (.703, .353), 'chrom_6': (.715, .353), 'chrom_3': (.684, .884), 'chrom_5': (.66, .875),
+}
+def _pos(e):
+    if e['id'] in POS:
+        e['pos'] = {'k': 'kolonie', 'x': POS[e['id']][0], 'y': POS[e['id']][1], 'ca': True}
+for k in kategorien:
+    for e in k['eintraege']:
+        _pos(e)
+for k in orte['kategorien']:
+    for e in k['orte']:
+        _pos(e)
 
 for name, data in (('spiel.json', spiel), ('trophaeen.json', trophaeen), ('sammeln.json', sammeln), ('karte_orte.json', orte)):
     (OUT / name).write_text(json.dumps(data, ensure_ascii=False, indent=1), 'utf-8')

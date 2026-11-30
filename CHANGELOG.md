@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.2.0 – 30.11.2026
+- Gothic: alle sieben Spielkarten (Kolonie, Altes Lager, Neues Lager, Sumpflager, Orkstadt, Tempel des Schläfers, Orkgebiet) mitgeliefert – bereinigt und per KI auf 4096 × 2304 hochskaliert.
+- Gothic: Lager, Fokussteine, Nebelturm, Alte Mine, Bergfestung u. a. sind auf der Kolonie-Karte vorplatziert (verschiebbar).
+- Gothic: neuer Truhenschloss-Löser – kürzeste Zugfolge, Tastenfolge, Schritt-für-Schritt-Wiedergabe, Ausprobieren mit Kopplungen, Truhen speichern.
+- Trophäenleitfäden: Link zum Forum-Leitfaden und YouTube-Video je Trophäe (eingebettet).
+
 ## 1.1.1 – 30.11.2026
 - Update-Dialog zeigt Release und Installationsquelle getrennt an.
 - Xbox-Ansicht des Witcher-3-Leitfadens ohne die PlayStation-Platin (52 Erfolge).

@@ -39,4 +39,5 @@ if __name__ == '__main__':
     (g / 'trophaeen.html').write_text(leitfaden('gothic_remake', 'gothic.css', 'Gothic Remake'), 'utf-8')
     (g / 'sammeln.html').write_text(sammeln('gothic_remake', 'gothic.css', 'Gothic Remake'), 'utf-8')
     (g / 'karte.html').write_text(bildkarte('gothic_remake', 'gothic.css', 'Gothic Remake'), 'utf-8')
+    (g / 'truhen.html').write_text(page('gothic_remake', 'gothic.css', 'Truhenschloss-Löser', 'Gothic Remake', '<main id="lp"></main>', '<script src="truhen.js"></script>', open(g / 'truhen.css.inc', encoding='utf-8').read() if (g / 'truhen.css.inc').exists() else ''), 'utf-8')
     print('Seiten erzeugt')

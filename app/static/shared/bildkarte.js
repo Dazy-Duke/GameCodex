@@ -4,7 +4,7 @@
   var SID = document.body.getAttribute('data-spiel');
   var esc = GC.esc;
   var have = GC.store(SID, 'sammeln'), vis = GC.store(SID, 'karte'), pos = GC.store(SID, 'karte_pos'), own = GC.store(SID, 'karte_eigene');
-  var S, items = [], groups = [], kid, meta = null, map = null, layer = null, markers = {}, sel = null, place = null, hidden = {}, q = '', nurOffen = false;
+  var S, stdDa = false, items = [], groups = [], kid, meta = null, map = null, layer = null, markers = {}, sel = null, place = null, hidden = {}, q = '', nurOffen = false;
   var side = document.getElementById('bkSide'), mapEl = document.getElementById('bkMap');
 
   function isDone(it) { return it.src === 'sammeln' ? !!have.get(it.id) : !!vis.get(it.id); }
@@ -15,24 +15,25 @@
     items = []; groups = [];
     (orte.kategorien || []).forEach(function (k) {
       groups.push({ id: 'o_' + k.id, name: k.name, farbe: k.farbe || '#c9a86a', kurz: k.kurz || k.name[0] });
-      k.orte.forEach(function (o) { items.push({ id: o.id, name: o.name, text: o.text || '', meta: o.region || '', grp: 'o_' + k.id, src: 'karte', karte: o.karte || null }); });
+      k.orte.forEach(function (o) { items.push({ id: o.id, name: o.name, text: o.text || '', meta: o.region || '', grp: 'o_' + k.id, src: 'karte', karte: o.karte || null, pos0: o.pos || null }); });
     });
     (sam.kategorien || []).forEach(function (k) {
       var es = k.eintraege.filter(function (e) { return e.marker; }); if (!es.length) return;
       groups.push({ id: 's_' + k.id, name: k.name, farbe: k.farbe || '#d4af5a', kurz: k.kurz || k.name[0] });
-      es.forEach(function (e) { items.push({ id: e.id, name: e.name, text: [e.ort, e.hinweis].filter(Boolean).join('\n'), meta: [e.kapitel ? 'Kapitel ' + e.kapitel : '', e.region || ''].filter(Boolean).join(' · '), grp: 's_' + k.id, src: 'sammeln', karte: e.karte || null }); });
+      es.forEach(function (e) { items.push({ id: e.id, name: e.name, text: [e.ort, e.hinweis].filter(Boolean).join('\n'), meta: [e.kapitel ? 'Kapitel ' + e.kapitel : '', e.region || ''].filter(Boolean).join(' · '), grp: 's_' + k.id, src: 'sammeln', karte: e.karte || null, pos0: e.pos || null }); });
     });
     groups.push({ id: 'eigene', name: 'Eigene Marker', farbe: '#7cc4ff', kurz: '★' });
     var o = own.all(); Object.keys(o).forEach(function (id) { items.push({ id: id, name: o[id].name, text: o[id].text || '', meta: '', grp: 'eigene', src: 'karte', eigen: true }); });
   }
-  function onThisMap(it) { var p = pos.get(it.id); return p && p.k === kid; }
+  function getPos(it) { return pos.get(it.id) || it.pos0; }
+  function onThisMap(it) { var p = getPos(it); return !!(p && p.k === kid); }
 
   // ---------- Seitenleiste ----------
   function renderSide() {
     var karten = S.bildkarten || [];
     var h = '<div class="hd"><div class="mx-row">' + karten.map(function (k) { return '<button class="chip" data-k="' + k.id + '" aria-pressed="' + (k.id === kid) + '">' + esc(k.name) + '</button>'; }).join('') + '</div>' +
       '<input class="mx-input" id="bkQ" type="search" placeholder="Ort oder Gegenstand suchen …" value="' + esc(q) + '" aria-label="Suchen">' +
-      '<div class="mx-row"><button class="chip" id="bkO" aria-pressed="' + nurOffen + '">Nur offene</button><button class="btn" id="bkNew">+ Eigener Marker</button>' + (meta ? '<button class="btn" id="bkImg">Bild ersetzen</button>' : '') + '</div>' +
+      '<div class="mx-row"><button class="chip" id="bkO" aria-pressed="' + nurOffen + '">Nur offene</button><button class="btn" id="bkNew">+ Eigener Marker</button>' + (meta ? '<button class="btn" id="bkImg">Bild ersetzen</button>' : '') + (meta && meta.quelle === 'eigenes' && stdDa ? '<button class="btn" id="bkStd">Mitgeliefertes Bild</button>' : '') + '</div>' +
       '<small class="mx-muted">Eintrag ohne Position anklicken → dann auf die Karte klicken, um ihn zu platzieren. Positionen werden gespeichert.</small></div><div class="bk-list" id="bkL"></div><div class="mx-muted" style="font-size:12px;padding:10px 14px;border-top:1px solid var(--line)">Copyright (c) 2026 by: Sascha Pick</div>';
     side.innerHTML = h;
     side.querySelectorAll('.hd .chip[data-k]').forEach(function (b) { b.onclick = function () { kid = b.getAttribute('data-k'); history.replaceState(null, '', '#'); loadMap(); }; });
@@ -40,6 +41,7 @@
     document.getElementById('bkO').onclick = function () { nurOffen = !nurOffen; renderSide(); };
     document.getElementById('bkNew').onclick = function () { if (!meta) return GC.toast('Zuerst ein Kartenbild hochladen', true); startPlace({ neu: true }); };
     var bi = document.getElementById('bkImg'); if (bi) bi.onclick = function () { pickImage(); };
+    var bs = document.getElementById('bkStd'); if (bs) bs.onclick = function () { GC.api('/api/bildkarte/' + SID + '/' + kid, { method: 'DELETE' }).then(loadMap); };
     renderList();
   }
   function renderList() {
@@ -48,7 +50,7 @@
     groups.forEach(function (g) {
       var its = items.filter(function (it) {
         if (it.grp !== g.id) return false;
-        var p = pos.get(it.id); if (p && p.k !== kid) return false;
+        var p = getPos(it); if (p && p.k !== kid && p.k !== '_aus') return false;
         if (!p && it.karte && it.karte !== kid) return false;
         if (nurOffen && isDone(it)) return false;
         return !Q || (it.name + ' ' + it.text + ' ' + it.meta).toLowerCase().indexOf(Q) >= 0;
@@ -85,11 +87,12 @@
     var div = document.createElement('div');
     div.innerHTML = '<h3>' + esc(it.name) + '</h3>' + (it.meta ? '<div class="mx-muted" style="font-size:13px">' + esc(it.meta) + '</div>' : '') +
       (it.text ? '<p style="margin:8px 0;white-space:pre-line">' + esc(it.text) + '</p>' : '') +
+      (!pos.get(it.id) && it.pos0 ? '<p class="mx-muted" style="font-size:12px;margin:4px 0">Ungefähre Position aus Leitfaden-Karten – bei Bedarf verschieben.</p>' : '') +
       '<div class="mx-row" style="margin-top:8px"><button class="btn gold" data-a="d">' + (d ? 'Als offen markieren' : (it.src === 'sammeln' ? 'Gefunden' : 'Besucht')) + '</button><button class="btn" data-a="m">Verschieben</button><button class="btn" data-a="x">' + (it.eigen ? 'Löschen' : 'Position entfernen') + '</button></div>';
     div.querySelector('[data-a=d]').onclick = function () { toggleDone(it); map.closePopup(); };
     div.querySelector('[data-a=m]').onclick = function () { map.closePopup(); startPlace(it); };
     div.querySelector('[data-a=x]').onclick = function () {
-      map.closePopup(); pos.set(it.id, null);
+      map.closePopup(); pos.set(it.id, it.pos0 ? { k: '_aus' } : null);
       if (it.eigen) { own.set(it.id, null); items = items.filter(function (x) { return x !== it; }); }
       refresh();
     };
@@ -99,7 +102,7 @@
     if (!layer) return; layer.clearLayers(); markers = {};
     items.forEach(function (it) {
       if (!onThisMap(it) || hidden[it.grp]) return;
-      var m = L.marker(toLL(pos.get(it.id)), { icon: icon(it), title: it.name, keyboard: true });
+      var m = L.marker(toLL(getPos(it)), { icon: icon(it), title: it.name, keyboard: true });
       m.bindPopup(function () { return popup(it); });
       m.on('click', function () { sel = it.id; renderList(); });
       m.addTo(layer); markers[it.id] = m;
@@ -142,8 +145,8 @@
   };
   function poll() {
     GC.api('/api/bildkarte/' + SID + '/' + kid).then(function (j) {
-      if (j.status && j.status.laeuft) { showEmpty('Kacheln werden erzeugt … ' + (j.status.prozent || 0) + ' %'); setTimeout(poll, 800); return; }
-      if (j.status && j.status.fehler) GC.toast('Fehler: ' + j.status.fehler, true); else GC.toast('Kartenbild übernommen');
+      if (j.status && j.status.laeuft) { showEmpty('Karte wird vorbereitet … ' + (j.status.prozent || 0) + ' %'); setTimeout(poll, 800); return; }
+      if (j.status && j.status.fehler) GC.toast('Fehler: ' + j.status.fehler, true);
       loadMap();
     });
   }
@@ -157,7 +160,7 @@
   function loadMap() {
     endPlace();
     GC.api('/api/bildkarte/' + SID + '/' + kid).then(function (j) {
-      meta = j.meta; renderSide();
+      meta = j.meta; stdDa = !!j.standard_vorhanden; renderSide();
       if (j.status && j.status.laeuft) { poll(); return; }
       if (!meta) { showEmpty(); return; }
       if (map) map.remove();

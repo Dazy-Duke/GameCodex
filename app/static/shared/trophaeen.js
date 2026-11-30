@@ -4,7 +4,8 @@
   var SID = document.body.getAttribute('data-spiel');
   var root = document.getElementById('tr');
   var G = null, S = null, ver = null;
-  var manual = GC.store(SID, 'trophaeen'), links = GC.store(SID, 'psn'), cache = GC.store(SID, 'psn_stand');
+  var manual = GC.store(SID, 'trophaeen'), links = GC.store(SID, 'psn'), cache = GC.store(SID, 'psn_stand'), extra = GC.store(SID, 'leitfaden_extra');
+  var offenVid = {};
   var psn = {}; // versionId -> {titel, byGuide:{gid:psnTrophy}, extra:[psnTrophy]}
   var f = { status: 'alle', stufe: 'alle', gruppe: 'alle', q: '', verp: false };
   var STUFEN = { platin: 'Platin', gold: 'Gold', silber: 'Silber', bronze: 'Bronze' };
@@ -23,6 +24,9 @@
   }
   function fmtDate(s) { if (!s) return ''; var d = new Date(s); return isNaN(d) ? '' : d.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }); }
 
+  function ytId(u) { var m = String(u || '').match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([A-Za-z0-9_-]{11})/); return m ? m[1] : null; }
+  function ytStart(u) { var m = String(u || '').match(/[?&]t=(\d+)/); return m ? +m[1] : 0; }
+  function videoOf(t) { return (extra.get('video_' + t.id)) || t.video || ''; }
   function curVer() { return (S.versionen || []).filter(function (v) { return v.id === ver; })[0] || {}; }
   function isXbox() { return curVer().art === 'erfolge'; }
   function man() { return manual.get(ver) || {}; }
@@ -88,6 +92,9 @@
         '<div class="rm" style="margin-top:14px">' + G.roadmap.map(function (r) { return '<div><b>' + esc(r.titel) + '</b>' + esc(r.text) + '</div>'; }).join('') + '</div>' +
         (G.hinweise && G.hinweise.length ? '<ul style="margin:14px 0 0;line-height:1.6">' + G.hinweise.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>' : '') + '</section>';
     }
+    // Forum-Leitfaden
+    var forum = extra.get('forum') || G.forum_url || '';
+    html += '<section class="mx-panel mx-row" style="justify-content:space-between"><span><b>Leitfaden im Trophäen-Forum:</b> ' + (forum ? '<a href="' + esc(forum) + '" target="_blank" rel="noopener">' + esc(forum.replace(/^https?:\/\//, '').slice(0, 70)) + '</a>' : '<span class="mx-muted">noch kein Link hinterlegt</span>') + '</span><button class="btn" id="trForum">' + (forum ? 'Link ändern' : 'Link hinterlegen') + '</button></section>';
     // Filter
     html += '<section class="mx-row" id="trF">' +
       ['alle', 'offen', 'erledigt'].map(function (k) { return '<button class="chip" data-s="' + k + '" aria-pressed="' + (f.status === k) + '">' + { alle: 'Alle', offen: 'Offen', erledigt: 'Erledigt' }[k] + '</button>'; }).join('') +
@@ -146,11 +153,16 @@
       if (p && p.earned) tags.push('<span class="tag psn">PSN: erhalten ' + esc(fmtDate(p.earned_at)) + '</span>');
       if (t.sammeln) tags.push('<a class="tag" href="' + esc(t.sammeln) + '">→ Checkliste</a>');
       var tip = (t.tipp || '').split(/\n+/).filter(Boolean).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('');
+      var vu = videoOf(t), vid = ytId(vu);
+      var vbar = '<div class="mx-row" style="margin-top:8px;gap:8px">' + (vu ? (vid ? '<button class="lk" data-vt="1">' + (offenVid[t.id] ? 'Video ausblenden' : '▶ Video ansehen') + '</button>' : '<a class="lk" href="' + esc(vu) + '" target="_blank" rel="noopener">Video/Anleitung öffnen</a>') + '<button class="lk" data-ve="1" style="color:var(--muted)">Link ändern</button>' : '<button class="lk" data-ve="1" style="color:var(--muted)">+ Video-Link</button>') + '</div>' +
+        (vid && offenVid[t.id] ? '<div style="margin-top:10px;aspect-ratio:16/9;max-width:720px"><iframe src="https://www.youtube-nocookie.com/embed/' + vid + (ytStart(vu) ? '?start=' + ytStart(vu) : '') + '" title="Video zu ' + esc(t.name) + '" style="width:100%;height:100%;border:0;border-radius:10px" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>' : '');
       var a = document.createElement('article'); a.className = 'tr' + (d ? ' done' : '');
       a.innerHTML = '<div class="ic">' + icon + '</div><div><div class="nm"><b>' + esc(name) + '</b>' + (p && t.name && norm(p.name) !== norm(t.name) ? '<small class="mx-muted">(' + esc(t.name) + ')</small>' : '') + '</div>' +
-        '<p class="ds">' + esc(desc) + '</p><div class="tags">' + tags.join('') + '</div>' + (tip ? '<div class="tp">' + tip + '</div>' : '') + '</div>' +
+        '<p class="ds">' + esc(desc) + '</p><div class="tags">' + tags.join('') + '</div>' + (tip ? '<div class="tp">' + tip + '</div>' : '') + vbar + '</div>' +
         '<button class="ck" aria-pressed="' + d + '"' + (p && p.earned ? ' disabled title="Laut PSN erhalten"' : '') + '><span class="box">' + (d ? check() : '') + '</span>' + (p && p.earned ? 'PSN' : d ? 'Erledigt' : 'Abhaken') + '</button>';
       a.querySelector('.ck').onclick = function () { setMan(t.id, m ? null : Date.now()); render(); };
+      var vt = a.querySelector('[data-vt]'); if (vt) vt.onclick = function () { offenVid[t.id] = !offenVid[t.id]; renderList(); };
+      a.querySelector('[data-ve]').onclick = function () { var u = window.prompt('YouTube- oder Anleitungs-Link für „' + t.name + '“ (leer = entfernen):', videoOf(t)); if (u === null) return; u = u.trim(); if (u && !/^https?:\/\//.test(u)) return GC.toast('Bitte einen vollständigen Link (https://…) eingeben', true); extra.set('video_' + t.id, u || null); renderList(); };
       el.appendChild(a);
     });
     var P = psn[ver], ex = document.getElementById('trExtra');
@@ -166,6 +178,7 @@
     document.getElementById('trStufe').onchange = function (e) { f.stufe = e.target.value; render(); };
     var gr = document.getElementById('trGrp'); if (gr) gr.onchange = function (e) { f.gruppe = e.target.value; render(); };
     var q = document.getElementById('trQ'); q.oninput = function () { f.q = q.value; renderList(); };
+    document.getElementById('trForum').onclick = function () { var u = window.prompt('Link zum Trophäen-Leitfaden im Forum:', extra.get('forum') || G.forum_url || ''); if (u === null) return; u = u.trim(); if (u && !/^https?:\/\//.test(u)) return GC.toast('Bitte einen vollständigen Link (https://…) eingeben', true); extra.set('forum', u || null); render(); };
   }
   function ensurePsn() { return (links.get(ver) && !(ver in psn)) ? loadPsn(ver, true).catch(function () { }) : Promise.resolve(); }
 
@@ -194,7 +207,7 @@
   dlg.querySelector('#pq').onkeydown = function (e) { if (e.key === 'Enter') search(); };
 
   // ---------- Start ----------
-  Promise.all([GC.api('/inhalt/' + SID + '/trophaeen.json'), GC.api('/api/spiele/' + SID), manual.load(), links.load(), cache.load()]).then(function (r) {
+  Promise.all([GC.api('/inhalt/' + SID + '/trophaeen.json'), GC.api('/api/spiele/' + SID), manual.load(), links.load(), cache.load(), extra.load()]).then(function (r) {
     G = r[0]; S = r[1];
     var h = location.hash.slice(1);
     ver = (S.versionen || []).some(function (v) { return v.id === h; }) ? h : (G.standard_version || (S.versionen[0] || {}).id);

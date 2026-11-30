@@ -43,7 +43,8 @@
         var n = have.get(e.id) || 0;
         right = '<div class="cnt"><button aria-label="weniger">−</button><b>' + n + ' / ' + e.ziel + '</b><button aria-label="mehr">+</button></div>';
       } else right = '<button class="ck" aria-pressed="' + d + '"><span class="box">' + (d ? check() : '') + '</span>' + (d ? 'Gefunden' : 'Abhaken') + '</button>';
-      var mapLink = e.marker && pos.get(e.id) ? '<button class="lk" data-map="1">Auf der Karte zeigen</button>' : (e.marker ? '<span class="mx-muted" style="font-size:13px">Noch nicht auf der Karte platziert</span>' : '');
+      var mp = pos.get(e.id) || e.pos;
+      var mapLink = e.marker && mp && mp.k !== '_aus' ? '<button class="lk" data-map="1">Auf der Karte zeigen</button>' : (e.marker ? '<span class="mx-muted" style="font-size:13px">Noch nicht auf der Karte platziert</span>' : '');
       a.innerHTML = '<span class="tbadge" style="background:var(--card2);color:var(--gold);width:38px;height:38px;font-size:14px">' + (e.nr || i + 1) + '</span>' +
         '<div><div class="t">' + esc(e.name) + '</div>' + (meta ? '<div class="mx-muted" style="font-size:13px;margin-top:2px">' + esc(meta) + '</div>' : '') +
         (e.ort ? '<div class="o">' + esc(e.ort) + '</div>' : '') + (e.hinweis ? '<div class="h">' + esc(e.hinweis) + '</div>' : '') +

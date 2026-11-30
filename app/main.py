@@ -643,7 +643,7 @@ TILE = 256
 _tiling = {}
 
 
-def build_tiles(sid, kid, data):
+def build_tiles(sid, kid, data, quelle='standard'):
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = 250_000_000
     key = f'{sid}/{kid}'
@@ -679,7 +679,7 @@ def build_tiles(sid, kid, data):
                     t.save(d / f'{y}.webp', quality=88, method=4)
                     done += 1
                     _tiling[key]['prozent'] = int(100 * done / total)
-        (tmp / 'meta.json').write_text(json.dumps({'breite': W, 'hoehe': H, 'maxzoom': maxz, 'kachel': TILE, 'stand': int(time.time())}), 'utf-8')
+        (tmp / 'meta.json').write_text(json.dumps({'breite': W, 'hoehe': H, 'maxzoom': maxz, 'kachel': TILE, 'stand': int(time.time()), 'quelle': quelle}), 'utf-8')
         shutil.rmtree(base, ignore_errors=True)
         tmp.rename(base)
         log.info('Kartenbild %s: %d×%d px, %d Zoomstufen', key, W, H, maxz + 1)
@@ -689,11 +689,30 @@ def build_tiles(sid, kid, data):
         _tiling[key] = {'laeuft': False, 'prozent': 0, 'fehler': str(e)}
 
 
+def standard_kartenbild(sid, kid):
+    """Mitgeliefertes Kartenbild (content/<spiel>/karten/<karte>.jpg), auch aus dem Image-Inhalt."""
+    for base in (CONTENT, Path(os.environ.get('GC_CONTENT_FALLBACK') or CONTENT)):
+        for ext in ('jpg', 'png', 'webp'):
+            p = base / sid / 'karten' / f'{kid}.{ext}'
+            if p.exists():
+                return p
+    return None
+
+
 @app.get('/api/bildkarte/{sid}/{kid}')
 def bildkarte_meta(sid: str, kid: str):
     m = KARTEN / check_id(sid) / check_id(kid) / 'meta.json'
-    st = _tiling.get(f'{sid}/{kid}', {})
-    return {'meta': json.loads(m.read_text()) if m.exists() else None, 'status': st}
+    key = f'{sid}/{kid}'
+    st = _tiling.get(key, {})
+    std = standard_kartenbild(sid, kid)
+    if not m.exists() and std and not st.get('laeuft') and not st.get('fehler'):
+        _tiling[key] = st = {'laeuft': True, 'prozent': 0, 'fehler': ''}
+        log.info('Erzeuge Kacheln aus mitgeliefertem Kartenbild %s', std.name)
+        threading.Thread(target=build_tiles, args=(sid, kid, std.read_bytes()), daemon=True).start()
+    meta = json.loads(m.read_text()) if m.exists() else None
+    if meta is not None:
+        meta.setdefault('quelle', 'eigenes')
+    return {'meta': meta, 'status': st, 'standard_vorhanden': bool(std)}
 
 
 @app.post('/api/bildkarte/{sid}/{kid}')
@@ -707,13 +726,14 @@ async def bildkarte_upload(sid: str, kid: str, datei: UploadFile = File(...)):
     if not sniff(data):
         raise HTTPException(400, 'Nur JPG, PNG oder WebP erlaubt')
     _tiling[f'{sid}/{kid}'] = {'laeuft': True, 'prozent': 0, 'fehler': ''}
-    threading.Thread(target=build_tiles, args=(sid, kid, data), daemon=True).start()
+    threading.Thread(target=build_tiles, args=(sid, kid, data, 'eigenes'), daemon=True).start()
     return {'ok': True}
 
 
 @app.delete('/api/bildkarte/{sid}/{kid}')
 def bildkarte_delete(sid: str, kid: str):
     shutil.rmtree(KARTEN / check_id(sid) / check_id(kid), ignore_errors=True)
+    _tiling.pop(f'{sid}/{kid}', None)
     return {'ok': True}
 
 

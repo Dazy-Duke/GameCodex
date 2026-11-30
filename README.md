@@ -8,7 +8,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 | Spiel | Module |
 |---|---|
 | **The Witcher 3: Wild Hunt** | Infoseite mit 6 Versionen (PS4, GOTY, Complete Edition US, PS5, Xbox One, Xbox Series X\|S) · Gwint-Karten (alle Motive, jede Kopie) · Interaktive Originalkarte · Trophäenleitfaden (79 Trophäen) |
-| **Gothic 1 Remake** | Infoseite (PS5, Xbox Series X\|S) · Trophäenleitfaden mit Roadmap (41 Trophäen) · Sammelobjekte (Karten, Fokussteine, Bestiarium, Chromanin, Verwandlungen, Syra, Lektionen, Zähler) · Interaktive Karte auf Basis deines Kartenbilds |
+| **Gothic 1 Remake** | Infoseite (PS5, Xbox Series X\|S) · Trophäenleitfaden mit Roadmap (41 Trophäen) · Sammelobjekte (Karten, Fokussteine, Bestiarium, Chromanin, Verwandlungen, Syra, Lektionen, Zähler) · Interaktive Karte mit allen 7 Spielkarten · Truhenschloss-Löser |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.
@@ -38,10 +38,13 @@ und „Verbindung testen“. Im Trophäenleitfaden je Version „Mit PSN-Liste v
 Namen, Texte, Symbole, Seltenheit und Erhalten-Datum direkt aus deiner API, erhaltene Trophäen sind automatisch abgehakt.
 Xbox-Versionen hakst du manuell ab (Gamerscore-Anzeige).
 
-## Gothic: Kartenbild
-Die Gothic-Karte arbeitet mit einem eigenen Bild der Spielkarte (z. B. PS5-Screenshot der Karte der Kolonie in 4K).
-Bild hochladen → GameCodex erzeugt eine stufenlos zoombare Kachelkarte. Danach Einträge in der Liste anklicken und
-auf der Karte platzieren; Positionen bleiben auch beim Ersetzen des Bildes erhalten. Eigene Marker sind möglich.
+## Gothic: Karten und Truhenschlösser
+Alle sieben Spielkarten sind im Image enthalten (nicht im Repository) und werden beim ersten Öffnen automatisch in
+eine stufenlos zoombare Kachelkarte umgewandelt. Jede Karte lässt sich durch ein eigenes Bild ersetzen („Bild ersetzen“)
+und wieder zurücksetzen. Einträge ohne Position anklicken und auf der Karte platzieren; eigene Marker sind möglich.
+
+Der **Truhenschloss-Löser** berechnet für das Schloss-Minispiel die kürzeste Zugfolge (Regeln und Verfahren nach dem
+„Gothic Remake Lockpick Solver“ von Xetoxyc) und speichert Truhen auf dem Server.
 
 ## Cover
 * **Hauptcover:** wird beim ersten Start automatisch von Steam geladen.

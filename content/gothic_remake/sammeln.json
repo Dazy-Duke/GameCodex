@@ -109,7 +109,13 @@
      "ort": "Y’Berion schickt dich mit Nyras los, den Fokusstein von der Klippe zu holen. Nyras dreht durch und greift dich an.",
      "hinweis": "",
      "marker": true,
-     "kapitel": "2"
+     "kapitel": "2",
+     "pos": {
+      "k": "kolonie",
+      "x": 0.844,
+      "y": 0.469,
+      "ca": true
+     }
     },
     {
      "id": "fokus_kloster",
@@ -117,7 +123,13 @@
      "ort": "Vom Nebelturm durch den Wald bis zur kleinen Brücke – dort wartet Gorn. Gemeinsam das Snapper-Nest in den Höhlen unter dem Kloster ausräuchern. Im alten Lagerraum die Truhe leeren (Spruchrollen und Klosterschlüssel). Am Abflussloch unter den lila Blumen (linke Mauer) als Fleischwanze durchschlüpfen und das Tor von innen öffnen. Durch die Tür hinten rechts in die Höhle zum oberen Rang – der Stein liegt an der Klippe.",
      "hinweis": "Gegner: Snapper, ein Schattenläufer, im Hof ein junger Troll.",
      "marker": true,
-     "kapitel": "3"
+     "kapitel": "3",
+     "pos": {
+      "k": "kolonie",
+      "x": 0.67,
+      "y": 0.194,
+      "ca": true
+     }
     },
     {
      "id": "fokus_troll",
@@ -125,7 +137,13 @@
      "ort": "Zwischen Altem und Neuem Lager; Milten wartet am Rand der Schlucht. Drei Trollfelle rund um die Steinsäule sammeln (für Miltens Schrumpf-Spruchrolle), zusammen beide Hebel zu den Katakomben ziehen. Mit Telekinese die lila-blauen Kristalle aktivieren – ein Steg führt zum Stein.",
      "hinweis": "Gegner: ausgewachsener Troll (wird geschrumpft), Harpyien.",
      "marker": true,
-     "kapitel": "3"
+     "kapitel": "3",
+     "pos": {
+      "k": "kolonie",
+      "x": 0.421,
+      "y": 0.13,
+      "ca": true
+     }
     },
     {
      "id": "fokus_steinkreis",
@@ -133,7 +151,13 @@
      "ort": "Steinkreis im Westen der Karte, Diego wartet dort. Die vier Säulen entzünden – vier Skelettkrieger erscheinen, danach öffnet sich die Krypta. Die drei Siegel an der Wand mit Bogen oder Magie treffen, damit die Blitzfalle den unverwundbaren Zombie dreimal trifft. Der Stein schwebt über dem Gitter in der Kammermitte.",
      "hinweis": "",
      "marker": true,
-     "kapitel": "3"
+     "kapitel": "3",
+     "pos": {
+      "k": "kolonie",
+      "x": 0.355,
+      "y": 0.609,
+      "ca": true
+     }
     },
     {
      "id": "fokus_festung",
@@ -141,7 +165,13 @@
      "ort": "Südwestlicher Kartenrand, Lester wartet an der Brücke. Den Steingolem mit einer stumpfen Waffe besiegen. Geheimtür im Kamin des großen Forschungszimmers: Bücher in der Reihenfolge Sumpfhai, Wolf, Molerat ziehen (steht auf dem Gemälde im Speisesaal). Oben warten Harpyien.",
      "hinweis": "",
      "marker": true,
-     "kapitel": "3"
+     "kapitel": "3",
+     "pos": {
+      "k": "kolonie",
+      "x": 0.676,
+      "y": 0.896,
+      "ca": true
+     }
     }
    ]
   },
@@ -212,7 +242,13 @@
      "ort": "Gewölbe unter dem Nebelturm (Küste nordöstlich des Alten Lagers): rechte Treppe hinab, Leiter in den Schacht, links halten in die Katakomben – der Skelettmagier trägt das Buch. Lesen startet die Quest.",
      "hinweis": "Viele Skelette – stumpfe Waffe und Heilung mitnehmen.",
      "marker": true,
-     "region": "Nebelturm"
+     "region": "Nebelturm",
+     "pos": {
+      "k": "kolonie",
+      "x": 0.703,
+      "y": 0.353,
+      "ca": true
+     }
     },
     {
      "id": "chrom_2",
@@ -229,7 +265,13 @@
      "hinweis": "700 EP · Schlüssel auf der Turmspitze oder Schloss knacken",
      "marker": true,
      "kapitel": "3",
-     "region": "Bergfestung"
+     "region": "Bergfestung",
+     "pos": {
+      "k": "kolonie",
+      "x": 0.684,
+      "y": 0.884,
+      "ca": true
+     }
     },
     {
      "id": "chrom_4",
@@ -246,7 +288,13 @@
      "hinweis": "1000 EP · Steingolem: stumpfe Waffe · laut allthings.how in Kapitel 4",
      "marker": true,
      "kapitel": "4",
-     "region": "Altes Kastell"
+     "region": "Altes Kastell",
+     "pos": {
+      "k": "kolonie",
+      "x": 0.66,
+      "y": 0.875,
+      "ca": true
+     }
     },
     {
      "id": "chrom_6",
@@ -254,7 +302,13 @@
      "ort": "Zurück zum Skelettmagier-Raum unter dem Nebelturm: die Barrieren sind weg – rechter Nebenraum, Lesepult. Danach erscheinen drei Skelette.",
      "hinweis": "Abschluss der Quest und Trophäe. Belohnungstruhe im anderen Nebenraum.",
      "marker": true,
-     "region": "Nebelturm"
+     "region": "Nebelturm",
+     "pos": {
+      "k": "kolonie",
+      "x": 0.715,
+      "y": 0.353,
+      "ca": true
+     }
     }
    ]
   },

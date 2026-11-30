@@ -68,8 +68,7 @@
  "bildkarten": [
   {
    "id": "kolonie",
-   "name": "Kolonie",
-   "anleitung": "Lade ein Bild der Karte der Kolonie hoch – am besten ein Screenshot der Spielkarte in voller Größe (PS5: Taste „Create“ → Screenshot; in den Aufnahme-Einstellungen PNG und 4K wählen) oder ein anderes hochauflösendes Bild der Originalkarte. GameCodex erzeugt daraus eine stufenlos zoombare Karte."
+   "name": "Kolonie"
   },
   {
    "id": "altes_lager",
@@ -90,6 +89,10 @@
   {
    "id": "tempel",
    "name": "Tempel des Schläfers"
+  },
+  {
+   "id": "orkgebiet",
+   "name": "Orkgebiet (Ausschnitt)"
   }
  ],
  "module": [
@@ -106,6 +109,13 @@
    "kicker": "Checkliste",
    "text": "Karten, Fokussteine, Bestiarium, Chromanin, Verwandlungen, Lektionen und Zähler für die Fleiß-Trophäen.",
    "url": "sammeln.html"
+  },
+  {
+   "id": "truhen",
+   "titel": "Truhenschloss-Löser",
+   "kicker": "Werkzeug",
+   "text": "Schloss einstellen, Kopplungen setzen – kürzeste Zugfolge berechnen, Schritt für Schritt nachspielen und Truhen speichern.",
+   "url": "truhen.html"
   },
   {
    "id": "bildkarte",
