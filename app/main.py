@@ -14,8 +14,9 @@ CONTENT = Path(os.environ.get('GC_CONTENT', APP.parent / 'content'))
 COVERS = DATA / 'covers'
 LOGS = DATA / 'logs'
 KARTEN = DATA / 'karten'
+VIDEOS = DATA / 'videos'
 UPD = DATA / 'update'
-for p in (DATA, COVERS, LOGS, KARTEN):
+for p in (DATA, COVERS, LOGS, KARTEN, VIDEOS):
     p.mkdir(parents=True, exist_ok=True)
 
 # ---------- Logging ----------
@@ -636,6 +637,78 @@ def psn_titel_detail(npcid: str):
     if not re.fullmatch(r'[A-Z0-9_]{6,24}', npcid):
         raise HTTPException(400, 'Ungültige Trophäenlisten-ID')
     return psn_get('/api/titles/' + npcid)
+
+
+# ---------- Eigene Videos zu Trophäen ----------
+VIDEO_EXT = ('mp4', 'webm', 'mov', 'm4v', 'mkv')
+VIDEO_MIME = {'mp4': 'video/mp4', 'm4v': 'video/mp4', 'webm': 'video/webm', 'mov': 'video/quicktime', 'mkv': 'video/x-matroska'}
+
+
+def video_file(sid, tid):
+    for e in VIDEO_EXT:
+        p = VIDEOS / sid / f'{tid}.{e}'
+        if p.exists():
+            return p
+    return None
+
+
+@app.get('/api/videos/{sid}')
+def videos_list(sid: str):
+    d = VIDEOS / check_id(sid)
+    out = {}
+    if d.exists():
+        for p in d.iterdir():
+            if p.suffix[1:].lower() in VIDEO_EXT and not p.name.startswith('.'):
+                out[p.stem] = {'datei': p.name, 'groesse': p.stat().st_size, 'stand': int(p.stat().st_mtime)}
+    return out
+
+
+@app.post('/api/video/{sid}/{tid}')
+async def video_upload(sid: str, tid: str, datei: UploadFile = File(...)):
+    check_id(sid), check_id(tid)
+    ext = (datei.filename or '').rsplit('.', 1)[-1].lower()
+    if ext not in VIDEO_EXT:
+        raise HTTPException(400, 'Erlaubt sind MP4, WebM, MOV, M4V oder MKV')
+    d = VIDEOS / sid
+    d.mkdir(parents=True, exist_ok=True)
+    tmp = d / f'.{tid}.upload'
+    size = 0
+    with open(tmp, 'wb') as f:
+        while True:
+            b = await datei.read(4 << 20)
+            if not b:
+                break
+            size += len(b)
+            if size > 8_000_000_000:
+                f.close(); tmp.unlink(missing_ok=True)
+                raise HTTPException(400, 'Video zu groß (max. 8 GB)')
+            f.write(b)
+    head = tmp.open('rb').read(16)
+    if not (head[4:8] in (b'ftyp', b'moov', b'wide', b'mdat', b'free', b'skip') or head[:4] == b'\x1aE\xdf\xa3'):
+        tmp.unlink(missing_ok=True)
+        raise HTTPException(400, 'Datei ist kein unterstütztes Video')
+    for e in VIDEO_EXT:
+        (d / f'{tid}.{e}').unlink(missing_ok=True)
+    tmp.rename(d / f'{tid}.{ext}')
+    log.info('Video gespeichert: %s/%s.%s (%.1f MB)', sid, tid, ext, size / 1e6)
+    return {'ok': True, 'groesse': size}
+
+
+@app.get('/video/{sid}/{tid}')
+def video_get(sid: str, tid: str):
+    p = video_file(check_id(sid), check_id(tid))
+    if not p:
+        raise HTTPException(404)
+    return FileResponse(p, media_type=VIDEO_MIME.get(p.suffix[1:].lower(), 'application/octet-stream'))
+
+
+@app.delete('/api/video/{sid}/{tid}')
+def video_delete(sid: str, tid: str):
+    p = video_file(check_id(sid), check_id(tid))
+    if p:
+        p.unlink()
+        log.info('Video gelöscht: %s/%s', sid, tid)
+    return {'ok': True}
 
 
 # ---------- Eigene Kartenbilder (z. B. Gothic) → Kachelpyramide ----------

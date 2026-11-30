@@ -57,6 +57,8 @@ Der **Truhenschloss-Löser** berechnet für das Schloss-Minispiel die kürzeste 
 | `gamecodex.db` | Fortschritt (Platin, Trophäen, Sammelobjekte, Gwint, Kartenpositionen, PSN-Verknüpfung) |
 | `covers/` | Haupt- und Versionscover |
 | `karten/` | Hochgeladene Kartenbilder und erzeugte Kacheln |
+| `videos/` | Eigene Videos zu Trophäen |
+| `tmp/` | Zwischenspeicher für große Uploads |
 | `app/`, `app_alt/`, `pylibs/` | Per Update installierte Version, Vorversion, zusätzliche Python-Pakete |
 | `einstellungen.json` | IGDB, PSN API, Update-Repository/Token |
 | `logs/` | Protokolle (im Hub unter „Logs“ als ZIP) |

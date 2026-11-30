@@ -90,7 +90,7 @@ t('Hasta la Vista', 'bronze', 50, 'Töte einen eingefrorenen Gegner mit einem Ar
 t('David und Golyat', 'bronze', 35, 'Triff Golyat mit einem Armbrustbolzen ins Auge.', 'Im Kampf gegen den Riesen Golyat (Questgebiet Toussaint) das Auge mit der Armbrust treffen.', 'Kampf', B)
 
 data = {
-  'spiel': 'witcher3', 'psn_suche': 'Witcher 3', 'standard_version': 'ps4',
+  'spiel': 'witcher3', 'psn_suche': 'Witcher 3', 'forum_url': 'https://www.trophies.de/forum/thema/101440-troph%C3%A4en-leitfaden-the-witcher-iii-wild-hunt/', 'standard_version': 'ps4',
   'zusammenfassung': '79 Trophäen (53 Hauptspiel · 13 Hearts of Stone · 13 Blood and Wine) · Platin nur Hauptspiel',
   'gruppen': [{'id': 'haupt', 'name': 'Hauptspiel', 'psn': 'default'}, {'id': 'hos', 'name': 'Hearts of Stone', 'psn': '001'}, {'id': 'bw', 'name': 'Blood and Wine', 'psn': '002'}],
   'roadmap': [

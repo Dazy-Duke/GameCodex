@@ -35,6 +35,11 @@ main{max-width:1500px;margin:0 auto;padding:22px 32px 48px;display:flex;flex-dir
 .lbt{flex:1 1 280px;display:flex;flex-direction:column;gap:10px;line-height:1.5}
 .lbt h2{margin:0}
 .lbt .q{color:#cfcbc3;font-style:italic}
+.fos{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:10px}
+.fo{background:var(--card2);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.foa{font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--gold)}
+.fob{display:flex;gap:8px;flex-wrap:wrap}.fob .btn{display:inline-flex;align-items:center;text-decoration:none}
+.pin{color:var(--gold);font-size:12px}
 </style>
 </head>
 <body>
@@ -101,7 +106,7 @@ main{max-width:1500px;margin:0 auto;padding:22px 32px 48px;display:flex;flex-dir
       var sub=f.fraktion+(f.motive_gesamt>1?' · Motiv '+f.motiv+' von '+f.motive_gesamt:'')+(f.kopien_gesamt>1?' · '+f.kopien_gesamt+' Kopien im Spiel':'');
       var counts=cs.some(function(x){return x.zaehlt_fuer_kartensammler;});
       d.innerHTML='<button class="im'+(f.dlc?' dlc':'')+'" aria-label="'+GC.esc(nm)+' vergrößern"><img src="'+B+'vorschau/'+GC.esc(bild)+'" alt="" loading="lazy">'+(all?'<span class="ok">'+chk+'</span>':'')+'</button>'+
-        '<div><div class="nm">'+GC.esc(nm)+'</div><div class="sub">'+GC.esc(sub)+'</div>'+(counts?'<div class="tr">ZÄHLT FÜR KARTENSAMMLER</div>':'')+'</div><div class="cps"></div>';
+        '<div><div class="nm">'+GC.esc(nm)+'</div><div class="sub">'+GC.esc(sub)+(cs.some(function(x){return (FO[x.id]||[]).some(function(e){return e.marker&&e.marker.length;});})?' <span class="pin">· Standort auf Karte</span>':'')+'</div>'+(counts?'<div class="tr">ZÄHLT FÜR KARTENSAMMLER</div>':'')+'</div><div class="cps"></div>';
       var cps=d.querySelector('.cps');
       cs.forEach(function(x){
         var on=!!st.get(x.id), b=document.createElement('button'); b.className='cp'; b.setAttribute('aria-pressed',on);
@@ -114,7 +119,7 @@ main{max-width:1500px;margin:0 auto;padding:22px 32px 48px;display:flex;flex-dir
         document.getElementById('lbi').src=B+bild;
         document.getElementById('lbt').innerHTML='<h2>'+GC.esc(nm)+'</h2><div>'+GC.esc(f.kategorie)+' · '+GC.esc(f.fraktion)+(f.name_en?' · englisch: '+GC.esc(f.name_en):'')+'</div>'+
           (f.faehigkeit_de?'<div>'+GC.esc(f.faehigkeit_de)+'</div>':'')+(f.zitat_de?'<div class="q">»'+GC.esc(f.zitat_de)+'«</div>':'')+
-          '<div style="color:#a3a09a;font-size:13px">'+GC.esc(f.kopien_gesamt>1?f.kopien_gesamt+' Kopien im Spiel':'1 Kopie im Spiel')+(f.dlc?' · DLC '+GC.esc(f.dlc):'')+'</div>';
+          '<div style="color:#a3a09a;font-size:13px">'+GC.esc(f.kopien_gesamt>1?f.kopien_gesamt+' Kopien im Spiel':'1 Kopie im Spiel')+(f.dlc?' · DLC '+GC.esc(f.dlc):'')+'</div>'+fundortHtml(cs);
         document.getElementById('lb').showModal();
       };
       el.appendChild(d);
@@ -122,9 +127,17 @@ main{max-width:1500px;margin:0 auto;padding:22px 32px 48px;display:flex;flex-dir
     if(!shown) el.innerHTML='<div class="empty">Keine Karten für diese Auswahl.</div>';
     document.getElementById('stat').textContent=shown+' Motive';
   }
+  var FO={};
+  function fundortHtml(cs){
+    var seen={},h='';
+    cs.forEach(function(x){(FO[x.id]||[]).forEach(function(e){var k=e.art+'|'+e.text;if(seen[k])return;seen[k]=1;
+      h+='<div class="fo"><span class="foa">'+GC.esc(e.art)+(cs.length>1&&x.kopien_gesamt>1?' · Kopie '+x.kopie:'')+'</span><div>'+GC.esc(e.text)+'</div>'+
+        (e.marker&&e.marker.length?'<div class="fob">'+e.marker.map(function(m,i){return '<a class="btn gold" href="karte.html#m='+encodeURIComponent(m)+'">'+(e.marker.length>1?'Standort '+(i+1)+' auf der Karte':'Standort auf der Karte zeigen')+'</a>';}).join('')+'</div>':'')+'</div>';});});
+    return h?'<div class="fos"><b>Fundort</b>'+h+'<small style="color:#8d8a84">Fundorte: Witcher Wiki (CC BY-SA), deutsch aufbereitet</small></div>':'';
+  }
   document.getElementById('q').oninput=renderGrid;
   document.getElementById('onlyMissing').onchange=renderGrid;
-  Promise.all([GC.api(B+'karten.json'),st.load()]).then(function(r){K=r[0].karten;progress();renderCats();renderGrid();}).catch(function(e){GC.toast('Laden fehlgeschlagen: '+e.message,true);});
+  Promise.all([GC.api(B+'karten.json'),st.load(),GC.api(B+'fundorte.json').catch(function(){return {fundorte:{}};})]).then(function(r){K=r[0].karten;FO=r[2].fundorte||{};progress();renderCats();renderGrid();}).catch(function(e){GC.toast('Laden fehlgeschlagen: '+e.message,true);});
 })();
 </script>
 </body>

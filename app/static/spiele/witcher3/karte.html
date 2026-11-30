@@ -376,7 +376,9 @@ function start(st) {
   document.getElementById('about').onclick = function () { document.getElementById('dlg').showModal(); };
   document.getElementById('dlgx').onclick = function () { document.getElementById('dlg').close(); };
 
-  loadRegion(cur); renderProgress();
+  var _h = decodeURIComponent(location.hash.replace(/^#m=/, '')), _ziel = _h && D.marker.filter(function (m) { return m.id === _h; })[0];
+  if (_ziel) { cur = _ziel.region; loadRegion(cur); renderProgress(); setTimeout(function () { goTo(_ziel); }, 400); }
+  else { loadRegion(cur); renderProgress(); }
 }
 </script>
 </body>

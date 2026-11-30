@@ -5,7 +5,7 @@
   var root = document.getElementById('tr');
   var G = null, S = null, ver = null;
   var manual = GC.store(SID, 'trophaeen'), links = GC.store(SID, 'psn'), cache = GC.store(SID, 'psn_stand'), extra = GC.store(SID, 'leitfaden_extra');
-  var offenVid = {};
+  var offenVid = {}, offenEig = {}, VID = {}, upl = {};
   var psn = {}; // versionId -> {titel, byGuide:{gid:psnTrophy}, extra:[psnTrophy]}
   var f = { status: 'alle', stufe: 'alle', gruppe: 'alle', q: '', verp: false };
   var STUFEN = { platin: 'Platin', gold: 'Gold', silber: 'Silber', bronze: 'Bronze' };
@@ -153,14 +153,20 @@
       if (p && p.earned) tags.push('<span class="tag psn">PSN: erhalten ' + esc(fmtDate(p.earned_at)) + '</span>');
       if (t.sammeln) tags.push('<a class="tag" href="' + esc(t.sammeln) + '">→ Checkliste</a>');
       var tip = (t.tipp || '').split(/\n+/).filter(Boolean).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('');
-      var vu = videoOf(t), vid = ytId(vu);
-      var vbar = '<div class="mx-row" style="margin-top:8px;gap:8px">' + (vu ? (vid ? '<button class="lk" data-vt="1">' + (offenVid[t.id] ? 'Video ausblenden' : '▶ Video ansehen') + '</button>' : '<a class="lk" href="' + esc(vu) + '" target="_blank" rel="noopener">Video/Anleitung öffnen</a>') + '<button class="lk" data-ve="1" style="color:var(--muted)">Link ändern</button>' : '<button class="lk" data-ve="1" style="color:var(--muted)">+ Video-Link</button>') + '</div>' +
+      var vu = videoOf(t), vid = ytId(vu), ev = VID[t.id];
+      var vbar = '<div class="mx-row" style="margin-top:8px;gap:8px">' +
+        (ev ? '<button class="lk" data-eo="1">' + (offenEig[t.id] ? 'Eigenes Video ausblenden' : '▶ Eigenes Video (' + (ev.groesse / 1048576).toFixed(0) + ' MB)') + '</button><button class="lk" data-ed="1" style="color:var(--muted)">Video löschen</button>' :
+          (upl[t.id] != null ? '<span class="mx-muted">Lade hoch … ' + upl[t.id] + ' %</span>' : '<button class="lk" data-eu="1">⬆ Video hochladen</button>')) + '<span class="mx-muted">·</span>' + (vu ? (vid ? '<button class="lk" data-vt="1">' + (offenVid[t.id] ? 'Video ausblenden' : '▶ Video ansehen') + '</button>' : '<a class="lk" href="' + esc(vu) + '" target="_blank" rel="noopener">Video/Anleitung öffnen</a>') + '<button class="lk" data-ve="1" style="color:var(--muted)">Link ändern</button>' : '<button class="lk" data-ve="1" style="color:var(--muted)">+ Video-Link</button>') + '</div>' +
+        (ev && offenEig[t.id] ? '<div style="margin-top:10px;max-width:960px"><video controls preload="metadata" style="width:100%;border-radius:10px;background:#000" src="/video/' + SID + '/' + encodeURIComponent(t.id) + '?v=' + ev.stand + '"></video></div>' : '') +
         (vid && offenVid[t.id] ? '<div style="margin-top:10px;aspect-ratio:16/9;max-width:720px"><iframe src="https://www.youtube-nocookie.com/embed/' + vid + (ytStart(vu) ? '?start=' + ytStart(vu) : '') + '" title="Video zu ' + esc(t.name) + '" style="width:100%;height:100%;border:0;border-radius:10px" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>' : '');
       var a = document.createElement('article'); a.className = 'tr' + (d ? ' done' : '');
       a.innerHTML = '<div class="ic">' + icon + '</div><div><div class="nm"><b>' + esc(name) + '</b>' + (p && t.name && norm(p.name) !== norm(t.name) ? '<small class="mx-muted">(' + esc(t.name) + ')</small>' : '') + '</div>' +
         '<p class="ds">' + esc(desc) + '</p><div class="tags">' + tags.join('') + '</div>' + (tip ? '<div class="tp">' + tip + '</div>' : '') + vbar + '</div>' +
         '<button class="ck" aria-pressed="' + d + '"' + (p && p.earned ? ' disabled title="Laut PSN erhalten"' : '') + '><span class="box">' + (d ? check() : '') + '</span>' + (p && p.earned ? 'PSN' : d ? 'Erledigt' : 'Abhaken') + '</button>';
       a.querySelector('.ck').onclick = function () { setMan(t.id, m ? null : Date.now()); render(); };
+      var eo = a.querySelector('[data-eo]'); if (eo) eo.onclick = function () { offenEig[t.id] = !offenEig[t.id]; renderList(); };
+      var ed = a.querySelector('[data-ed]'); if (ed) ed.onclick = function () { if (!confirm('Eigenes Video zu „' + t.name + '“ löschen?')) return; GC.api('/api/video/' + SID + '/' + t.id, { method: 'DELETE' }).then(function () { delete VID[t.id]; renderList(); }); };
+      var eu = a.querySelector('[data-eu]'); if (eu) eu.onclick = function () { hochladen(t); };
       var vt = a.querySelector('[data-vt]'); if (vt) vt.onclick = function () { offenVid[t.id] = !offenVid[t.id]; renderList(); };
       a.querySelector('[data-ve]').onclick = function () { var u = window.prompt('YouTube- oder Anleitungs-Link für „' + t.name + '“ (leer = entfernen):', videoOf(t)); if (u === null) return; u = u.trim(); if (u && !/^https?:\/\//.test(u)) return GC.toast('Bitte einen vollständigen Link (https://…) eingeben', true); extra.set('video_' + t.id, u || null); renderList(); };
       el.appendChild(a);
@@ -179,6 +185,24 @@
     var gr = document.getElementById('trGrp'); if (gr) gr.onchange = function (e) { f.gruppe = e.target.value; render(); };
     var q = document.getElementById('trQ'); q.oninput = function () { f.q = q.value; renderList(); };
     document.getElementById('trForum').onclick = function () { var u = window.prompt('Link zum Trophäen-Leitfaden im Forum:', extra.get('forum') || G.forum_url || ''); if (u === null) return; u = u.trim(); if (u && !/^https?:\/\//.test(u)) return GC.toast('Bitte einen vollständigen Link (https://…) eingeben', true); extra.set('forum', u || null); render(); };
+  }
+  function hochladen(t) {
+    var inp = document.createElement('input'); inp.type = 'file'; inp.accept = 'video/mp4,video/webm,video/quicktime,video/x-matroska,.mp4,.webm,.mov,.m4v,.mkv';
+    inp.onchange = function () {
+      var f = inp.files[0]; if (!f) return;
+      var fd = new FormData(); fd.append('datei', f);
+      var x = new XMLHttpRequest(); x.open('POST', '/api/video/' + SID + '/' + t.id);
+      upl[t.id] = 0; renderList();
+      x.upload.onprogress = function (e) { if (e.lengthComputable) { upl[t.id] = Math.round(100 * e.loaded / e.total); var s = document.querySelectorAll('.tr'); renderList(); } };
+      x.onload = function () {
+        delete upl[t.id];
+        if (x.status === 200) { GC.toast('Video gespeichert'); GC.api('/api/videos/' + SID).then(function (v) { VID = v; offenEig[t.id] = true; renderList(); }); }
+        else { var m = 'Upload fehlgeschlagen'; try { m = JSON.parse(x.responseText).detail || m; } catch (e) { } GC.toast(m, true); renderList(); }
+      };
+      x.onerror = function () { delete upl[t.id]; GC.toast('Upload fehlgeschlagen', true); renderList(); };
+      x.send(fd);
+    };
+    inp.click();
   }
   function ensurePsn() { return (links.get(ver) && !(ver in psn)) ? loadPsn(ver, true).catch(function () { }) : Promise.resolve(); }
 
@@ -207,8 +231,8 @@
   dlg.querySelector('#pq').onkeydown = function (e) { if (e.key === 'Enter') search(); };
 
   // ---------- Start ----------
-  Promise.all([GC.api('/inhalt/' + SID + '/trophaeen.json'), GC.api('/api/spiele/' + SID), manual.load(), links.load(), cache.load(), extra.load()]).then(function (r) {
-    G = r[0]; S = r[1];
+  Promise.all([GC.api('/inhalt/' + SID + '/trophaeen.json'), GC.api('/api/spiele/' + SID), manual.load(), links.load(), cache.load(), extra.load(), GC.api('/api/videos/' + SID).catch(function () { return {}; })]).then(function (r) {
+    G = r[0]; S = r[1]; VID = r[6] || {};
     var h = location.hash.slice(1);
     ver = (S.versionen || []).some(function (v) { return v.id === h; }) ? h : (G.standard_version || (S.versionen[0] || {}).id);
     render();

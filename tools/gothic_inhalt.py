@@ -98,7 +98,7 @@ t(40, 'Schlaf wird überbewertet', 'Insomnia Champion', 'silber', 'Beende das Sp
 T.sort(key=lambda x: x['psn_id'])
 
 trophaeen = {
-    'spiel': 'gothic_remake', 'psn_suche': 'Gothic', 'standard_version': 'ps5',
+    'spiel': 'gothic_remake', 'psn_suche': 'Gothic', 'forum_url': 'https://www.trophies.de/forum/thema/202558-troph%C3%A4en-leitfaden-gothic-1-remake/', 'standard_version': 'ps5',
     'zusammenfassung': '41 Trophäen · 1 Platin · 2 Gold · 20 Silber · 18 Bronze · mind. 4 Durchgänge',
     'gruppen': [{'id': 'haupt', 'name': 'Hauptspiel', 'psn': 'default'}],
     'roadmap': [

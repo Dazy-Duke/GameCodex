@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.2.1 – 30.11.2026
+- The Witcher 3 / Gwint: Fundort jeder Karte (deutsch, Quelle Witcher Wiki) in der Großansicht – bei fest zugewiesenen Karten mit Knopf „Standort auf der Karte zeigen“, der direkt zum Händler/Spieler auf der interaktiven Karte springt.
+- Trophäenleitfäden: Links zu den trophies.de-Leitfäden hinterlegt; eigene Videos je Trophäe hochladen und abspielen (MP4, WebM, MOV, MKV; gespeichert in appdata/videos).
+
 ## 1.2.0 – 30.11.2026
 - Gothic: alle sieben Spielkarten (Kolonie, Altes Lager, Neues Lager, Sumpflager, Orkstadt, Tempel des Schläfers, Orkgebiet) mitgeliefert – bereinigt und per KI auf 4096 × 2304 hochskaliert.
 - Gothic: Lager, Fokussteine, Nebelturm, Alte Mine, Bergfestung u. a. sind auf der Kolonie-Karte vorplatziert (verschiebbar).

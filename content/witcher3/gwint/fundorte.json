@@ -1,0 +1,2854 @@
+{
+ "quelle": "Witcher Wiki (witcher.fandom.com, CC BY-SA 3.0) via gwentcards.github.io; Übersetzung und Kartenzuordnung: GameCodex",
+ "fundorte": {
+  "NEU-01-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirtin im Gasthaus Weißgarten (nach dem Prolog: Händler davor)",
+    "marker": [
+     "white_orchard:innkeep:0:0",
+     "white_orchard:shopkeeper:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "White Orchard"
+   }
+  ],
+  "NEU-01-2": [
+   {
+    "art": "Kaufen",
+    "text": "Quartiermeister auf Krähenfels – kann nach Auffüllen des Angebots ein zweites Mal erscheinen",
+    "marker": [
+     "velen:shopkeeper:32:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NEU-01-3": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus „Zu den Sieben Katzen“ – Karte fehlt manchmal im Angebot",
+    "marker": [
+     "velen:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "NEU-02-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus am Kreuzweg – kann nach Auffüllen des Angebots ein zweites Mal erscheinen",
+    "marker": [
+     "velen:innkeep:8:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NEU-02-2": [
+   {
+    "art": "Kaufen",
+    "text": "Marquise Serenity im Passiflora (Novigrad) – Karte fehlt manchmal im Angebot",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NEU-02-3": [
+   {
+    "art": "Kaufen",
+    "text": "Stjepan, Wirt im Gasthaus „Zur Alchemie“ (Oxenfurt)",
+    "marker": [
+     "velen:innkeep:7:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Oxenfurt)"
+   }
+  ],
+  "NEU-03-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im „Zur Gänsemöse“ (Novigrad, Grassy Knoll)",
+    "marker": [
+     "velen:innkeep:6:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Grassy Knoll)"
+   }
+  ],
+  "NEU-03-2": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus „Zum Neuen Hafen“, Hafen von Kaer Trolde – kann nach Auffüllen des Angebots ein zweites Mal erscheinen",
+    "marker": [
+     "skellige:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "NEU-03-3": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Hafengasthaus Urialla (An Skellig) – Karte fehlt manchmal im Angebot",
+    "marker": [
+     "skellige:innkeep:2:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "NEU-04-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NEU-04-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NEU-04-3": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NEU-05-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NEU-05-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NEU-05-3": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NEU-06-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NEU-06-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Im Startdeck enthalten – sonst zufällig bei einem Gwint-Spieler gewinnbar",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NEU-07-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NEU-07-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Im Startdeck enthalten – sonst zufällig bei einem Gwint-Spieler gewinnbar",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NEU-08-1": [
+   {
+    "art": "Gwint-Quest oder Fundstück",
+    "text": "Gwint-Quest „Alte Freunde“ bzw. „Spiel gegen Thaler“: Thaler im Gasthaus „Zu den Sieben Katzen“ – oder dort auf einer Kiste am Ende des Nebenspeisesaals (Hexersinne)",
+    "marker": [
+     "velen:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NEU-09-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Großstadt-Spieler“: Scoia'tael-Händler im Waldlager bei Novigrad",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Grassy Knoll)"
+   }
+  ],
+  "NEU-10-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Gwint gegen Wirte“: Stjepan im Gasthaus „Zur Alchemie“ (Oxenfurt)",
+    "marker": [
+     "velen:innkeep:7:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Oxenfurt)"
+   }
+  ],
+  "NEU-11-1": [
+   {
+    "art": "Gwint-Quest oder Fundstück",
+    "text": "Gwint-Quest „Alte Freunde“: Lambert im Gasthaus „Nirgendwo“ (Novigrad) – oder in Kaer Morhen (gegen Lambert bzw. als Fundstück)",
+    "marker": [
+     "velen:innkeep:2:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NEU-13-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NEU-14-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Großstadt-Spieler“: Vimme Vivaldi in der Bank am Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:shopkeeper:3:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NEU-15-1": [
+   {
+    "art": "Vom Gwint-Lehrer gewinnen",
+    "text": "Gwint-Lehrer Aldert Geert im Gasthaus Weißgarten – oder nach dem Prolog unter dem Galgenbaum",
+    "marker": [
+     "white_orchard:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "White Orchard"
+   }
+  ],
+  "NEU-16-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NEU-17-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Quest „Eine Frage von Leben und Tod“ (Anwesen Vegelbud): Marius Florin – Finalrunde, verpassbar!",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "NK-01-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Gwint-Spieler in Velen“: Haddy in Mittelhain",
+    "marker": [
+     "velen:shopkeeper:30:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NK-02-1": [
+   {
+    "art": "Nebenquest oder Fundstück",
+    "text": "Quest „Ein gefährliches Spiel“: Ravvy in der Taverne „Zum Goldenen Stör“ (Novigrad) – oder bei der Leiche des Gefängniswärters während „Die große Flucht“",
+    "marker": [
+     "velen:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NK-03-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Großstadt-Spieler“: Sigismund Dijkstra im Badehaus (Novigrad) – oder automatisch, falls er stirbt",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NK-04-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-05-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-05-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-06-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-07-1": [
+   {
+    "art": "Gwint-Quest oder Fundstück",
+    "text": "Gwint-Quest „Gwint-Spieler in Velen“: der Blutige Baron auf Krähenfels – oder in seinem Arbeitszimmer",
+    "marker": [
+     "velen:gwent:35:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NK-08-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-08-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-08-3": [
+   {
+    "art": "Kaufen",
+    "text": "Wirtin im Gasthaus Weißgarten (oder Händler davor)",
+    "marker": [
+     "white_orchard:innkeep:0:0",
+     "white_orchard:shopkeeper:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "White Orchard"
+   }
+  ],
+  "NK-09-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-10-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-10-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-10-3": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Lindental (Velen)",
+    "marker": [
+     "velen:shopkeeper:41:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NK-11-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-11-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-12-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NK-13-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-14-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-15-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-16-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirtin im Gasthaus Weißgarten (oder Händler davor)",
+    "marker": [
+     "white_orchard:innkeep:0:0",
+     "white_orchard:shopkeeper:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "White Orchard"
+   }
+  ],
+  "NK-16-2": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Claywich – vorher die Person in Not auf der großen Insel östlich von Oreton retten",
+    "marker": [
+     "velen:shopkeeper:35:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NK-16-3": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Mittelhain (Velen)",
+    "marker": [
+     "velen:shopkeeper:30:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NK-17-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-18-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-19-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirtin im Gasthaus Weißgarten (oder Händler davor)",
+    "marker": [
+     "white_orchard:innkeep:0:0",
+     "white_orchard:shopkeeper:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "White Orchard"
+   }
+  ],
+  "NK-19-2": [
+   {
+    "art": "Kaufen",
+    "text": "Marquise Serenity im Passiflora (Novigrad)",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NK-20-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-20-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-21-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-21-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten (Fehler im Spiel: manchmal startet man nur mit einer Kopie)",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-22-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NK-22-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NK-23-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-23-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-24-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Arinbjorn (Ard Skellig)",
+    "marker": [
+     "skellige:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "NK-25-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-25-2": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NK-25-3": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "NIL-01-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Gwint-Spieler in Velen“: Bootsbauer in Oreton",
+    "marker": [
+     "velen:shopkeeper:34:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-02-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Gwint gegen Wirte“: Wirt im Gasthaus am Kreuzweg (Velen)",
+    "marker": [
+     "velen:innkeep:8:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-03-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-04-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-05-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-06-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im „Zur Gänsemöse“ (Novigrad, Grassy Knoll)",
+    "marker": [
+     "velen:innkeep:6:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Grassy Knoll)"
+   }
+  ],
+  "NIL-06-2": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus „Zu den Sieben Katzen“",
+    "marker": [
+     "velen:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "NIL-07-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Lindental (Velen)",
+    "marker": [
+     "velen:shopkeeper:41:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-08-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-09-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Mittelhain (Velen)",
+    "marker": [
+     "velen:shopkeeper:30:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-10-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler auf Krähenfels (Velen)",
+    "marker": [
+     "velen:shopkeeper:29:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-10-2": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus am Kreuzweg (Velen)",
+    "marker": [
+     "velen:innkeep:8:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-10-3": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus „Zu den Sieben Katzen“",
+    "marker": [
+     "velen:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "NIL-10-4": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im „Zur Gänsemöse“ (Novigrad, Grassy Knoll)",
+    "marker": [
+     "velen:innkeep:6:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Grassy Knoll)"
+   }
+  ],
+  "NIL-11-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-12-1": [
+   {
+    "art": "Kaufen",
+    "text": "Quartiermeister auf Krähenfels (Velen)",
+    "marker": [
+     "velen:shopkeeper:32:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-12-2": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus am Kreuzweg (Velen)",
+    "marker": [
+     "velen:innkeep:8:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-12-3": [
+   {
+    "art": "Kaufen",
+    "text": "Händler auf Krähenfels (Velen)",
+    "marker": [
+     "velen:shopkeeper:29:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-13-1": [
+   {
+    "art": "Gwint-Quest oder Fundstück",
+    "text": "Gwint-Quest „Gwint gegen Wirte“: Olivier im „Eisvogel“ (Novigrad) – oder im Raum neben der Theke",
+    "marker": [
+     "velen:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NIL-14-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Claywich – vorher die Person in Not auf der großen Insel östlich von Oreton retten",
+    "marker": [
+     "velen:shopkeeper:35:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-14-2": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Lindental (Velen)",
+    "marker": [
+     "velen:shopkeeper:41:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-15-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-16-1": [
+   {
+    "art": "Nebenquest oder Fundstück",
+    "text": "Quest „Ein gefährliches Spiel“: Haus von Caesar Bilzen am Hierarchenplatz (Novigrad) – oder bei der Leiche des Gefängniswärters während „Die große Flucht“",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NIL-17-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-18-1": [
+   {
+    "art": "Kaufen",
+    "text": "Quartiermeister auf Krähenfels (Velen)",
+    "marker": [
+     "velen:shopkeeper:32:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-19-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-20-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Claywich – vorher die Person in Not auf der großen Insel östlich von Oreton retten",
+    "marker": [
+     "velen:shopkeeper:35:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-20-2": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Claywich – vorher die Person in Not auf der großen Insel östlich von Oreton retten",
+    "marker": [
+     "velen:shopkeeper:35:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-21-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler auf Krähenfels (Velen)",
+    "marker": [
+     "velen:shopkeeper:29:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-22-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Claywich – vorher die Person in Not auf der großen Insel östlich von Oreton retten",
+    "marker": [
+     "velen:shopkeeper:35:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-23-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Lindental (Velen)",
+    "marker": [
+     "velen:shopkeeper:41:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-23-2": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Claywich – vorher die Person in Not auf der großen Insel östlich von Oreton retten",
+    "marker": [
+     "velen:shopkeeper:35:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-24-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Großstadt-Spieler“: Marquise Serenity im Passiflora (Novigrad)",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NIL-25-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler in Lindental (Velen)",
+    "marker": [
+     "velen:shopkeeper:41:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-26-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus am Kreuzweg (Velen)",
+    "marker": [
+     "velen:innkeep:8:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-27-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler auf Krähenfels (Velen)",
+    "marker": [
+     "velen:shopkeeper:29:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "NIL-28-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-28-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "NIL-29-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt der Taverne „Zum Goldenen Stör“, Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "NIL-29-2": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt der Taverne „Zum Goldenen Stör“, Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-01-1": [
+   {
+    "art": "Nebenquest oder Fundstück",
+    "text": "Quest „Ein gefährliches Spiel“: Zeds Wohnung (Novigrad) – oder bei der Leiche des Gefängniswärters während „Die große Flucht“",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-02-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-03-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-04-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Gwint auf Skellige-Art“: Schneider Sjusta im Hafen von Kaer Trolde",
+    "marker": [
+     "skellige:shopkeeper:14:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "SCO-05-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt der Taverne „Zum Goldenen Stör“, Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-06-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-06-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-06-3": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt der Taverne „Zum Goldenen Stör“, Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-07-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus „Zu den Sieben Katzen“",
+    "marker": [
+     "velen:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "SCO-07-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-07-3": [
+   {
+    "art": "Kaufen",
+    "text": "Olivier, Wirt im „Eisvogel“, Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-08-1": [
+   {
+    "art": "Kaufen",
+    "text": "Stjepan, Wirt im Gasthaus „Zur Alchemie“ (Oxenfurt)",
+    "marker": [
+     "velen:innkeep:7:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Oxenfurt)"
+   }
+  ],
+  "SCO-08-2": [
+   {
+    "art": "Kaufen",
+    "text": "Olivier, Wirt im „Eisvogel“, Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-09-1": [
+   {
+    "art": "Kaufen",
+    "text": "Olivier, Wirt im „Eisvogel“, Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-09-2": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt der Taverne „Zum Goldenen Stör“, Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-09-3": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus „Zu den Sieben Katzen“",
+    "marker": [
+     "velen:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "SCO-09-4": [
+   {
+    "art": "Kaufen",
+    "text": "Stjepan, Wirt im Gasthaus „Zur Alchemie“ (Oxenfurt)",
+    "marker": [
+     "velen:innkeep:7:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Oxenfurt)"
+   }
+  ],
+  "SCO-09-5": [
+   {
+    "art": "Kaufen",
+    "text": "Marquise Serenity im Passiflora (Novigrad)",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-10-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-11-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-11-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-11-3": [
+   {
+    "art": "Kaufen",
+    "text": "Stjepan im Gasthaus „Zur Alchemie“ (Oxenfurt) – oder zufällig bei einem Gwint-Spieler",
+    "marker": [
+     "velen:innkeep:7:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Oxenfurt)"
+   }
+  ],
+  "SCO-12-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Alte Freunde“: Zoltan im „Rosmarin und Thymian“ (Novigrad)",
+    "marker": [
+     "velen:innkeep:3:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-13-1": [
+   {
+    "art": "Gwint-Quest oder Fundstück",
+    "text": "Gwint-Quest „Alte Freunde“: Vernon Roche im Lager des temerischen Widerstands – oder in einer Kiste in Roches Versteck",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "SCO-14-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Quest „Schocktherapie“: in Gedyneith (Ard Skellig)",
+    "marker": [
+     "skellige:alchemy:2:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "SCO-15-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Quest „Eine Frage von Leben und Tod“ (Anwesen Vegelbud): Vladimir de Cret – erste Runde, verpassbar!",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "SCO-16-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-17-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-17-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-18-1": [
+   {
+    "art": "Kaufen",
+    "text": "Marquise Serenity im Passiflora (Novigrad)",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-18-2": [
+   {
+    "art": "Kaufen",
+    "text": "Marquise Serenity im Passiflora (Novigrad)",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "SCO-19-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-20-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Hafengasthaus Urialla (An Skellig)",
+    "marker": [
+     "skellige:innkeep:2:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "SCO-20-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-20-3": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-21-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-21-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-22-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "SCO-22-2": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im „Zur Gänsemöse“ (Novigrad, Grassy Knoll)",
+    "marker": [
+     "velen:innkeep:6:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Grassy Knoll)"
+   }
+  ],
+  "SCO-22-3": [
+   {
+    "art": "Kaufen",
+    "text": "Olivier, Wirt im „Eisvogel“, Hierarchenplatz (Novigrad)",
+    "marker": [
+     "velen:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "MON-01-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Gwint auf Skellige-Art“: Crach an Craite in Kaer Trolde – oder automatisch, falls vor „Auf dünnem Eis“ nicht gespielt",
+    "marker": [
+     "skellige:armourer:3:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-02-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-03-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-04-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Arinbjorn (Ard Skellig)",
+    "marker": [
+     "skellige:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-05-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-06-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Gwint-Spieler in Velen“: der alte Weise in Benek",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "MON-07-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Arinbjorn (Ard Skellig)",
+    "marker": [
+     "skellige:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-08-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-09-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-10-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-11-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Hafengasthaus Urialla (An Skellig)",
+    "marker": [
+     "skellige:innkeep:2:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-12-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-13-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus „Zum Neuen Hafen“, Hafen von Kaer Trolde (Ard Skellig)",
+    "marker": [
+     "skellige:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-14-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Arinbjorn (Ard Skellig)",
+    "marker": [
+     "skellige:innkeep:4:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-14-2": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Hafengasthaus Urialla (An Skellig)",
+    "marker": [
+     "skellige:innkeep:2:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-14-3": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Svorlag (Spikeroog)",
+    "marker": [
+     "skellige:innkeep:3:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-15-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Svorlag (Spikeroog)",
+    "marker": [
+     "skellige:innkeep:3:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-16-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Harviken (Faroe)",
+    "marker": [
+     "skellige:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-17-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-18-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Quest „Eine Frage von Leben und Tod“ (Maskenball, Anwesen Vegelbud): Gomo Seeling – zweite Runde, verpassbar!",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "MON-19-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Harviken (Faroe)",
+    "marker": [
+     "skellige:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-20-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-21-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Svorlag (Spikeroog)",
+    "marker": [
+     "skellige:innkeep:3:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-22-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Quest „Dem Faden folgen“: bei Hammonds Leiche in Trottheim (Faroe)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-22-2": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Harviken (Faroe)",
+    "marker": [
+     "skellige:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-22-3": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-23-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Harviken (Faroe)",
+    "marker": [
+     "skellige:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-23-2": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-23-3": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-24-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Gwint-Quest „Gwint auf Skellige-Art“: Ermion in Gedyneith (Ard Skellig)",
+    "marker": [
+     "skellige:alchemy:2:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-25-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-26-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-27-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-28-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-29-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-30-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus „Zum Neuen Hafen“, Hafen von Kaer Trolde (Ard Skellig)",
+    "marker": [
+     "skellige:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-31-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-32-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Zufällig bei einem Gwint-Spieler gewinnbar – siehe Gwint-Spieler auf der Karte",
+    "marker": [],
+    "zufall": true,
+    "start": false,
+    "gebiet": "Random"
+   }
+  ],
+  "MON-33-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus Svorlag (Spikeroog)",
+    "marker": [
+     "skellige:innkeep:3:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "MON-34-1": [
+   {
+    "art": "Gwint-Quest oder Fundstück",
+    "text": "Gwint-Quest „Gwint auf Skellige-Art“: Jarl Lugos der Irre in Kaer Muire – oder in Lugos' Zimmer",
+    "marker": [
+     "skellige:armourer:2:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "ANF-01-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "ANF-02-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirtin im Gasthaus Weißgarten (oder Händler davor)",
+    "marker": [
+     "white_orchard:innkeep:0:0",
+     "white_orchard:shopkeeper:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "White Orchard"
+   }
+  ],
+  "ANF-03-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Nilfgaardischer Adliger im Hof des Palasts von Wyzima – nur zu Beginn, verpassbar!",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Palace of Vizima"
+   }
+  ],
+  "ANF-04-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Gwint-Turnier „Hoher Einsatz“ im Passiflora: Bernard Tulle – verpassbar!",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "ANF-05-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "ANF-06-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im Gasthaus am Kreuzweg (Velen)",
+    "marker": [
+     "velen:innkeep:8:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "ANF-07-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Belohnung für den Abschluss der Gwint-Quest „Gwint auf Skellige-Art“",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Skellige"
+   }
+  ],
+  "ANF-08-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Gwint-Turnier „Hoher Einsatz“ im Passiflora: Sasha – verpassbar!",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "ANF-09-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten",
+    "marker": [],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "ANF-10-1": [
+   {
+    "art": "Kaufen",
+    "text": "Wirt im „Zur Gänsemöse“ (Novigrad, Grassy Knoll)",
+    "marker": [
+     "velen:innkeep:6:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Grassy Knoll)"
+   }
+  ],
+  "ANF-11-1": [
+   {
+    "art": "Gwint-Quest",
+    "text": "Belohnung für den Abschluss der Gwint-Quest „Großstadt-Spieler“ (Novigrad)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "ANF-12-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Gwint-Turnier „Hoher Einsatz“ im Passiflora: Finneas – verpassbar!",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "ANF-13-1": [
+   {
+    "art": "Kaufen",
+    "text": "Im Startdeck enthalten – sonst Wirt im Gasthaus „Zum Neuen Hafen“, Hafen von Kaer Trolde (Ard Skellig)",
+    "marker": [
+     "skellige:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Base Deck"
+   }
+  ],
+  "ANF-14-1": [
+   {
+    "art": "Startdeck",
+    "text": "Im Startdeck enthalten – sonst Wirt im Gasthaus „Zum Neuen Hafen“, Hafen von Kaer Trolde",
+    "marker": [
+     "skellige:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": true,
+    "gebiet": "Skellige"
+   }
+  ],
+  "ANF-15-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Gwint-Turnier „Hoher Einsatz“ im Passiflora: Graf Tybalt – verpassbar!",
+    "marker": [
+     "velen:brothel:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad"
+   }
+  ],
+  "ANF-16-1": [
+   {
+    "art": "Nebenquest",
+    "text": "Belohnung für den Abschluss der Gwint-Quest „Gwint-Spieler in Velen“",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Velen"
+   }
+  ],
+  "HOS-01-1": [
+   {
+    "art": "Kaufen",
+    "text": "Obermühle: Dulla kh'Amanni (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Brunwich)"
+   }
+  ],
+  "HOS-02-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler im Zirkuslager bei Carsten (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "HOS-03-1": [
+   {
+    "art": "Kaufen",
+    "text": "Händler im Zirkuslager bei Carsten (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "HOS-04-1": [
+   {
+    "art": "Kaufen",
+    "text": "Obermühle: Dulla kh'Amanni (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Brunwich)"
+   }
+  ],
+  "HOS-05-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Gegen Olgierd von Everec gewinnen – oder auf dem Tisch im Gasthaus „Zur Alchemie“ (Oxenfurt, Hearts of Stone)",
+    "marker": [
+     "velen:innkeep:7:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Oxenfurt)"
+   }
+  ],
+  "HOS-06-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Händler im Zirkuslager bei Carsten (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "HOS-07-1": [
+   {
+    "art": "Im Gwint gewinnen oder Fundstück",
+    "text": "Gegen Shani gewinnen – oder im ersten Stock von Shanis Praxis in Oxenfurt (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Oxenfurt)"
+   }
+  ],
+  "HOS-08-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Quest „Sesam, öffne dich!“: Robert Hilbert im Auktionshaus der Borsodys (Oxenfurt, Hearts of Stone) – verpassbar!",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Oxenfurt)"
+   }
+  ],
+  "HOS-09-1": [
+   {
+    "art": "Kaufen",
+    "text": "Obermühle: Dulla kh'Amanni (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Brunwich)"
+   },
+   {
+    "art": "Kaufen",
+    "text": "Händler im Zirkuslager bei Carsten (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   },
+   {
+    "art": "Kaufen",
+    "text": "Händler im Zirkuslager bei Carsten (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Gustfields)"
+   }
+  ],
+  "HOS-10-1": [
+   {
+    "art": "Fundstück",
+    "text": "Brunwich: im oberen Stockwerk der Scheune (Hearts of Stone)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Novigrad (Brunwich)"
+   }
+  ],
+  "SKE-01-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-02-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Herzoglicher Kämmerer in Beauclair (Blood and Wine)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-03-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Rüstungsschmied am Turnierplatz (Blood and Wine)",
+    "marker": [
+     "toussaint:armourer:0:1"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Barbier am Turnierplatz (Blood and Wine)",
+    "marker": [
+     "toussaint:barber:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Metzger am Hafen von Beauclair (Blood and Wine)",
+    "marker": [
+     "toussaint:gwent:0:10"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-04-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Madame Isabelle in „Die Glocken von Beauclair“ (Blood and Wine)",
+    "marker": [
+     "toussaint:innkeep:7:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Kräuterkundige im Kräuterladen, Hauteville (Beauclair, Blood and Wine)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-05-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Sommelier im Weingut „Natter und Juwelen“ (Beauclair, Blood and Wine)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-06-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-07-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Wirt im Gasthaus „Fass und Zapfen“ (Blood and Wine)",
+    "marker": [
+     "toussaint:innkeep:5:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-08-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Wirt in Francollarts (Blood and Wine)",
+    "marker": [
+     "toussaint:innkeep:3:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-09-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-10-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-11-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-12-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Wirt am Turnierplatz (Blood and Wine)",
+    "marker": [
+     "toussaint:innkeep:1:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-13-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Kräuterkundige im Weingut Castel Ravello (Blood and Wine)",
+    "marker": [
+     "toussaint:herbalist:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-14-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Händler bei „Dupont & Söhne“, Hauteville (Beauclair, Blood and Wine)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-15-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-16-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-17-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-18-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-19-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-21-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-22-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-23-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Händler in der Parfümerie, Hauteville (Beauclair, Blood and Wine)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-24-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Wirt im Gasthaus „Zum Gorgo“ (Blood and Wine)",
+    "marker": [
+     "toussaint:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Rüstungsschmied in Francollarts (Blood and Wine)",
+    "marker": [
+     "toussaint:armourer:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-24-2": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Wirt im Gasthaus „Zum Gorgo“ (Blood and Wine)",
+    "marker": [
+     "toussaint:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Rüstungsschmied in Francollarts (Blood and Wine)",
+    "marker": [
+     "toussaint:armourer:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-24-3": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Wirt im Gasthaus „Zum Gorgo“ (Blood and Wine)",
+    "marker": [
+     "toussaint:innkeep:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Rüstungsschmied in Francollarts (Blood and Wine)",
+    "marker": [
+     "toussaint:armourer:0:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-25-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Wirt in „Die Fasanerie“ (Blood and Wine)",
+    "marker": [
+     "toussaint:innkeep:2:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-26-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-27-1": [
+   {
+    "art": "Startdeck",
+    "text": "Skellige-Deck von Graf Monnier (Blood and Wine, Quest „Gwint: Die Kunst des Spiels“)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Schmied am Turnierplatz (Blood and Wine)",
+    "marker": [
+     "toussaint:blacksmith:0:1"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   },
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Pierre in der Schneiderwerkstatt (Beauclair, Blood and Wine)",
+    "marker": [],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ],
+  "SKE-29-1": [
+   {
+    "art": "Im Gwint gewinnen",
+    "text": "Wirt in Francollarts (Blood and Wine)",
+    "marker": [
+     "toussaint:innkeep:3:0"
+    ],
+    "zufall": false,
+    "start": false,
+    "gebiet": "Toussaint"
+   }
+  ]
+ }
+}

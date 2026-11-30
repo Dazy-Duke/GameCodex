@@ -19,6 +19,7 @@ if [ "$BASE" = /data/app ] && ! cmp -s /data/app/requirements.txt $IMG/requireme
   fi
   export PYTHONPATH=/data/pylibs
 fi
+mkdir -p /data/tmp && export TMPDIR=/data/tmp
 export GC_CONTENT=$BASE/content
 [ "$BASE" != "$IMG" ] && export GC_CONTENT_FALLBACK=$IMG/content
 cd $BASE
