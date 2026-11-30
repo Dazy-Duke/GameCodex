@@ -2,7 +2,7 @@
 import json, pathlib
 T = []
 def t(name, stufe, gs, besch, tipp, kat, gruppe='haupt', verp=False, geheim=False, sammeln=None):
-    T.append({'id': f'w3_{len(T):02d}', 'name': name, 'stufe': stufe, 'gs': gs, 'beschreibung': besch, 'tipp': tipp, 'kategorie': kat,
+    T.append({**({'nur_ps': True} if stufe == 'platin' else {}), 'id': f'w3_{len(T):02d}', 'name': name, 'stufe': stufe, 'gs': gs, 'beschreibung': besch, 'tipp': tipp, 'kategorie': kat,
               'gruppe': gruppe, 'verpassbar': verp, 'geheim': geheim, **({'sammeln': sammeln} if sammeln else {})})
 # ---------------- Hauptspiel ----------------
 t('Die Grenze des Möglichen', 'platin', 0, 'Sammle alle Trophäen.', 'Wird automatisch freigeschaltet, sobald alle 52 Trophäen des Hauptspiels erspielt sind (die DLC-Trophäen zählen nicht).', 'Platin')

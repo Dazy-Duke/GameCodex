@@ -169,7 +169,7 @@ code{background:var(--bg);padding:2px 6px;border-radius:6px}
     $('uB').innerHTML='<p>Prüfe GitHub …</p>';$('uP').hidden=true;$('uGo').hidden=true;$('uAlt').innerHTML='';dU.showModal();
     GC.api('/api/update').then(function(u){
       var h='<p>Installiert: <b>'+GC.esc(u.aktuell)+'</b> <span style="color:var(--muted)">('+GC.esc(u.quelle)+(u.quelle!=='Container-Image'?', Image: '+GC.esc(u.image_version):'')+')</span></p>';
-      if(u.neu){h+='<p>Neueste Version auf GitHub: <b>'+GC.esc(u.neu)+'</b> <span style="color:var(--muted)">'+GC.esc(u.repo+' · '+u.quelle)+'</span> – '+(u.update?'<span class="ok">Update verfügbar</span>':'du bist aktuell.')+'</p>'+(u.notizen?'<div class="notes">'+GC.esc(u.notizen)+'</div>':'');}
+      if(u.neu){h+='<p>Neueste Version auf GitHub: <b>'+GC.esc(u.neu)+'</b> <span style="color:var(--muted)">'+GC.esc(u.repo+' · '+u.release)+'</span> – '+(u.update?'<span class="ok">Update verfügbar</span>':'du bist aktuell.')+'</p>'+(u.notizen?'<div class="notes">'+GC.esc(u.notizen)+'</div>':'');}
       else h+='<p class="bad">'+GC.esc(u.hinweis||'Keine Information')+'</p>';
       h+='<p style="font-size:13px;color:var(--muted)">Das Update wird in appdata gespeichert und beim Neustart des Containers geladen – deine Daten bleiben erhalten.</p>';
       $('uB').innerHTML=h; $('uGo').hidden=!u.update;

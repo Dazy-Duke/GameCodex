@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.1.1 – 30.11.2026
+- Update-Dialog zeigt Release und Installationsquelle getrennt an.
+- Xbox-Ansicht des Witcher-3-Leitfadens ohne die PlayStation-Platin (52 Erfolge).
+- Feinschliff an Karte (Popup-Design) und Hub-Kacheln.
+
 ## 1.1.0 – 30.11.2026
 - Neues Logo im Hub, als Favicon und als Unraid-Icon.
 - Updates direkt aus GitHub (Dazy-Duke/GameCodex): Prüfen, Änderungen anzeigen, installieren, Neustart, Rückkehr zur Vorversion.

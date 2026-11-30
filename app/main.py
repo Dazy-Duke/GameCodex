@@ -467,7 +467,7 @@ def update_check():
         log.warning('Update-Prüfung fehlgeschlagen: %s', e)
         return {'aktuell': VERSION, 'neu': None, 'hinweis': f'GitHub nicht erreichbar: {e}', **system_info()}
     return {'aktuell': VERSION, 'neu': n['version'], 'update': vtuple(n['version']) > vtuple(VERSION), 'notizen': n['notizen'][:6000],
-            'datum': n['datum'], 'quelle': n['quelle'], 'repo': n['repo'], **system_info()}
+            'datum': n['datum'], 'release': n['quelle'], 'repo': n['repo'], **system_info()}
 
 
 def _restart(delay=2.0):

@@ -65,7 +65,7 @@
 
   // ---------- Darstellung ----------
   function render() {
-    var v = curVer(), list = G.trophaeen, xb = isXbox(), P = psn[ver];
+    var v = curVer(), list = liste(), xb = isXbox(), P = psn[ver];
     var done = list.filter(isDone).length;
     var pts = 0, ptsAll = 0;
     list.forEach(function (t) { var p = xb ? (t.gs || 0) : POINTS[t.stufe]; ptsAll += p; if (isDone(t)) pts += p; });
@@ -114,6 +114,7 @@
       document.getElementById('psnL').onclick = openPsn;
     }
   }
+  function liste() { return G.trophaeen.filter(function (t) { return !(t.nur_ps && isXbox()); }); }
   function visible(t) {
     var d = isDone(t);
     if (f.status === 'offen' && d) return false;
@@ -127,7 +128,7 @@
   function renderList() {
     var el = document.getElementById('trList'), xb = isXbox(), gname = {};
     (G.gruppen || []).forEach(function (g) { gname[g.id] = g.name; });
-    var items = G.trophaeen.filter(visible);
+    var items = liste().filter(visible);
     el.innerHTML = items.length ? '' : '<div class="mx-panel mx-muted">Keine Trophäen für diesen Filter.</div>';
     items.forEach(function (t) {
       var p = psnOf(t.id), d = isDone(t), m = man()[t.id];
