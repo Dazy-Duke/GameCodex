@@ -44,6 +44,7 @@ main{max-width:1480px;margin:0 auto;padding:36px 40px 60px}
 .ph b{font-size:20px;line-height:1.15}
 .ph small{color:var(--muted);margin-top:6px}
 .pl{position:absolute;top:10px;left:10px;right:10px;display:flex;flex-wrap:wrap;gap:5px}
+.pill{display:inline-flex;align-items:center;gap:5px}.pill img.ticon{position:static!important;inset:auto!important;width:15px!important;height:15px!important;object-fit:contain!important;border-radius:0!important;opacity:1!important;filter:none!important}.pill .tbadge{display:inline-flex;vertical-align:-3px}
 .pill{font-size:11.5px;font-weight:700;padding:4px 9px;white-space:nowrap;border-radius:999px;background:rgba(11,12,15,.78);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12)}
 .pill.a{color:var(--acc2)}
 .meta b{display:block;font-weight:700}
@@ -96,7 +97,7 @@ code{background:var(--bg);padding:2px 6px;border-radius:6px}
   <p style="margin:0">Adresse deines PSN-Trophy-Containers auf Unraid, z. B. <code>http://192.168.1.10:8484</code>. Der App-Schlüssel ist nur nötig, wenn die API über einen Reverse Proxy läuft.</p>
   <label for="purl">Adresse der PSN API</label><input type="url" id="purl" placeholder="http://IP:8484">
   <label for="pkey">App-Schlüssel (optional)</label><input type="password" id="pkey" autocomplete="new-password">
-  <div class="row"><button class="btn" id="pTest">Verbindung testen</button><span id="pRes" style="align-self:center"></span></div>
+  <div class="row"><button class="btn" id="pTest">Verbindung testen</button><button class="btn" id="pIco">Trophäensymbole neu laden</button><span id="pRes" style="align-self:center"></span></div>
   <h3>Coversuche über IGDB</h3>
   <p style="margin:0">Kostenlos: auf dev.twitch.tv eine Anwendung anlegen und Client-ID sowie Secret hier eintragen.</p>
   <label for="cid">Client-ID</label><input type="text" id="cid" autocomplete="off">
@@ -129,9 +130,9 @@ code{background:var(--bg);padding:2px 6px;border-radius:6px}
     var el=document.getElementById('grid'); el.innerHTML='';
     list.forEach(function(g){
       var a=document.createElement('a'); a.className='game'; a.href='/spiel/'+g.id+'/';
-      var pv=g.versionen.length?'<span class="pill">Platin/G '+g.platin_anzahl+'/'+g.versionen.length+'</span>':'';
+      var pv=g.versionen.length?'<span class="pill">'+GC.ticon('platin',14)+' '+g.platin_anzahl+'/'+g.versionen.length+'</span>':'';
       var gw=g.gwint?'<span class="pill a">Gwint '+g.gwint.gesammelt+'/'+g.gwint.gesamt+'</span>':(g.sammeln?'<span class="pill a">Sammeln '+g.sammeln.erledigt+'/'+g.sammeln.gesamt+'</span>':'');
-      var tr=g.trophaeen?'<span class="pill">🏆 '+g.trophaeen.erledigt+'/'+g.trophaeen.gesamt+'</span>':'';
+      var tr=g.trophaeen?'<span class="pill">'+GC.ticon('gold',14)+' '+g.trophaeen.erledigt+'/'+g.trophaeen.gesamt+'</span>':'';
       var pct=g.trophaeen?Math.round(100*g.trophaeen.erledigt/g.trophaeen.gesamt):(g.gwint?Math.round(100*g.gwint.gesammelt/g.gwint.gesamt):0);
       a.innerHTML='<div class="cov">'+(g.cover?'<img src="'+GC.esc(g.cover)+'" alt="Cover '+GC.esc(g.titel)+'" loading="lazy">':'<div class="ph"><b>'+GC.esc(g.titel)+'</b><small>Cover wird geladen …</small></div>')+
         '<div class="pl">'+pv+tr+gw+'</div></div><div class="meta"><b>'+GC.esc(g.titel)+'</b><span>'+GC.esc((g.plattformen||[]).join(' · '))+' · '+GC.esc(g.genre||'')+'</span><div class="bar2"><u style="width:'+pct+'%"></u></div></div>';
@@ -157,7 +158,8 @@ code{background:var(--bg);padding:2px 6px;border-radius:6px}
   $('setX').onclick=function(){dS.close();};
   function saveSet(){return GC.api('/api/einstellungen',{method:'PUT',json:{igdb_client_id:$('cid').value,igdb_client_secret:$('csec').value,update_repo:$('urepo').value,github_token:$('utok').value,psn_url:$('purl').value,psn_key:$('pkey').value}});}
   $('setS').onclick=function(){saveSet().then(function(){dS.close();GC.toast('Einstellungen gespeichert');}).catch(function(e){GC.toast(e.message,true);});};
-  $('pTest').onclick=function(){$('pRes').textContent='Teste …';saveSet().then(function(){return GC.api('/api/psn/status');}).then(function(j){$('pRes').innerHTML='<span class="ok">Verbunden – PSN API '+GC.esc(j.version||'')+(j.profil&&j.profil.online_id?' · '+GC.esc(j.profil.online_id):'')+'</span>';}).catch(function(e){$('pRes').innerHTML='<span class="bad">'+GC.esc(e.message)+'</span>';});};
+  $('pIco').onclick=function(){GC.api('/api/psn/symbole/neu',{method:'POST'}).then(function(){$('pRes').innerHTML='<span class="ok">Symbole werden beim nächsten Aufruf neu aus der PSN API geladen</span> '+GC.ticon('platin',20)+GC.ticon('gold',20)+GC.ticon('silber',20)+GC.ticon('bronze',20);});};
+  $('pTest').onclick=function(){$('pRes').textContent='Teste …';saveSet().then(function(){return GC.api('/api/psn/status');}).then(function(j){$('pRes').innerHTML='<span class="ok">Verbunden – PSN API '+GC.esc(j.version||'')+(j.profil&&j.profil.online_id?' · '+GC.esc(j.profil.online_id):'')+'</span> '+GC.ticon('platin',20)+GC.ticon('gold',20)+GC.ticon('silber',20)+GC.ticon('bronze',20);}).catch(function(e){$('pRes').innerHTML='<span class="bad">'+GC.esc(e.message)+'</span>';});};
   document.getElementById('bRestore').onclick=function(){document.getElementById('fRestore').click();};
   document.getElementById('fRestore').onchange=function(e){var f=e.target.files[0];if(!f)return;var fd=new FormData();fd.append('datei',f);GC.api('/api/sicherung',{method:'POST',form:fd}).then(function(j){GC.toast(j.eintraege+' Einträge wiederhergestellt');load();}).catch(function(x){GC.toast(x.message,true);});};
   // Fußzeile

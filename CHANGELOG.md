@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.2.2 – 30.11.2026
+- Offizielle Trophäensymbole (Platin, Gold, Silber, Bronze) aus der eigenen PSN API in Leitfäden, Infoseiten und Hub; einmal geladen und in appdata/psn_icons zwischengespeichert. Ohne PSN API erscheinen weiterhin die gezeichneten Symbole.
+- Einstellungen: „Trophäensymbole neu laden“.
+
 ## 1.2.1 – 30.11.2026
 - The Witcher 3 / Gwint: Fundort jeder Karte (deutsch, Quelle Witcher Wiki) in der Großansicht – bei fest zugewiesenen Karten mit Knopf „Standort auf der Karte zeigen“, der direkt zum Händler/Spieler auf der interaktiven Karte springt.
 - Trophäenleitfäden: Links zu den trophies.de-Leitfäden hinterlegt; eigene Videos je Trophäe hochladen und abspielen (MP4, WebM, MOV, MKV; gespeichert in appdata/videos).

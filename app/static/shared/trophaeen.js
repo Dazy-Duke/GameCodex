@@ -83,7 +83,7 @@
     list.forEach(function (t) { if (per[t.stufe]) { per[t.stufe][1]++; if (isDone(t)) per[t.stufe][0]++; } });
     html += '<section class="mx-stats"><div class="mx-stat"><small>' + (xb ? 'Erfolge' : 'Trophäen') + ' erledigt</small><b>' + done + ' / ' + list.length + '</b><div class="mx-bar"><i style="width:' + (100 * done / list.length) + '%"></i></div></div>' +
       (xb ? '<div class="mx-stat"><small>Gamerscore</small><b>' + (ptsAll ? pts + ' / ' + ptsAll + ' G' : (v.gamerscore ? Math.round((v.gamerscore || 0) * done / list.length) + ' / ' + v.gamerscore + ' G (ca.)' : '–')) + '</b></div>'
-        : ['platin', 'gold', 'silber', 'bronze'].map(function (k) { return '<div class="mx-stat"><small>' + STUFEN[k] + '</small><b><span class="tier ' + k + '">' + per[k][0] + ' / ' + per[k][1] + '</span></b></div>'; }).join('')) +
+        : ['platin', 'gold', 'silber', 'bronze'].map(function (k) { return '<div class="mx-stat"><small>' + STUFEN[k] + '</small><b class="mx-row" style="gap:10px">' + GC.ticon(k, 34) + per[k][0] + ' / ' + per[k][1] + '</b></div>'; }).join('')) +
       (P && P.titel ? '<div class="mx-stat"><small>Laut PSN (' + esc(P.titel.name) + ')</small><b>' + (P.titel.progress != null ? P.titel.progress + ' %' : '–') + '</b><small>' + esc((P.titel.platforms || []).join(' · ')) + '</small></div>' : '') +
       '</section>';
     // Roadmap
@@ -140,9 +140,9 @@
     items.forEach(function (t) {
       var p = psnOf(t.id), d = isDone(t), m = man()[t.id];
       var name = (p && p.name) || t.name, desc = (p && p.detail) || t.beschreibung;
-      var icon = p && p.icon ? '<img src="' + esc(p.icon) + '" alt="" loading="lazy">' : '<span class="tbadge ' + t.stufe + '">' + (xb ? (t.gs ? t.gs + 'G' : 'G') : STUFEN[t.stufe][0]) + '</span>';
+      var icon = p && p.icon ? '<img src="' + esc(p.icon) + '" alt="" loading="lazy">' : (xb ? '<span class="tbadge gs">' + (t.gs ? t.gs + 'G' : 'G') + '</span>' : GC.ticon(t.stufe, 52, 'gross'));
       var tags = [];
-      tags.push(xb ? '<span class="tier gs">' + (t.gs ? t.gs + ' G' : 'Erfolg') + '</span>' : '<span class="tier ' + t.stufe + '">' + STUFEN[t.stufe] + '</span>');
+      tags.push(xb ? '<span class="tier gs">' + (t.gs ? t.gs + ' G' : 'Erfolg') + '</span>' : '<span class="tier ' + t.stufe + '">' + GC.ticon(t.stufe, 16) + STUFEN[t.stufe] + '</span>');
       if (t.verpassbar) tags.push('<span class="tag warn">Verpassbar</span>');
       if (t.geheim) tags.push('<span class="tag">Geheim</span>');
       if (t.kategorie) tags.push('<span class="tag">' + esc(t.kategorie) + '</span>');

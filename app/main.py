@@ -613,6 +613,46 @@ def psn_get(path, timeout=20):
         raise HTTPException(502, f'PSN API nicht erreichbar: {e}')
 
 
+PSN_ICONS = DATA / 'psn_icons'
+PSN_TYP = {'platin': 'platinum', 'gold': 'gold', 'silber': 'silver', 'bronze': 'bronze'}
+
+
+@app.get('/psn-icon/{stufe}')
+def psn_icon(stufe: str, groesse: int = 128):
+    """Offizielle Trophäensymbole aus der eigenen PSN API – einmal geladen, dann aus appdata."""
+    typ = PSN_TYP.get(stufe, stufe if stufe in PSN_TYP.values() else None)
+    if not typ:
+        raise HTTPException(404)
+    groesse = min((32, 64, 128, 256), key=lambda g: abs(g - groesse))
+    f = PSN_ICONS / f'{typ}_{groesse}.png'
+    if not f.exists():
+        s = settings()
+        base = (s['psn_url'] or '').rstrip('/')
+        if not base:
+            raise HTTPException(404, 'PSN API nicht eingerichtet')
+        h = {'User-Agent': 'GameCodex/' + VERSION}
+        if s['psn_key']:
+            h['X-API-Key'] = s['psn_key']
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f'{base}/assets/trophies/{typ}_{groesse}.png', headers=h), timeout=10) as r:
+                data = r.read(2_000_000)
+        except Exception as e:
+            log.warning('Trophäensymbol %s nicht ladbar: %s', typ, e)
+            raise HTTPException(404, 'Symbol nicht verfügbar')
+        if data[:8] != b'\x89PNG\r\n\x1a\n':
+            raise HTTPException(404, 'Kein PNG')
+        PSN_ICONS.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(data)
+        log.info('Trophäensymbol %s (%d px) aus der PSN API übernommen', typ, groesse)
+    return FileResponse(f, media_type='image/png', headers={'Cache-Control': 'public, max-age=604800'})
+
+
+@app.post('/api/psn/symbole/neu')
+def psn_icons_reset():
+    shutil.rmtree(PSN_ICONS, ignore_errors=True)
+    return {'ok': True}
+
+
 @app.get('/api/psn/status')
 def psn_status():
     h = psn_get('/api/health', 6)

@@ -43,3 +43,9 @@ window.GC = (function () {
   }
   return { api: api, esc: esc, store: store, toast: toast };
 })();
+// Offizielles Trophäensymbol aus der PSN API (über GameCodex zwischengespeichert); fällt bei Fehlern auf ein CSS-Symbol zurück
+GC.ticon=function(stufe,px,cls){
+  var b=stufe==='platin'?'P':stufe==='gold'?'G':stufe==='silber'?'S':'B';
+  return '<img class="ticon '+(cls||'')+'" src="/psn-icon/'+stufe+'?groesse='+(px>64?128:px>32?64:32)+'" width="'+px+'" height="'+px+'" alt="'+stufe+'" '+
+    'onerror="this.outerHTML=\'<span class=&quot;tbadge '+stufe+'&quot; style=&quot;width:'+px+'px;height:'+px+'px;font-size:'+Math.round(px*.4)+'px&quot;>'+b+'</span>\'">';
+};

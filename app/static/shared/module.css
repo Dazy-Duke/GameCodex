@@ -88,3 +88,9 @@
 .bk-mode{position:absolute;z-index:500;top:12px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--gold-ink);padding:10px 16px;border-radius:999px;font-weight:700;box-shadow:0 6px 18px #000a;display:flex;gap:12px;align-items:center}
 .bk-mode button{background:#0003;border:0;border-radius:999px;padding:4px 10px;cursor:pointer;color:inherit;font-weight:700}
 .leaflet-container img.leaflet-tile{mix-blend-mode:normal;width:256.6px!important;height:256.6px!important}
+.tier{display:inline-flex;align-items:center;gap:5px}
+.tier .ticon{margin:-2px 0}
+.ticon{object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 1px 2px #0008)}
+.ticon.gross{width:52px;height:52px}
+.tr .ic:has(.ticon.gross){background:radial-gradient(circle at 50% 40%,#3a332a,var(--card2) 70%)}
+.tbadge.gs{background:radial-gradient(circle at 35% 30%,#d8ffd0,#4a9a3a 60%,#1f4d18);color:#0d2208;font-size:12px}
