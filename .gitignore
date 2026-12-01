@@ -4,4 +4,5 @@ __pycache__/
 content/witcher3/gwint/**/*.webp
 content/witcher3/karte/kacheln/
 content/gothic_remake/karten/
-content/skyrim/karten/
+content/skyrim/karten/*
+!content/skyrim/karten/himmelsrand.jpg

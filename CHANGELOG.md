@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.3.1 – 01.12.2026
+- Skyrim: Himmelsrand-Karte in 16K (15360 × 11850 Pixel) – liegt jetzt im Repository und kommt mit dem Update. Bereits erzeugte Kacheln werden beim ersten Öffnen der Karte automatisch neu berechnet (ca. 1 Minute).
+- Bildkarten: Kachelung braucht bei sehr großen Bildern deutlich weniger Arbeitsspeicher; ein neues mitgeliefertes Kartenbild wird nach einem Update automatisch erkannt (eigene hochgeladene Bilder bleiben unberührt).
+
 ## 1.3.0 – 01.12.2026
 - Neues Spiel: The Elder Scrolls V: Skyrim – Infoseite mit sechs Versionen (PS3, PS4 SE, PS4 VR, PS5 AE, Xbox 360, Xbox One/Series), Trophäenleitfaden mit allen 76 Trophäen (Hauptspiel, Dawnguard, Hearthfire, Dragonborn) inkl. Roadmap und trophies.de-Link, Sammelobjekte (Findlinge, Daedra-Artefakte, Drachenpriester-Masken, Schwarze Bücher, einzigartige Waffen und Rüstungen, Zähler) und interaktive Karten von Himmelsrand und Solstheim (vierfach hochskaliert, Städte, Findlinge, Artefakte und Masken vorplatziert).
 - Hub: Spielkacheln zeigen Platin (PlayStation) und vollen Gamerscore (Xbox) jetzt getrennt mit eigenem Gamerscore-Symbol; das Symbol erscheint auch auf den Infoseiten und im Leitfaden der Xbox-Versionen.

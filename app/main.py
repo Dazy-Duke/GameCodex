@@ -761,15 +761,17 @@ TILE = 256
 _tiling = {}
 
 
-def build_tiles(sid, kid, data, quelle='standard'):
+def build_tiles(sid, kid, data, quelle='standard', std_kennung=None):
     from PIL import Image
-    Image.MAX_IMAGE_PIXELS = 250_000_000
+    Image.MAX_IMAGE_PIXELS = 400_000_000
     key = f'{sid}/{kid}'
     _tiling[key] = {'laeuft': True, 'prozent': 0, 'fehler': ''}
     try:
         im = Image.open(io.BytesIO(data))
         im.load()
-        im = im.convert('RGBA')
+        del data
+        # RGB statt RGBA spart bei sehr großen Karten (16K) mehrere hundert MB Arbeitsspeicher
+        im = im.convert('RGB') if im.mode != 'RGB' else im
         W, H = im.size
         if W < 256 or H < 256:
             raise ValueError('Bild zu klein (mind. 256 × 256 Pixel)')
@@ -778,13 +780,16 @@ def build_tiles(sid, kid, data, quelle='standard'):
         tmp = KARTEN / sid / (kid + '.neu')
         shutil.rmtree(tmp, ignore_errors=True)
         (tmp / 'kacheln').mkdir(parents=True)
-        im.convert('RGB').save(tmp / 'original.jpg', quality=92)
+        im.save(tmp / 'original.jpg', quality=92)
         total = sum(math.ceil(W * 2 ** (z - maxz) / TILE) * math.ceil(H * 2 ** (z - maxz) / TILE) for z in range(maxz + 1))
         done = 0
-        for z in range(maxz + 1):
+        lvl = im
+        # von der größten Stufe abwärts, jede Stufe aus der vorherigen verkleinert
+        for z in range(maxz, -1, -1):
             f = 2 ** (z - maxz)
             w, h = max(1, round(W * f)), max(1, round(H * f))
-            lvl = im if f == 1 else im.resize((w, h), Image.LANCZOS)
+            if lvl.size != (w, h):
+                lvl = lvl.resize((w, h), Image.LANCZOS)
             for x in range(math.ceil(w / TILE)):
                 for y in range(math.ceil(h / TILE)):
                     t = lvl.crop((x * TILE, y * TILE, min(w, (x + 1) * TILE), min(h, (y + 1) * TILE)))
@@ -797,13 +802,19 @@ def build_tiles(sid, kid, data, quelle='standard'):
                     t.save(d / f'{y}.webp', quality=88, method=4)
                     done += 1
                     _tiling[key]['prozent'] = int(100 * done / total)
-        (tmp / 'meta.json').write_text(json.dumps({'breite': W, 'hoehe': H, 'maxzoom': maxz, 'kachel': TILE, 'stand': int(time.time()), 'quelle': quelle}), 'utf-8')
+            if z == maxz:
+                im = None
+        meta = {'breite': W, 'hoehe': H, 'maxzoom': maxz, 'kachel': TILE, 'stand': int(time.time()), 'quelle': quelle}
+        if std_kennung:
+            meta['std'] = std_kennung
+        (tmp / 'meta.json').write_text(json.dumps(meta), 'utf-8')
         shutil.rmtree(base, ignore_errors=True)
         tmp.rename(base)
         log.info('Kartenbild %s: %d×%d px, %d Zoomstufen', key, W, H, maxz + 1)
         _tiling[key] = {'laeuft': False, 'prozent': 100, 'fehler': ''}
     except Exception as e:
         log.exception('Kartenbild %s fehlgeschlagen', key)
+        shutil.rmtree(KARTEN / sid / (kid + '.neu'), ignore_errors=True)
         _tiling[key] = {'laeuft': False, 'prozent': 0, 'fehler': str(e)}
 
 
@@ -823,11 +834,14 @@ def bildkarte_meta(sid: str, kid: str):
     key = f'{sid}/{kid}'
     st = _tiling.get(key, {})
     std = standard_kartenbild(sid, kid)
-    if not m.exists() and std and not st.get('laeuft') and not st.get('fehler'):
-        _tiling[key] = st = {'laeuft': True, 'prozent': 0, 'fehler': ''}
-        log.info('Erzeuge Kacheln aus mitgeliefertem Kartenbild %s', std.name)
-        threading.Thread(target=build_tiles, args=(sid, kid, std.read_bytes()), daemon=True).start()
     meta = json.loads(m.read_text()) if m.exists() else None
+    kennung = f'{std.stat().st_size}' if std else None
+    # neu kacheln, wenn noch keine Kacheln da sind oder ein Update ein neues mitgeliefertes Bild gebracht hat
+    veraltet = meta is not None and meta.get('quelle') == 'standard' and std and meta.get('std') != kennung
+    if (not m.exists() or veraltet) and std and not st.get('laeuft') and not st.get('fehler'):
+        _tiling[key] = st = {'laeuft': True, 'prozent': 0, 'fehler': ''}
+        log.info('Erzeuge Kacheln aus mitgeliefertem Kartenbild %s (%s)', std.name, 'neues Bild' if veraltet else 'erstmalig')
+        threading.Thread(target=build_tiles, args=(sid, kid, std.read_bytes(), 'standard', kennung), daemon=True).start()
     if meta is not None:
         meta.setdefault('quelle', 'eigenes')
     return {'meta': meta, 'status': st, 'standard_vorhanden': bool(std)}
