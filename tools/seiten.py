@@ -48,4 +48,5 @@ if __name__ == '__main__':
     (b / 'trophaeen.html').write_text(leitfaden('baldurs_gate', 'baldur.css', "Baldur's Gate"), 'utf-8')
     (b / 'sammeln.html').write_text(sammeln('baldurs_gate', 'baldur.css', "Baldur's Gate").replace('Sammelobjekte', 'Gebiete &amp; Begleiter'), 'utf-8')
     (b / 'karte.html').write_text(bildkarte('baldurs_gate', 'baldur.css', "Baldur's Gate"), 'utf-8')
+    (b / 'werkzeuge.html').write_text(page('baldurs_gate', 'baldur.css', 'Werkzeuge', "Baldur's Gate", '<main class="mx-main" id="wz"><div class="mx-panel mx-muted">Lade Werkzeuge …</div></main>', '<script src="werkzeuge.js"></script>', '<link rel="stylesheet" href="werkzeuge.css">\n'), 'utf-8')
     print('Seiten erzeugt')

@@ -99,6 +99,13 @@
    "url": "sammeln.html"
   },
   {
+   "id": "werkzeuge",
+   "titel": "Charakterplaner & Tabellen",
+   "kicker": "Werkzeuge",
+   "text": "Charakterplaner mit Voraussetzungs-Check, Attribut- und Rufauswirkungen, Klassentabellen (EP, ETW0, Rettungswürfe, Zauberplätze) und Schwächen-Tabelle der Kreaturen.",
+   "url": "werkzeuge.html"
+  },
+  {
    "id": "bildkarte",
    "titel": "Interaktive Karte",
    "kicker": "Karte",

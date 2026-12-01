@@ -1,0 +1,3507 @@
+{
+ "quelle": "AD&D-2E-Regeln in Baldur's Gate: EE; Stärke-, Ruf- und Schwächen-Tabelle nach baldursgateee.th.gl. Ohne Gewähr.",
+ "attribute": [
+  {
+   "id": "str",
+   "name": "Stärke",
+   "kurz": "ST",
+   "spalten": [
+    "Wert",
+    "Trefferwurf",
+    "Schaden",
+    "Türen öffnen",
+    "Traglast"
+   ],
+   "zeilen": [
+    [
+     "1",
+     "-5",
+     "-4",
+     1,
+     "1 lb"
+    ],
+    [
+     "2",
+     "-3",
+     "-2",
+     2,
+     "3 lb"
+    ],
+    [
+     "3",
+     "-3",
+     "-1",
+     3,
+     "5 lb"
+    ],
+    [
+     "4",
+     "-2",
+     "-1",
+     4,
+     "15 lb"
+    ],
+    [
+     "5",
+     "-2",
+     "-1",
+     5,
+     "15 lb"
+    ],
+    [
+     "6",
+     "-1",
+     "0",
+     6,
+     "30 lb"
+    ],
+    [
+     "7",
+     "-1",
+     "0",
+     7,
+     "30 lb"
+    ],
+    [
+     "8",
+     "0",
+     "0",
+     8,
+     "50 lb"
+    ],
+    [
+     "9",
+     "0",
+     "0",
+     9,
+     "50 lb"
+    ],
+    [
+     "10",
+     "0",
+     "0",
+     10,
+     "70 lb"
+    ],
+    [
+     "11",
+     "0",
+     "0",
+     11,
+     "70 lb"
+    ],
+    [
+     "12",
+     "0",
+     "0",
+     12,
+     "90 lb"
+    ],
+    [
+     "13",
+     "0",
+     "0",
+     13,
+     "90 lb"
+    ],
+    [
+     "14",
+     "0",
+     "0",
+     14,
+     "120 lb"
+    ],
+    [
+     "15",
+     "0",
+     "0",
+     15,
+     "120 lb"
+    ],
+    [
+     "16",
+     "0",
+     "+1",
+     16,
+     "150 lb"
+    ],
+    [
+     "17",
+     "+1",
+     "+1",
+     18,
+     "170 lb"
+    ],
+    [
+     "18",
+     "+1",
+     "+2",
+     20,
+     "200 lb"
+    ],
+    [
+     "18/01–50",
+     "+1",
+     "+3",
+     25,
+     "220 lb"
+    ],
+    [
+     "18/51–75",
+     "+2",
+     "+3",
+     30,
+     "250 lb"
+    ],
+    [
+     "18/76–90",
+     "+2",
+     "+4",
+     35,
+     "280 lb"
+    ],
+    [
+     "18/91–99",
+     "+2",
+     "+5",
+     40,
+     "320 lb"
+    ],
+    [
+     "18/00",
+     "+3",
+     "+6",
+     45,
+     "400 lb"
+    ],
+    [
+     "19",
+     "+3",
+     "+7",
+     50,
+     "500 lb"
+    ],
+    [
+     "20",
+     "+3",
+     "+8",
+     55,
+     "600 lb"
+    ],
+    [
+     "21",
+     "+4",
+     "+9",
+     60,
+     "700 lb"
+    ],
+    [
+     "22",
+     "+4",
+     "+10",
+     65,
+     "800 lb"
+    ],
+    [
+     "23",
+     "+5",
+     "+11",
+     70,
+     "1.000 lb"
+    ],
+    [
+     "24",
+     "+6",
+     "+12",
+     75,
+     "1.200 lb"
+    ],
+    [
+     "25",
+     "+7",
+     "+14",
+     80,
+     "1.600 lb"
+    ]
+   ],
+   "hinweis": "18/xx („außergewöhnliche Stärke“) gibt es nur für Krieger-Klassen."
+  },
+  {
+   "id": "dex",
+   "name": "Geschicklichkeit",
+   "kurz": "GE",
+   "spalten": [
+    "Wert",
+    "Fernkampf-Trefferwurf",
+    "Rüstungsklasse"
+   ],
+   "zeilen": [
+    [
+     "1",
+     "-6",
+     "+5"
+    ],
+    [
+     "2",
+     "-4",
+     "+5"
+    ],
+    [
+     "3",
+     "-3",
+     "+4"
+    ],
+    [
+     "4",
+     "-2",
+     "+3"
+    ],
+    [
+     "5",
+     "-1",
+     "+2"
+    ],
+    [
+     "6",
+     "0",
+     "+1"
+    ],
+    [
+     "7",
+     "0",
+     "0"
+    ],
+    [
+     "8",
+     "0",
+     "0"
+    ],
+    [
+     "9",
+     "0",
+     "0"
+    ],
+    [
+     "10",
+     "0",
+     "0"
+    ],
+    [
+     "11",
+     "0",
+     "0"
+    ],
+    [
+     "12",
+     "0",
+     "0"
+    ],
+    [
+     "13",
+     "0",
+     "0"
+    ],
+    [
+     "14",
+     "0",
+     "0"
+    ],
+    [
+     "15",
+     "0",
+     "-1"
+    ],
+    [
+     "16",
+     "+1",
+     "-2"
+    ],
+    [
+     "17",
+     "+2",
+     "-3"
+    ],
+    [
+     "18",
+     "+2",
+     "-4"
+    ],
+    [
+     "19",
+     "+3",
+     "-4"
+    ],
+    [
+     "20",
+     "+3",
+     "-4"
+    ],
+    [
+     "21",
+     "+4",
+     "-5"
+    ],
+    [
+     "22",
+     "+4",
+     "-5"
+    ],
+    [
+     "23",
+     "+4",
+     "-5"
+    ],
+    [
+     "24",
+     "+5",
+     "-6"
+    ],
+    [
+     "25",
+     "+5",
+     "-6"
+    ]
+   ],
+   "hinweis": "Negative RK-Werte verbessern die Rüstungsklasse (kleiner ist besser)."
+  },
+  {
+   "id": "con",
+   "name": "Konstitution",
+   "kurz": "KO",
+   "spalten": [
+    "Wert",
+    "TP-Bonus je Stufe",
+    "TP-Bonus Krieger"
+   ],
+   "zeilen": [
+    [
+     "1",
+     "-3",
+     "-3"
+    ],
+    [
+     "2",
+     "-2",
+     "-2"
+    ],
+    [
+     "3",
+     "-2",
+     "-2"
+    ],
+    [
+     "4",
+     "-1",
+     "-1"
+    ],
+    [
+     "5",
+     "-1",
+     "-1"
+    ],
+    [
+     "6",
+     "-1",
+     "-1"
+    ],
+    [
+     "7",
+     "0",
+     "0"
+    ],
+    [
+     "8",
+     "0",
+     "0"
+    ],
+    [
+     "9",
+     "0",
+     "0"
+    ],
+    [
+     "10",
+     "0",
+     "0"
+    ],
+    [
+     "11",
+     "0",
+     "0"
+    ],
+    [
+     "12",
+     "0",
+     "0"
+    ],
+    [
+     "13",
+     "0",
+     "0"
+    ],
+    [
+     "14",
+     "0",
+     "0"
+    ],
+    [
+     "15",
+     "+1",
+     "+1"
+    ],
+    [
+     "16",
+     "+2",
+     "+2"
+    ],
+    [
+     "17",
+     "+2",
+     "+3"
+    ],
+    [
+     "18",
+     "+2",
+     "+4"
+    ],
+    [
+     "19",
+     "+2",
+     "+5"
+    ],
+    [
+     "20",
+     "+2",
+     "+5"
+    ],
+    [
+     "21",
+     "+2",
+     "+6"
+    ],
+    [
+     "22",
+     "+2",
+     "+6"
+    ],
+    [
+     "23",
+     "+2",
+     "+6"
+    ],
+    [
+     "24",
+     "+2",
+     "+7"
+    ],
+    [
+     "25",
+     "+2",
+     "+7"
+    ]
+   ],
+   "hinweis": "Krieger-Klassen (Kämpfer, Paladin, Waldläufer) erhalten ab 17 einen höheren Bonus. Der Bonus gilt bis Stufe 9 bzw. 10."
+  },
+  {
+   "id": "int",
+   "name": "Intelligenz",
+   "kurz": "IN",
+   "spalten": [
+    "Wert",
+    "Max. Zaubergrad",
+    "Lernchance",
+    "Max. Zauber je Grad"
+   ],
+   "zeilen": [
+    [
+     "3",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "4",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "5",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "6",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "7",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "8",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "9",
+     "4",
+     "35 %",
+     "6"
+    ],
+    [
+     "10",
+     "5",
+     "40 %",
+     "7"
+    ],
+    [
+     "11",
+     "5",
+     "45 %",
+     "7"
+    ],
+    [
+     "12",
+     "6",
+     "50 %",
+     "7"
+    ],
+    [
+     "13",
+     "6",
+     "55 %",
+     "9"
+    ],
+    [
+     "14",
+     "7",
+     "60 %",
+     "9"
+    ],
+    [
+     "15",
+     "7",
+     "65 %",
+     "11"
+    ],
+    [
+     "16",
+     "8",
+     "70 %",
+     "11"
+    ],
+    [
+     "17",
+     "8",
+     "75 %",
+     "14"
+    ],
+    [
+     "18",
+     "9",
+     "85 %",
+     "18"
+    ],
+    [
+     "19",
+     "9",
+     "95 %",
+     "alle"
+    ],
+    [
+     "20",
+     "9",
+     "96 %",
+     "alle"
+    ],
+    [
+     "21",
+     "9",
+     "97 %",
+     "alle"
+    ],
+    [
+     "22",
+     "9",
+     "98 %",
+     "alle"
+    ],
+    [
+     "23",
+     "9",
+     "99 %",
+     "alle"
+    ],
+    [
+     "24",
+     "9",
+     "100 %",
+     "alle"
+    ],
+    [
+     "25",
+     "9",
+     "100 %",
+     "alle"
+    ]
+   ],
+   "hinweis": "Magier brauchen mindestens 9. Die Lernchance gilt beim Abschreiben von Schriftrollen."
+  },
+  {
+   "id": "wis",
+   "name": "Weisheit",
+   "kurz": "WE",
+   "spalten": [
+    "Wert",
+    "Bonus-Priesterzauber (Anzahl × Grad)"
+   ],
+   "zeilen": [
+    [
+     "3",
+     "–"
+    ],
+    [
+     "4",
+     "–"
+    ],
+    [
+     "5",
+     "–"
+    ],
+    [
+     "6",
+     "–"
+    ],
+    [
+     "7",
+     "–"
+    ],
+    [
+     "8",
+     "–"
+    ],
+    [
+     "9",
+     "–"
+    ],
+    [
+     "10",
+     "–"
+    ],
+    [
+     "11",
+     "–"
+    ],
+    [
+     "12",
+     "–"
+    ],
+    [
+     "13",
+     "1×1"
+    ],
+    [
+     "14",
+     "1×1"
+    ],
+    [
+     "15",
+     "1×2"
+    ],
+    [
+     "16",
+     "1×2"
+    ],
+    [
+     "17",
+     "1×3"
+    ],
+    [
+     "18",
+     "1×4"
+    ],
+    [
+     "19",
+     "1×1, 1×3"
+    ],
+    [
+     "20",
+     "1×2, 1×4"
+    ],
+    [
+     "21",
+     "1×3, 1×5"
+    ],
+    [
+     "22",
+     "1×4, 1×5"
+    ],
+    [
+     "23",
+     "1×1, 1×6"
+    ],
+    [
+     "24",
+     "1×5, 1×6"
+    ],
+    [
+     "25",
+     "1×6, 1×7"
+    ]
+   ],
+   "hinweis": "Boni sind kumulativ: Bei 18 erhältst du die Boni von 13 bis 18 zusammen."
+  },
+  {
+   "id": "cha",
+   "name": "Charisma",
+   "kurz": "CH",
+   "spalten": [
+    "Wert",
+    "Reaktionsanpassung"
+   ],
+   "zeilen": [
+    [
+     "1",
+     "-7"
+    ],
+    [
+     "2",
+     "-6"
+    ],
+    [
+     "3",
+     "-5"
+    ],
+    [
+     "4",
+     "-4"
+    ],
+    [
+     "5",
+     "-3"
+    ],
+    [
+     "6",
+     "-2"
+    ],
+    [
+     "7",
+     "-1"
+    ],
+    [
+     "8",
+     "0"
+    ],
+    [
+     "9",
+     "0"
+    ],
+    [
+     "10",
+     "0"
+    ],
+    [
+     "11",
+     "0"
+    ],
+    [
+     "12",
+     "0"
+    ],
+    [
+     "13",
+     "+1"
+    ],
+    [
+     "14",
+     "+2"
+    ],
+    [
+     "15",
+     "+3"
+    ],
+    [
+     "16",
+     "+5"
+    ],
+    [
+     "17",
+     "+6"
+    ],
+    [
+     "18",
+     "+7"
+    ],
+    [
+     "19",
+     "+8"
+    ],
+    [
+     "20",
+     "+9"
+    ],
+    [
+     "21",
+     "+10"
+    ],
+    [
+     "22",
+     "+11"
+    ],
+    [
+     "23",
+     "+12"
+    ],
+    [
+     "24",
+     "+13"
+    ],
+    [
+     "25",
+     "+14"
+    ]
+   ],
+   "hinweis": "Charisma und Ruf bestimmen zusammen die Händlerpreise und Reaktionen von NSCs."
+  }
+ ],
+ "ruf": {
+  "spalten": [
+   "Ruf",
+   "Preisfaktor",
+   "Soziale Reaktion",
+   "Gute Gefährten",
+   "Neutrale Gefährten",
+   "Böse Gefährten",
+   "Tempelspende"
+  ],
+  "zeilen": [
+   [
+    "1",
+    "985 %",
+    "−2",
+    "gehen",
+    "gehen",
+    "bleiben",
+    "1.500 → +1"
+   ],
+   [
+    "2",
+    "985 %",
+    "−1",
+    "gehen",
+    "bleiben",
+    "bleiben",
+    "1.200 → +1"
+   ],
+   [
+    "3",
+    "185 %",
+    "0",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "1.000 → +1"
+   ],
+   [
+    "4",
+    "135 %",
+    "+1",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "600 → +1"
+   ],
+   [
+    "5",
+    "125 %",
+    "+2",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "500 → +1"
+   ],
+   [
+    "6",
+    "115 %",
+    "+3",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "300 → +1"
+   ],
+   [
+    "7",
+    "105 %",
+    "+4",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "150 → +1"
+   ],
+   [
+    "8",
+    "105 %",
+    "+5",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "100 → +1"
+   ],
+   [
+    "9",
+    "95 %",
+    "+5",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "200 → +1"
+   ],
+   [
+    "10",
+    "85 %",
+    "+5",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "300 → +1"
+   ],
+   [
+    "11",
+    "85 %",
+    "+5",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "500 → +1"
+   ],
+   [
+    "12",
+    "85 %",
+    "+5",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "800 → +1"
+   ],
+   [
+    "13",
+    "85 %",
+    "+5",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "1.000 → +1"
+   ],
+   [
+    "14",
+    "85 %",
+    "+6",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "1.500 → +1"
+   ],
+   [
+    "15",
+    "80 %",
+    "+6",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "2.000 → +1"
+   ],
+   [
+    "16",
+    "75 %",
+    "+7",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "2.500 → +1"
+   ],
+   [
+    "17",
+    "70 %",
+    "+7",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "5.000 → +1"
+   ],
+   [
+    "18",
+    "65 %",
+    "+8",
+    "bleiben",
+    "bleiben",
+    "bleiben",
+    "kein Gewinn"
+   ],
+   [
+    "19",
+    "60 %",
+    "+8",
+    "bleiben",
+    "bleiben",
+    "gehen",
+    "kein Gewinn"
+   ],
+   [
+    "20",
+    "55 %",
+    "+9",
+    "bleiben",
+    "bleiben",
+    "gehen",
+    "kein Gewinn"
+   ]
+  ],
+  "hinweis": "Werte bei Charisma 18; Ruf und Charisma werden in Prozentpunkten addiert. „gehen“ = Gefährten dieser Gesinnung verlassen die Gruppe bei diesem Ruf. Einzelne Gefährten haben eigene Skript-Ausnahmen. Ab Ruf 17 gibt es die Trophäe „Hero“, bei Ruf 4 „Villain“; Paladine und Waldläufer fallen unter Ruf 7."
+ },
+ "klassen": [
+  {
+   "id": "kaempfer",
+   "name": "Kämpfer",
+   "gruppe": "krieger",
+   "xp": "kaempfer",
+   "tw": "W10",
+   "min": {
+    "str": 9
+   },
+   "prim": [
+    "str"
+   ]
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin",
+   "gruppe": "krieger",
+   "xp": "paladin",
+   "tw": "W10",
+   "min": {
+    "str": 12,
+    "con": 9,
+    "wis": 13,
+    "cha": 17
+   },
+   "prim": [
+    "str",
+    "cha"
+   ],
+   "gesinnung": "nur rechtschaffen gut"
+  },
+  {
+   "id": "waldlaeufer",
+   "name": "Waldläufer",
+   "gruppe": "krieger",
+   "xp": "paladin",
+   "tw": "W10",
+   "min": {
+    "str": 13,
+    "dex": 13,
+    "con": 14,
+    "wis": 14
+   },
+   "prim": [
+    "str",
+    "dex",
+    "wis"
+   ],
+   "gesinnung": "nur gut"
+  },
+  {
+   "id": "kleriker",
+   "name": "Kleriker",
+   "gruppe": "priester",
+   "xp": "kleriker",
+   "tw": "W8",
+   "min": {
+    "wis": 9
+   },
+   "prim": [
+    "wis"
+   ]
+  },
+  {
+   "id": "druide",
+   "name": "Druide",
+   "gruppe": "priester",
+   "xp": "druide",
+   "tw": "W8",
+   "min": {
+    "wis": 12,
+    "cha": 15
+   },
+   "prim": [
+    "wis",
+    "cha"
+   ],
+   "gesinnung": "nur wahrhaft neutral"
+  },
+  {
+   "id": "schamane",
+   "name": "Schamane",
+   "gruppe": "priester",
+   "xp": null,
+   "tw": "W8",
+   "min": {
+    "wis": 9
+   },
+   "prim": [
+    "wis"
+   ],
+   "gesinnung": "nur neutral (beliebige Achse)"
+  },
+  {
+   "id": "magier",
+   "name": "Magier",
+   "gruppe": "magier",
+   "xp": "magier",
+   "tw": "W4",
+   "min": {
+    "int": 9
+   },
+   "prim": [
+    "int"
+   ]
+  },
+  {
+   "id": "hexenmeister",
+   "name": "Hexenmeister",
+   "gruppe": "magier",
+   "xp": "magier",
+   "tw": "W4",
+   "min": {
+    "cha": 9
+   },
+   "prim": [
+    "cha"
+   ]
+  },
+  {
+   "id": "dieb",
+   "name": "Dieb",
+   "gruppe": "schurke",
+   "xp": "dieb",
+   "tw": "W6",
+   "min": {
+    "dex": 9
+   },
+   "prim": [
+    "dex"
+   ],
+   "gesinnung": "nicht rechtschaffen gut"
+  },
+  {
+   "id": "barde",
+   "name": "Barde",
+   "gruppe": "schurke",
+   "xp": "dieb",
+   "tw": "W6",
+   "min": {
+    "dex": 12,
+    "int": 13,
+    "cha": 15
+   },
+   "prim": [
+    "dex",
+    "cha"
+   ],
+   "gesinnung": "nur neutral (beliebige Achse)"
+  },
+  {
+   "id": "moench",
+   "name": "Mönch",
+   "gruppe": null,
+   "xp": null,
+   "tw": "W8",
+   "min": {
+    "dex": 15,
+    "wis": 15
+   },
+   "prim": [
+    "dex",
+    "wis"
+   ],
+   "gesinnung": "nur rechtschaffen"
+  }
+ ],
+ "voelker": [
+  {
+   "id": "mensch",
+   "name": "Mensch",
+   "mod": {},
+   "klassen": [
+    "kaempfer",
+    "paladin",
+    "waldlaeufer",
+    "kleriker",
+    "druide",
+    "schamane",
+    "magier",
+    "hexenmeister",
+    "dieb",
+    "barde",
+    "moench"
+   ],
+   "multi": [],
+   "zweiklassig": true
+  },
+  {
+   "id": "elf",
+   "name": "Elf",
+   "mod": {
+    "dex": 1,
+    "con": -1
+   },
+   "klassen": [
+    "kaempfer",
+    "waldlaeufer",
+    "kleriker",
+    "magier",
+    "hexenmeister",
+    "dieb",
+    "barde",
+    "schamane"
+   ],
+   "multi": [
+    "kaempfer/magier",
+    "kaempfer/dieb",
+    "magier/dieb",
+    "kaempfer/magier/dieb"
+   ],
+   "zweiklassig": false
+  },
+  {
+   "id": "halbelf",
+   "name": "Halbelf",
+   "mod": {},
+   "klassen": [
+    "kaempfer",
+    "waldlaeufer",
+    "kleriker",
+    "druide",
+    "magier",
+    "hexenmeister",
+    "dieb",
+    "barde",
+    "schamane"
+   ],
+   "multi": [
+    "kaempfer/kleriker",
+    "kaempfer/druide",
+    "kaempfer/magier",
+    "kaempfer/dieb",
+    "kleriker/waldlaeufer",
+    "kleriker/magier",
+    "magier/dieb",
+    "kaempfer/magier/dieb",
+    "kaempfer/magier/kleriker"
+   ],
+   "zweiklassig": false
+  },
+  {
+   "id": "zwerg",
+   "name": "Zwerg",
+   "mod": {
+    "con": 1,
+    "cha": -1
+   },
+   "klassen": [
+    "kaempfer",
+    "kleriker",
+    "dieb",
+    "schamane"
+   ],
+   "multi": [
+    "kaempfer/kleriker",
+    "kaempfer/dieb"
+   ],
+   "zweiklassig": false
+  },
+  {
+   "id": "halbling",
+   "name": "Halbling",
+   "mod": {
+    "str": -1,
+    "dex": 1
+   },
+   "klassen": [
+    "kaempfer",
+    "kleriker",
+    "dieb",
+    "schamane"
+   ],
+   "multi": [
+    "kaempfer/dieb"
+   ],
+   "zweiklassig": false
+  },
+  {
+   "id": "gnom",
+   "name": "Gnom",
+   "mod": {
+    "int": 1,
+    "wis": -1
+   },
+   "klassen": [
+    "kaempfer",
+    "kleriker",
+    "magier",
+    "dieb",
+    "schamane"
+   ],
+   "multi": [
+    "kaempfer/kleriker",
+    "kaempfer/magier",
+    "kaempfer/dieb",
+    "kleriker/magier",
+    "kleriker/dieb",
+    "magier/dieb"
+   ],
+   "zweiklassig": false,
+   "hinweis": "Gnome sind als Magier immer Illusionisten."
+  },
+  {
+   "id": "halbork",
+   "name": "Halb-Ork",
+   "mod": {
+    "str": 1,
+    "con": 1,
+    "int": -2
+   },
+   "klassen": [
+    "kaempfer",
+    "kleriker",
+    "dieb",
+    "schamane"
+   ],
+   "multi": [
+    "kaempfer/kleriker",
+    "kaempfer/dieb"
+   ],
+   "zweiklassig": false
+  }
+ ],
+ "gesinnungen": [
+  "Rechtschaffen gut",
+  "Neutral gut",
+  "Chaotisch gut",
+  "Rechtschaffen neutral",
+  "Wahrhaft neutral",
+  "Chaotisch neutral",
+  "Rechtschaffen böse",
+  "Neutral böse",
+  "Chaotisch böse"
+ ],
+ "xp": {
+  "kaempfer": [
+   0,
+   2000,
+   4000,
+   8000,
+   16000,
+   32000,
+   64000,
+   125000,
+   250000,
+   500000,
+   750000,
+   1000000,
+   1250000,
+   1500000,
+   1750000,
+   2000000,
+   2250000,
+   2500000,
+   2750000,
+   3000000
+  ],
+  "paladin": [
+   0,
+   2250,
+   4500,
+   9000,
+   18000,
+   36000,
+   75000,
+   150000,
+   300000,
+   600000,
+   900000,
+   1200000,
+   1500000,
+   1800000,
+   2100000,
+   2400000,
+   2700000,
+   3000000,
+   3300000,
+   3600000
+  ],
+  "kleriker": [
+   0,
+   1500,
+   3000,
+   6000,
+   13000,
+   27500,
+   55000,
+   110000,
+   225000,
+   450000,
+   675000,
+   900000,
+   1125000,
+   1350000,
+   1575000,
+   1800000,
+   2025000,
+   2250000,
+   2475000,
+   2700000
+  ],
+  "druide": [
+   0,
+   2000,
+   4000,
+   7500,
+   12500,
+   20000,
+   35000,
+   60000,
+   90000,
+   125000,
+   200000,
+   300000,
+   750000,
+   1500000,
+   3000000,
+   3500000,
+   4000000,
+   4500000,
+   5000000,
+   5500000
+  ],
+  "magier": [
+   0,
+   2500,
+   5000,
+   10000,
+   20000,
+   40000,
+   60000,
+   90000,
+   135000,
+   250000,
+   375000,
+   750000,
+   1125000,
+   1500000,
+   1875000,
+   2250000,
+   2625000,
+   3000000,
+   3375000,
+   3750000
+  ],
+  "dieb": [
+   0,
+   1250,
+   2500,
+   5000,
+   10000,
+   20000,
+   40000,
+   70000,
+   110000,
+   160000,
+   220000,
+   440000,
+   660000,
+   880000,
+   1100000,
+   1320000,
+   1540000,
+   1760000,
+   1980000,
+   2200000
+  ]
+ },
+ "rettungswuerfe": {
+  "krieger": [
+   {
+    "bis": 2,
+    "werte": [
+     14,
+     16,
+     15,
+     17,
+     17
+    ]
+   },
+   {
+    "bis": 4,
+    "werte": [
+     13,
+     15,
+     14,
+     16,
+     16
+    ]
+   },
+   {
+    "bis": 6,
+    "werte": [
+     11,
+     13,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "bis": 8,
+    "werte": [
+     10,
+     12,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "bis": 10,
+    "werte": [
+     8,
+     10,
+     9,
+     9,
+     11
+    ]
+   },
+   {
+    "bis": 12,
+    "werte": [
+     7,
+     9,
+     8,
+     8,
+     10
+    ]
+   },
+   {
+    "bis": 14,
+    "werte": [
+     5,
+     7,
+     6,
+     5,
+     8
+    ]
+   },
+   {
+    "bis": 16,
+    "werte": [
+     4,
+     6,
+     5,
+     4,
+     7
+    ]
+   },
+   {
+    "bis": 99,
+    "werte": [
+     3,
+     5,
+     4,
+     4,
+     6
+    ]
+   }
+  ],
+  "priester": [
+   {
+    "bis": 3,
+    "werte": [
+     10,
+     14,
+     13,
+     16,
+     15
+    ]
+   },
+   {
+    "bis": 6,
+    "werte": [
+     9,
+     13,
+     12,
+     15,
+     14
+    ]
+   },
+   {
+    "bis": 9,
+    "werte": [
+     7,
+     11,
+     10,
+     13,
+     12
+    ]
+   },
+   {
+    "bis": 12,
+    "werte": [
+     6,
+     10,
+     9,
+     12,
+     11
+    ]
+   },
+   {
+    "bis": 15,
+    "werte": [
+     5,
+     9,
+     8,
+     11,
+     10
+    ]
+   },
+   {
+    "bis": 18,
+    "werte": [
+     4,
+     8,
+     7,
+     10,
+     9
+    ]
+   },
+   {
+    "bis": 99,
+    "werte": [
+     2,
+     6,
+     5,
+     8,
+     7
+    ]
+   }
+  ],
+  "schurke": [
+   {
+    "bis": 4,
+    "werte": [
+     13,
+     14,
+     12,
+     16,
+     15
+    ]
+   },
+   {
+    "bis": 8,
+    "werte": [
+     12,
+     12,
+     11,
+     15,
+     13
+    ]
+   },
+   {
+    "bis": 12,
+    "werte": [
+     11,
+     10,
+     10,
+     14,
+     11
+    ]
+   },
+   {
+    "bis": 16,
+    "werte": [
+     10,
+     8,
+     9,
+     13,
+     9
+    ]
+   },
+   {
+    "bis": 20,
+    "werte": [
+     9,
+     6,
+     8,
+     12,
+     7
+    ]
+   },
+   {
+    "bis": 99,
+    "werte": [
+     8,
+     4,
+     7,
+     11,
+     5
+    ]
+   }
+  ],
+  "magier": [
+   {
+    "bis": 5,
+    "werte": [
+     14,
+     11,
+     13,
+     15,
+     12
+    ]
+   },
+   {
+    "bis": 10,
+    "werte": [
+     13,
+     9,
+     11,
+     13,
+     10
+    ]
+   },
+   {
+    "bis": 15,
+    "werte": [
+     11,
+     7,
+     9,
+     11,
+     8
+    ]
+   },
+   {
+    "bis": 20,
+    "werte": [
+     10,
+     5,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "bis": 99,
+    "werte": [
+     8,
+     3,
+     5,
+     7,
+     4
+    ]
+   }
+  ]
+ },
+ "rw_namen": [
+  "Tod/Gift",
+  "Stab/Rute/Zauberstab",
+  "Versteinerung/Verwandlung",
+  "Odemwaffe",
+  "Zauber"
+ ],
+ "etw0": {
+  "krieger": {
+   "pro": 1,
+   "um": 1
+  },
+  "priester": {
+   "pro": 3,
+   "um": 2
+  },
+  "schurke": {
+   "pro": 2,
+   "um": 1
+  },
+  "magier": {
+   "pro": 3,
+   "um": 1
+  }
+ },
+ "zauberplaetze": {
+  "magier": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2,
+    1
+   ],
+   [
+    4,
+    2,
+    2
+   ],
+   [
+    4,
+    3,
+    2,
+    1
+   ],
+   [
+    4,
+    3,
+    3,
+    2
+   ],
+   [
+    4,
+    3,
+    3,
+    2,
+    1
+   ],
+   [
+    4,
+    4,
+    3,
+    2,
+    2
+   ],
+   [
+    4,
+    4,
+    4,
+    3,
+    3
+   ],
+   [
+    4,
+    4,
+    4,
+    4,
+    4,
+    1
+   ],
+   [
+    5,
+    5,
+    5,
+    4,
+    4,
+    2
+   ],
+   [
+    5,
+    5,
+    5,
+    4,
+    4,
+    2,
+    1
+   ],
+   [
+    5,
+    5,
+    5,
+    5,
+    5,
+    2,
+    1
+   ],
+   [
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    2,
+    1
+   ],
+   [
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    2
+   ],
+   [
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    2,
+    1
+   ],
+   [
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    3,
+    3,
+    1
+   ],
+   [
+    5,
+    5,
+    5,
+    5,
+    5,
+    4,
+    3,
+    3,
+    2
+   ]
+  ],
+  "priester": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    3,
+    1
+   ],
+   [
+    3,
+    3,
+    2
+   ],
+   [
+    3,
+    3,
+    2,
+    1
+   ],
+   [
+    3,
+    3,
+    3,
+    2
+   ],
+   [
+    4,
+    4,
+    3,
+    2,
+    1
+   ],
+   [
+    4,
+    4,
+    3,
+    3,
+    2
+   ],
+   [
+    5,
+    4,
+    4,
+    3,
+    2,
+    1
+   ],
+   [
+    6,
+    5,
+    5,
+    3,
+    2,
+    2
+   ],
+   [
+    6,
+    6,
+    6,
+    4,
+    2,
+    2
+   ],
+   [
+    6,
+    6,
+    6,
+    5,
+    3,
+    2,
+    1
+   ],
+   [
+    6,
+    6,
+    6,
+    6,
+    4,
+    2,
+    1
+   ],
+   [
+    7,
+    7,
+    7,
+    6,
+    4,
+    3,
+    1
+   ],
+   [
+    7,
+    7,
+    7,
+    7,
+    5,
+    3,
+    2
+   ],
+   [
+    8,
+    8,
+    8,
+    8,
+    6,
+    4,
+    2
+   ],
+   [
+    9,
+    9,
+    8,
+    8,
+    6,
+    4,
+    2
+   ],
+   [
+    9,
+    9,
+    9,
+    8,
+    7,
+    5,
+    2
+   ]
+  ]
+ },
+ "xp_grenze": {
+  "bg1": 161000,
+  "sod": 500000
+ },
+ "schwaechen": {
+  "spalten": [
+   "Feuer",
+   "Kälte",
+   "Elektrizität",
+   "Säure",
+   "Mag. Feuer",
+   "Mag. Kälte",
+   "Gift",
+   "Hieb",
+   "Stich",
+   "Wucht",
+   "Geschoss"
+  ],
+  "kreaturen": [
+   {
+    "name": "Aec'Letec",
+    "werte": [
+     -100,
+     -50,
+     -100,
+     null,
+     -50,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Angst",
+    "werte": [
+     null,
+     -85,
+     null,
+     -70,
+     -10,
+     -85,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Ankheg",
+    "werte": [
+     -25,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Ashirukuru",
+    "werte": [
+     -90,
+     -90,
+     -90,
+     -90,
+     -90,
+     -90,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Behelmter Alp",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100
+    ]
+   },
+   {
+    "name": "Blauer Mykonide",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Blinder Albino-Wyrmling",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Brennendes Skelett",
+    "werte": [
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     -100,
+     -50,
+     -50,
+     null,
+     -90
+    ]
+   },
+   {
+    "name": "Bronzewächter",
+    "werte": [
+     -127,
+     null,
+     -50,
+     null,
+     -127,
+     null,
+     -100,
+     -50,
+     -50,
+     null,
+     -80
+    ]
+   },
+   {
+    "name": "Cornugon",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Dämonenritter",
+    "werte": [
+     -85,
+     -85,
+     -85,
+     -85,
+     -85,
+     -85,
+     null,
+     -10,
+     -10,
+     -10,
+     -10
+    ]
+   },
+   {
+    "name": "Darskhelin",
+    "werte": [
+     -100,
+     -100,
+     -100,
+     -100,
+     -100,
+     -100,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Dunkler Baumhirte",
+    "werte": [
+     25,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Düsterschrecken",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Erfüllter Gruftschrecken",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Erinyen",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Ettin-Geist",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Ewig wachsamer Wächter",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Fleischgolem",
+    "werte": [
+     null,
+     -100,
+     -125,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Geisterspinne",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Gepanzertes Skelett",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     -100,
+     -50,
+     -50,
+     null,
+     -90
+    ]
+   },
+   {
+    "name": "Ghul",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Grael",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -30
+    ]
+   },
+   {
+    "name": "Grauschlick",
+    "werte": [
+     -100,
+     -100,
+     null,
+     null,
+     -100,
+     -100,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Grüne Abishai",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Grüner Schleim",
+    "werte": [
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100
+    ]
+   },
+   {
+    "name": "Grünschleim",
+    "werte": [
+     null,
+     -50,
+     -100,
+     null,
+     null,
+     -50,
+     -100,
+     -30,
+     -100,
+     -30,
+     -85
+    ]
+   },
+   {
+    "name": "Habsucht",
+    "werte": [
+     -10,
+     -10,
+     -10,
+     -10,
+     -10,
+     -10,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Halatathlaer",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Hamatula",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Höherer Düsterschrecken",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Höherer Ghul",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Höherer Schatten",
+    "werte": [
+     null,
+     -100,
+     null,
+     -100,
+     null,
+     -100,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Höllenkatze",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Illaruel",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "In Blut getränkt",
+    "werte": [
+     null,
+     null,
+     -50,
+     null,
+     null,
+     null,
+     -100,
+     -20,
+     -90,
+     -20,
+     -90
+    ]
+   },
+   {
+    "name": "Junger Vampir",
+    "werte": [
+     null,
+     -50,
+     -50,
+     null,
+     null,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Kaldran, der Bär",
+    "werte": [
+     null,
+     -100,
+     -100,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Kälte-Gruftschrecken",
+    "werte": [
+     25,
+     -100,
+     -100,
+     null,
+     25,
+     -100,
+     -100,
+     -10,
+     -20,
+     null,
+     -20
+    ]
+   },
+   {
+    "name": "Knochenfledermaus",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     -100,
+     -50,
+     -50,
+     null,
+     -90
+    ]
+   },
+   {
+    "name": "Knochenscheusal",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Korlaszs Vertrauter",
+    "werte": [
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     -35,
+     -35,
+     null,
+     -35
+    ]
+   },
+   {
+    "name": "Kreuzritter-Ritter",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Kriegerskelett",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     -40,
+     -50,
+     null,
+     -60
+    ]
+   },
+   {
+    "name": "Lemure",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Lendarn",
+    "werte": [
+     -70,
+     null,
+     -20,
+     null,
+     -70,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Luftgestalt",
+    "werte": [
+     -30,
+     -30,
+     -30,
+     -30,
+     -30,
+     -30,
+     null,
+     null,
+     null,
+     null,
+     -70
+    ]
+   },
+   {
+    "name": "Mumie",
+    "werte": [
+     25,
+     -100,
+     -40,
+     -100,
+     25,
+     -100,
+     -100,
+     -50,
+     -50,
+     -50,
+     -80
+    ]
+   },
+   {
+    "name": "Neo-Otyugh",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -10,
+     -10,
+     -10,
+     -100
+    ]
+   },
+   {
+    "name": "Ockergallert",
+    "werte": [
+     null,
+     -50,
+     null,
+     null,
+     null,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     -100
+    ]
+   },
+   {
+    "name": "Orleth Schwarzfinger",
+    "werte": [
+     null,
+     -20,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Otyugh",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -5,
+     -5,
+     -5,
+     -100
+    ]
+   },
+   {
+    "name": "Phoenix-Wache",
+    "werte": [
+     -120,
+     50,
+     -50,
+     null,
+     -100,
+     100,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Ratte",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -90,
+     -90,
+     -90,
+     -90
+    ]
+   },
+   {
+    "name": "Rote Abishai",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Roter Mykonide",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Schatten",
+    "werte": [
+     null,
+     -100,
+     null,
+     -100,
+     null,
+     -100,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Schattenerscheinung",
+    "werte": [
+     -90,
+     -90,
+     -90,
+     -90,
+     -90,
+     -90,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Schattenhafte Seele",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Schicksalswache",
+    "werte": [
+     -50,
+     -50,
+     null,
+     null,
+     -51,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     -100
+    ]
+   },
+   {
+    "name": "Schlachtenschreck",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100
+    ]
+   },
+   {
+    "name": "Schneetroll",
+    "werte": [
+     50,
+     -50,
+     null,
+     null,
+     50,
+     -50,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Schreckenswolf",
+    "werte": [
+     null,
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Schreier",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Schwarze Abishai",
+    "werte": [
+     -100,
+     -50,
+     null,
+     null,
+     -100,
+     -50,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Schwertskelett",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     -100,
+     -50,
+     -50,
+     null,
+     -90
+    ]
+   },
+   {
+    "name": "Sirene",
+    "werte": [
+     -50,
+     -50,
+     -50,
+     -50,
+     -50,
+     -50,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Skelett",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     -50,
+     -50,
+     null,
+     -90
+    ]
+   },
+   {
+    "name": "Skelett-Bogenschütze",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     -100,
+     -50,
+     -50,
+     null,
+     -90
+    ]
+   },
+   {
+    "name": "Skelett-Magier",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     -100,
+     -50,
+     -50,
+     null,
+     -90
+    ]
+   },
+   {
+    "name": "Spaltungsschleim",
+    "werte": [
+     null,
+     -50,
+     -100,
+     null,
+     null,
+     -50,
+     -100,
+     -30,
+     -100,
+     -30,
+     -85
+    ]
+   },
+   {
+    "name": "Steingolem",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Steinschlange",
+    "werte": [
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     -100,
+     -75,
+     -75,
+     null,
+     -75
+    ]
+   },
+   {
+    "name": "Stolz",
+    "werte": [
+     -10,
+     -10,
+     -10,
+     -10,
+     -10,
+     -10,
+     null,
+     -10,
+     -10,
+     -10,
+     -10
+    ]
+   },
+   {
+    "name": "Therli",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -5,
+     -5,
+     -5,
+     -5
+    ]
+   },
+   {
+    "name": "Todesalb",
+    "werte": [
+     null,
+     -100,
+     null,
+     -100,
+     null,
+     -100,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Turalynn",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Unsichtbarer Pirscher",
+    "werte": [
+     -30,
+     -30,
+     -30,
+     -30,
+     -30,
+     -30,
+     -100,
+     null,
+     null,
+     null,
+     -80
+    ]
+   },
+   {
+    "name": "Vampirwolf",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Wächter von Tempus",
+    "werte": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     -50,
+     -50,
+     null,
+     -95
+    ]
+   },
+   {
+    "name": "Watschelnder Komposthaufen",
+    "werte": [
+     -100,
+     -50,
+     -127,
+     null,
+     -100,
+     -50,
+     -100,
+     -50,
+     -50,
+     -100,
+     -50
+    ]
+   },
+   {
+    "name": "Winterwolf",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "name": "Zerfleddertes Skelett",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     -100,
+     -100,
+     -50,
+     -50,
+     null,
+     -90
+    ]
+   },
+   {
+    "name": "Zombie",
+    "werte": [
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null,
+     -100,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "hinweis": "Prozentwerte verändern den erlittenen Schaden: −100 % = immun, unter −100 % = der Schaden heilt, positive Werte = verwundbar. Leere Felder = normaler Schaden."
+ },
+ "zweiklassig": [
+  "Nur Menschen können zweiklassig werden.",
+  "Die alte Klasse braucht mindestens 15 im Primärattribut, die neue mindestens 17.",
+  "Die Fähigkeiten der alten Klasse sind gesperrt, bis die neue Klasse die alte Stufe um 1 übertrifft.",
+  "Nicht möglich für Barden, Paladine, Mönche, Hexenmeister und Schamanen; die meisten Kits sind ausgeschlossen."
+ ],
+ "mehrklassig": [
+  "Nur Nicht-Menschen können mehrklassig sein – welche Kombinationen gehen, zeigt der Planer je Volk.",
+  "Erfahrung wird gleichmäßig auf alle Klassen verteilt; Trefferpunkte werden gemittelt.",
+  "Kombinationen mit Dieb dürfen nur leichte Rüstung tragen, um Diebesfähigkeiten zu nutzen; Magier können in Rüstung nicht zaubern (Ausnahme: Elfenkettenhemd)."
+ ]
+}

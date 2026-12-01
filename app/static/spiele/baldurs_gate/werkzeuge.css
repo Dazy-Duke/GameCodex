@@ -1,0 +1,26 @@
+.wz-tabs{gap:8px}
+.wz-tabs .chip,.wz-chips .chip{text-decoration:none}
+.wz-form{display:flex;flex-wrap:wrap;gap:14px;margin:14px 0}
+.wz-form label,.wz-a{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)}
+.wz-form .mx-sel,.wz-form .mx-input{min-width:200px;color:var(--text)}
+.wz-attr{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.wz-a em{font-style:normal;color:var(--gold);font-size:11px}
+.wz-ai{display:flex;gap:6px}.wz-ai .mx-input{min-width:0;width:100%;color:var(--text)}.wz-ai .wz-x{width:80px;flex:0 0 80px}
+.wz-check{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.wz-check span{padding:6px 10px;border-radius:8px;font-size:13px;border:1px solid var(--line)}
+.wz-check .ok{background:#2f5a2a55;border-color:#5f9a4a}.wz-check .warn{background:#7a2a1a55;border-color:#c0603c}.wz-check .info{background:#4a3a1a55;border-color:#9a7a3a}
+.wz-h3{font-size:18px;margin:18px 0 10px}
+.wz-slots{display:flex;flex-wrap:wrap;gap:8px}.wz-slots span{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:flex;flex-direction:column;align-items:center;min-width:64px}
+.wz-slots small{color:var(--muted);font-size:11px}.wz-slots b{font-size:20px}
+.wz-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.wz-two ul{margin:8px 0;padding-left:18px;line-height:1.6}
+.wz-tw{overflow:auto;border:1px solid var(--line);border-radius:12px;margin-top:12px;max-height:70vh}
+.wz-t{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.wz-t th{position:sticky;top:0;background:var(--card2);text-align:left;padding:9px 12px;font-weight:600;white-space:nowrap;border-bottom:1px solid var(--line);z-index:1}
+.wz-t td{padding:7px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.wz-t tbody tr:hover td{background:var(--card2)}
+.wz-t th.srt{cursor:pointer}.wz-t th.srt.on{color:var(--gold)}
+.wz-sw td:first-child{font-weight:600}
+.vw{color:#ff9a6a;font-weight:600}.res{color:#c9b98f}.imm{color:#7fc8ff;font-weight:600}.heal{color:#7be07a;font-weight:600}
+.wz-q{margin-top:10px;width:320px;color:var(--text)}
+.wz-q2{font-size:12px}
+@media(max-width:900px){.wz-two{grid-template-columns:1fr}}

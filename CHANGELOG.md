@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.4.1 – 01.12.2026
+- Baldur's Gate: neue Seite „Charakterplaner & Tabellen“ – Charakterplaner (Volk, Klasse inkl. mehrklassig, Gesinnung, Attribute mit Voraussetzungs-Check, ETW0, Rettungswürfe, EP, Zauberplätze, Zweiklassen-Prüfung), Attribut- und Rufauswirkungen, Klassentabellen (Stufe 1–20) und Schwächen-Tabelle mit 84 Kreaturen (Suche, Sortierung).
+- Baldur's Gate: neue Checkliste „Folianten & Handbücher“ (6 Attributbücher mit Fundgebiet, auf der Karte markiert).
+
 ## 1.4.0 – 01.12.2026
 - Neues Spiel: Baldur's Gate: Enhanced Edition – Infoseite (PS4, Xbox One/Series), Trophäenleitfaden mit allen 55 Trophäen, Roadmap, Entscheidungs-Paaren und trophies.de-Link, Checkliste „Gebiete & Begleiter“ (48 Gebiete der Schwertküste mit Gebietsnummer, 29 Begleiter, 16 Trophäen-Quests, Zähler) und drei interaktive Karten (Schwertküste, Drachenspeer und Baldurs Tor aus Siege of Dragonspear, achtfach hochskaliert, alles vorplatziert).
 

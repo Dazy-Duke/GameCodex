@@ -44,6 +44,7 @@ spiel = {
     'module': [
         {'id': 'trophaeen', 'titel': 'Trophäenleitfaden', 'kicker': 'Leitfaden', 'text': 'Alle 55 Trophäen mit Roadmap, Entscheidungs-Paaren und Tipps – Fortschritt automatisch aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Gebiete & Begleiter', 'kicker': 'Checkliste', 'text': 'Alle Gebiete der Schwertküste mit Gebietsnummer, alle Begleiter mit Fundort, Entscheidungs-Quests und Zähler.', 'url': 'sammeln.html'},
+        {'id': 'werkzeuge', 'titel': 'Charakterplaner & Tabellen', 'kicker': 'Werkzeuge', 'text': 'Charakterplaner mit Voraussetzungs-Check, Attribut- und Rufauswirkungen, Klassentabellen (EP, ETW0, Rettungswürfe, Zauberplätze) und Schwächen-Tabelle der Kreaturen.', 'url': 'werkzeuge.html'},
         {'id': 'bildkarte', 'titel': 'Interaktive Karte', 'kicker': 'Karte', 'text': 'Schwertküste, Drachenspeer und Baldurs Tor als zoombare Karten – Gebiete, Begleiter und Quests vorplatziert, eigene Marker setzen.', 'url': 'karte.html'},
     ],
 }
@@ -148,11 +149,22 @@ quests = [
     E('q_teleskop', 'Teleskop (Halle der Wunder)', 'Baldurs Tor, nachts.', '„Master Thief“.', 'Baldurs Tor', bei('baldurs_tor', 14, -6)),
 ]
 
+folianten = [
+    E('f_kon', 'Handbuch der Gesundheit', 'Leuchtturm-Gebiet – Behälter in AR3601.', '+1 Konstitution', 'Leuchtturm', bei('leuchtturm', -6, 6)),
+    E('f_str', 'Handbuch der körperlichen Ertüchtigung', 'Kerzenburg – verschlossener Behälter in AR2615.', '+1 Stärke', 'Kerzenburg', bei('kerzenburg', 6, 6)),
+    E('f_dex', 'Handbuch des schnellen Handelns', 'Baldurs Tor – Behälter in AR0153.', '+1 Geschicklichkeit', 'Baldurs Tor', bei('baldurs_tor', -14, -4)),
+    E('f_int', 'Leitfaden des klaren Denkens', 'Baldurs Tor – Behälter in AR0138.', '+1 Intelligenz', 'Baldurs Tor', bei('baldurs_tor', -4, -10)),
+    E('f_cha', 'Leitfaden der Führungsstärke und Einflussnahme', 'Gnollfestung – Behälter in AR5102.', '+1 Charisma', 'Gnollfestung', bei('gnollfestung', 8, 2)),
+    E('f_wis', 'Leitfaden der Einsicht', 'Durlags Turm – Behälter in AR0504.', '+1 Weisheit', 'Durlags Turm', bei('durlag', -6, 6)),
+]
+
 kategorien = [
     {'id': 'gebiete', 'name': 'Gebiete der Schwertküste', 'kurz': 'G', 'farbe': '#e3c27a', 'trophaee': None, 'quelle': "Baldur's Gate Wiki „World Map“ (CC BY-SA), Kartenvorlage",
      'beschreibung': 'Alle Gebiete der Weltkarte mit der Nummer aus der Kartenvorlage. Abhaken, sobald besucht. Deutsche Namen teils sinngemäß, englisches Original dahinter.', 'eintraege': gebiete},
     {'id': 'begleiter', 'name': 'Begleiter', 'kurz': 'B', 'farbe': '#7fc8ff', 'trophaee': 'All the Options', 'quelle': 'trophies.de, eigene Zusammenstellung',
      'beschreibung': 'Wo du die Begleiter findest. Für „All the Options“ müssen Neera, Dorn und Rasaad gleichzeitig in der Gruppe sein.', 'eintraege': begleiter},
+    {'id': 'folianten', 'name': 'Folianten & Handbücher', 'kurz': 'F', 'farbe': '#b48cff', 'trophaee': None, 'quelle': 'baldursgateee.th.gl (Gebiets- und Behälterangaben)',
+     'beschreibung': 'Die sechs Bücher, die je ein Attribut dauerhaft um 1 erhöhen. Angegeben ist das Gebiet mit Innenraum-Nummer – der Marker sitzt auf dem zugehörigen Gebiet der Weltkarte.', 'eintraege': folianten},
     {'id': 'quests', 'name': 'Trophäen-Quests', 'kurz': 'Q', 'farbe': '#e06a5c', 'trophaee': None, 'quelle': 'trophies.de-Leitfaden (sinngemäß)',
      'beschreibung': 'Quests mit Trophäen – vor allem die Entscheidungen, bei denen du vorher speichern solltest.', 'eintraege': quests},
     {'id': 'zaehler', 'name': 'Zähler', 'typ': 'zaehler', 'untertitel': 'Fleiß-Trophäen hochzählen',

@@ -1078,6 +1078,107 @@
    ]
   },
   {
+   "id": "folianten",
+   "name": "Folianten & Handbücher",
+   "kurz": "F",
+   "farbe": "#b48cff",
+   "trophaee": null,
+   "quelle": "baldursgateee.th.gl (Gebiets- und Behälterangaben)",
+   "beschreibung": "Die sechs Bücher, die je ein Attribut dauerhaft um 1 erhöhen. Angegeben ist das Gebiet mit Innenraum-Nummer – der Marker sitzt auf dem zugehörigen Gebiet der Weltkarte.",
+   "eintraege": [
+    {
+     "id": "f_kon",
+     "name": "Handbuch der Gesundheit",
+     "ort": "Leuchtturm-Gebiet – Behälter in AR3601.",
+     "hinweis": "+1 Konstitution",
+     "marker": true,
+     "region": "Leuchtturm",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2633,
+      "y": 0.6043,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "f_str",
+     "name": "Handbuch der körperlichen Ertüchtigung",
+     "ort": "Kerzenburg – verschlossener Behälter in AR2615.",
+     "hinweis": "+1 Stärke",
+     "marker": true,
+     "region": "Kerzenburg",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2833,
+      "y": 0.4453,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "f_dex",
+     "name": "Handbuch des schnellen Handelns",
+     "ort": "Baldurs Tor – Behälter in AR0153.",
+     "hinweis": "+1 Geschicklichkeit",
+     "marker": true,
+     "region": "Baldurs Tor",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.3833,
+      "y": 0.1527,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "f_int",
+     "name": "Leitfaden des klaren Denkens",
+     "ort": "Baldurs Tor – Behälter in AR0138.",
+     "hinweis": "+1 Intelligenz",
+     "marker": true,
+     "region": "Baldurs Tor",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4,
+      "y": 0.145,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "f_cha",
+     "name": "Leitfaden der Führungsstärke und Einflussnahme",
+     "ort": "Gnollfestung – Behälter in AR5102.",
+     "hinweis": "+1 Charisma",
+     "marker": true,
+     "region": "Gnollfestung",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2433,
+      "y": 0.8868,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "f_wis",
+     "name": "Leitfaden der Einsicht",
+     "ort": "Durlags Turm – Behälter in AR0504.",
+     "hinweis": "+1 Weisheit",
+     "marker": true,
+     "region": "Durlags Turm",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.78,
+      "y": 0.7443,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    }
+   ]
+  },
+  {
    "id": "quests",
    "name": "Trophäen-Quests",
    "kurz": "Q",
