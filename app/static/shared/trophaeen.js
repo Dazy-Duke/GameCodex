@@ -140,9 +140,9 @@
     items.forEach(function (t) {
       var p = psnOf(t.id), d = isDone(t), m = man()[t.id];
       var name = (p && p.name) || t.name, desc = (p && p.detail) || t.beschreibung;
-      var icon = p && p.icon ? '<img src="' + esc(p.icon) + '" alt="" loading="lazy">' : (xb ? '<span class="tbadge gs">' + (t.gs ? t.gs + 'G' : 'G') + '</span>' : GC.ticon(t.stufe, 52, 'gross'));
+      var icon = p && p.icon ? '<img src="' + esc(p.icon) + '" alt="" loading="lazy">' : (xb ? GC.gicon(46) : GC.ticon(t.stufe, 52, 'gross'));
       var tags = [];
-      tags.push(xb ? '<span class="tier gs">' + (t.gs ? t.gs + ' G' : 'Erfolg') + '</span>' : '<span class="tier ' + t.stufe + '">' + GC.ticon(t.stufe, 16) + STUFEN[t.stufe] + '</span>');
+      tags.push(xb ? '<span class="tier gs">' + GC.gicon(16) + (t.gs ? t.gs + ' G' : 'Erfolg') + '</span>' : '<span class="tier ' + t.stufe + '">' + GC.ticon(t.stufe, 16) + STUFEN[t.stufe] + '</span>');
       if (t.verpassbar) tags.push('<span class="tag warn">Verpassbar</span>');
       if (t.geheim) tags.push('<span class="tag">Geheim</span>');
       if (t.kategorie) tags.push('<span class="tag">' + esc(t.kategorie) + '</span>');

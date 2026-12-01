@@ -1,0 +1,301 @@
+{
+ "kategorien": [
+  {
+   "id": "staedte",
+   "name": "Hauptstädte",
+   "kurz": "♜",
+   "farbe": "#f2efe6",
+   "orte": [
+    {
+     "id": "o_einsamkeit",
+     "name": "Einsamkeit",
+     "text": "Hauptstadt von Haafingar – Blauer Palast, Bardenakademie, kaiserliche Legion.",
+     "region": "Haafingar",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.3425,
+      "y": 0.0956,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_windhelm",
+     "name": "Windhelm",
+     "text": "Hauptstadt von Ostmarsch – Palast der Könige, Ulfric Sturmmantel.",
+     "region": "Ostmarsch",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.77,
+      "y": 0.2836,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_weisslauf",
+     "name": "Weißlauf",
+     "text": "Hauptstadt von Weißlauf – Drachenfeste, Jorrvaskr (Gefährten).",
+     "region": "Weißlauf",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4925,
+      "y": 0.3987,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_markarth",
+     "name": "Markarth",
+     "text": "Hauptstadt des Reach – Festung Unterstein, Cidhna-Mine.",
+     "region": "Reach",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.1075,
+      "y": 0.3744,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_rifton",
+     "name": "Rifton",
+     "text": "Hauptstadt des Rift – Diebesgilde in der Zisterne, Tempel der Mara.",
+     "region": "Rift",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.9,
+      "y": 0.6629,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_winterfeste",
+     "name": "Winterfeste",
+     "text": "Hauptstadt von Winterfeste – Akademie von Winterfeste.",
+     "region": "Winterfeste",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.7188,
+      "y": 0.0989,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_daemmerstern",
+     "name": "Dämmerstern",
+     "text": "Hauptstadt des Pale – Hafenstadt, Zuflucht der Dunklen Bruderschaft.",
+     "region": "Pale",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.5387,
+      "y": 0.1037,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_morthal",
+     "name": "Morthal",
+     "text": "Hauptstadt von Hjaalmarsch – Sumpfstadt.",
+     "region": "Hjaalmarsch",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.3887,
+      "y": 0.2026,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_falkenring",
+     "name": "Falkenring",
+     "text": "Hauptstadt von Falkenring – Friedhof, Zuflucht der Dunklen Bruderschaft in der Nähe.",
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.3925,
+      "y": 0.6402,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    }
+   ]
+  },
+  {
+   "id": "doerfer",
+   "name": "Dörfer & Orte",
+   "kurz": "⌂",
+   "farbe": "#c9b98f",
+   "orte": [
+    {
+     "id": "o_flusswald",
+     "name": "Flusswald",
+     "text": "Erstes Dorf nach dem Prolog – Harte Arbeit, Alvor und Gerdur.",
+     "region": "Weißlauf",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.5075,
+      "y": 0.5227,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_helgen",
+     "name": "Helgen",
+     "text": "Startpunkt (Entfesselt).",
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.5225,
+      "y": 0.6159,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_ivarstatt",
+     "name": "Ivarstatt",
+     "text": "Start der 7.000 Stufen nach Hoch-Hrothgar.",
+     "region": "Rift",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.6625,
+      "y": 0.5592,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_hrothgar",
+     "name": "Hoch-Hrothgar",
+     "text": "Sitz der Graubärte am Hals der Welt.",
+     "region": "Weißlauf",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.6,
+      "y": 0.4862,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_rorikstatt",
+     "name": "Rorikstatt",
+     "text": "Handelsdorf zwischen Weißlauf und Markarth.",
+     "region": "Weißlauf",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.2963,
+      "y": 0.3663,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_karthwasten",
+     "name": "Karthwasten",
+     "text": "Minendorf im Reach.",
+     "region": "Reach",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.1988,
+      "y": 0.2853,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_drachenbruegge",
+     "name": "Drachenbrügge",
+     "text": "Dorf an der Brücke südlich von Einsamkeit.",
+     "region": "Haafingar",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.2625,
+      "y": 0.1621,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "o_akademie",
+     "name": "Akademie von Winterfeste",
+     "text": "Magiergilde – Torwächter, Das Auge von Magnus.",
+     "region": "Winterfeste",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.7406,
+      "y": 0.1135,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    }
+   ]
+  },
+  {
+   "id": "solstheim",
+   "name": "Solstheim",
+   "kurz": "S",
+   "farbe": "#a9d4c4",
+   "orte": [
+    {
+     "id": "o_rabenfels",
+     "name": "Rabenfels",
+     "text": "Hafenstadt – Ankunft auf Solstheim, Severin-Gut (Rabenfels-Eigentümer).",
+     "region": "Solstheim",
+     "pos": {
+      "k": "solstheim",
+      "x": 0.8065,
+      "y": 0.7737,
+      "ca": true
+     },
+     "karte": "solstheim"
+    },
+    {
+     "id": "o_tempel_miraak",
+     "name": "Tempel des Miraak",
+     "text": "Dragonborn-Hauptquest, Schwarzes Buch „Wachträume“.",
+     "region": "Solstheim",
+     "pos": {
+      "k": "solstheim",
+      "x": 0.496,
+      "y": 0.4156,
+      "ca": true
+     },
+     "karte": "solstheim"
+    },
+    {
+     "id": "o_tel_mithryn",
+     "name": "Tel Mithryn",
+     "text": "Neloths Pilzturm.",
+     "region": "Solstheim",
+     "pos": {
+      "k": "solstheim",
+      "x": 0.875,
+      "y": 0.5836,
+      "ca": true
+     },
+     "karte": "solstheim"
+    },
+    {
+     "id": "o_skaal",
+     "name": "Skaal-Dorf",
+     "text": "Baldor Eisenschnitzer – Stahlrim-Schmieden.",
+     "region": "Solstheim",
+     "pos": {
+      "k": "solstheim",
+      "x": 0.6694,
+      "y": 0.2918,
+      "ca": true
+     },
+     "karte": "solstheim"
+    }
+   ]
+  }
+ ]
+}

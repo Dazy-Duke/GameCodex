@@ -44,7 +44,7 @@ main{max-width:1480px;margin:0 auto;padding:36px 40px 60px}
 .ph b{font-size:20px;line-height:1.15}
 .ph small{color:var(--muted);margin-top:6px}
 .pl{position:absolute;top:10px;left:10px;right:10px;display:flex;flex-wrap:wrap;gap:5px}
-.pill{display:inline-flex;align-items:center;gap:5px}.pill img.ticon{position:static!important;inset:auto!important;width:15px!important;height:15px!important;object-fit:contain!important;border-radius:0!important;opacity:1!important;filter:none!important}.pill .tbadge{display:inline-flex;vertical-align:-3px}
+.pill{display:inline-flex;align-items:center;gap:5px}.pill svg.gicon{flex:0 0 auto}.pill img.ticon{position:static!important;inset:auto!important;width:15px!important;height:15px!important;object-fit:contain!important;border-radius:0!important;opacity:1!important;filter:none!important}.pill .tbadge{display:inline-flex;vertical-align:-3px}
 .pill{font-size:11.5px;font-weight:700;padding:4px 9px;white-space:nowrap;border-radius:999px;background:rgba(11,12,15,.78);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12)}
 .pill.a{color:var(--acc2)}
 .meta b{display:block;font-weight:700}
@@ -119,7 +119,7 @@ code{background:var(--bg);padding:2px 6px;border-radius:6px}
 
 <script src="/shared/gc.js"></script>
 <script>
-if(!GC.ticon)GC.ticon=function(){return '';}; // falls der Browser noch eine ältere gc.js im Cache hat
+if(!GC.ticon)GC.ticon=function(){return '';};if(!GC.gicon)GC.gicon=function(){return 'G';}; // falls der Browser noch eine ältere gc.js im Cache hat
 
 (function(){
   'use strict';
@@ -132,7 +132,9 @@ if(!GC.ticon)GC.ticon=function(){return '';}; // falls der Browser noch eine äl
     var el=document.getElementById('grid'); el.innerHTML='';
     list.forEach(function(g){
       var a=document.createElement('a'); a.className='game'; a.href='/spiel/'+g.id+'/';
-      var pv=g.versionen.length?'<span class="pill">'+GC.ticon('platin',14)+' '+g.platin_anzahl+'/'+g.versionen.length+'</span>':'';
+      var vps=g.versionen.filter(function(v){return v.art!=='erfolge';}),vxb=g.versionen.filter(function(v){return v.art==='erfolge';});
+      var pv=(vps.length?'<span class="pill" title="Platin (PlayStation-Versionen)">'+GC.ticon('platin',14)+' '+vps.filter(function(v){return v.platin;}).length+'/'+vps.length+'</span>':'')+
+        (vxb.length?'<span class="pill" title="Voller Gamerscore (Xbox-Versionen)">'+GC.gicon(14)+' '+vxb.filter(function(v){return v.platin;}).length+'/'+vxb.length+'</span>':'');
       var gw=g.gwint?'<span class="pill a">Gwint '+g.gwint.gesammelt+'/'+g.gwint.gesamt+'</span>':(g.sammeln?'<span class="pill a">Sammeln '+g.sammeln.erledigt+'/'+g.sammeln.gesamt+'</span>':'');
       var tr=g.trophaeen?'<span class="pill">'+GC.ticon('gold',14)+' '+g.trophaeen.erledigt+'/'+g.trophaeen.gesamt+'</span>':'';
       var pct=g.trophaeen?Math.round(100*g.trophaeen.erledigt/g.trophaeen.gesamt):(g.gwint?Math.round(100*g.gwint.gesammelt/g.gwint.gesamt):0);

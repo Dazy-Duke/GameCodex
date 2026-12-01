@@ -49,3 +49,9 @@ GC.ticon=function(stufe,px,cls){
   return '<img class="ticon '+(cls||'')+'" src="/psn-icon/'+stufe+'?groesse='+(px>64?128:px>32?64:32)+'" width="'+px+'" height="'+px+'" alt="'+stufe+'" '+
     'onerror="this.outerHTML=\'<span class=&quot;tbadge '+stufe+'&quot; style=&quot;width:'+px+'px;height:'+px+'px;font-size:'+Math.round(px*.4)+'px&quot;>'+b+'</span>\'">';
 };
+
+// Gamerscore-Symbol (eigene Zeichnung: Kreis mit „G“) für Xbox-Versionen
+GC.gicon=function(px){
+  return '<svg class="gicon" width="'+px+'" height="'+px+'" viewBox="0 0 24 24" aria-label="Gamerscore" role="img"><circle cx="12" cy="12" r="11" fill="#107c10" stroke="#9be08f" stroke-width="1.2"/>'+
+    '<path d="M16.6 9.2A5.3 5.3 0 1 0 17.2 13.4H12.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+};

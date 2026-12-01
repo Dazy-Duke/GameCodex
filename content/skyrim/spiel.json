@@ -1,0 +1,135 @@
+{
+ "id": "skyrim",
+ "titel": "The Elder Scrolls V: Skyrim",
+ "kurztitel": "Skyrim",
+ "theme": "skyrim",
+ "genre": "Open-World-Rollenspiel",
+ "entwickler": "Bethesda Game Studios · Bethesda Softworks",
+ "release": "Erschienen am 11.11.2011 · Special Edition 2016 · Anniversary Edition 2021",
+ "plattformen": [
+  "PS3",
+  "PS4",
+  "PS5",
+  "Xbox 360",
+  "Xbox One",
+  "Xbox Series X|S",
+  "PC",
+  "Switch"
+ ],
+ "dlc": [
+  "Dawnguard",
+  "Hearthfire",
+  "Dragonborn"
+ ],
+ "beschreibung": "Himmelsrand steht am Rand eines Bürgerkriegs – und die Drachen kehren zurück. Als Drachenblut verschlingst du ihre Seelen, lernst die Schreie der Stimme und stellst dich Alduin, dem Weltenfresser. Dazwischen warten Gefährten, Akademie, Diebesgilde, Dunkle Bruderschaft, Daedra-Fürsten und über 300 Orte. Die Erweiterungen bringen Vampire (Dawnguard), Hausbau (Hearthfire) und die Insel Solstheim (Dragonborn).",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   76,
+   "Hauptspiel 51 inkl. Platin · DLC 25"
+  ],
+  [
+   "Xbox-Erfolge",
+   75,
+   "1550 Gamerscore (SE/AE)"
+  ],
+  [
+   "Durchgänge",
+   1,
+   "alles in einem Spielstand möglich"
+  ],
+  [
+   "Verpassbar",
+   6,
+   "+ 1 Dawnguard · 2 Hearthfire · 1 Dragonborn"
+  ],
+  [
+   "Spielzeit",
+   "100+ Std.",
+   "für Platin inkl. DLC deutlich mehr"
+  ],
+  [
+   "Online",
+   0
+  ]
+ ],
+ "hinweis": "Ein Durchgang reicht, aber speichere oft und in mehreren Plätzen: Dunkle Bruderschaft (Ciceros Schicksal), Bürgerkrieg (nur eine Seite), „Eins mit den Schatten“ und die Daedra-Artefakte (einige schließen sich gegenseitig aus) sind verpassbar. Werwolf- und Vampir-Talente brauchen getrennte Spielstände.",
+ "cover": {
+  "steam_appid": 489830,
+  "igdb_suche": "The Elder Scrolls V: Skyrim Special Edition"
+ },
+ "igdb_suche": "The Elder Scrolls V: Skyrim",
+ "versionen": [
+  {
+   "id": "ps3",
+   "name": "PS3",
+   "info": "Original · 51 Trophäen inkl. Platin + DLC",
+   "art": "platin"
+  },
+  {
+   "id": "ps4",
+   "name": "PS4 Special Edition",
+   "info": "Eigene Liste · 75 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "ps4vr",
+   "name": "PS4 Skyrim VR",
+   "info": "Eigene Liste · VR-Fassung",
+   "art": "platin"
+  },
+  {
+   "id": "ps5",
+   "name": "PS5 Anniversary Edition",
+   "info": "Eigene Liste · native PS5-Fassung",
+   "art": "platin"
+  },
+  {
+   "id": "x360",
+   "name": "Xbox 360",
+   "info": "Original · 1000 G + DLC-Erfolge",
+   "art": "erfolge",
+   "gamerscore": 1550
+  },
+  {
+   "id": "xone",
+   "name": "Xbox One / Series X|S",
+   "info": "Special/Anniversary Edition · 75 Erfolge · 1550 G",
+   "art": "erfolge",
+   "gamerscore": 1550
+  }
+ ],
+ "bildkarten": [
+  {
+   "id": "himmelsrand",
+   "name": "Himmelsrand"
+  },
+  {
+   "id": "solstheim",
+   "name": "Solstheim (Dragonborn)"
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Trophäenleitfaden",
+   "kicker": "Leitfaden",
+   "text": "Roadmap und alle 76 Trophäen von Hauptspiel, Dawnguard, Hearthfire und Dragonborn – Fortschritt automatisch aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Sammelobjekte",
+   "kicker": "Checkliste",
+   "text": "Findlinge, Daedra-Artefakte, Drachenpriester-Masken, Schwarze Bücher, einzigartige Waffen und Rüstungen sowie Zähler für die Fleiß-Trophäen.",
+   "url": "sammeln.html"
+  },
+  {
+   "id": "bildkarte",
+   "titel": "Interaktive Karte",
+   "kicker": "Karte",
+   "text": "Himmelsrand und Solstheim als zoombare Karten – Städte, Findlinge, Artefakte und Masken vorplatziert, eigene Marker setzen und abhaken.",
+   "url": "karte.html"
+  }
+ ]
+}

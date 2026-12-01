@@ -9,6 +9,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 |---|---|
 | **The Witcher 3: Wild Hunt** | Infoseite mit 6 Versionen (PS4, GOTY, Complete Edition US, PS5, Xbox One, Xbox Series X\|S) · Gwint-Karten (alle Motive, jede Kopie) · Interaktive Originalkarte · Trophäenleitfaden (79 Trophäen) |
 | **Gothic 1 Remake** | Infoseite (PS5, Xbox Series X\|S) · Trophäenleitfaden mit Roadmap (41 Trophäen) · Sammelobjekte (Karten, Fokussteine, Bestiarium, Chromanin, Verwandlungen, Syra, Lektionen, Zähler) · Interaktive Karte mit allen 7 Spielkarten · Truhenschloss-Löser |
+| **The Elder Scrolls V: Skyrim** | Infoseite (PS3, PS4 SE, PS4 VR, PS5 AE, Xbox 360, Xbox One/Series) · Trophäenleitfaden inkl. DLC (76 Trophäen) · Sammelobjekte (Findlinge, Daedra-Artefakte, Masken, Schwarze Bücher, Unikate, Zähler) · Interaktive Karten Himmelsrand & Solstheim |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.
@@ -27,7 +28,7 @@ Container neu. Die vorherige Version bleibt als `app_alt` erhalten und lässt si
 „Image-Version nutzen“ verwirft das Update.
 
 * Ein neues Release entsteht automatisch, sobald die Datei `VERSION` auf `main` geändert wird (GitHub Actions, siehe `.github/workflows/release.yml`).
-* Die großen Bilddateien (Gwint-Karten, Witcher-3-Kartenkacheln) liegen **nicht** im Repository, sondern nur im Container-Image
+* Die großen Bilddateien (Gwint-Karten, Witcher-3-Kartenkacheln, Gothic- und Skyrim-Karten) liegen **nicht** im Repository, sondern nur im Container-Image
   aus der Release-ZIP. Updates aus GitHub nutzen diese Bilder automatisch weiter.
 * Ändern sich die Python-Pakete, installiert der Container sie beim Neustart nach `appdata/gamecodex/pylibs`.
 * Privates Repository? Dann unter **Einstellungen → Updates** ein GitHub-Token (nur Leserechte) eintragen.

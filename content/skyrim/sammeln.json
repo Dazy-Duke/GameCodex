@@ -1,0 +1,1087 @@
+{
+ "spiel": "skyrim",
+ "kategorien": [
+  {
+   "id": "findlinge",
+   "name": "Findlinge",
+   "kurz": "F",
+   "farbe": "#7fc8ff",
+   "trophaee": "Findlinge",
+   "quelle": "TheGamer, segmentnext, Kartenbeschriftung",
+   "beschreibung": "13 Findlinge – alle aktivieren. Die drei Wächtersteine bei Flusswald zählen einzeln.",
+   "eintraege": [
+    {
+     "id": "fl_krieger",
+     "name": "Der Kriegerstein",
+     "ort": "Wächtersteine südlich von Flusswald – am Weg nach Helgen.",
+     "hinweis": "Kampffertigkeiten steigen 20 % schneller.",
+     "marker": true,
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4594,
+      "y": 0.5535,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_magier",
+     "name": "Der Magierstein",
+     "ort": "Wächtersteine südlich von Flusswald.",
+     "hinweis": "Magiefertigkeiten steigen 20 % schneller.",
+     "marker": true,
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4556,
+      "y": 0.5592,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_dieb",
+     "name": "Der Diebesstein",
+     "ort": "Wächtersteine südlich von Flusswald.",
+     "hinweis": "Diebesfertigkeiten steigen 20 % schneller.",
+     "marker": true,
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4631,
+      "y": 0.5592,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_lehrling",
+     "name": "Der Lehrlingsstein",
+     "ort": "Sumpf westlich von Morthal, nördlich der Festung Schneefalke.",
+     "hinweis": "Magicka regeneriert schneller, dafür anfälliger für Magie.",
+     "marker": true,
+     "region": "Hjaalmarsch",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.3556,
+      "y": 0.1669,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_atronach",
+     "name": "Der Atronachstein",
+     "ort": "Ostmarsch, südlich von Windhelm zwischen den heißen Quellen.",
+     "hinweis": "Mehr Magicka und Zauberabsorption, langsamere Regeneration.",
+     "marker": true,
+     "region": "Ostmarsch",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.7594,
+      "y": 0.4571,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_fuerst",
+     "name": "Der Fürstenstein",
+     "ort": "Auf einem Berg östlich von Morthal, nordöstlich des Schreins von Mehrunes Dagon.",
+     "hinweis": "Mehr Rüstung und Magieresistenz.",
+     "marker": true,
+     "region": "Hjaalmarsch",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.475,
+      "y": 0.2172,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_fuerstin",
+     "name": "Der Fürstinnenstein",
+     "ort": "Kleine Insel im Ilinalta-See, nördlich von Falkenring.",
+     "hinweis": "Gesundheit und Ausdauer regenerieren schneller.",
+     "marker": true,
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4012,
+      "y": 0.5389,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_liebende",
+     "name": "Der Liebendenstein",
+     "ort": "Nordöstlich von Markarth, nahe der Liebendenquelle.",
+     "hinweis": "Alle Fertigkeiten steigen 15 % schneller.",
+     "marker": true,
+     "region": "Reach",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.16,
+      "y": 0.3298,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_ritual",
+     "name": "Der Ritualstein",
+     "ort": "Östlich von Weißlauf auf einem Hügel – auch per Weg vom Stall aus.",
+     "hinweis": "Einmal am Tag Tote in der Nähe erheben.",
+     "marker": true,
+     "region": "Weißlauf",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.595,
+      "y": 0.4011,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_schlange",
+     "name": "Der Schlangenstein",
+     "ort": "Auf einer Eisscholle östlich der Akademie von Winterfeste.",
+     "hinweis": "Einmal am Tag Gift-Lähmungszauber.",
+     "marker": true,
+     "region": "Winterfeste",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.8013,
+      "y": 0.0705,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_schatten",
+     "name": "Der Schattenstein",
+     "ort": "Südlich von Rifton, über einen Pfad südwestlich der Stadt.",
+     "hinweis": "Einmal am Tag lange unsichtbar werden.",
+     "marker": true,
+     "region": "Rift",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.8781,
+      "y": 0.7196,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_ross",
+     "name": "Der Rossstein",
+     "ort": "In den Bergen nördlich von Drachenbrügge, nordwestlich der Meridiastatue.",
+     "hinweis": "Mehr Tragkraft, Rüstung bremst nicht.",
+     "marker": true,
+     "region": "Haafingar",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.2469,
+      "y": 0.0875,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "fl_turm",
+     "name": "Der Turmstein",
+     "ort": "Auf einer Klippe zwischen Dämmerstern und Winterfeste, westlich der Akademie.",
+     "hinweis": "Einmal am Tag ein Schloss bis „Experte“ öffnen.",
+     "marker": true,
+     "region": "Winterfeste",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.6281,
+      "y": 0.1037,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    }
+   ]
+  },
+  {
+   "id": "artefakte",
+   "name": "Daedra-Artefakte",
+   "kurz": "D",
+   "farbe": "#e05c5c",
+   "trophaee": "Schnapp' sie dir alle",
+   "quelle": "GIGA, The Elder Scrolls Wiki (CC BY-SA)",
+   "beschreibung": "15 Artefakte für die Trophäe. Die Marker zeigen den Questbeginn bzw. Schrein. Paare mit Wahl: Azuras Stern/Schwarzer Stern und Maske/Bedauernsaxt (je nur eins), Hircine: beide möglich.",
+   "eintraege": [
+    {
+     "id": "da_azura",
+     "name": "Azuras Stern",
+     "ort": "Quest „Der Schwarze Stern“ – Aranea Ienith am Schrein von Azura (südlich von Winterfeste).",
+     "hinweis": "Belohnung, wenn du den Stern Azura zurückgibst. Schließt den Schwarzen Stern aus.",
+     "marker": true,
+     "region": "Winterfeste",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.7269,
+      "y": 0.1564,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_schwarzer_stern",
+     "name": "Der Schwarze Stern",
+     "ort": "Gleiche Quest – den Stern Nelacar in der Akademie übergeben.",
+     "hinweis": "Alternative zu Azuras Stern; zählt für die Trophäe genauso einmal.",
+     "marker": true,
+     "region": "Winterfeste",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.7406,
+      "y": 0.1135,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_clavicus",
+     "name": "Maske von Clavicus Vile",
+     "ort": "Quest „Der beste Freund eines Daedra“ – beginnt in Falkenring (Wache/Schmied Lod, ab Stufe 10).",
+     "hinweis": "Am Ende Barbas zurückgeben → Maske. Schließt die Bedauernsaxt aus.",
+     "marker": true,
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.3925,
+      "y": 0.6402,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_axt",
+     "name": "Die Bedauernsaxt (Rueful Axe)",
+     "ort": "Gleiche Quest – Barbas’ Bitte erfüllen.",
+     "hinweis": "Alternative zur Maske.",
+     "marker": true,
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4,
+      "y": 0.6467,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_ebenerzklinge",
+     "name": "Ebenerzklinge",
+     "ort": "Quest „Die Flüstertür“ – nach Gesprächen in der Drachenfeste von Weißlauf (ab Stufe 20, Jarl Balgruuf).",
+     "hinweis": "Mephala.",
+     "marker": true,
+     "region": "Weißlauf",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.535,
+      "y": 0.3809,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_molag",
+     "name": "Streitkolben von Molag Bal",
+     "ort": "Quest „Das Haus des Schreckens“ – verlassenes Haus in Markarth (Wächter Tyranus, ab Stufe 20).",
+     "hinweis": "",
+     "marker": true,
+     "region": "Reach",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.1075,
+      "y": 0.3744,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_boethiah",
+     "name": "Ebenerzharnisch",
+     "ort": "Quest „Boethiahs Ruf“ – Buch „Boethiahs Beweis“ lesen oder Anhänger ansprechen; Schrein im Osten (ab Stufe 30).",
+     "hinweis": "Ein Gefährte muss geopfert werden.",
+     "marker": true,
+     "region": "Pale",
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_namira",
+     "name": "Ring der Namira",
+     "ort": "Quest „Der Geschmack des Todes“ – Bruder Verulus in der Halle der Toten in Markarth.",
+     "hinweis": "Kannibalismus-Quest; kein Mindestlevel.",
+     "marker": true,
+     "region": "Reach",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.1125,
+      "y": 0.3809,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_daemmerbrecher",
+     "name": "Dämmerbrecher",
+     "ort": "Quest „Im Morgengrauen“ – Meridiastatue westlich von Einsamkeit (ab Stufe 12).",
+     "hinweis": "Leuchtfeuer von Meridia vorher in einer Truhe finden.",
+     "marker": true,
+     "region": "Haafingar",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.2762,
+      "y": 0.111,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_mehrunes",
+     "name": "Mehrunes’ Klinge",
+     "ort": "Quest „Bruchstücke der Vergangenheit“ – Silus Vesuius in Dämmerstern (ab Stufe 20), Schrein östlich von Morthal.",
+     "hinweis": "Silus töten, wenn Mehrunes Dagon es verlangt.",
+     "marker": true,
+     "region": "Pale",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4375,
+      "y": 0.2391,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_vaermina",
+     "name": "Schädel der Verderbnis",
+     "ort": "Quest „Ein lebendiger Albtraum“ – Erandur in Dämmerstern (Taverne „Zum Windigen Gipfel“).",
+     "hinweis": "Erandur am Ende töten. Lässt du ihn leben, bekommst du stattdessen einen Gefährten.",
+     "marker": true,
+     "region": "Pale",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.5387,
+      "y": 0.1037,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_peryite",
+     "name": "Zauberbrecher",
+     "ort": "Quest „Die Rückkehr der Finsternis“ (Peryite) – Kesh der Reine am Peryiteschrein westlich von Karthwasten (ab Stufe 12).",
+     "hinweis": "",
+     "marker": true,
+     "region": "Reach",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.1981,
+      "y": 0.282,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_hircine_ring",
+     "name": "Ring des Hircine",
+     "ort": "Quest „Schicksalstreffen im Mondschein“ – Sinding im Gefängnis von Falkenring.",
+     "hinweis": "Sinding verschonen.",
+     "marker": true,
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.3925,
+      "y": 0.6321,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_hircine_haut",
+     "name": "Haut des Erretters",
+     "ort": "Gleiche Quest – Sinding töten.",
+     "hinweis": "Mit einem Trick bekommst du beides: zuerst Ring, später Sinding töten. Beide zählen.",
+     "marker": true,
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.3862,
+      "y": 0.6353,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_malacath",
+     "name": "Volendrung",
+     "ort": "Quest „Der verfluchte Stamm“ – Atub vor der Orkfestung Largashbur südwestlich von Rifton (ab Stufe 9).",
+     "hinweis": "",
+     "marker": true,
+     "region": "Rift",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.7887,
+      "y": 0.6985,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_sanguine",
+     "name": "Sanguines Rose",
+     "ort": "Quest „Eine denkwürdige Nacht“ – Sam Guevenne in einer Taverne (z. B. „Die Beflaggte Mähre“ in Weißlauf, ab Stufe 14).",
+     "hinweis": "",
+     "marker": true,
+     "region": "Weißlauf",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4975,
+      "y": 0.4052,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_wabbajack",
+     "name": "Wabbajack",
+     "ort": "Quest „Der Geist des Wahnsinns“ – Dervenin im Blauen Palast von Einsamkeit (Nachmittag).",
+     "hinweis": "",
+     "marker": true,
+     "region": "Haafingar",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.3425,
+      "y": 0.0956,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "da_oghma",
+     "name": "Oghma Infinium",
+     "ort": "Quest „Die Entschlüsselung des Übernatürlichen“ – Septimus Signus’ Außenposten auf dem Eis nördlich von Winterfeste (ab Stufe 15).",
+     "hinweis": "Buch nicht sofort lesen, sonst verschwindet es aus dem Inventar – zählt aber trotzdem.",
+     "marker": true,
+     "region": "Winterfeste",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.7269,
+      "y": 0.0178,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    }
+   ]
+  },
+  {
+   "id": "masken",
+   "name": "Drachenpriester-Masken",
+   "kurz": "M",
+   "farbe": "#d6b25e",
+   "trophaee": null,
+   "quelle": "GIGA, UESP",
+   "beschreibung": "Acht benannte Masken plus Holzmaske ergeben Konahrik; Dragonborn bringt vier weitere.",
+   "eintraege": [
+    {
+     "id": "dm_holz",
+     "name": "Holzmaske",
+     "ort": "Labyrinthion, Hjaalmarsch – im Heiligtum von Bromjunaar neben einem Skelett.",
+     "hinweis": "Öffnet den Drachenpriesterschrein in der Vergangenheit.",
+     "marker": true,
+     "region": "Hjaalmarsch",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4313,
+      "y": 0.2431,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "dm_morokei",
+     "name": "Morokei",
+     "ort": "Labyrinthion – Endboss im Inneren.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Hjaalmarsch",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4363,
+      "y": 0.248,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "dm_krosis",
+     "name": "Krosis",
+     "ort": "Schurspitze, Pale – Drachenpriester zusammen mit einem Drachen.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Pale",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.5,
+      "y": 0.1985,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "dm_hevnoraak",
+     "name": "Hevnoraak",
+     "ort": "Valthume, Reach – Quest „Böses im Wartestand“.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Reach",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.2394,
+      "y": 0.4724,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "dm_otar",
+     "name": "Otar",
+     "ort": "Ragnvald, Reach – im Inneren des Grabes.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Reach",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.1169,
+      "y": 0.3096,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "dm_rahgot",
+     "name": "Rahgot",
+     "ort": "Forelhost, Rift – nordöstlich von Rifton in den Bergen.",
+     "hinweis": "Quest „Zerstörung des Drachenkults“.",
+     "marker": true,
+     "region": "Rift",
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "dm_vokun",
+     "name": "Vokun",
+     "ort": "Hochtorruinen westlich von Dämmerstern.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Pale",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.475,
+      "y": 0.0891,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "dm_volsung",
+     "name": "Volsung",
+     "ort": "Volskygge, Haafingar – auf dem Gipfel außen.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Haafingar",
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "dm_nahkriin",
+     "name": "Nahkriin",
+     "ort": "Skuldafn – Hauptquest „Die Wachen des Weltenfressers“.",
+     "hinweis": "Skuldafn ist nur während der Hauptquest erreichbar – Maske unbedingt mitnehmen.",
+     "marker": false,
+     "region": "Hauptquest"
+    },
+    {
+     "id": "dm_konahrik",
+     "name": "Konahrik",
+     "ort": "Labyrinthion – alle acht Masken in der Vergangenheit auf die Büsten legen.",
+     "hinweis": "Benötigt die Holzmaske und alle acht benannten Masken.",
+     "marker": true,
+     "region": "Hjaalmarsch",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.4288,
+      "y": 0.2382,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "dm_ahzidal",
+     "name": "Ahzidal",
+     "ort": "Kolbjorn-Hügelgrab, Solstheim – Quest „Ausgegraben“.",
+     "hinweis": "Dragonborn.",
+     "marker": true,
+     "region": "Solstheim",
+     "karte": "solstheim"
+    },
+    {
+     "id": "dm_dukaan",
+     "name": "Dukaan",
+     "ort": "Weißkamm-Hügelgrab (White Ridge Barrow), Solstheim.",
+     "hinweis": "Dragonborn.",
+     "marker": true,
+     "region": "Solstheim",
+     "karte": "solstheim"
+    },
+    {
+     "id": "dm_zahkriisos",
+     "name": "Zahkriisos",
+     "ort": "Blutskal-Hügelgrab, Solstheim – Rabenfels-Mine.",
+     "hinweis": "Dragonborn.",
+     "marker": true,
+     "region": "Solstheim",
+     "pos": {
+      "k": "solstheim",
+      "x": 0.75,
+      "y": 0.725,
+      "ca": true
+     },
+     "karte": "solstheim"
+    },
+    {
+     "id": "dm_miraak",
+     "name": "Miraaks Maske",
+     "ort": "Apocrypha – nach dem Kampf gegen Miraak.",
+     "hinweis": "Dragonborn, Hauptquest.",
+     "marker": false,
+     "region": "Apocrypha"
+    }
+   ]
+  },
+  {
+   "id": "schwarze_buecher",
+   "name": "Schwarze Bücher",
+   "kurz": "B",
+   "farbe": "#9b7bd6",
+   "trophaee": "Verborgenes Wissen",
+   "quelle": "gamerguides, eXputer, UESP",
+   "beschreibung": "Dragonborn: Fünf von sieben Büchern lesen. Deutsche Titel teils sinngemäß, Originalname in Klammern.",
+   "eintraege": [
+    {
+     "id": "sb_wachtraeume",
+     "name": "Wachträume (Waking Dreams)",
+     "ort": "Tempel des Miraak – Hauptquest.",
+     "hinweis": "Belohnung: einen Talentbaum gegen eine Drachenseele zurücksetzen.",
+     "marker": true,
+     "region": "Solstheim",
+     "pos": {
+      "k": "solstheim",
+      "x": 0.496,
+      "y": 0.4156,
+      "ca": true
+     },
+     "karte": "solstheim"
+    },
+    {
+     "id": "sb_epistolar",
+     "name": "Epistolare Erkenntnis (Epistolary Acumen)",
+     "ort": "Nchardak – Hauptquest „Der Weg des Wissens“ mit Neloth.",
+     "hinweis": "Belohnung: Drachenblut-Kraft, -Flamme oder -Frost.",
+     "marker": true,
+     "region": "Solstheim",
+     "karte": "solstheim"
+    },
+    {
+     "id": "sb_filament",
+     "name": "Faden und Filigran (Filament and Filigree)",
+     "ort": "Kolbjorn-Hügelgrab – Quest „Ausgegraben“ (Ralis Sedarys).",
+     "hinweis": "Belohnung: Geheimnis der Arkana, des Schutzes oder der Stärke.",
+     "marker": true,
+     "region": "Solstheim",
+     "karte": "solstheim"
+    },
+    {
+     "id": "sb_zwielicht",
+     "name": "Das verborgene Zwielicht (The Hidden Twilight)",
+     "ort": "Tel Mithryn – neben dem Stabverzauberer (Quest „Widerwilliger Verwalter“).",
+     "hinweis": "Belohnung: Moras Qual, Moras Segen oder Moras Griff.",
+     "marker": true,
+     "region": "Solstheim",
+     "pos": {
+      "k": "solstheim",
+      "x": 0.875,
+      "y": 0.5836,
+      "ca": true
+     },
+     "karte": "solstheim"
+    },
+    {
+     "id": "sb_regent",
+     "name": "Der fahle Regent (The Sallow Regent)",
+     "ort": "Weißkamm-Hügelgrab (White Ridge Barrow).",
+     "hinweis": "Belohnung: Sucher der Macht, der Schatten oder der Zauberei.",
+     "marker": true,
+     "region": "Solstheim",
+     "karte": "solstheim"
+    },
+    {
+     "id": "sb_wandel",
+     "name": "Die Winde des Wandels (The Winds of Change)",
+     "ort": "Blutskal-Hügelgrab bei Rabenfels.",
+     "hinweis": "Belohnung: Einsicht des Gefährten, des Liebenden oder des Gelehrten.",
+     "marker": true,
+     "region": "Solstheim",
+     "pos": {
+      "k": "solstheim",
+      "x": 0.7581,
+      "y": 0.7339,
+      "ca": true
+     },
+     "karte": "solstheim"
+    },
+    {
+     "id": "sb_legenden",
+     "name": "Unerzählte Legenden (Untold Legends)",
+     "ort": "Benkongerike.",
+     "hinweis": "Belohnung: Bardenwissen, Schwarzmarkt oder Geheimer Diener.",
+     "marker": true,
+     "region": "Solstheim",
+     "karte": "solstheim"
+    }
+   ]
+  },
+  {
+   "id": "waffen",
+   "name": "Einzigartige Waffen",
+   "kurz": "W",
+   "farbe": "#c9d1d9",
+   "trophaee": null,
+   "quelle": "The Elder Scrolls Wiki (CC BY-SA 3.0)",
+   "beschreibung": "Auswahl bekannter Unikate. Deutsche Namen teils sinngemäß, Originalname in Klammern.",
+   "eintraege": [
+    {
+     "id": "uw_klinge_wehklagen",
+     "name": "Klinge des Wehklagens (Blade of Woe)",
+     "ort": "Astrid, Dunkle Bruderschaft – Zuflucht bei Falkenring.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Falkenring"
+    },
+    {
+     "id": "uw_drachenfluch",
+     "name": "Drachenfluch (Dragonbane)",
+     "ort": "Himmelstempel, Reach – Hauptquest „Alduins Mauer“, Altar im Tempel.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Reach"
+    },
+    {
+     "id": "uw_geisterklinge",
+     "name": "Geisterklinge (Ghostblade)",
+     "ort": "Ilinaltas Tiefe am Ilinalta-See.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Falkenring",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.3869,
+      "y": 0.5227,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "uw_wuuthrad",
+     "name": "Wuuthrad",
+     "ort": "Gefährten – Ysgramors Grab („Zu Ehren der Toten“).",
+     "hinweis": "",
+     "marker": false,
+     "region": "Winterfeste"
+    },
+    {
+     "id": "uw_valdr",
+     "name": "Valdrs Glücksdolch",
+     "ort": "Moosmutterhöhle bei Flusswald – Valdr retten.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Falkenring",
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "uw_gauldur",
+     "name": "Amulett des Gauldur",
+     "ort": "Quest „Gefallene Größe“ – Fragmente in Folgunthur, Saarthal und Geirmunds Halle, Abschluss in Reichwasserfels.",
+     "hinweis": "Dazu Gauldur-Schwarzklinge, -Schwarzbogen und -Zorn.",
+     "marker": false,
+     "region": "Reach"
+    },
+    {
+     "id": "uw_nachtigall",
+     "name": "Nachtigallklinge und -bogen",
+     "ort": "Diebesgilde – „Trinität wiederhergestellt“/„Blindflug“ (Wahl am Ende).",
+     "hinweis": "",
+     "marker": false,
+     "region": "Rift"
+    },
+    {
+     "id": "uw_chillrend",
+     "name": "Kühlbrand (Chillrend)",
+     "ort": "Diebesgilde – Mercer Freys Haus „Riftweald“ in Rifton, Quest „Der Trick“.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Rift",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.9038,
+      "y": 0.658,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "uw_magnus",
+     "name": "Stab von Magnus",
+     "ort": "Akademie von Winterfeste – Mzulft, Quest „Der Stab von Magnus“.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Ostmarsch"
+    },
+    {
+     "id": "uw_harkon",
+     "name": "Harkons Schwert",
+     "ort": "Dawnguard – Harkon in der Kathedrale von Burg Volkihar.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Dawnguard"
+    },
+    {
+     "id": "uw_auriel",
+     "name": "Auriels Bogen",
+     "ort": "Dawnguard – Hauptquest in der Kapelle des Auri-El.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Dawnguard"
+    },
+    {
+     "id": "uw_zephyr",
+     "name": "Zephyr",
+     "ort": "Dawnguard – Arkngthamz (Dwemer-Ruine im Reach).",
+     "hinweis": "",
+     "marker": false,
+     "region": "Dawnguard"
+    },
+    {
+     "id": "uw_bloodskal",
+     "name": "Blutskal-Klinge",
+     "ort": "Dragonborn – Blutskal-Hügelgrab.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Solstheim",
+     "pos": {
+      "k": "solstheim",
+      "x": 0.754,
+      "y": 0.7303,
+      "ca": true
+     },
+     "karte": "solstheim"
+    },
+    {
+     "id": "uw_miraak",
+     "name": "Miraaks Schwert und Stab",
+     "ort": "Dragonborn – Apocrypha nach Miraaks Tod.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Solstheim"
+    }
+   ]
+  },
+  {
+   "id": "ruestungen",
+   "name": "Einzigartige Rüstungen",
+   "kurz": "R",
+   "farbe": "#8fb39a",
+   "trophaee": null,
+   "quelle": "The Elder Scrolls Wiki – „Unique Items (Skyrim)“ (CC BY-SA 3.0)",
+   "beschreibung": "Rüstungssets in der Reihenfolge, in der man sie bekommen kann.",
+   "eintraege": [
+    {
+     "id": "ur_alte_goetter",
+     "name": "Rüstung der Alten Götter",
+     "ort": "Cidhna-Mine in Markarth – Quest „Niemand entkommt der Cidhna-Mine“, wenn Madanach entkommt.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Reach",
+     "pos": {
+      "k": "himmelsrand",
+      "x": 0.1,
+      "y": 0.3809,
+      "ca": true
+     },
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "ur_antik_bruderschaft",
+     "name": "Antike Rüstung der Dunklen Bruderschaft",
+     "ort": "Tiefenwald-Schanze – nach Olavas Lesung (Bonus von „Sicherheit durchbrechen“).",
+     "hinweis": "",
+     "marker": true,
+     "region": "Reach",
+     "karte": "himmelsrand"
+    },
+    {
+     "id": "ur_cicero",
+     "name": "Ciceros Gewand",
+     "ort": "Cicero – am Ende der Dunklen Bruderschaft, oder per Taschendiebstahl mit „Perfekte Berührung“.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "ur_narr",
+     "name": "Narrengewand",
+     "ort": "Zuflucht von Dämmerstern (Tisch) oder Ciceros Zimmer in der Zuflucht bei Falkenring.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Pale"
+    },
+    {
+     "id": "ur_falmer",
+     "name": "Falmer-Rüstung",
+     "ort": "Mzinchaleft-Ruinen.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Hjaalmarsch"
+    },
+    {
+     "id": "ur_gildenmeister",
+     "name": "Gildenmeister-Rüstung",
+     "ort": "Diebesgilde – Abschluss von „Unter neuer Führung“.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Rift"
+    },
+    {
+     "id": "ur_linwe",
+     "name": "Linwes Rüstung",
+     "ort": "Linwes Leiche – Sonderauftrag der Diebesgilde.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "ur_nachtigall",
+     "name": "Nachtigallrüstung",
+     "ort": "Beginn von „Trinität wiederhergestellt“.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Rift"
+    },
+    {
+     "id": "ur_bruderschaft",
+     "name": "Rüstung der Dunklen Bruderschaft",
+     "ort": "Nach „Zuflucht“ oder von benannten Mitgliedern.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "ur_diebesgilde",
+     "name": "Diebesgildenrüstung",
+     "ort": "Beginn von „Laut und deutlich“ oder von benannten Gildenmitgliedern.",
+     "hinweis": "Tonilia kann sie nach „Narrenstreich“ verbessern.",
+     "marker": false,
+     "region": "Rift"
+    },
+    {
+     "id": "ur_alt_falmer",
+     "name": "Uralte Falmer-Rüstung",
+     "ort": "Dawnguard – Erzkurat Vyrthur nach „Den Himmel berühren“.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Dawnguard"
+    },
+    {
+     "id": "ur_blackguard",
+     "name": "Blackguard-Rüstung",
+     "ort": "Dragonborn – Vitrine im Keller von Glover Mallorys Haus nach „Bezahlt“.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Solstheim"
+    }
+   ]
+  },
+  {
+   "id": "zaehler",
+   "name": "Zähler",
+   "typ": "zaehler",
+   "untertitel": "Fleiß-Trophäen hochzählen",
+   "beschreibung": "Für Trophäen mit Zielwert – mit + und − mitzählen. Den genauen Stand zeigt das Spiel unter Menü → Allgemeine Statistik.",
+   "eintraege": [
+    {
+     "id": "z_orte",
+     "name": "Weltenbummler – Orte entdeckt",
+     "ziel": 100
+    },
+    {
+     "id": "z_dungeons",
+     "name": "Höhlenforscher – Dungeons abgeschlossen",
+     "ziel": 50
+    },
+    {
+     "id": "z_schloss",
+     "name": "Langfinger – Schlösser geknackt",
+     "ziel": 50
+    },
+    {
+     "id": "z_tasche",
+     "name": "Langfinger – Taschendiebstähle",
+     "ziel": 50
+    },
+    {
+     "id": "z_buecher",
+     "name": "Leseratte – Lehrbücher gelesen",
+     "ziel": 50
+    },
+    {
+     "id": "z_neben",
+     "name": "Auf Seitenwegen – Nebenquests",
+     "ziel": 10
+    },
+    {
+     "id": "z_sonstiges",
+     "name": "Held des Volkes – sonstige Ziele",
+     "ziel": 50
+    },
+    {
+     "id": "z_seelen",
+     "name": "Drachenjäger – Drachenseelen",
+     "ziel": 20
+    },
+    {
+     "id": "z_worte",
+     "name": "Meister des Thu'um – Worte der Macht",
+     "ziel": 20
+    },
+    {
+     "id": "z_kopfgeld",
+     "name": "Schwerverbrecher – Fürstentümer mit 1.000 Kopfgeld",
+     "ziel": 9
+    },
+    {
+     "id": "z_gold",
+     "name": "Goldhamster – Gold (in Tausend)",
+     "ziel": 100
+    },
+    {
+     "id": "z_solstheim",
+     "name": "Solstheim-Entdecker – Orte",
+     "ziel": 30
+    }
+   ]
+  }
+ ]
+}

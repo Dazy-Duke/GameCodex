@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.3.0 – 01.12.2026
+- Neues Spiel: The Elder Scrolls V: Skyrim – Infoseite mit sechs Versionen (PS3, PS4 SE, PS4 VR, PS5 AE, Xbox 360, Xbox One/Series), Trophäenleitfaden mit allen 76 Trophäen (Hauptspiel, Dawnguard, Hearthfire, Dragonborn) inkl. Roadmap und trophies.de-Link, Sammelobjekte (Findlinge, Daedra-Artefakte, Drachenpriester-Masken, Schwarze Bücher, einzigartige Waffen und Rüstungen, Zähler) und interaktive Karten von Himmelsrand und Solstheim (vierfach hochskaliert, Städte, Findlinge, Artefakte und Masken vorplatziert).
+- Hub: Spielkacheln zeigen Platin (PlayStation) und vollen Gamerscore (Xbox) jetzt getrennt mit eigenem Gamerscore-Symbol; das Symbol erscheint auch auf den Infoseiten und im Leitfaden der Xbox-Versionen.
+
 ## 1.2.3 – 30.11.2026
 - Fehler behoben: Nach einem Update konnte der Browser alte und neue Skripte mischen – der Hub zeigte dann keine Spiele mehr. Seiten, Skripte und Daten werden jetzt immer beim Server geprüft; nach dem Update lädt der Hub ohne Cache neu.
 
