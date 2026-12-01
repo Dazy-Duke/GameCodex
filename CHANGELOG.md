@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.3.3 – 01.12.2026
+- Alle Bilddaten liegen jetzt im Repository: Gwint-Kartenmotive (430 Bilder) und die Kartenkacheln der interaktiven Witcher-3-Karte. Das Update-Paket enthält damit den vollständigen Inhalt – eine Neuinstallation über die Komplett-ZIP ist nicht mehr nötig.
+
 ## 1.3.2 – 01.12.2026
 - Skyrim: Solstheim-Karte in 16K (16000 × 14588 Pixel); Marker „Skaal-Dorf“ sitzt jetzt auf dem Dorf.
 - Die Kartenbilder von Gothic Remake und Skyrim liegen jetzt im Repository und kommen mit jedem Update mit.
