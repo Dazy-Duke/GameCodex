@@ -690,390 +690,755 @@
    "kurz": "B",
    "farbe": "#7fc8ff",
    "trophaee": "All the Options",
-   "quelle": "trophies.de, eigene Zusammenstellung",
+   "quelle": "baldursgateee.th.gl (Porträts, Fundorte)",
    "beschreibung": "Wo du die Begleiter findest. Für „All the Options“ müssen Neera, Dorn und Rasaad gleichzeitig in der Gruppe sein.",
    "eintraege": [
     {
-     "id": "b_imoen",
-     "name": "Imoen",
-     "ort": "Wartet nach dem Prolog direkt vor Kerzenburg (Löwenweg).",
-     "hinweis": "Diebin, rechtschaffen-neutral gut gelaunt.",
+     "id": "b_ajantis",
+     "name": "Ajantis",
+     "ort": "Fischer (AR1400)",
+     "hinweis": "Mensch · Paladin · Rechtschaffen gut",
      "marker": true,
-     "region": "Löwenweg",
      "pos": {
       "k": "schwertkueste",
-      "x": 0.48,
-      "y": 0.4975,
+      "x": 0.6867,
+      "y": 0.2595,
       "ca": true
      },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_jaheira",
-     "name": "Jaheira",
-     "ort": "Gasthaus zum Freundlichen Arm – hinten links, zusammen mit Khalid.",
-     "hinweis": "Trophäe „Friendly Faces at the Friendly Arm“ – vor Abschluss der Nashkell-Minen ansprechen.",
-     "marker": true,
-     "region": "Freundlicher Arm",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.64,
-      "y": 0.3613,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_khalid",
-     "name": "Khalid",
-     "ort": "Gasthaus zum Freundlichen Arm, zusammen mit Jaheira.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Freundlicher Arm",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.66,
-      "y": 0.3613,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_kagain",
-     "name": "Kagain",
-     "ort": "Beregost – sein Laden „Kagains Rüstungen“.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Beregost",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.59,
-      "y": 0.5254,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_garrick",
-     "name": "Garrick",
-     "ort": "Beregost – vor dem „Brennenden Zauberer“.",
-     "hinweis": "Silkie-Quest: Trophäen „Mercenary of the Month“ oder „Worst Bodyguard Ever“.",
-     "marker": true,
-     "region": "Beregost",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.61,
-      "y": 0.5204,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_neera",
-     "name": "Neera",
-     "ort": "Beregost – nach dem Kampf gegen die Roten Zauberer.",
-     "hinweis": "Für „All the Options“ mit Dorn und Rasaad.",
-     "marker": true,
-     "region": "Beregost",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.6,
-      "y": 0.5356,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_minsc",
-     "name": "Minsc",
-     "ort": "Nashkell – sucht Hilfe, um Dynaheir aus der Gnollfestung zu befreien.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Nashkell",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.5567,
-      "y": 0.7977,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_rasaad",
-     "name": "Rasaad",
-     "ort": "Nashkell.",
-     "hinweis": "Für „All the Options“.",
-     "marker": true,
-     "region": "Nashkell",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.5767,
-      "y": 0.8028,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_dorn",
-     "name": "Dorn",
-     "ort": "Tritt nach dem Abschluss der Nashkell-Minen in Erscheinung.",
-     "hinweis": "Für „All the Options“.",
-     "marker": true,
-     "region": "Nashkell",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.67,
-      "y": 0.8562,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_xan",
-     "name": "Xan",
-     "ort": "Minen von Nashkell – gefangen in der untersten Ebene bei Mulahey.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Nashkell-Minen",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.68,
-      "y": 0.8715,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_branwen",
-     "name": "Branwen",
-     "ort": "Jahrmarkt von Nashkell – zu Stein verwandelt.",
-     "hinweis": "Mit „Stein zu Fleisch“ beleben → Trophäe „The Stone Cleric“.",
-     "marker": true,
-     "region": "Jahrmarkt",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.65,
-      "y": 0.7875,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_quayle",
-     "name": "Quayle",
-     "ort": "Jahrmarkt von Nashkell.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Jahrmarkt",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.6633,
-      "y": 0.8028,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_dynaheir",
-     "name": "Dynaheir",
-     "ort": "Gnollfestung – gefangen.",
-     "hinweis": "Befreien („Witch Savior“) oder mit Edwin töten („Witch Slayer“).",
-     "marker": true,
-     "region": "Gnollfestung",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.24,
-      "y": 0.8766,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_edwin",
-     "name": "Edwin",
-     "ort": "Bei Nashkell – will Dynaheir tot sehen.",
-     "hinweis": "Gegenstück zu Minsc/Dynaheir.",
-     "marker": false,
-     "region": "Nashkell"
-    },
-    {
-     "id": "b_baeloth",
-     "name": "Baeloth",
-     "ort": "Larswood, nahe dem südlichen Turm.",
-     "hinweis": "Erscheint erst ab 10.000 EP des Hauptcharakters → „Entertained“.",
-     "marker": true,
-     "region": "Larswood",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.76,
-      "y": 0.4402,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_kivan",
-     "name": "Kivan",
-     "ort": "Peldtal.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Peldtal",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.8067,
-      "y": 0.3588,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_viconia",
-     "name": "Viconia",
-     "ort": "Peldtal – wird von einem Flammenden Faust verfolgt.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Peldtal",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.8267,
-      "y": 0.3639,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_safana",
-     "name": "Safana",
-     "ort": "Höhle unter dem Leuchtturm.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Leuchtturm",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.2833,
-      "y": 0.6043,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_coran",
-     "name": "Coran",
-     "ort": "Mantelwald – bei der Jagd auf Lindwürmer.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Mantelwald",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.3933,
-      "y": 0.2952,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_faldorn",
-     "name": "Faldorn",
-     "ort": "Mantelwald – bei den Druiden.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Mantelwald",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.2733,
-      "y": 0.3333,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_yeslick",
-     "name": "Yeslick",
-     "ort": "Mantelwald-Minen – gefangen.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Mantelwald-Minen",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.51,
-      "y": 0.313,
-      "ca": true
-     },
-     "karte": "schwertkueste"
-    },
-    {
-     "id": "b_xzar",
-     "name": "Xzar",
-     "ort": "Unterwegs an der nördlichen Schwertküste zusammen mit Montaron.",
-     "hinweis": "Wollen die Nashkell-Minen untersuchen.",
-     "marker": false
-    },
-    {
-     "id": "b_montaron",
-     "name": "Montaron",
-     "ort": "Zusammen mit Xzar.",
-     "hinweis": "",
-     "marker": false
-    },
-    {
-     "id": "b_skie",
-     "name": "Skie",
-     "ort": "Baldurs Tor – im Anwesen ihres Vaters Entar Silbershield.",
-     "hinweis": "",
-     "marker": true,
-     "region": "Baldurs Tor",
-     "pos": {
-      "k": "schwertkueste",
-      "x": 0.39,
-      "y": 0.1679,
-      "ca": true
-     },
-     "karte": "schwertkueste"
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1256,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
     },
     {
      "id": "b_alora",
      "name": "Alora",
-     "ort": "Baldurs Tor – nachts in der Halle der Wunder.",
-     "hinweis": "Hilft bei „Master Thief“.",
+     "ort": "Baldurs Tor (West): Haus der Wunder (AR0130)",
+     "hinweis": "Halbling · Dieb · Chaotisch gut",
      "marker": true,
-     "region": "Baldurs Tor",
      "pos": {
       "k": "schwertkueste",
-      "x": 0.4233,
-      "y": 0.1679,
+      "x": 0.4067,
+      "y": 0.1578,
       "ca": true
      },
-     "karte": "schwertkueste"
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1322,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
     },
     {
-     "id": "b_tiax",
-     "name": "Tiax",
-     "ort": "Baldurs Tor.",
-     "hinweis": "",
+     "id": "b_baeloth",
+     "name": "Baeloth",
+     "ort": "Larswood (AR2900)",
+     "hinweis": "Elf · Hexenmeister · Chaotisch böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.7533,
+      "y": 0.43,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1388,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_branwen",
+     "name": "Branwen",
+     "ort": "Jahrmarkt (AR4900)",
+     "hinweis": "Mensch · Kleriker · Absolut neutral",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.65,
+      "y": 0.7977,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1454,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_caelarargent",
+     "name": "Caelar Argent",
+     "ort": "Nur in Siege of Dragonspear bzw. per Story",
+     "hinweis": "Aasimar · Kämpfer · Rechtschaffen gut",
      "marker": false,
-     "region": "Baldurs Tor"
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1520,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_coran",
+     "name": "Coran",
+     "ort": "Mantelwald 1 (AR2200)",
+     "hinweis": "Elf · Chaotisch gut",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5267,
+      "y": 0.3791,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1586,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_corwin",
+     "name": "Corwin",
+     "ort": "Nur in Siege of Dragonspear bzw. per Story",
+     "hinweis": "Mensch · Waldläufer · Rechtschaffen gut",
+     "marker": false,
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1652,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_dorn",
+     "name": "Dorn",
+     "ort": "Freundlicher Arm: Der Freundliche Arm (AR2301)",
+     "hinweis": "Halbork · Paladin · Neutral böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.65,
+      "y": 0.3562,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1718,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_dynaheir",
+     "name": "Dynaheir",
+     "ort": "Gnollfestung (AR5100)",
+     "hinweis": "Mensch · Magier · Rechtschaffen gut",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.23,
+      "y": 0.8842,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1784,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_edwin",
+     "name": "Edwin",
+     "ort": "Nashkell (AR4800)",
+     "hinweis": "Mensch · Magier · Rechtschaffen böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5667,
+      "y": 0.7977,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1850,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
     },
     {
      "id": "b_eldoth",
      "name": "Eldoth",
-     "ort": "Mantelwald-Region.",
-     "hinweis": "",
+     "ort": "Mantelwald 3 (AR1600)",
+     "hinweis": "Mensch · Barde · Neutral böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2633,
+      "y": 0.3257,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1916,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_faldorn",
+     "name": "Faldorn",
+     "ort": "Mantelwald 3 (AR1600)",
+     "hinweis": "Mensch · Druide · Absolut neutral",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2633,
+      "y": 0.3257,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1982,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_garrick",
+     "name": "Garrick",
+     "ort": "Beregost (AR3300)",
+     "hinweis": "Mensch · Barde · Chaotisch neutral",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6,
+      "y": 0.5254,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2048,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_glint",
+     "name": "Glint",
+     "ort": "Nur in Siege of Dragonspear bzw. per Story",
+     "hinweis": "Gnom · Neutral gut",
      "marker": false,
-     "region": "Mantelwald"
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2114,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_imoen",
+     "name": "Imoen",
+     "ort": "Hinterhalt (AR2700)",
+     "hinweis": "Mensch · Neutral gut",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4667,
+      "y": 0.4898,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2180,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_jaheira",
+     "name": "Jaheira",
+     "ort": "Freundlicher Arm: Der Freundliche Arm (AR2301)",
+     "hinweis": "Halbelf · Absolut neutral",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.65,
+      "y": 0.3562,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2246,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_kagain",
+     "name": "Kagain",
+     "ort": "Beregost: Kagains Geschäft (AR3353)",
+     "hinweis": "Zwerg · Kämpfer · Rechtschaffen böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6,
+      "y": 0.5254,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2312,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_khalid",
+     "name": "Khalid",
+     "ort": "Freundlicher Arm: Der Freundliche Arm (AR2301)",
+     "hinweis": "Halbelf · Kämpfer · Neutral gut",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.65,
+      "y": 0.3562,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2378,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_kivan",
+     "name": "Kivan",
+     "ort": "Hohe Hecke (AR3200)",
+     "hinweis": "Elf · Waldläufer · Chaotisch gut",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4433,
+      "y": 0.5509,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2444,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_mkhiin",
+     "name": "M'Khiin",
+     "ort": "Nur in Siege of Dragonspear bzw. per Story",
+     "hinweis": "Goblin · Schamane · Absolut neutral",
+     "marker": false,
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2510,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_minsk",
+     "name": "Minsc",
+     "ort": "Nashkell (AR4800)",
+     "hinweis": "Mensch · Waldläufer · Neutral gut",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5667,
+      "y": 0.7977,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_montaron",
+     "name": "Montaron",
+     "ort": "Hinterhalt (AR2700)",
+     "hinweis": "Halbling · Neutral böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4667,
+      "y": 0.4898,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2642,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_neera",
+     "name": "Neera",
+     "ort": "Beregost (AR3300)",
+     "hinweis": "Halbelf · Magier · Chaotisch neutral",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6,
+      "y": 0.5254,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2708,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_quayle",
+     "name": "Quayle",
+     "ort": "Lindwurmsquerung (AR0900)",
+     "hinweis": "Gnom · Chaotisch neutral",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6333,
+      "y": 0.1985,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2774,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_rasaad",
+     "name": "Rasaad",
+     "ort": "Nashkell (AR4800)",
+     "hinweis": "Mensch · Mönch · Rechtschaffen gut",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5667,
+      "y": 0.7977,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_safana",
+     "name": "Safana",
+     "ort": "Leuchtturm (AR3600)",
+     "hinweis": "Mensch · Dieb · Chaotisch neutral",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2733,
+      "y": 0.5967,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2906,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
     },
     {
      "id": "b_sharteel",
      "name": "Shar-Teel",
-     "ort": "Südliche Schwertküste.",
-     "hinweis": "",
-     "marker": false
+     "ort": "Wildnis östlich von Tempel (AR3500)",
+     "hinweis": "Mensch · Kämpfer · Chaotisch böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8467,
+      "y": 0.5204,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
     },
     {
-     "id": "b_ajantis",
-     "name": "Ajantis",
-     "ort": "Zwischen Beregost und Hoher Hecke.",
-     "hinweis": "",
-     "marker": false
+     "id": "b_skie",
+     "name": "Skie",
+     "ort": "Baldurs Tor (Nordwest): Anwesen von Entar Silberschild - Ebene 2 (AR0102)",
+     "hinweis": "Mensch · Dieb · Absolut neutral",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4067,
+      "y": 0.1578,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3038,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_tiax",
+     "name": "Tiax",
+     "ort": "Baldurs Tor (Südwest) (AR1100)",
+     "hinweis": "Gnom · Chaotisch böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4067,
+      "y": 0.1578,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3104,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_viconia",
+     "name": "Viconia",
+     "ort": "Peldvale (AR2400)",
+     "hinweis": "Elf · Kleriker · Neutral böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8167,
+      "y": 0.3588,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3170,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_voghiln",
+     "name": "Voghiln",
+     "ort": "Nur in Siege of Dragonspear bzw. per Story",
+     "hinweis": "Mensch · Barde · Neutral gut",
+     "marker": false,
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3236,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_xan",
+     "name": "Xan",
+     "ort": "Mine von Nashkell: Eingang zur Mine - Ebene 5 (AR5405)",
+     "hinweis": "Elf · Magier · Rechtschaffen neutral",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.67,
+      "y": 0.8664,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3302,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_xzar",
+     "name": "Xzar",
+     "ort": "Hinterhalt (AR2700)",
+     "hinweis": "Mensch · Magier · Chaotisch böse",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4667,
+      "y": 0.4898,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3368,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
+    },
+    {
+     "id": "b_yeslick",
+     "name": "Yeslick",
+     "ort": "Mine: Eingang zur Mine - Ebene 2 (AR1804)",
+     "hinweis": "Zwerg · Rechtschaffen gut",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5,
+      "y": 0.3053,
+      "ca": true
+     },
+     "karte": "schwertkueste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3434,
+      "y": 2312,
+      "w": 64,
+      "h": 64,
+      "px": 52,
+      "rund": true
+     }
     }
    ]
   },
@@ -1411,6 +1776,7132 @@
       "ca": true
      },
      "karte": "schwertkueste"
+    }
+   ]
+  },
+  {
+   "id": "zauberbuch",
+   "name": "Zauberbuch",
+   "kurz": "Z",
+   "farbe": "#7fa8ff",
+   "trophaee": null,
+   "quelle": "baldursgateee.th.gl",
+   "beschreibung": "Alle Magierzauber, die sich aus Schriftrollen ins Zauberbuch übertragen lassen. „nicht für …“ = Spezialisten dieser Schule können den Zauber nicht lernen.",
+   "eintraege": [
+    {
+     "id": "zb_spell_spwi003",
+     "name": "Magisches Geschoss",
+     "ort": "Magier Grad 1",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 56,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi101",
+     "name": "Schmieren",
+     "ort": "Magier Grad 1",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2760,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi102",
+     "name": "Panzer",
+     "ort": "Magier Grad 1",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3289,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi103",
+     "name": "Brennende Hände",
+     "ort": "Magier Grad 1",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 82,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi104",
+     "name": "Personen bezaubern",
+     "ort": "Magier Grad 1",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1808,
+      "y": 3850,
+      "w": 26,
+      "h": 26,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi105",
+     "name": "Sprühende Farben",
+     "ort": "Magier Grad 1",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1836,
+      "y": 3850,
+      "w": 26,
+      "h": 26,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi106",
+     "name": "Blindheit",
+     "ort": "Magier Grad 1",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1141,
+      "y": 3850,
+      "w": 27,
+      "h": 27,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi107",
+     "name": "Freundschaft",
+     "ort": "Magier Grad 1",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2787,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi108",
+     "name": "Schutz vor Versteinerung",
+     "ort": "Magier Grad 1",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2814,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi110",
+     "name": "Identifizieren",
+     "ort": "Magier Grad 1",
+     "hinweis": "Erkenntnis · nicht für Beschwörer",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1590,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi111",
+     "name": "Infravision",
+     "ort": "Magier Grad 1",
+     "hinweis": "Erkenntnis · nicht für Beschwörer",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1615,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi114",
+     "name": "Schild",
+     "ort": "Magier Grad 1",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2841,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi115",
+     "name": "Schockgriff",
+     "ort": "Magier Grad 1",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2868,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi116",
+     "name": "Schlaf",
+     "ort": "Magier Grad 1",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1640,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi117",
+     "name": "Kalte Hand",
+     "ort": "Magier Grad 1",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2895,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi119",
+     "name": "Entzug von Lebenskraft",
+     "ort": "Magier Grad 1",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 108,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi120",
+     "name": "Gespiegeltes Ebenbild",
+     "ort": "Magier Grad 1",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1170,
+      "y": 3850,
+      "w": 27,
+      "h": 27,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi123",
+     "name": "Vertrauten finden",
+     "ort": "Magier Grad 1",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2798,
+      "y": 3907,
+      "w": 19,
+      "h": 19,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi125",
+     "name": "Spuk",
+     "ort": "Magier Grad 1",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 1",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3473,
+      "y": 3907,
+      "w": 17,
+      "h": 17,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi201",
+     "name": "Verschwimmen",
+     "ort": "Magier Grad 2",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1226,
+      "y": 3907,
+      "w": 21,
+      "h": 21,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi203",
+     "name": "Unsichtbares entdecken",
+     "ort": "Magier Grad 2",
+     "hinweis": "Erkenntnis · nicht für Beschwörer",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1962,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi205",
+     "name": "Schrecken",
+     "ort": "Magier Grad 2",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1249,
+      "y": 3907,
+      "w": 21,
+      "h": 21,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi206",
+     "name": "Unsichtbarkeit",
+     "ort": "Magier Grad 2",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2819,
+      "y": 3907,
+      "w": 19,
+      "h": 19,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi207",
+     "name": "Klopfen",
+     "ort": "Magier Grad 2",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi209",
+     "name": "Glück",
+     "ort": "Magier Grad 2",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3313,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi210",
+     "name": "Furcht bannen",
+     "ort": "Magier Grad 2",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2949,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi211",
+     "name": "Melfs Säurepfeil",
+     "ort": "Magier Grad 2",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1892,
+      "y": 3850,
+      "w": 26,
+      "h": 26,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi212",
+     "name": "Spiegelbild",
+     "ort": "Magier Grad 2",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 160,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi213",
+     "name": "Stinkende Wolke",
+     "ort": "Magier Grad 2",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 186,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi214",
+     "name": "Stärke",
+     "ort": "Magier Grad 2",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2976,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi215",
+     "name": "Netz",
+     "ort": "Magier Grad 2",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1984,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi217",
+     "name": "Agannazars Flamme",
+     "ort": "Magier Grad 2",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1665,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi218",
+     "name": "Ghulgriff",
+     "ort": "Magier Grad 2",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1272,
+      "y": 3907,
+      "w": 21,
+      "h": 21,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi219",
+     "name": "Wortloses Zaubern",
+     "ort": "Magier Grad 2",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1690,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi220",
+     "name": "Wort der Macht: Schlaf",
+     "ort": "Magier Grad 2",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3793,
+      "y": 3818,
+      "w": 28,
+      "h": 28,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi221",
+     "name": "Strahl der Schwächung",
+     "ort": "Magier Grad 2",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2006,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi223",
+     "name": "Taubheit",
+     "ort": "Magier Grad 2",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3492,
+      "y": 3907,
+      "w": 17,
+      "h": 17,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi224",
+     "name": "Glitzerstaub",
+     "ort": "Magier Grad 2",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 2",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3511,
+      "y": 3907,
+      "w": 17,
+      "h": 17,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi001",
+     "name": "Feuerball",
+     "ort": "Magier Grad 3",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1740,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi002",
+     "name": "Blitzstrahl",
+     "ort": "Magier Grad 3",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2028,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi301",
+     "name": "Hellsehen",
+     "ort": "Magier Grad 3",
+     "hinweis": "Erkenntnis · nicht für Beschwörer",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3337,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi302",
+     "name": "Magie zerstören",
+     "ort": "Magier Grad 3",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3361,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi303",
+     "name": "Flammenpfeil",
+     "ort": "Magier Grad 3",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1199,
+      "y": 3850,
+      "w": 27,
+      "h": 27,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi305",
+     "name": "Hast",
+     "ort": "Magier Grad 3",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3385,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi307",
+     "name": "Unsichtbarkeit: 3 m Radius",
+     "ort": "Magier Grad 3",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3409,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi309",
+     "name": "Monster herbeirufen I",
+     "ort": "Magier Grad 3",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3433,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi310",
+     "name": "Unauffindbarkeit",
+     "ort": "Magier Grad 3",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 238,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi311",
+     "name": "Schutz vor normalen Geschossen",
+     "ort": "Magier Grad 3",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3003,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi312",
+     "name": "Verlangsamen",
+     "ort": "Magier Grad 3",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1295,
+      "y": 3907,
+      "w": 21,
+      "h": 21,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi313",
+     "name": "Schädelfalle",
+     "ort": "Magier Grad 3",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3457,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi314",
+     "name": "Vampirgriff",
+     "ort": "Magier Grad 3",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1765,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi315",
+     "name": "Gespensterform",
+     "ort": "Magier Grad 3",
+     "hinweis": "Illusion · Abjurers, Necromancers",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1790,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi316",
+     "name": "Schreckenszauber",
+     "ort": "Magier Grad 3",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3481,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi317",
+     "name": "Geisterrüstung",
+     "ort": "Magier Grad 3",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1318,
+      "y": 3907,
+      "w": 21,
+      "h": 21,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi318",
+     "name": "Geringere Zauberabwehr",
+     "ort": "Magier Grad 3",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2050,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi320",
+     "name": "Schutz vor Kälte",
+     "ort": "Magier Grad 3",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1920,
+      "y": 3850,
+      "w": 26,
+      "h": 26,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi321",
+     "name": "Zauberstoß",
+     "ort": "Magier Grad 3",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1815,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi322",
+     "name": "Illusion entdecken",
+     "ort": "Magier Grad 3",
+     "hinweis": "Erkenntnis · nicht für Beschwörer",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 3907,
+      "w": 19,
+      "h": 19,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi324",
+     "name": "Untote festhalten",
+     "ort": "Magier Grad 3",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3505,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi325",
+     "name": "Melfs magische Meteoriten",
+     "ort": "Magier Grad 3",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 3",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3530,
+      "y": 3907,
+      "w": 17,
+      "h": 17,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi403",
+     "name": "Blauer Feuerschild",
+     "ort": "Magier Grad 4",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1840,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi404",
+     "name": "Eissturm",
+     "ort": "Magier Grad 4",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2072,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi405",
+     "name": "Verbesserte Unsichtbarkeit",
+     "ort": "Magier Grad 4",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1865,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi406",
+     "name": "Kleinere Kugel der Unverwundbarkeit",
+     "ort": "Magier Grad 4",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2861,
+      "y": 3907,
+      "w": 19,
+      "h": 19,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi407",
+     "name": "Monster herbeirufen II",
+     "ort": "Magier Grad 4",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3529,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi408",
+     "name": "Steinhaut",
+     "ort": "Magier Grad 4",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3030,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi409",
+     "name": "Ansteckung",
+     "ort": "Magier Grad 4",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3134,
+      "y": 3907,
+      "w": 18,
+      "h": 18,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi411",
+     "name": "Gefühl: Hoffnungslosigkeit",
+     "ort": "Magier Grad 4",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1341,
+      "y": 3907,
+      "w": 21,
+      "h": 21,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi412",
+     "name": "Größeres Unbehagen",
+     "ort": "Magier Grad 4",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3553,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi413",
+     "name": "Otilukes elastische Kugel",
+     "ort": "Magier Grad 4",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3057,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi414",
+     "name": "Seelenrüstung",
+     "ort": "Magier Grad 4",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 290,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi415",
+     "name": "Andere verwandeln",
+     "ort": "Magier Grad 4",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3577,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi416",
+     "name": "Selbstverwandlung",
+     "ort": "Magier Grad 4",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3601,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi417",
+     "name": "Verzauberte Waffe",
+     "ort": "Magier Grad 4",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1948,
+      "y": 3850,
+      "w": 26,
+      "h": 26,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi418",
+     "name": "Roter Feuerschild",
+     "ort": "Magier Grad 4",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1890,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi419",
+     "name": "Geheimes Wort",
+     "ort": "Magier Grad 4",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2094,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi420",
+     "name": "Geringerer Kettenzauber",
+     "ort": "Magier Grad 4",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3773,
+      "y": 3907,
+      "w": 14,
+      "h": 14,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi421",
+     "name": "Teleportationsfeld",
+     "ort": "Magier Grad 4",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3720,
+      "y": 3907,
+      "w": 16,
+      "h": 16,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi423",
+     "name": "Spinnenbrut",
+     "ort": "Magier Grad 4",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3625,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi425",
+     "name": "Zauberauge",
+     "ort": "Magier Grad 4",
+     "hinweis": "Veränderung · Abjurers, Conjurers",
+     "marker": false,
+     "region": "Magier Grad 4",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3154,
+      "y": 3907,
+      "w": 18,
+      "h": 18,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi050",
+     "name": "Chaos",
+     "ort": "Magier Grad 5",
+     "hinweis": "",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 316,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi502",
+     "name": "Todeswolke",
+     "ort": "Magier Grad 5",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3084,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi503",
+     "name": "Kältekegel",
+     "ort": "Magier Grad 5",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2116,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi504",
+     "name": "Monster herbeirufen III",
+     "ort": "Magier Grad 5",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3649,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi505",
+     "name": "Phantomtor",
+     "ort": "Magier Grad 5",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3673,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi506",
+     "name": "Beherrschung",
+     "ort": "Magier Grad 5",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1915,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi507",
+     "name": "Monster festhalten",
+     "ort": "Magier Grad 5",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3174,
+      "y": 3907,
+      "w": 18,
+      "h": 18,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi509",
+     "name": "Schwachsinn",
+     "ort": "Magier Grad 5",
+     "hinweis": "Verzauberung · nicht für Hervorrufer",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2138,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi510",
+     "name": "Immunität gegen Zauber",
+     "ort": "Magier Grad 5",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 342,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi511",
+     "name": "Schutz vor normalen Waffen",
+     "ort": "Magier Grad 5",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1976,
+      "y": 3850,
+      "w": 26,
+      "h": 26,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi512",
+     "name": "Schutz vor Elektrizität",
+     "ort": "Magier Grad 5",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2004,
+      "y": 3850,
+      "w": 26,
+      "h": 26,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi513",
+     "name": "Bresche",
+     "ort": "Magier Grad 5",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 368,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi514",
+     "name": "Magiewiderstand senken",
+     "ort": "Magier Grad 5",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1364,
+      "y": 3907,
+      "w": 21,
+      "h": 21,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi515",
+     "name": "Orakel",
+     "ort": "Magier Grad 5",
+     "hinweis": "Erkenntnis · nicht für Beschwörer",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2160,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi516",
+     "name": "Niederen Feuerelementar beschwören",
+     "ort": "Magier Grad 5",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1940,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi517",
+     "name": "Schutz vor Säure",
+     "ort": "Magier Grad 5",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 394,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi518",
+     "name": "Phantomklinge",
+     "ort": "Magier Grad 5",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1228,
+      "y": 3850,
+      "w": 27,
+      "h": 27,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi519",
+     "name": "Zauberschild",
+     "ort": "Magier Grad 5",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1965,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi520",
+     "name": "Niederen Luftelementar beschwören",
+     "ort": "Magier Grad 5",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3697,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi521",
+     "name": "Niederen Erdelementar beschwören",
+     "ort": "Magier Grad 5",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1990,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi522",
+     "name": "Geringere Zauber zurückwerfen",
+     "ort": "Magier Grad 5",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3721,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi523",
+     "name": "Sonnenfeuer",
+     "ort": "Magier Grad 5",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 5",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1387,
+      "y": 3907,
+      "w": 21,
+      "h": 21,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi052",
+     "name": "Wort der Macht: Stille",
+     "ort": "Magier Grad 6",
+     "hinweis": "",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2032,
+      "y": 3850,
+      "w": 26,
+      "h": 26,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi053",
+     "name": "Fleisch zu Stein",
+     "ort": "Magier Grad 6",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3529,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi055",
+     "name": "Auflösung",
+     "ort": "Magier Grad 6",
+     "hinweis": "Veränderung · nicht für Bannmagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3385,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi601",
+     "name": "Unsichtbarer Pirscher",
+     "ort": "Magier Grad 6",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 420,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi602",
+     "name": "Kugel der Unverwundbarkeit",
+     "ort": "Magier Grad 6",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 446,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi605",
+     "name": "Todeszauber",
+     "ort": "Magier Grad 6",
+     "hinweis": "Nekromantie · nicht für Illusionisten",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3111,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi607",
+     "name": "Ablenkung",
+     "ort": "Magier Grad 6",
+     "hinweis": "Illusion · nicht für Nekromanten",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3745,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi608",
+     "name": "Magie durchdringen",
+     "ort": "Magier Grad 6",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3138,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi609",
+     "name": "Wahrer Blick",
+     "ort": "Magier Grad 6",
+     "hinweis": "Erkenntnis · nicht für Beschwörer",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3769,
+      "y": 3880,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi614",
+     "name": "Tödlicher Nebel",
+     "ort": "Magier Grad 6",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 472,
+      "y": 3880,
+      "w": 24,
+      "h": 24,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi615",
+     "name": "Kettenblitz",
+     "ort": "Magier Grad 6",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2204,
+      "y": 3907,
+      "w": 20,
+      "h": 20,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi618",
+     "name": "Zauberabwehr",
+     "ort": "Magier Grad 6",
+     "hinweis": "Bannmagie · nicht für Verwandlungsmagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2015,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi619",
+     "name": "Lindwurmruf",
+     "ort": "Magier Grad 6",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3192,
+      "y": 3850,
+      "w": 25,
+      "h": 25,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi621",
+     "name": "Luftelementar beschwören",
+     "ort": "Magier Grad 6",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2040,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi623",
+     "name": "Aaskriecher beschwören",
+     "ort": "Magier Grad 6",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2065,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi624",
+     "name": "Nishruu beschwören",
+     "ort": "Magier Grad 6",
+     "hinweis": "Beschwörung · nicht für Erkenntnismagier",
+     "marker": false,
+     "region": "Magier Grad 6",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2090,
+      "y": 3880,
+      "w": 23,
+      "h": 23,
+      "px": 36
+     }
+    },
+    {
+     "id": "zb_spell_spwi818",
+     "name": "Bigbys geballte Faust",
+     "ort": "Magier Grad 8",
+     "hinweis": "Hervorrufung · nicht für Verzauberer",
+     "marker": false,
+     "region": "Magier Grad 8",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 50,
+      "y": 3907,
+      "w": 22,
+      "h": 22,
+      "px": 36
+     }
+    }
+   ]
+  },
+  {
+   "id": "questliste",
+   "name": "Alle Quests",
+   "kurz": "Q",
+   "farbe": "#e3a06a",
+   "trophaee": null,
+   "quelle": "baldursgateee.th.gl",
+   "beschreibung": "Sämtliche Aufgaben aus Baldur's Gate, Legenden der Schwertküste und Siege of Dragonspear zum Abhaken.",
+   "eintraege": [
+    {
+     "id": "qu_quest_find_gorion",
+     "name": "Findet Gorion",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Prolog",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_go_to_the_friendly_arm_inn",
+     "name": "Begebt Euch zum Freundlichen Arm",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_meet_with_khalid_jaheira",
+     "name": "Trefft Euch mit Khalid & Jaheira",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 1",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_travel_to_nashkel",
+     "name": "Reist nach Nashkell",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 1",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 728,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_speak_to_the_mayor_of_nashkel",
+     "name": "Sprecht mit dem Bürgermeister von Nashkell",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 1-2",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_visit_the_nashkel_mines",
+     "name": "Besucht die Minen von Nashkell",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 1-2",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2246,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_enter_the_nashkel_mines",
+     "name": "Betretet die Mine von Nashkell",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 1-2",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_nashkel_mines",
+     "name": "Die Mine von Nashkell",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 1-2",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 266,
+      "y": 1322,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_demons_in_the_mines",
+     "name": "Dämonen in der Mine",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 1-2",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1058,
+      "y": 1322,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_return_to_nashkel",
+     "name": "Rückkehr nach Nashkell",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 1-2",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tranzig",
+     "name": "Tranzig",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 1-2",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2246,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_bandits",
+     "name": "Die Räuber",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 3",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3500,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_bandit_camp",
+     "name": "Das Räuberlager",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 3",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_cloakwood",
+     "name": "Mantelwald",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_crippling_cloakwood",
+     "name": "Die Mantelwald-Mine ausschalten",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 4-5",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_flooding_the_cloakwood_mine",
+     "name": "Flutung der Mantelwald-Mine",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 4-5",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_baldur_s_gate",
+     "name": "Baldurs Tor",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 4-5",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_scar_s_job",
+     "name": "Scars Auftrag",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1256,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_eltan_s_orders",
+     "name": "Eltans Befehle",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1388,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_investigating_the_iron_throne",
+     "name": "Die Untersuchung des Eisenthrons",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 68,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_return_to_candlekeep",
+     "name": "Rückkehr nach Kerzenburg",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7 / Kapitel 6",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3632,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_candlekeep_investigation",
+     "name": "Nachforschungen in Kerzenburg",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_kill_rieltar",
+     "name": "Rieltar töten?",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 6",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3566,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_gorion_s_chambers",
+     "name": "Gorions Zimmer",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 6",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_murder",
+     "name": "Mord",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 6",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_freed_by_tethtoril",
+     "name": "Befreit durch Tethtoril",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 6",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_dying_duke",
+     "name": "Der sterbende Herzog",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1388,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_return_to_the_iron_throne",
+     "name": "Rückkehr zum Eisenthron",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_collapse_of_the_throne",
+     "name": "Der Zusammenbruch des Throns",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3236,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_reaching_the_coronation",
+     "name": "Erreichen der Krönungszeremonie",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_slythe_and_krystin",
+     "name": "Slythe und Krystin",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1388,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_stop_sarevok",
+     "name": "Sarevok Einhalt gebieten",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_hunt_for_sarevok",
+     "name": "Die Jagd nach Sarevok",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2708,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_maze",
+     "name": "Das Labyrinth",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2774,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_undercity",
+     "name": "Die Unterstadt",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_temple_of_bhaal",
+     "name": "Der Tempel Bhaals",
+     "ort": "Handlung",
+     "hinweis": "Aufgabe · Kapitel 5 und 7",
+     "marker": false,
+     "region": "Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_bard_s_request",
+     "name": "Die Bitte einer Bardin",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2444,
+      "y": 266,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_book_for_firebead",
+     "name": "Ein Buch für Firebead",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 530,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_child_in_the_lighthouse",
+     "name": "Das Kind im Leuchtturm",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1256,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_contract_killing",
+     "name": "Ein Auftragsmord",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2642,
+      "y": 398,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_corpse_for_arkion",
+     "name": "Ein Leichnam für Arkion",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2312,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_fair_reward",
+     "name": "Eine gerechte Belohnung",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1058,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_new_suit_of_armor",
+     "name": "Eine neue Rüstung",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 200,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_practical_reward",
+     "name": "Eine zweckmäßige Belohnung",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1058,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_reminder_from_belt",
+     "name": "Erinnerung von Belt",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2708,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_ring_for_a_lady",
+     "name": "Ein Ring für eine Dame",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1124,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_rogue_ogre",
+     "name": "Ein spitzbübischer Oger",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1058,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_small_fortune",
+     "name": "Ein kleines Vermögen",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 200,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_afoul_of_the_law",
+     "name": "Mit dem Gesetz in Konflikt",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3236,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_alatos_and_the_thieves_guild",
+     "name": "Alatos und die Diebesgilde",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2378,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_albert_and_his_dog",
+     "name": "Albert und sein Hund",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3434,
+      "y": 1256,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_algernon_s_cloak",
+     "name": "Algernons Umhang",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3500,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_an_errand_for_fuller",
+     "name": "Ein Botengang für Fuller",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 728,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_an_offer_from_taerom",
+     "name": "Ein Angebot von Taerom",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 200,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_ankheg_culling",
+     "name": "Auf der Jagd nach Ankhegs",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3500,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_arcand_the_mad",
+     "name": "Arcand, der Verrückte",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_arkion_and_nemphre",
+     "name": "Arkion und Nemphre",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 200,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_arkion_s_bloodstone_amulet",
+     "name": "Arkions Blutsteinamulett",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2444,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_basilisk_on_the_loose",
+     "name": "Der Basilisk ist los",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_bassilus_the_murderer",
+     "name": "Der Mörder Bassilus",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1520,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_bathtime",
+     "name": "Badezeit?",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1058,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_brage_s_life_spared",
+     "name": "Vergebung für Brage",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 266,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_brielbara_s_baby",
+     "name": "Brielbaras Baby",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1850,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_confronting_tranzig",
+     "name": "Konfrontation mit Tranzig",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3500,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_cordyr_and_the_sirines",
+     "name": "Cordyr und die Sirenen",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3434,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_dreppin_s_cow",
+     "name": "Dreppins Kuh",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2510,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_drienne_s_cat",
+     "name": "Driennes Katze",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_dryad_of_the_cloud_peaks",
+     "name": "Die Dryade in den Wolkengipfeln",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3500,
+      "y": 398,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_duke_eltan_s_illness",
+     "name": "Herzog Eltans Krankheit",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1388,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_fahrington_s_scroll",
+     "name": "Fahringtons Formel",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2378,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_farmer_brun_s_missing_son",
+     "name": "Bauer Bruns vermisster Sohn",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 662,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_firebead_s_scroll",
+     "name": "Firebeads Formel",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 530,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_firewine_bridge_and_gullykin",
+     "name": "Feuerwein-Brücke und Gullykin",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_g_axir_the_seer",
+     "name": "G'axir, der Seher",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2114,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_ghorak_the_cured",
+     "name": "Ghorak, der Geheilte!",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3368,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_ghorak_the_diseased",
+     "name": "Ghorak, der Kranke",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3368,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_ghostly_knights_in_firewine",
+     "name": "Geisterhafte Ritter in Feuerwein",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 332,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_giant_insects",
+     "name": "Rieseninsekten?",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_gorion_s_effects",
+     "name": "Gorions Habe",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_gurke_s_cloak",
+     "name": "Gurkes Umhang",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1124,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_half_ogres_near_beregost",
+     "name": "Halboger nahe Beregost",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2246,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_hull_s_sword",
+     "name": "Hulls Schwert",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2378,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_i_m_not_a_murderer",
+     "name": "Ich bin kein Mörder.",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 68,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_investigating_the_merchants_league_estate",
+     "name": "Die Untersuchung der Händlerliga",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_investigating_the_nashkel_mines",
+     "name": "Die Untersuchung der Nashkell-Mine",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 464,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_jared_and_the_bear",
+     "name": "Jared und der Bär",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1388,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_joia_s_flamedance_ring",
+     "name": "Joias Flammentanzring",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1322,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_joseph_s_wife",
+     "name": "Josephs Ehefrau",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 530,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_kylee_s_dagger",
+     "name": "Kylees Dolch",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 926,
+      "y": 1322,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_laerta_and_louise",
+     "name": "Laerta und Louise",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3236,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_landrin_and_the_spiders",
+     "name": "Landrin und die Spinnen",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1190,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_landrin_s_husband_s_old_boots",
+     "name": "Die alten Stiefel von Landrins Ehemann",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1190,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_landrin_s_possessions",
+     "name": "Landrins Habseligkeiten",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1190,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_landrin_s_wine",
+     "name": "Landrins Wein",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1190,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_larceny_at_the_hall_of_wonders",
+     "name": "Einbruch in die Halle der Wunder",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 596,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_madness_most_fowl",
+     "name": "Gefiederter Wahnsinn",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1784,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_magreb_and_rilsa",
+     "name": "Magreb und Rilsa",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2774,
+      "y": 2114,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_marek_and_lothander",
+     "name": "Marek und Lothander",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1124,
+      "y": 530,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_melicamp_the_chicken",
+     "name": "Melicamp, das Huhn",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3104,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_mirianne_s_husband",
+     "name": "Miriannes Ehemann",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1784,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_mirianne_s_letter",
+     "name": "Miriannes Brief",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1784,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_missing_citizens",
+     "name": "Vermisste Bürger",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1256,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_murder_most_foul",
+     "name": "Abscheulicher Mord",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_nadine_and_euric",
+     "name": "Nadine und Euric",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_narlen_s_heist",
+     "name": "Narlens Fischzug",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2312,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_niklos_s_master",
+     "name": "Niklos' Meister",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1982,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_noralee_s_gauntlets",
+     "name": "Noralees Handschuhe",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3104,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_officer_vai",
+     "name": "Offizier Vai",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 464,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_ogre_hunting",
+     "name": "Auf Ogerjagd",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 596,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_on_the_trail_of_sarevok",
+     "name": "Auf Sarevoks Spur",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_oublek_the_bounty_officer",
+     "name": "Oublek, der Kopfgeldeintreiber",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 464,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_payment_denied",
+     "name": "Bezahlung verweigert!",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1850,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_perdue_s_short_sword",
+     "name": "Perdues Kurzschwert",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3698,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_petrine_s_cat",
+     "name": "Petrines Katze",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2312,
+      "y": 266,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_phlydia_s_book",
+     "name": "Phlydias Buch",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2444,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_prism_the_sculptor",
+     "name": "Prism, der Bildhauer",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 530,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_prisoner_of_the_gnolls",
+     "name": "Gefangene der Gnolle",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2906,
+      "y": 1256,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_quinn_s_friend",
+     "name": "Quinns Freund",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_reevor_s_storehouse",
+     "name": "Reevors Lagerhaus",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_rising_tensions_with_amn",
+     "name": "Wachsende Spannungen mit Amn",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_samuel_and_lena",
+     "name": "Samuel und Lena",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1322,
+      "y": 1322,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_samuel_the_deserter",
+     "name": "Samuel, der Deserteur",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 530,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_scar",
+     "name": "Scar",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1256,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_scar_and_the_iron_throne",
+     "name": "Scar und der Eisenthron",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1256,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_scar_s_death",
+     "name": "Scars Tod",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 926,
+      "y": 398,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_shlimes_and_oozshes",
+     "name": "Schleime und Schlicke",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1652,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_spiders_in_the_cloakwood",
+     "name": "Spinnen im Mantelwald",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tamah_rescued",
+     "name": "Tamahs Befreiung",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 596,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tamoko",
+     "name": "Tamoko",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3170,
+      "y": 398,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tandem_in_extremis",
+     "name": "Tandem in extremis",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2708,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tazok_and_the_bandits",
+     "name": "Tazok und die Räuber",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_captive_nymph",
+     "name": "Die gefangene Nymphe",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3500,
+      "y": 398,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_cloak_of_balduran",
+     "name": "Der Umhang von Balduran",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 596,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_firewine_ruins",
+     "name": "Die Feuerwein-Ruinen",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_fishermen_and_the_priestess",
+     "name": "Die Fischer und die Priesterin",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 530,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_gibberling_hordes",
+     "name": "Die Kreischling-Plage",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1322,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_great_book_of_the_unknowing",
+     "name": "Das Große Buch der Unwissenden",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2048,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_helm_of_balduran",
+     "name": "Der Helm von Balduran",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3104,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_rise_of_sarevok",
+     "name": "Der Aufstieg Sarevoks",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1916,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_sea_charts",
+     "name": "Die Seekarten",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 992,
+      "y": 398,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_seven_suns",
+     "name": "Die Sieben Sonnen",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 662,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_tale_of_captain_brage",
+     "name": "Die Geschichte von Hauptmann Brage",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 464,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_wizard_s_school",
+     "name": "Ich bezauberte einen Mann namens Berden. Er sagte mir, im Osten befände sich eine verlassene Zauberschule, in der Schätze zu finden seien.",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 530,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tomes_of_magic",
+     "name": "Magische Folianten",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2444,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tremain_s_son",
+     "name": "Tremains Sohn",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tutorial",
+     "name": "Tutorial",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2708,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_ulcaster_s_ghost",
+     "name": "Ulcasters Geist",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2444,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_vai_s_bounty_upon_bandits",
+     "name": "Vais Kopfgeld auf die Räuber",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 728,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_vial_of_mysterious_liquid",
+     "name": "Fläschchen mit geheimnisvoller Flüssigkeit",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2246,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_winter_wolf_pelts",
+     "name": "Winterwolfpelze",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_wyvern_hunting_season",
+     "name": "Lindwurm-Jagdsaison",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_zhurlong_s_missing_boots",
+     "name": "Zhurlongs verlorene Stiefel",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1454,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_zombie_infestation",
+     "name": "Zombieheimsuchung",
+     "ort": "Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2378,
+      "y": 530,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_hidden_base",
+     "name": "Ein verborgener Stützpunkt?",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_hidden_base_in_the_cloakwood",
+     "name": "Der verborgene Stützpunkt im Mantelwald",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1718,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_accidents_happened",
+     "name": "Unfälle passierten",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_adoy",
+     "name": "Adoy",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_aldeth_sashenstar",
+     "name": "Aldeth Sashenstar",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_another_one_bites_the_dust",
+     "name": "Das nächste Opfer",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_are_you_a_god",
+     "name": "Seid Ihr ein Gott?",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_bad_and_dangerous_to_know",
+     "name": "Dunkle Vergangenheit",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_bad_cop",
+     "name": "Die Befragung",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_bad_to_the_bone",
+     "name": "Dunkle Vergangenheit",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_branwen_rescued",
+     "name": "Branwens Rettung",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 992,
+      "y": 1256,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_charmed_i_m_sure",
+     "name": "Die Befragung",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_coran_hunter_of_wyverns",
+     "name": "Coran, der Lindwurmjäger",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3104,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_dirty_deeds_done",
+     "name": "Vollbrachte Untaten",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_dorn_il_khan",
+     "name": "Dorn-Il-Khan",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_edwin_and_dynaheir",
+     "name": "Edwin und Dynaheir",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_eldoth_and_skie",
+     "name": "Eldoth und Skie",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1652,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_entar_s_son",
+     "name": "Entars Sohn",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3566,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_faldorn_and_the_shadow_druids",
+     "name": "Faldorn und die Schattendruiden",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1586,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_garrick_the_bard",
+     "name": "Garrick, der Barde",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 332,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_good_riddance_to_bad_rubbish",
+     "name": "Auch Schlechtes lässt sich gut entsorgen",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_how_rude",
+     "name": "Wie unhöflich!",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_i_think_she_likes_me",
+     "name": "Ich glaube, sie mag mich",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_i_wouldn_t_like_him_when_he_s_angry",
+     "name": "Dunkle Vergangenheit",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_jaheira_and_khalid",
+     "name": "Jaheira und Khalid",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 728,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_kivan_and_tazok",
+     "name": "Kivan und Tazok",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_kivan_s_bandit_hunt",
+     "name": "Kivans Räuberjagd",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_quayle",
+     "name": "Quayle",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_rasaad_the_monk",
+     "name": "Rasaad, der Mönch",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3038,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_rescuing_dynaheir",
+     "name": "Die Rettung Dynaheirs",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 1256,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_restitution",
+     "name": "Entschädigung",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_right_hand_man",
+     "name": "Die rechte Hand",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_right_hand_of_darkness",
+     "name": "Adjutant der Finsternis",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_safana_s_treasure_hunt",
+     "name": "Safanas Schatzsuche",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1454,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_something_wild",
+     "name": "Etwas Unvorhergesehenes",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_sure_of_herself",
+     "name": "Selbstsicher",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tall_dark_stranger",
+     "name": "Großer, düsterer Fremder",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_enemies_of_my_friend",
+     "name": "Die Feinde meines Freundes",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2312,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_entertainer",
+     "name": "Der Unterhaltungskünstler",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 662,
+      "y": 1520,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_friendly_arm_inn",
+     "name": "Der Freundliche Arm",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 728,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_iron_throne",
+     "name": "Der Eisenthron",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1256,
+      "y": 1322,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_sun_soul_monk",
+     "name": "Der Sonnenseelenmönch",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3038,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tiax",
+     "name": "Tiax",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1916,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_unpaid_debts",
+     "name": "Unbezahlte Schulden",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_watch_what_i_say",
+     "name": "Muss aufpassen, was ich sage",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_wild_thing",
+     "name": "Wilde Angelegenheit",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 1058,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_xan",
+     "name": "Xan",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1256,
+      "y": 1322,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_xzar_and_montaron",
+     "name": "Xzar und Montaron",
+     "ort": "Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1652,
+      "y": 992,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_curious_business_proposal",
+     "name": "Ein seltsames Geschäftsangebot",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2906,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_tour_of_durlag_s_tower",
+     "name": "Eine Führung in Durlags Turm",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 530,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_balduran_s_final_voyage",
+     "name": "Baldurans letzte Reise",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3764,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_dalton_rescued",
+     "name": "Daltons Rettung",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 200,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_delainy_s_task",
+     "name": "Delainys Auftrag",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_dradeel_s_spellbook",
+     "name": "Dradeels Zauberbuch",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1322,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_durlag_s_tower",
+     "name": "Durlags Turm",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 530,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_durlyle_s_task",
+     "name": "Durlyles Auftrag",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2642,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_evalt_s_missing_brother",
+     "name": "Evalts vermisster Bruder",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2444,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_farthing_s_dolly",
+     "name": "Farthings Puppe",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2180,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_fenrus_boulon",
+     "name": "Fenrus Boulon",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_flowers_for_delainy",
+     "name": "Blumen für Delainy",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_flowers_for_durlyle",
+     "name": "Blumen für Durlyle",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2642,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_galken_s_wardstone",
+     "name": "Galkens Schlüsselstein",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 464,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_galken_s_wares",
+     "name": "Galkens Waren",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 464,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_hurgan_s_offer",
+     "name": "Hurgans Angebot",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 530,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_jondal_s_murder",
+     "name": "Jondals Ermordung",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 860,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_karoug_and_the_wolfweres",
+     "name": "Karoug und die Wolfwere",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1190,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_maralee_s_child",
+     "name": "Maralees Kind",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2510,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_palin_and_the_monsters",
+     "name": "Palin und die Monster",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 926,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_recovering_soultaker",
+     "name": "Der Seelenräuberdolch",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 200,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_four_warders",
+     "name": "Die vier Wächter",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 860,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_mysterious_island",
+     "name": "Die mysteriöse Insel",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2576,
+      "y": 860,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_reclusive_scholar",
+     "name": "Der einsame Gelehrte",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 68,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_therella_s_missing_son",
+     "name": "Daltons Rettung",
+     "ort": "Legenden der Schwertküste",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Legenden der Schwertküste",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 200,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_siege_of_dragonspear",
+     "name": "Die Belagerung von Drachenspeer",
+     "ort": "Die Belagerung von Drachenspeer: Handlung",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2510,
+      "y": 2048,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_important_events",
+     "name": "Wichtige Ereignisse",
+     "ort": "Die Belagerung von Drachenspeer: Handlung",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Handlung",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1190,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_all_the_way_to_the_bank",
+     "name": "Geldtransport",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3236,
+      "y": 1322,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_ancient_menhirs",
+     "name": "Uralte Menhire",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1982,
+      "y": 1520,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_assault_on_dragonspear",
+     "name": "Angriff auf Drachenspeer",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3170,
+      "y": 1784,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_bar_fight",
+     "name": "Kneipenschlägerei",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1784,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_beetles_and_spiders",
+     "name": "Käfer und Spinnen",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_breaking_curfew",
+     "name": "Missachtung der Ausgangssperre",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2048,
+      "y": 1388,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_corpse_disposal",
+     "name": "Leichenentsorgung",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2774,
+      "y": 1388,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_days_of_wine_and_stealing",
+     "name": "Tage voll Wein und Diebstahl",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3038,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_delicious_horsels",
+     "name": "Leckere Pferde",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1520,
+      "y": 1586,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_den_of_thieves",
+     "name": "Schlupfwinkel der Diebe",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1784,
+      "y": 1718,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_down_with_the_drawbridge",
+     "name": "Runter mit der Zugbrücke",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2510,
+      "y": 1586,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_drow_runaways",
+     "name": "Drow-Ausreißer",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_dwarves_of_dumathoin",
+     "name": "Zwerge von Dumathoin",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3038,
+      "y": 1520,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_entering_dragonspear_castle",
+     "name": "Das Betreten von Burg Drachenspeer",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1256,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_find_daeros",
+     "name": "Findet Daeros",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 464,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_foehammer_s_blessing",
+     "name": "Feindhammers Segen",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2972,
+      "y": 1850,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_ghost_dragon_guardian",
+     "name": "Geisterdrachenwächter",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1322,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_gurgle_and_floss",
+     "name": "Gurgle und Floss",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1058,
+      "y": 2048,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_halfling_treasures",
+     "name": "Halblingschätze",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2048,
+      "y": 1520,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_helvdar_s_lucky_charm",
+     "name": "Helvdars Glücksbringer",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1982,
+      "y": 1718,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_isabella_and_ikros",
+     "name": "Isabella und Ikros",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1586,
+      "y": 2180,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_loose_ends",
+     "name": "Unerledigtes",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3698,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_memories_of_battles_past",
+     "name": "Erinnerungen an vergangene Schlachten",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1916,
+      "y": 1718,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_mizhena_s_amulet",
+     "name": "Mizhenas Amulett",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1388,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_mizhena_s_father",
+     "name": "Mizhenas Vater",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1388,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_morning_report",
+     "name": "Morgenbericht",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3368,
+      "y": 1850,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_moving_crates",
+     "name": "Kisten schieben",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1058,
+      "y": 2048,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_murs_and_the_brigands",
+     "name": "Murs und die Räuber",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2312,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_on_the_fence",
+     "name": "Die Hehlerin",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1454,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_rabble_rousers",
+     "name": "Störenfriede",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1058,
+      "y": 1388,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_refuge_for_the_refugees",
+     "name": "Zuflucht für die Flüchtlinge",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3500,
+      "y": 1322,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_sarevok_s_secret",
+     "name": "Sarevoks Geheimnis",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_shakedown_in_shantytown",
+     "name": "Erpressung im Elendsviertel",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2906,
+      "y": 1388,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_slime_sickness",
+     "name": "Schleimkrankheit",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3368,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_spoils_of_war",
+     "name": "Kriegsbeute",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 530,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_strunk_s_elementals",
+     "name": "Strunks Elementare",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1982,
+      "y": 2048,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_cabal",
+     "name": "Die Kabale",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_desperate_defenders",
+     "name": "Die verzweifelte Verteidigung",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 1652,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_dry_crier",
+     "name": "Schreier mit trockener Kehle",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2708,
+      "y": 1388,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_dungeon_slug",
+     "name": "Der Rohling des Verlieses",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2906,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_eyeless_priestess",
+     "name": "Die Priesterin ohne Augen",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 662,
+      "y": 2114,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_false_fist",
+     "name": "Die falsche Faust",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 530,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_fear",
+     "name": "Die Furcht",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1520,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_fist_restrained",
+     "name": "Festgehaltene Faust",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 398,
+      "y": 530,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_good_druids",
+     "name": "Die Guten Druiden",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2114,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_irregulars",
+     "name": "Die Ungewöhnlichen",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2312,
+      "y": 1652,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_lost",
+     "name": "Der Verlorene",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2378,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_missing_patrol",
+     "name": "Die vermisste Patrouille",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1586,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_mummy_s_orders",
+     "name": "Befehle der Mumie",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 728,
+      "y": 1520,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_myconid_tower",
+     "name": "Der Mykonidenturm",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2048,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_not_so_great_escape",
+     "name": "Die nicht ganz so Große Flucht",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_problem_with_pritchard",
+     "name": "Das Problem mit Pritchard",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 1718,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_shattered_staff",
+     "name": "Der zerbrochene Stab",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_sorcerous_sundries_caper",
+     "name": "Die „Allerlei Zauberei“-Gaunerei",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1652,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_vanished",
+     "name": "Die Verschwundenen",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1718,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_war_at_home",
+     "name": "Krieg in der Heimat",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 596,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_wounded_zealot",
+     "name": "Der Verwundete Fanatiker",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 266,
+      "y": 1718,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_wychlaran_and_the_berserker",
+     "name": "Die Wychlaran und der Berserker",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2708,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_thrix_s_fury",
+     "name": "Thrix' Wette",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_thrix_s_wager",
+     "name": "Thrix' Wette",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 134,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tome_of_great_value",
+     "name": "Foliant von großem Wert",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 200,
+      "y": 1520,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_troll_breakout",
+     "name": "Ausbruch des Trolls",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1586,
+      "y": 1850,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_troop_train",
+     "name": "Truppentraining",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 332,
+      "y": 1718,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_understanding_the_crusade",
+     "name": "Den Kreuzzug verstehen",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3104,
+      "y": 1850,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_voidstone_weapons",
+     "name": "Waffen aus Steinen der Auslöschung",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1784,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_what_get_out",
+     "name": "Was? Raus mit Euch!",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2444,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_zaviak_s_vision_quest",
+     "name": "Zaviaks Sichtaufgabe",
+     "ort": "Die Belagerung von Drachenspeer: Aufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Aufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2906,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_remote_view_of_caelar_argent",
+     "name": "Ein entfernter Blick auf Caelar Argent",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1718,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_a_remote_view_of_imoen",
+     "name": "Ein entfernter Blick auf Imoen",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2642,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_accessing_the_warrens",
+     "name": "Zugang zum Stollen",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3764,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_allies_and_friends",
+     "name": "Verbündete und Freunde",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 662,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_anniversary_gift",
+     "name": "Geschenk zum Jahrestag",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 662,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_blind_albino_wyrmlings",
+     "name": "Blinde Albino-Wurmlinge",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2378,
+      "y": 1982,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_disturbing_implications",
+     "name": "Beunruhigende Verwicklungen",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_edwin_s_tale_of_woe",
+     "name": "Edwins Leidensgeschichte",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_glint_gardnersonson",
+     "name": "Glint Gardnersonson",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3566,
+      "y": 1520,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_it_wasn_t_me",
+     "name": "Ich war es nicht",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 794,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_m_khiin_grubdoubler",
+     "name": "M'Khiin Madendoppler",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1586,
+      "y": 1520,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_meeting_of_the_minds",
+     "name": "Vereintes Vorhaben",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2378,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_my_missed_fortune",
+     "name": "Mein gestohlenes Vermögen",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1850,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_recruitment_drive",
+     "name": "Rekrutierungskampagne",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1850,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_sarevok_s_servant",
+     "name": "Sarevoks Dienerin",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3632,
+      "y": 1454,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_schael_corwin",
+     "name": "Schael Corwin",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1850,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_skie_s_gone_missing",
+     "name": "Skie ist verschwunden",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1718,
+      "y": 1718,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_skie_s_grand_plan",
+     "name": "Skies großer Plan",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1388,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_tender_of_the_dead",
+     "name": "Hüter der Toten",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3434,
+      "y": 1652,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_battle_for_bridgefort",
+     "name": "Die Schlacht um Brückenfort",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 662,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_bridgefort_defenders",
+     "name": "Die Verteidiger von Brückenfort",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 662,
+      "y": 926,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_call_of_the_wild_mage",
+     "name": "Der Ruf des Hasardeurs",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2312,
+      "y": 1586,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_creeping_darkness",
+     "name": "Die Schleichende Dunkelheit",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 1652,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_shifting_face",
+     "name": "Das wechselnde Gesicht",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1454,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_traitor",
+     "name": "Der Verräter",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1454,
+      "y": 1124,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_trial",
+     "name": "Der Prozess",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1784,
+      "y": 1850,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_the_uncommon_cold",
+     "name": "Eine ungewöhnliche Erkältung",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 1916,
+      "y": 2576,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_thief_among_the_refugees",
+     "name": "Der Dieb unter den Flüchtlingen",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3038,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_unexpected_allies",
+     "name": "Unverhoffte Verbündete",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Aufgabe",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 2840,
+      "y": 1190,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
+    },
+    {
+     "id": "qu_quest_voghiln_the_mighty",
+     "name": "Voghiln der Mächtige",
+     "ort": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "hinweis": "Tagebuch",
+     "marker": false,
+     "region": "Die Belagerung von Drachenspeer: Gefährtenaufgaben",
+     "sprite": {
+      "url": "/inhalt/baldurs_gate/icons.webp",
+      "x": 3764,
+      "y": 2048,
+      "w": 64,
+      "h": 64,
+      "px": 36
+     }
     }
    ]
   },

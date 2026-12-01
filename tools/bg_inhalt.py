@@ -4,7 +4,7 @@ Baldur's Gate Wiki/fandom „World Map“ (Gebiete und Gebietsnummern, CC BY-SA)
 Karten: vom Nutzer bereitgestellte Karten der Schwertküste und von Siege of Dragonspear, achtfach hochskaliert.
 Copyright (c) 2026 by: Sascha Pick
 """
-import json, pathlib
+import json, pathlib, re
 OUT = pathlib.Path(__file__).resolve().parent.parent / 'content' / 'baldurs_gate'
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -44,6 +44,8 @@ spiel = {
     'module': [
         {'id': 'trophaeen', 'titel': 'Trophäenleitfaden', 'kicker': 'Leitfaden', 'text': 'Alle 55 Trophäen mit Roadmap, Entscheidungs-Paaren und Tipps – Fortschritt automatisch aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Gebiete & Begleiter', 'kicker': 'Checkliste', 'text': 'Alle Gebiete der Schwertküste mit Gebietsnummer, alle Begleiter mit Fundort, Entscheidungs-Quests und Zähler.', 'url': 'sammeln.html'},
+        {'id': 'kodex', 'titel': 'Kodex', 'kicker': 'Datenbank', 'text': 'Über 3.000 Einträge mit Original-Symbolen: Gegenstände, Zauber, Bestiarium, Charaktere mit Porträts, Quests, Händler, Erfolge – jeweils mit Fundorten.', 'url': 'kodex.html'},
+        {'id': 'atlas', 'titel': 'Gebietsatlas', 'kicker': 'Atlas', 'text': 'Alle 560 Gebiete mit jedem Behälter samt Inhalt, Gegenständen am Boden, Personen, Begleitern und Händlern – plus Gegenstandssuche.', 'url': 'atlas.html'},
         {'id': 'werkzeuge', 'titel': 'Charakterplaner & Tabellen', 'kicker': 'Werkzeuge', 'text': 'Charakterplaner mit Voraussetzungs-Check, Attribut- und Rufauswirkungen, Klassentabellen (EP, ETW0, Rettungswürfe, Zauberplätze) und Schwächen-Tabelle der Kreaturen.', 'url': 'werkzeuge.html'},
         {'id': 'bildkarte', 'titel': 'Interaktive Karte', 'kicker': 'Karte', 'text': 'Schwertküste, Drachenspeer und Baldurs Tor als zoombare Karten – Gebiete, Begleiter und Quests vorplatziert, eigene Marker setzen.', 'url': 'karte.html'},
     ],
@@ -130,6 +132,34 @@ begleiter = [
 for b in begleiter:
     if b['id'] == 'b_skie': b['ort'] = 'Baldurs Tor – im Anwesen ihres Vaters Entar Silbershield.'
 
+# ---- Begleiter mit Porträts und exaktem Fundort (Daten: baldursgateee.th.gl über tools/bg_kodex.py)
+KX = OUT / 'kodex' / 'charaktere.json'; AT = OUT / 'atlas.json'
+if KX.exists() and AT.exists():
+    kx = json.loads(KX.read_text('utf-8')); at = json.loads(AT.read_text('utf-8'))
+    namen = {g['code']: g['name'] for g in at['gebiete']}
+    welt = {g['name']: g['code'] for g in at['gebiete'] if ':' not in g['name']}
+    g_von_code = {'AR' + g[3]: g[0] for g in G if g[3]}
+    for c in ['AR0100', 'AR0200', 'AR0300', 'AR0600', 'AR0700', 'AR0800', 'AR1100', 'AR1200', 'AR1300']: g_von_code[c] = 'baldurs_tor'
+    g_von_code.update({'AR1400': 'fischerdorf', 'AR2000': 'raeuberlager', 'AR1600': 'mw_druiden'})
+    fund = {}
+    for g in at['gebiete']:
+        for m in g['m']:
+            if m[0] == 'companion' and g['code'].startswith('AR'): fund.setdefault(m[1], []).append(g['code'])
+    def weltpos(code):
+        top = welt.get(namen.get(code, '').split(':')[0].strip(), code)
+        k = g_von_code.get(top)
+        return bei(k, 0, 0) if k else None
+    NAMEN_KORR = {'Minsk': 'Minsc'}
+    begleiter = []
+    for e in [x for x in kx['eintraege'] if x['g'] == 'companions']:
+        orte = [c for c in fund.get(e['name'], []) if not c.startswith('AR26')] or fund.get(e['name'], [])
+        info = [x for x in e['info'] if not any(ch.isdigit() for ch in x) and '/' not in x and x not in ('Keine', 'Keines', 'Humanoide', 'Männlich', 'Weiblich')]
+        name = NAMEN_KORR.get(e['name'], e['name'])
+        ort = ', '.join(f"{namen.get(c, c)} ({c})" for c in orte[:2]) if orte else 'Nur in Siege of Dragonspear bzw. per Story'
+        b = E('b_' + re.sub(r'[^a-z]', '', e['name'].lower()), name, ort, ' · '.join(info[:3]), None, weltpos(orte[0]) if orte else None, marker=bool(orte))
+        if e['i']: b['sprite'] = {'url': '/inhalt/baldurs_gate/icons.webp', 'x': e['i'][0], 'y': e['i'][1], 'w': e['i'][2], 'h': e['i'][3], 'px': 52, 'rund': True}
+        begleiter.append(b)
+
 quests = [
     E('q_silkie', 'Silkie oder die Söldner (Beregost)', 'Garrick bittet vor dem „Brennenden Zauberer“ um Hilfe.', 'Trophäe A: „Mercenary of the Month“ · B: „Worst Bodyguard Ever“ – vorher speichern.', 'Beregost', bei('beregost', 10, 2)),
     E('q_mantelwald', 'Seniyad oder Aldeth (Mantelwald)', 'Aldeth Sashenstar und der Druide Seniyad.', '„Forest Friend“ oder „Noble Assistant“ – mit Jaheira geht es friedlich.', 'Mantelwald', bei('mw_druiden', -6, 6)),
@@ -158,15 +188,38 @@ folianten = [
     E('f_wis', 'Leitfaden der Einsicht', 'Durlags Turm – Behälter in AR0504.', '+1 Weisheit', 'Durlags Turm', bei('durlag', -6, 6)),
 ]
 
+zauberbuch, questliste = [], []
+ZB = OUT / 'kodex' / 'zauber.json'; QB = OUT / 'kodex' / 'quests.json'
+def spr(i, px=40):
+    return {'url': '/inhalt/baldurs_gate/icons.webp', 'x': i[0], 'y': i[1], 'w': i[2], 'h': i[3], 'px': px} if i and i[0] is not None else None
+if ZB.exists():
+    zb = json.loads(ZB.read_text('utf-8'))
+    for e in zb['eintraege']:
+        if e['g'].startswith('wizard_') and 'aus Schriftrolle erlernbar' in e['info']:
+            z = E('zb_' + e['id'], e['name'], zb['gruppen'][e['g']], ' · '.join(x for x in e['info'] if x not in ('Magier', 'aus Schriftrolle erlernbar')), zb['gruppen'][e['g']], marker=False)
+            if spr(e['i']): z['sprite'] = spr(e['i'], 36)
+            zauberbuch.append(z)
+if QB.exists():
+    qb = json.loads(QB.read_text('utf-8'))
+    for e in qb['eintraege']:
+        if e['g'].endswith('_journal'): continue
+        z = E('qu_' + e['id'], e['name'], qb['gruppen'][e['g']], ' · '.join(e['info']), qb['gruppen'][e['g']], marker=False)
+        if spr(e['i']): z['sprite'] = spr(e['i'], 36)
+        questliste.append(z)
+
 kategorien = [
     {'id': 'gebiete', 'name': 'Gebiete der Schwertküste', 'kurz': 'G', 'farbe': '#e3c27a', 'trophaee': None, 'quelle': "Baldur's Gate Wiki „World Map“ (CC BY-SA), Kartenvorlage",
      'beschreibung': 'Alle Gebiete der Weltkarte mit der Nummer aus der Kartenvorlage. Abhaken, sobald besucht. Deutsche Namen teils sinngemäß, englisches Original dahinter.', 'eintraege': gebiete},
-    {'id': 'begleiter', 'name': 'Begleiter', 'kurz': 'B', 'farbe': '#7fc8ff', 'trophaee': 'All the Options', 'quelle': 'trophies.de, eigene Zusammenstellung',
+    {'id': 'begleiter', 'name': 'Begleiter', 'kurz': 'B', 'farbe': '#7fc8ff', 'trophaee': 'All the Options', 'quelle': 'baldursgateee.th.gl (Porträts, Fundorte)',
      'beschreibung': 'Wo du die Begleiter findest. Für „All the Options“ müssen Neera, Dorn und Rasaad gleichzeitig in der Gruppe sein.', 'eintraege': begleiter},
     {'id': 'folianten', 'name': 'Folianten & Handbücher', 'kurz': 'F', 'farbe': '#b48cff', 'trophaee': None, 'quelle': 'baldursgateee.th.gl (Gebiets- und Behälterangaben)',
      'beschreibung': 'Die sechs Bücher, die je ein Attribut dauerhaft um 1 erhöhen. Angegeben ist das Gebiet mit Innenraum-Nummer – der Marker sitzt auf dem zugehörigen Gebiet der Weltkarte.', 'eintraege': folianten},
     {'id': 'quests', 'name': 'Trophäen-Quests', 'kurz': 'Q', 'farbe': '#e06a5c', 'trophaee': None, 'quelle': 'trophies.de-Leitfaden (sinngemäß)',
      'beschreibung': 'Quests mit Trophäen – vor allem die Entscheidungen, bei denen du vorher speichern solltest.', 'eintraege': quests},
+    {'id': 'zauberbuch', 'name': 'Zauberbuch', 'kurz': 'Z', 'farbe': '#7fa8ff', 'trophaee': None, 'quelle': 'baldursgateee.th.gl',
+     'beschreibung': 'Alle Magierzauber, die sich aus Schriftrollen ins Zauberbuch übertragen lassen. „nicht für …“ = Spezialisten dieser Schule können den Zauber nicht lernen.', 'eintraege': zauberbuch},
+    {'id': 'questliste', 'name': 'Alle Quests', 'kurz': 'Q', 'farbe': '#e3a06a', 'trophaee': None, 'quelle': 'baldursgateee.th.gl',
+     'beschreibung': 'Sämtliche Aufgaben aus Baldur\'s Gate, Legenden der Schwertküste und Siege of Dragonspear zum Abhaken.', 'eintraege': questliste},
     {'id': 'zaehler', 'name': 'Zähler', 'typ': 'zaehler', 'untertitel': 'Fleiß-Trophäen hochzählen',
      'beschreibung': 'Mit + und − mitzählen – das Spiel zeigt keinen Zähler für die getöteten Kreaturen.',
      'eintraege': [
@@ -242,6 +295,13 @@ t('The Stone Cleric', 'bronze', 'Belebe die versteinerte Maid auf dem Karneval v
 t('Entertained', 'bronze', 'Finde Baeloth den Unterhaltungskünstler und überzeuge ihn, sich deiner Gruppe anzuschließen.', 'Larswood beim südlichen Turm – erscheint erst ab 10.000 EP.', 'Gruppe', sammeln='begleiter')
 t("Lover's Sacrifice", 'bronze', 'Schicke Tamoko ins Jenseits.', 'Kapitel 7: Tamoko versprechen, Sarevok zu verschonen – sie greift vor dem Finale an. Schließt „Lover’s Redemption“ aus.', 'Entscheidung', True, sammeln='quests')
 t("Lover's Redemption", 'bronze', 'Du hast Tamoko überzeugt, dir zu helfen.', 'Die überzeugenden Antworten wählen – Reaktion von mindestens 15 nötig.', 'Entscheidung', True, sammeln='quests')
+
+EF = OUT / 'kodex' / 'erfolge.json'
+if EF.exists():
+    ef = {e['name'].lower().replace('\u2019', "'"): e['i'] for e in json.loads(EF.read_text('utf-8'))['eintraege'] if e['i']}
+    for tr in T:
+        i = ef.get(tr['name'].lower().replace('\u2019', "'"))
+        if i: tr['sprite'] = {'url': '/inhalt/baldurs_gate/icons.webp', 'x': i[0], 'y': i[1], 'w': i[2], 'h': i[3]}
 
 trophaeen = {
     'spiel': 'baldurs_gate', 'psn_suche': "Baldur's Gate",

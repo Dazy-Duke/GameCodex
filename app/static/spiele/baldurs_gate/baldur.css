@@ -1,9 +1,12 @@
-@font-face{font-family:Cinzel;src:url(/shared/lib/Cinzel.ttf)}
-@font-face{font-family:FiraC;src:url(/shared/lib/FiraSansCondensed-Regular.ttf)}
-@font-face{font-family:FiraC;font-weight:600;src:url(/shared/lib/FiraSansCondensed-SemiBold.ttf)}
-:root{--head:Cinzel,serif;--bg:#100c09;--panel:#18120d;--card:#1f1812;--card2:#2a2018;--line:#43352a;--text:#efe4d2;--muted:#ad9d86;--gold:#d9b25f;--gold-ink:#1a1008;--warn:#f0c070}
+@font-face{font-family:FellSC;src:url(fonts/FellSC.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Uncial;src:url(fonts/Uncial.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Alegreya;font-weight:400;src:url(fonts/Alegreya-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Alegreya;font-weight:400;font-style:italic;src:url(fonts/Alegreya-400i.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Alegreya;font-weight:500 600;src:url(fonts/Alegreya-500.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Alegreya;font-weight:700;src:url(fonts/Alegreya-700.woff2) format('woff2');font-display:swap}
+:root{--head:FellSC,Georgia,serif;--deko:Uncial,FellSC,serif;--bg:#0b0806;--panel:#17110c;--card:#1c150f;--card2:#271d14;--line:#5a4426;--line2:#2e2318;--text:#eadcc0;--muted:#a8967a;--gold:#d9b46a;--gold2:#f3dc9c;--gold3:#8a6a2f;--gold-ink:#1a1008;--warn:#e0a15a;--blut:#8b1e16;--perg:#e8d6ad;--tinte:#2b1b0d}
 *{box-sizing:border-box}
-html,body{font-variant-numeric:lining-nums;margin:0;background:var(--bg);color:var(--text);font-family:FiraC,'Segoe UI',system-ui,sans-serif;font-size:16px}
+html,body{font-variant-numeric:lining-nums;margin:0;background:var(--bg);color:var(--text);font-family:Alegreya,Georgia,serif;font-size:17px}
 button,input,select{font:inherit;color:inherit}
 a{color:var(--gold);text-decoration:none}
 .w-top{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 32px;border-bottom:1px solid var(--line);background:var(--panel)}
@@ -26,7 +29,63 @@ dialog h2{font-family:var(--head);font-weight:600;margin:0 0 8px}
 .gc-toast.err{border-color:#a3424a}.gc-toast.out{opacity:0}
 .bar{height:9px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
 
-/* Baldur's Gate: Pergament und Kerzenschein */
-body{background:radial-gradient(1100px 560px at 85% -10%,#7a3b1a40,transparent 60%),radial-gradient(900px 520px at -10% 110%,#5a1a2240,transparent 60%),var(--bg);background-attachment:fixed}
-.w-top{background:linear-gradient(180deg,#1e1610,#140f0b)}
-.mx-h{font-size:24px;font-weight:400;letter-spacing:.5px}
+
+/* ============ Baldur's Gate – Leder, Gold und Pergament ============ */
+body{background:
+  radial-gradient(1200px 600px at 50% -10%,#3a220f66,transparent 65%),
+  radial-gradient(900px 600px at 100% 100%,#4a0f0a44,transparent 60%),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+  var(--bg);background-attachment:fixed}
+::selection{background:#8b1e1688;color:#fff}
+::-webkit-scrollbar{width:11px;height:11px}::-webkit-scrollbar-track{background:#120d09}::-webkit-scrollbar-thumb{background:linear-gradient(#6b4e22,#3d2b14);border-radius:6px;border:2px solid #120d09}
+a{color:var(--gold2)}
+/* Kopfleiste mit Kerzenburg */
+.w-top{position:relative;min-height:84px;padding:18px 32px;border-bottom:0;background:
+  linear-gradient(90deg,#0b0806f2 0%,#0b0806b0 45%,#0b0806e6 100%),
+  url(/inhalt/baldurs_gate/gebiete/AR2600.webp) center 35%/cover;box-shadow:0 6px 24px #000a}
+.w-top::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:6px;background:
+  linear-gradient(90deg,transparent,var(--gold3) 12%,var(--gold2) 50%,var(--gold3) 88%,transparent);opacity:.9}
+.w-top .crumb{font-family:var(--head);font-size:22px;color:var(--gold2);text-shadow:0 2px 6px #000}
+.back{border-radius:4px;border:1px solid var(--gold3);background:linear-gradient(#2a1f14,#17110b);color:var(--gold2);font-family:var(--head);letter-spacing:.5px;box-shadow:inset 0 1px 0 #ffffff14,0 2px 6px #0008}
+.back:hover{border-color:var(--gold);color:#fff;box-shadow:0 0 12px #d9b46a55}
+.w-foot{border-top:1px solid var(--line2);font-family:var(--head);color:var(--muted);background:#0a0705}
+/* Buttons & Chips: Messingknöpfe */
+.btn,.chip{border-radius:4px;border:1px solid var(--gold3);background:linear-gradient(#2c2015,#18110b);color:var(--text);box-shadow:inset 0 1px 0 #ffffff12,0 2px 4px #0007;font-family:var(--head);letter-spacing:.3px}
+.btn:hover,.chip:hover{border-color:var(--gold);color:var(--gold2)}
+.chip[aria-pressed=true],.btn.gold{background:linear-gradient(#f0d48a,#b8893a 60%,#8a6326);color:#1a1008;border-color:#f3dc9c;text-shadow:0 1px 0 #f7e7b8;box-shadow:0 0 10px #d9b46a44,inset 0 1px 0 #fff6}
+/* Überschriften in Gold */
+.mx-h,.s,.t,h1,h2,h3,dialog h2{font-family:var(--head)!important;font-weight:400!important;letter-spacing:.6px;background:linear-gradient(180deg,#f7e2a6,#d9b46a 55%,#9c7330);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.mx-h{font-size:26px}
+/* Rahmen: doppelte Goldlinie mit Eckornamenten */
+.mx-panel,.co-it,.mx-stat,.mod,.ver,.bk-side,.warn,dialog,.at-card{position:relative;border:1px solid var(--gold3)!important;border-radius:3px!important;background:linear-gradient(180deg,#1f1710,#140e0a)!important;
+  box-shadow:inset 0 0 0 3px #0b0806,inset 0 0 0 4px #5a442688,0 8px 22px #0009}
+.mx-panel::before,.mod::before,.ver::before{content:"";position:absolute;inset:-5px;pointer-events:none;
+  background:
+   radial-gradient(circle at 0 0,var(--gold2) 0 2px,var(--gold3) 3px 4px,transparent 5px) top left/12px 12px no-repeat,
+   radial-gradient(circle at 100% 0,var(--gold2) 0 2px,var(--gold3) 3px 4px,transparent 5px) top right/12px 12px no-repeat,
+   radial-gradient(circle at 0 100%,var(--gold2) 0 2px,var(--gold3) 3px 4px,transparent 5px) bottom left/12px 12px no-repeat,
+   radial-gradient(circle at 100% 100%,var(--gold2) 0 2px,var(--gold3) 3px 4px,transparent 5px) bottom right/12px 12px no-repeat}
+.mx-stat b{font-family:var(--head);font-weight:400;color:var(--gold2);font-size:26px}
+.mx-input,.mx-sel,input,select{border-radius:3px!important;border:1px solid var(--line)!important;background:#0f0b08!important;color:var(--text)}
+.mx-input:focus,.mx-sel:focus,input:focus,select:focus{outline:none;border-color:var(--gold)!important;box-shadow:0 0 0 2px #d9b46a33}
+.mx-bar,.bar{background:#2a1f14;border:1px solid #3a2c1c;border-radius:2px}.mx-bar i,.bar i{background:linear-gradient(90deg,#8b1e16,#d9b46a)}
+/* Infoseite */
+.mod{transition:transform .15s,box-shadow .15s}
+.mod:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 3px #0b0806,inset 0 0 0 4px #d9b46a88,0 14px 30px #000c,0 0 24px #d9b46a22}
+.k{color:#c0544a!important;font-family:var(--head);letter-spacing:2px}
+.x{color:var(--muted)}
+.warn{color:var(--perg)!important}
+.img{border:1px solid var(--gold3)!important;border-radius:3px!important;box-shadow:0 0 0 4px #0b0806,0 0 0 5px #5a4426,0 12px 30px #000}
+.pt{border-radius:3px!important;background:linear-gradient(#f0d48a,#b8893a)!important}
+.done{box-shadow:inset 0 0 0 3px #0b0806,inset 0 0 0 4px #d9b46a,0 0 18px #d9b46a33!important}
+/* Leaflet */
+.leaflet-container{background:#0b0806!important}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--perg)!important;color:var(--tinte)!important;border-radius:3px!important;box-shadow:0 6px 20px #000c!important}
+.leaflet-popup-content-wrapper a{color:#7a1a12}
+/* Pergament-Baustein */
+.perg{background:#e8d6ad url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .03' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .4 0 0 0 0 .22 0 0 0 .28 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+  color:var(--tinte);box-shadow:inset 0 0 40px #8a5a2a88,0 10px 30px #000c;border-radius:2px}
+.perg a{color:#7a1a12}
+/* Sprite-Symbole */
+.bgi{display:inline-block;flex:0 0 auto;background-image:url(/inhalt/baldurs_gate/icons.webp);background-repeat:no-repeat;image-rendering:auto}
+.bgp{border-radius:50%;box-shadow:0 0 0 2px var(--gold3),0 0 0 3px #0b0806,0 3px 8px #000}

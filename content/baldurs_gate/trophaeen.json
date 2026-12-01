@@ -58,7 +58,14 @@
    "tipp": "Story-Ende. Im Endkampf zählt nur Sarevok.",
    "kategorie": "Story",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2048,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_02",
@@ -70,7 +77,14 @@
    "tipp": "Muss ab Spielbeginn gewählt sein und lässt sich nicht mehr ändern. Eigener Durchgang mit starker Gruppe – gut vorbereitet und mit Fluchtwegen.",
    "kategorie": "Schwierigkeit",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3236,
+    "y": 2576,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_03",
@@ -82,7 +96,14 @@
    "tipp": "Gilt nur für den Endkampf – vorher Gestorbene spielen keine Rolle. Spielstand vor dem Finale behalten.",
    "kategorie": "Story",
    "gruppe": "haupt",
-   "verpassbar": true
+   "verpassbar": true,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3368,
+    "y": 2576,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_04",
@@ -94,7 +115,14 @@
    "tipp": "Kommt automatisch, wenn die Mantelwald-Minen geflutet werden.",
    "kategorie": "Story",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1850,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_05",
@@ -107,7 +135,14 @@
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 398,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_06",
@@ -120,7 +155,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2906,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_07",
@@ -133,7 +175,14 @@
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1058,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_08",
@@ -146,7 +195,14 @@
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 596,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_09",
@@ -158,7 +214,14 @@
    "tipp": "Automatisch, sobald du Gorion sagst, dass du bereit bist.",
    "kategorie": "Story",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1586,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_10",
@@ -170,7 +233,14 @@
    "tipp": "Automatisch bei der Flucht durch die Katakomben.",
    "kategorie": "Story",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1982,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_11",
@@ -182,7 +252,14 @@
    "tipp": "Mulahey in den Minen besiegen und die Briefe aus seiner Kiste nehmen.",
    "kategorie": "Story",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1718,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_12",
@@ -194,7 +271,14 @@
    "tipp": "Im Räuberlager Tazok besiegen und die Briefe mitnehmen.",
    "kategorie": "Story",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1784,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_13",
@@ -206,7 +290,14 @@
    "tipp": "Nach den Hinweisen aus dem Eisenthron mit Herzog Eltan sprechen.",
    "kategorie": "Story",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1916,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_14",
@@ -219,7 +310,14 @@
    "kategorie": "Gruppe",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "begleiter"
+   "sammeln": "begleiter",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 794,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_15",
@@ -232,7 +330,14 @@
    "kategorie": "Prolog",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "zaehler"
+   "sammeln": "zaehler",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 662,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_16",
@@ -245,7 +350,14 @@
    "kategorie": "Prolog",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "zaehler"
+   "sammeln": "zaehler",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 992,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_17",
@@ -257,7 +369,14 @@
    "tipp": "Die zwei Attentäter in Kerzenburg – einer bei der Kaserne im Süden, einer bei den Priesterquartieren im Norden.",
    "kategorie": "Prolog",
    "gruppe": "haupt",
-   "verpassbar": true
+   "verpassbar": true,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 860,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_18",
@@ -269,7 +388,14 @@
    "tipp": "Verbuggt: Vor dem Finale Gruppen-KI aus, alle außer Sarevok besiegen, Begleiter sterben lassen, Sarevok allein besiegen. Kommt sie nicht, Spiel über das PS4-Menü schließen und vor dem Endkampf neu laden.",
    "kategorie": "Story",
    "gruppe": "haupt",
-   "verpassbar": true
+   "verpassbar": true,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3302,
+    "y": 2576,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_19",
@@ -281,7 +407,14 @@
    "tipp": "Ruf 17 oder mehr – gute Taten oder Spenden im Tempel.",
    "kategorie": "Ruf",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1454,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_20",
@@ -293,7 +426,14 @@
    "tipp": "Ruf 4 oder weniger – z. B. Bürger töten. Lässt sich mit „Oathbreaker“ kombinieren; eigener Spielstand.",
    "kategorie": "Ruf",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1388,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_21",
@@ -305,7 +445,14 @@
    "tipp": "Paladin oder Waldläufer als Hauptcharakter, Ruf unter 7 senken.",
    "kategorie": "Ruf",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1256,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_22",
@@ -318,7 +465,14 @@
    "kategorie": "Fleiß",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "zaehler"
+   "sammeln": "zaehler",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1322,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_23",
@@ -330,7 +484,14 @@
    "tipp": "Segen und Gesang vom Kleriker, Glück vom Magier – alles gleichzeitig auf den Hauptcharakter.",
    "kategorie": "Sonstiges",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1190,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_24",
@@ -342,7 +503,14 @@
    "tipp": "Rolle „Ansteckung“ im Ostteil von Baldurs Tor kaufen; Müdigkeit durch langes Wachbleiben, Gift von Gegnern oder Fallen.",
    "kategorie": "Sonstiges",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1124,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_25",
@@ -355,7 +523,14 @@
    "kategorie": "Gruppe",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "begleiter"
+   "sammeln": "begleiter",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 1652,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_26",
@@ -368,7 +543,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2114,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_27",
@@ -381,7 +563,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2180,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_28",
@@ -394,7 +583,14 @@
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3038,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_29",
@@ -407,7 +603,14 @@
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 200,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_30",
@@ -419,7 +622,14 @@
    "tipp": "Versteinerte Frau östlich des Tempels bei Beregost – Rolle „Stein zu Fleisch“.",
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 266,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_31",
@@ -431,7 +641,14 @@
    "tipp": "Ring bei Josephs Leiche (dritte Minenebene) – seiner Frau in Nashkell bringen.",
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2972,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_32",
@@ -444,7 +661,14 @@
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 134,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_33",
@@ -457,7 +681,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3434,
+    "y": 2576,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_34",
@@ -470,7 +701,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3500,
+    "y": 2576,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_35",
@@ -483,7 +721,14 @@
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 464,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_36",
@@ -496,7 +741,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2840,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_37",
@@ -509,7 +761,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2774,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_38",
@@ -522,7 +781,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 68,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_39",
@@ -535,7 +801,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2708,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_40",
@@ -548,7 +821,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2642,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_41",
@@ -561,7 +841,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2576,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_42",
@@ -574,7 +861,14 @@
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_43",
@@ -587,7 +881,14 @@
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3764,
+    "y": 2576,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_44",
@@ -599,7 +900,14 @@
    "tipp": "Magier Ragefast in einem westlichen Haus von Baldurs Tor besiegen, dann Abela die Freiheit versprechen.",
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2510,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_45",
@@ -611,7 +919,14 @@
    "tipp": "Leiche über Tenya oder gegen 2.000 Gold bei der Hohepriesterin – dem Vater geben, zweimal ansprechen.",
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3698,
+    "y": 2576,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_46",
@@ -624,7 +939,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3566,
+    "y": 2576,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_47",
@@ -637,7 +959,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 3632,
+    "y": 2576,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_48",
@@ -649,7 +978,14 @@
    "tipp": "Buch im Haus südlich von Firebeards Haus in Beregost.",
    "kategorie": "Nebenquest",
    "gruppe": "haupt",
-   "verpassbar": false
+   "verpassbar": false,
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 926,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_49",
@@ -662,7 +998,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2444,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_50",
@@ -675,7 +1018,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2378,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_51",
@@ -688,7 +1038,14 @@
    "kategorie": "Gruppe",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "begleiter"
+   "sammeln": "begleiter",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 530,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_52",
@@ -701,7 +1058,14 @@
    "kategorie": "Gruppe",
    "gruppe": "haupt",
    "verpassbar": false,
-   "sammeln": "begleiter"
+   "sammeln": "begleiter",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 728,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_53",
@@ -714,7 +1078,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2312,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   },
   {
    "id": "bg_54",
@@ -727,7 +1098,14 @@
    "kategorie": "Entscheidung",
    "gruppe": "haupt",
    "verpassbar": true,
-   "sammeln": "quests"
+   "sammeln": "quests",
+   "sprite": {
+    "url": "/inhalt/baldurs_gate/icons.webp",
+    "x": 2246,
+    "y": 2642,
+    "w": 64,
+    "h": 64
+   }
   }
  ]
 }

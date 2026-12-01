@@ -1,5 +1,13 @@
 # Änderungen
 
+## 1.5.0 – 01.12.2026
+- Baldur's Gate: komplett neues Design im Baldur's-Gate-Stil – Leder, Gold und Pergament, Kopfbild Kerzenburg, Schriften IM Fell English SC, Alegreya und Uncial Antiqua (OFL).
+- Neu: Kodex mit über 3.000 Einträgen und Original-Symbolen/Porträts – Gegenstände (1.076), Zauber (309), Bestiarium (272, mit Attributen und Resistenzen), Charaktere (1.020), Quests (360), Händler, Erfolge, Zufallsschätze; Gegenstände und Charaktere mit allen Fundorten.
+- Neu: Gebietsatlas mit 560 Gebieten (Vorschaubild, Behälter samt Inhalt und Schlössern/Fallen, Gegenstände am Boden, Personen mit Werten und Beute, Begleiter, Händler, Ortsnotizen, Ausgänge), Gegenstandssuche „Wo liegt …?“ und „erkundet“-Markierung.
+- Checklisten: Begleiter mit Porträts und exaktem Fundort (34), Zauberbuch (119 Zauber), alle Quests (325).
+- Trophäenleitfaden: Original-Erfolgssymbole aus dem Spiel, solange keine PSN-Verknüpfung besteht.
+- Allgemein: Sammel-Checklisten und Leitfaden unterstützen Symbole aus Sprite-Bildern.
+
 ## 1.4.1 – 01.12.2026
 - Baldur's Gate: neue Seite „Charakterplaner & Tabellen“ – Charakterplaner (Volk, Klasse inkl. mehrklassig, Gesinnung, Attribute mit Voraussetzungs-Check, ETW0, Rettungswürfe, EP, Zauberplätze, Zweiklassen-Prüfung), Attribut- und Rufauswirkungen, Klassentabellen (Stufe 1–20) und Schwächen-Tabelle mit 84 Kreaturen (Suche, Sortierung).
 - Baldur's Gate: neue Checkliste „Folianten & Handbücher“ (6 Attributbücher mit Fundgebiet, auf der Karte markiert).

@@ -99,6 +99,20 @@
    "url": "sammeln.html"
   },
   {
+   "id": "kodex",
+   "titel": "Kodex",
+   "kicker": "Datenbank",
+   "text": "Über 3.000 Einträge mit Original-Symbolen: Gegenstände, Zauber, Bestiarium, Charaktere mit Porträts, Quests, Händler, Erfolge – jeweils mit Fundorten.",
+   "url": "kodex.html"
+  },
+  {
+   "id": "atlas",
+   "titel": "Gebietsatlas",
+   "kicker": "Atlas",
+   "text": "Alle 560 Gebiete mit jedem Behälter samt Inhalt, Gegenständen am Boden, Personen, Begleitern und Händlern – plus Gegenstandssuche.",
+   "url": "atlas.html"
+  },
+  {
    "id": "werkzeuge",
    "titel": "Charakterplaner & Tabellen",
    "kicker": "Werkzeuge",

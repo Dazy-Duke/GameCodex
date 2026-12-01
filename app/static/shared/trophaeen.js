@@ -140,7 +140,7 @@
     items.forEach(function (t) {
       var p = psnOf(t.id), d = isDone(t), m = man()[t.id];
       var name = (p && p.name) || t.name, desc = (p && p.detail) || t.beschreibung;
-      var icon = p && p.icon ? '<img src="' + esc(p.icon) + '" alt="" loading="lazy">' : (xb ? GC.gicon(46) : GC.ticon(t.stufe, 52, 'gross'));
+      var icon = p && p.icon ? '<img src="' + esc(p.icon) + '" alt="" loading="lazy">' : (t.sprite && GC.sprite ? GC.sprite(t.sprite, 52) : (xb ? GC.gicon(46) : GC.ticon(t.stufe, 52, 'gross')));
       var tags = [];
       tags.push(xb ? '<span class="tier gs">' + GC.gicon(16) + (t.gs ? t.gs + ' G' : 'Erfolg') + '</span>' : '<span class="tier ' + t.stufe + '">' + GC.ticon(t.stufe, 16) + STUFEN[t.stufe] + '</span>');
       if (t.verpassbar) tags.push('<span class="tag warn">Verpassbar</span>');

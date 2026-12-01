@@ -1,0 +1,62 @@
+/* Kodex & Atlas – Baldur's Gate. Copyright (c) 2026 by: Sascha Pick */
+.kx-kat{display:flex;flex-wrap:wrap;gap:8px}.kx-kat .chip{text-decoration:none}.chip small{opacity:.7;font-family:Alegreya,serif}
+.kx-wrap{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:22px;align-items:start}
+.kx-head{display:flex;align-items:baseline;gap:14px;justify-content:space-between}
+.kx-filter{display:flex;flex-direction:column;gap:10px;margin:12px 0 16px}.kx-q{width:100%;max-width:520px}
+.kx-gr{display:flex;flex-wrap:wrap;gap:6px}.kx-gr .chip{height:32px;font-size:13px;padding:0 10px}
+.kx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.kx-it{display:flex;align-items:center;gap:12px;text-align:left;padding:8px 10px;border:1px solid #3a2c1c;border-radius:3px;background:linear-gradient(#1a130d,#130e0a);cursor:pointer;color:var(--text);min-height:58px;transition:border-color .12s,background .12s}
+.kx-it:hover{border-color:var(--gold3);background:linear-gradient(#251b12,#18110b)}
+.kx-it.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 0 14px #d9b46a33}
+.kx-tx{display:flex;flex-direction:column;min-width:0}.kx-tx b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--gold2)}
+.kx-tx small{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kx-mehr{display:flex;justify-content:center;margin-top:16px}
+.kx-detail{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;padding:22px 22px 26px;border:0!important;background-color:#e8d6ad!important;box-shadow:inset 0 0 40px #8a5a2a88,0 10px 30px #000c!important}
+.kx-detail::before{display:none}
+.kx-detail h3{margin:0;font-size:26px;background:none!important;color:#5a1610!important;-webkit-text-fill-color:#5a1610}
+.kx-detail h4{margin:18px 0 6px;font-family:var(--head);font-weight:400;font-size:18px;color:#5a1610;border-bottom:1px solid #8a6a3a77;padding-bottom:3px}
+.kx-dh{display:flex;gap:16px;align-items:center}
+.kx-gruppe{font-style:italic;color:#6a4a2a}
+.kx-gi{filter:drop-shadow(0 2px 3px #5a3a1a88)}
+.kx-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.kx-tags span{border:1px solid #8a6a3a88;background:#f3e6c5aa;border-radius:2px;padding:3px 8px;font-size:14px}
+.kx-t{width:100%;border-collapse:collapse;font-size:14px}.kx-t th{text-align:left;font-weight:600;padding:3px 8px 3px 0;width:55%}.kx-t td{padding:3px 0}.kx-t tr{border-bottom:1px dotted #8a6a3a66}
+.kx-t.zwei{columns:2}
+.kx-k{font-size:14px;color:#5a3a1a}
+.kx-orte{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}.kx-orte li{display:flex;flex-direction:column;border-left:3px solid #8b1e16;padding:2px 0 2px 10px}
+.kx-orte small{color:#6a4a2a;font-size:13px}
+.kx-desc{margin-top:10px;font-size:14px}.kx-desc p{margin:4px 0}
+.kx-leer{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:40px 10px;color:#5a3a1a}
+.kx-siegel{width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--deko);font-size:44px;color:#f3d9b0;background:radial-gradient(circle at 35% 30%,#b32a1f,#7a120c 60%,#4a0806);box-shadow:0 4px 10px #5a1a0a99,inset 0 -4px 8px #0006}
+.kx-quelle{font-size:12px}
+.bgi-leer{background:radial-gradient(circle,#3a2c1c,#1a130d);border-radius:4px}
+/* Atlas */
+.at-top{position:relative}.at-such{width:100%;height:50px!important;font-size:18px}
+.at-treffer{position:absolute;z-index:20;left:0;right:0;top:56px;padding:14px 18px;max-height:60vh;overflow:auto}
+.at-tr{display:flex;gap:12px;align-items:flex-start;padding:8px 0;border-bottom:1px dotted #8a6a3a77}.at-tr small{color:#6a4a2a}
+.at-tro{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:3px;font-size:14px}
+.at-wrap{display:grid;grid-template-columns:330px minmax(0,1fr);gap:22px;align-items:start}
+.at-nav{position:sticky;top:14px;max-height:calc(100vh - 28px);display:flex;flex-direction:column;gap:8px;padding:14px!important}
+.at-q{width:100%}.at-opt{font-size:14px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.at-liste{overflow:auto;flex:1;margin:4px -6px 0;padding:0 6px}
+.at-reg summary{cursor:pointer;font-family:var(--head);color:var(--gold2);padding:6px 4px;border-bottom:1px solid #3a2c1c;list-style:none}
+.at-reg summary::before{content:'▸ ';color:var(--gold3)}.at-reg[open] summary::before{content:'▾ '}
+.at-reg summary small{color:var(--muted);font-family:Alegreya,serif}
+.at-g{display:flex;justify-content:space-between;gap:8px;padding:4px 8px 4px 18px;color:var(--text);font-size:15px;border-left:2px solid transparent}
+.at-g:hover{background:#2a1f14;color:var(--gold2)}.at-g.on{border-left-color:var(--gold);background:#2a1f14;color:var(--gold2)}
+.at-g.ok span::after{content:' ✓';color:#7fbf6a}.at-g small{color:#7a6a52;font-size:12px}
+.at-kopf{position:relative;border:1px solid var(--gold3);box-shadow:0 0 0 4px #0b0806,0 0 0 5px #5a4426,0 12px 30px #000c;overflow:hidden;border-radius:2px;min-height:150px;display:flex;align-items:flex-end}
+.at-bild{position:absolute;inset:0;background-size:cover;background-position:center;filter:saturate(1.05)}
+.at-bild::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b0806f0 0%,#0b080680 45%,#0b080610 100%)}
+.at-titel{position:relative;padding:150px 22px 18px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;width:100%}
+.at-titel h2{margin:0;font-size:32px}.at-code{color:#c0544a;font-family:var(--head);letter-spacing:2px;font-size:14px}
+.at-zahlen{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.at-z{display:inline-flex;gap:6px;align-items:center;border:1px solid #3a2c1c;padding:6px 10px;border-radius:3px;color:var(--text);background:#17110c}.at-z b{color:var(--gold)}.at-z small{color:var(--muted)}
+.at-z:hover{border-color:var(--gold3)}
+.at-sek{margin-top:22px}.at-sek h3{font-size:22px;margin:0 0 10px;display:flex;gap:10px;align-items:baseline}.at-sek h3 small{font-family:Alegreya,serif;-webkit-text-fill-color:var(--muted)}
+.at-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}.at-cards.klein{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.at-card{padding:12px 14px!important;box-shadow:none!important}.at-card::before{display:none}
+.at-card h4{margin:0 0 6px;font-family:var(--head);font-weight:400;font-size:17px;color:var(--gold2);display:flex;justify-content:space-between;gap:8px}
+.at-card h4 small{font-family:Alegreya,serif;color:#6a5a42;font-size:12px}
+.at-d{font-size:14px;line-height:1.45;color:#d9cbb0}.at-d p{margin:3px 0}.at-d ul{margin:3px 0;padding-left:18px}
+.at-start{padding:28px 32px}.at-start h2{margin:0 0 8px;color:#5a1610!important;-webkit-text-fill-color:#5a1610;background:none!important}
+@media(max-width:1100px){.kx-wrap,.at-wrap{grid-template-columns:1fr}.kx-detail,.at-nav{position:static;max-height:none}}

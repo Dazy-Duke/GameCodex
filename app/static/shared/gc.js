@@ -55,3 +55,9 @@ GC.gicon=function(px){
   return '<svg class="gicon" width="'+px+'" height="'+px+'" viewBox="0 0 24 24" aria-label="Gamerscore" role="img"><circle cx="12" cy="12" r="11" fill="#107c10" stroke="#9be08f" stroke-width="1.2"/>'+
     '<path d="M16.6 9.2A5.3 5.3 0 1 0 17.2 13.4H12.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 };
+
+// Symbol aus einem Sprite-Bild: s = {url, x, y, w, h}; px = Zielbreite
+GC.sprite=function(s,px,rund){
+  var z=px?px/s.w:1;
+  return '<span class="gc-sprite'+(rund?' rund':'')+'" style="display:inline-block;flex:0 0 auto;width:'+s.w+'px;height:'+s.h+'px;background:url('+s.url+') -'+s.x+'px -'+s.y+'px no-repeat;zoom:'+z.toFixed(3)+(rund?';border-radius:50%;box-shadow:0 0 0 2px var(--gold3,#8a6a2f),0 3px 8px #000':'')+'"></span>';
+};
