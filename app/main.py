@@ -759,9 +759,15 @@ def video_delete(sid: str, tid: str):
 # ---------- Eigene Kartenbilder (z. B. Gothic) → Kachelpyramide ----------
 TILE = 256
 _tiling = {}
+_tile_lock = threading.Lock()  # immer nur eine Karte gleichzeitig kacheln (Arbeitsspeicher)
 
 
 def build_tiles(sid, kid, data, quelle='standard', std_kennung=None):
+    with _tile_lock:
+        _build_tiles(sid, kid, data, quelle, std_kennung)
+
+
+def _build_tiles(sid, kid, data, quelle, std_kennung):
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = 400_000_000
     key = f'{sid}/{kid}'
@@ -780,7 +786,6 @@ def build_tiles(sid, kid, data, quelle='standard', std_kennung=None):
         tmp = KARTEN / sid / (kid + '.neu')
         shutil.rmtree(tmp, ignore_errors=True)
         (tmp / 'kacheln').mkdir(parents=True)
-        im.save(tmp / 'original.jpg', quality=92)
         total = sum(math.ceil(W * 2 ** (z - maxz) / TILE) * math.ceil(H * 2 ** (z - maxz) / TILE) for z in range(maxz + 1))
         done = 0
         lvl = im

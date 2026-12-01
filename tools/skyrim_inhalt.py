@@ -350,7 +350,7 @@ orte = {'kategorien': [
         O('o_rabenfels', 'Rabenfels', 'Hafenstadt – Ankunft auf Solstheim, Severin-Gut (Rabenfels-Eigentümer).', 'Solstheim', S(1000, 875)),
         O('o_tempel_miraak', 'Tempel des Miraak', 'Dragonborn-Hauptquest, Schwarzes Buch „Wachträume“.', 'Solstheim', S(615, 470)),
         O('o_tel_mithryn', 'Tel Mithryn', 'Neloths Pilzturm.', 'Solstheim', S(1085, 660)),
-        O('o_skaal', 'Skaal-Dorf', 'Baldor Eisenschnitzer – Stahlrim-Schmieden.', 'Solstheim', S(830, 330)),
+        O('o_skaal', 'Skaal-Dorf', 'Baldor Eisenschnitzer – Stahlrim-Schmieden.', 'Solstheim', S(850, 292)),
     ]},
 ]}
 

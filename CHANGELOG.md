@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.3.2 – 01.12.2026
+- Skyrim: Solstheim-Karte in 16K (16000 × 14588 Pixel); Marker „Skaal-Dorf“ sitzt jetzt auf dem Dorf.
+- Die Kartenbilder von Gothic Remake und Skyrim liegen jetzt im Repository und kommen mit jedem Update mit.
+- Bildkarten: Es wird immer nur eine Karte gleichzeitig gekachelt (schont den Arbeitsspeicher); keine überflüssige Kopie des Originalbilds mehr in appdata.
+
 ## 1.3.1 – 01.12.2026
 - Skyrim: Himmelsrand-Karte in 16K (15360 × 11850 Pixel) – liegt jetzt im Repository und kommt mit dem Update. Bereits erzeugte Kacheln werden beim ersten Öffnen der Karte automatisch neu berechnet (ca. 1 Minute).
 - Bildkarten: Kachelung braucht bei sehr großen Bildern deutlich weniger Arbeitsspeicher; ein neues mitgeliefertes Kartenbild wird nach einem Update automatisch erkannt (eigene hochgeladene Bilder bleiben unberührt).

@@ -28,7 +28,7 @@ Container neu. Die vorherige Version bleibt als `app_alt` erhalten und lässt si
 „Image-Version nutzen“ verwirft das Update.
 
 * Ein neues Release entsteht automatisch, sobald die Datei `VERSION` auf `main` geändert wird (GitHub Actions, siehe `.github/workflows/release.yml`).
-* Die großen Bilddateien (Gwint-Karten, Witcher-3-Kartenkacheln, Gothic- und Skyrim-Karten) liegen **nicht** im Repository, sondern nur im Container-Image
+* Die großen Bilddateien (Gwint-Karten, Witcher-3-Kartenkacheln) liegen **nicht** im Repository, sondern nur im Container-Image
   aus der Release-ZIP. Updates aus GitHub nutzen diese Bilder automatisch weiter.
 * Ändern sich die Python-Pakete, installiert der Container sie beim Neustart nach `appdata/gamecodex/pylibs`.
 * Privates Repository? Dann unter **Einstellungen → Updates** ein GitHub-Token (nur Leserechte) eintragen.
