@@ -1,0 +1,1341 @@
+{
+ "spiel": "baldurs_gate",
+ "kategorien": [
+  {
+   "id": "gebiete",
+   "name": "Gebiete der Schwertküste",
+   "kurz": "G",
+   "farbe": "#e3c27a",
+   "trophaee": null,
+   "quelle": "Baldur's Gate Wiki „World Map“ (CC BY-SA), Kartenvorlage",
+   "beschreibung": "Alle Gebiete der Weltkarte mit der Nummer aus der Kartenvorlage. Abhaken, sobald besucht. Deutsche Namen teils sinngemäß, englisches Original dahinter.",
+   "eintraege": [
+    {
+     "id": "g_baldurs_tor",
+     "name": "Baldurs Tor",
+     "ort": "Englisch: Baldur's Gate",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4067,
+      "y": 0.1578,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_ackerland",
+     "name": "Ackerland",
+     "ort": "Englisch: Farmlands · Gebiet AR0400",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6733,
+      "y": 0.0712,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_ulgoths_bart",
+     "name": "Ulgoths Bart",
+     "ort": "Englisch: Ulgoth's Beard · Gebiet AR1000",
+     "hinweis": "Gehört zur Erweiterung „Legenden der Schwertküste“.",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.9133,
+      "y": 0.0763,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_eisinsel",
+     "name": "Eisinsel",
+     "ort": "Englisch: Ice Island",
+     "hinweis": "Gehört zur Erweiterung „Legenden der Schwertküste“.",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.06,
+      "y": 0.1781,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_wyrmsfurt",
+     "name": "Wyrmsfurt",
+     "ort": "Englisch: Wyrm's Crossing · Gebiet AR0900",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6333,
+      "y": 0.1985,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_fischerdorf",
+     "name": "Fischerdorf",
+     "ort": "Englisch: Fishing Village · Gebiet AR1400",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6867,
+      "y": 0.2595,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_freundlicher_arm",
+     "name": "Gasthaus zum Freundlichen Arm",
+     "ort": "Englisch: Friendly Arm Inn · Gebiet AR2300",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.65,
+      "y": 0.3562,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_raeuberlager",
+     "name": "Räuberlager",
+     "ort": "Englisch: Bandit Camp · Gebiet AR1900",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8733,
+      "y": 0.2799,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_mw_druiden",
+     "name": "Mantelwald – Druiden",
+     "ort": "Englisch: Cloakwood Druids · Gebiet AR1600",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2633,
+      "y": 0.3257,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_mw_wyvern",
+     "name": "Mantelwald – Lindwürmer",
+     "ort": "Englisch: Cloakwood Wyverns · Gebiet AR1700",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.3833,
+      "y": 0.2875,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_mw_minen",
+     "name": "Mantelwald-Minen",
+     "ort": "Englisch: Cloakwood Mines · Gebiet AR1800",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5,
+      "y": 0.3053,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_mw_nest",
+     "name": "Mantelwald – Nest",
+     "ort": "Englisch: Cloakwood Nest · Gebiet AR2100",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.3767,
+      "y": 0.3511,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_mw_huette",
+     "name": "Mantelwald – Jagdhütte",
+     "ort": "Englisch: Cloakwood Lodge · Gebiet AR2200",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5267,
+      "y": 0.3791,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_kerzenburg",
+     "name": "Kerzenburg",
+     "ort": "Englisch: Candlekeep · Gebiet AR2600",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2733,
+      "y": 0.4377,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_peldtal",
+     "name": "Peldtal",
+     "ort": "Englisch: Peldvale · Gebiet AR2400",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8167,
+      "y": 0.3588,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_kuestenweg",
+     "name": "Küstenweg",
+     "ort": "Englisch: Coast Way · Gebiet AR2800",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.62,
+      "y": 0.4326,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_larswood",
+     "name": "Larswood",
+     "ort": "Englisch: Larswood · Gebiet AR2900",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.7533,
+      "y": 0.43,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_rote_zauberer_wald",
+     "name": "Wald der Roten Zauberer",
+     "ort": "Englisch: Red Wizard Forest · Gebiet AR3000",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.92,
+      "y": 0.4427,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_loewenweg",
+     "name": "Löwenweg",
+     "ort": "Englisch: Lion's Way · Gebiet AR2700",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4667,
+      "y": 0.4898,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_beregost",
+     "name": "Beregost",
+     "ort": "Englisch: Beregost · Gebiet AR3300",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6,
+      "y": 0.5254,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_tempel",
+     "name": "Tempel (Lathander)",
+     "ort": "Englisch: Temple · Gebiet AR3400",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6933,
+      "y": 0.5331,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_mutamin",
+     "name": "Mutamins Garten",
+     "ort": "Englisch: Mutamin's Garden · Gebiet AR3500",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8467,
+      "y": 0.5204,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_schiffbruch",
+     "name": "Schiffbruchküste",
+     "ort": "Englisch: Shipwreck's Coast · Gebiet AR3100",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2467,
+      "y": 0.5254,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_hohe_hecke",
+     "name": "Hohe Hecke",
+     "ort": "Englisch: High Hedge · Gebiet AR3200",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4433,
+      "y": 0.5509,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_leuchtturm",
+     "name": "Leuchtturm",
+     "ort": "Englisch: Lighthouse · Gebiet AR3600",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2733,
+      "y": 0.5967,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_rote_schluchten",
+     "name": "Rote Schluchten",
+     "ort": "Englisch: Red Canyons · Gebiet AR3700",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4667,
+      "y": 0.6145,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_s_beregost",
+     "name": "Südliche Beregost-Straße",
+     "ort": "Englisch: S. Beregost Road · Gebiet AR3800",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.62,
+      "y": 0.6145,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_gullykin",
+     "name": "Gullykin",
+     "ort": "Englisch: Gullykin · Gebiet AR4000",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.92,
+      "y": 0.5967,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_ulcaster",
+     "name": "Ulcaster",
+     "ort": "Englisch: Ulcaster · Gebiet AR3900",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.79,
+      "y": 0.6501,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_feuerwein",
+     "name": "Feuerwein-Brücke",
+     "ort": "Englisch: Firewine Bridge · Gebiet AR4500",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.9,
+      "y": 0.6756,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_balduran",
+     "name": "Insel des Balduran",
+     "ort": "Englisch: Isle of Balduran",
+     "hinweis": "Gehört zur Erweiterung „Legenden der Schwertküste“.",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.0633,
+      "y": 0.6476,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_ausgrabung",
+     "name": "Archäologische Ausgrabungsstätte",
+     "ort": "Englisch: Archaeological Site · Gebiet AR4100",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.23,
+      "y": 0.6679,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_fischersee",
+     "name": "Fischersee",
+     "ort": "Englisch: Fisherman's Lake · Gebiet AR4200",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4167,
+      "y": 0.6934,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_n_nashkell",
+     "name": "Nördliche Nashkell-Straße",
+     "ort": "Englisch: N. Nashkel Road · Gebiet AR4300",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5733,
+      "y": 0.7036,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_einsame_gipfel",
+     "name": "Einsame Gipfel",
+     "ort": "Englisch: Lonely Peaks · Gebiet AR4400",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6933,
+      "y": 0.701,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_durlag",
+     "name": "Durlags Turm",
+     "ort": "Englisch: Durlag's Tower · Gebiet AR0500",
+     "hinweis": "Gehört zur Erweiterung „Legenden der Schwertküste“.",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.79,
+      "y": 0.7366,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_adoy",
+     "name": "Adoys Enklave",
+     "ort": "Englisch: Adoy's Enclave",
+     "hinweis": "Begleiter-Quest der Enhanced Edition (Neera, Dorn, Rasaad).",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.9233,
+      "y": 0.7621,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_baerenfluss",
+     "name": "Bärenfluss",
+     "ort": "Englisch: Bear River · Gebiet AR4600",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.19,
+      "y": 0.7697,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_xvart",
+     "name": "Xvart-Dorf",
+     "ort": "Englisch: Xvart Village · Gebiet AR4700",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.3667,
+      "y": 0.7595,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_nashkell",
+     "name": "Nashkell",
+     "ort": "Englisch: Nashkel · Gebiet AR4800",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5667,
+      "y": 0.7977,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_jahrmarkt",
+     "name": "Jahrmarkt von Nashkell",
+     "ort": "Englisch: Carnival · Gebiet AR4900",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.65,
+      "y": 0.7977,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_tal_graeber",
+     "name": "Tal der Gräber",
+     "ort": "Englisch: Valley of the Tombs",
+     "hinweis": "Begleiter-Quest der Enhanced Edition (Neera, Dorn, Rasaad).",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8267,
+      "y": 0.8028,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_dryadenfaelle",
+     "name": "Dryadenfälle",
+     "ort": "Englisch: Dryad Falls · Gebiet AR5200",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.44,
+      "y": 0.841,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_feuerblatt",
+     "name": "Feuerblattwald",
+     "ort": "Englisch: Fire Leaf Forest · Gebiet AR5300",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5467,
+      "y": 0.8842,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_nashkell_minen",
+     "name": "Minen von Nashkell",
+     "ort": "Englisch: Nashkel Mines · Gebiet AR5400",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.67,
+      "y": 0.8664,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_gibberling",
+     "name": "Gibberling-Berge",
+     "ort": "Englisch: Gibberling Mountains · Gebiet AR5500",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8,
+      "y": 0.8919,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_gnollfestung",
+     "name": "Gnollfestung",
+     "ort": "Englisch: Gnoll Stronghold · Gebiet AR5100",
+     "hinweis": "",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.23,
+      "y": 0.8842,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "g_wolkengipfel",
+     "name": "Wolkengipfel",
+     "ort": "Englisch: Cloud Peaks",
+     "hinweis": "Begleiter-Quest der Enhanced Edition (Neera, Dorn, Rasaad).",
+     "marker": true,
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8833,
+      "y": 0.9326,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    }
+   ]
+  },
+  {
+   "id": "begleiter",
+   "name": "Begleiter",
+   "kurz": "B",
+   "farbe": "#7fc8ff",
+   "trophaee": "All the Options",
+   "quelle": "trophies.de, eigene Zusammenstellung",
+   "beschreibung": "Wo du die Begleiter findest. Für „All the Options“ müssen Neera, Dorn und Rasaad gleichzeitig in der Gruppe sein.",
+   "eintraege": [
+    {
+     "id": "b_imoen",
+     "name": "Imoen",
+     "ort": "Wartet nach dem Prolog direkt vor Kerzenburg (Löwenweg).",
+     "hinweis": "Diebin, rechtschaffen-neutral gut gelaunt.",
+     "marker": true,
+     "region": "Löwenweg",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.48,
+      "y": 0.4975,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_jaheira",
+     "name": "Jaheira",
+     "ort": "Gasthaus zum Freundlichen Arm – hinten links, zusammen mit Khalid.",
+     "hinweis": "Trophäe „Friendly Faces at the Friendly Arm“ – vor Abschluss der Nashkell-Minen ansprechen.",
+     "marker": true,
+     "region": "Freundlicher Arm",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.64,
+      "y": 0.3613,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_khalid",
+     "name": "Khalid",
+     "ort": "Gasthaus zum Freundlichen Arm, zusammen mit Jaheira.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Freundlicher Arm",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.66,
+      "y": 0.3613,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_kagain",
+     "name": "Kagain",
+     "ort": "Beregost – sein Laden „Kagains Rüstungen“.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Beregost",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.59,
+      "y": 0.5254,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_garrick",
+     "name": "Garrick",
+     "ort": "Beregost – vor dem „Brennenden Zauberer“.",
+     "hinweis": "Silkie-Quest: Trophäen „Mercenary of the Month“ oder „Worst Bodyguard Ever“.",
+     "marker": true,
+     "region": "Beregost",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.61,
+      "y": 0.5204,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_neera",
+     "name": "Neera",
+     "ort": "Beregost – nach dem Kampf gegen die Roten Zauberer.",
+     "hinweis": "Für „All the Options“ mit Dorn und Rasaad.",
+     "marker": true,
+     "region": "Beregost",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6,
+      "y": 0.5356,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_minsc",
+     "name": "Minsc",
+     "ort": "Nashkell – sucht Hilfe, um Dynaheir aus der Gnollfestung zu befreien.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Nashkell",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5567,
+      "y": 0.7977,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_rasaad",
+     "name": "Rasaad",
+     "ort": "Nashkell.",
+     "hinweis": "Für „All the Options“.",
+     "marker": true,
+     "region": "Nashkell",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5767,
+      "y": 0.8028,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_dorn",
+     "name": "Dorn",
+     "ort": "Tritt nach dem Abschluss der Nashkell-Minen in Erscheinung.",
+     "hinweis": "Für „All the Options“.",
+     "marker": true,
+     "region": "Nashkell",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.67,
+      "y": 0.8562,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_xan",
+     "name": "Xan",
+     "ort": "Minen von Nashkell – gefangen in der untersten Ebene bei Mulahey.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Nashkell-Minen",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.68,
+      "y": 0.8715,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_branwen",
+     "name": "Branwen",
+     "ort": "Jahrmarkt von Nashkell – zu Stein verwandelt.",
+     "hinweis": "Mit „Stein zu Fleisch“ beleben → Trophäe „The Stone Cleric“.",
+     "marker": true,
+     "region": "Jahrmarkt",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.65,
+      "y": 0.7875,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_quayle",
+     "name": "Quayle",
+     "ort": "Jahrmarkt von Nashkell.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Jahrmarkt",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6633,
+      "y": 0.8028,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_dynaheir",
+     "name": "Dynaheir",
+     "ort": "Gnollfestung – gefangen.",
+     "hinweis": "Befreien („Witch Savior“) oder mit Edwin töten („Witch Slayer“).",
+     "marker": true,
+     "region": "Gnollfestung",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.24,
+      "y": 0.8766,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_edwin",
+     "name": "Edwin",
+     "ort": "Bei Nashkell – will Dynaheir tot sehen.",
+     "hinweis": "Gegenstück zu Minsc/Dynaheir.",
+     "marker": false,
+     "region": "Nashkell"
+    },
+    {
+     "id": "b_baeloth",
+     "name": "Baeloth",
+     "ort": "Larswood, nahe dem südlichen Turm.",
+     "hinweis": "Erscheint erst ab 10.000 EP des Hauptcharakters → „Entertained“.",
+     "marker": true,
+     "region": "Larswood",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.76,
+      "y": 0.4402,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_kivan",
+     "name": "Kivan",
+     "ort": "Peldtal.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Peldtal",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8067,
+      "y": 0.3588,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_viconia",
+     "name": "Viconia",
+     "ort": "Peldtal – wird von einem Flammenden Faust verfolgt.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Peldtal",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8267,
+      "y": 0.3639,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_safana",
+     "name": "Safana",
+     "ort": "Höhle unter dem Leuchtturm.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Leuchtturm",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2833,
+      "y": 0.6043,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_coran",
+     "name": "Coran",
+     "ort": "Mantelwald – bei der Jagd auf Lindwürmer.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Mantelwald",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.3933,
+      "y": 0.2952,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_faldorn",
+     "name": "Faldorn",
+     "ort": "Mantelwald – bei den Druiden.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Mantelwald",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2733,
+      "y": 0.3333,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_yeslick",
+     "name": "Yeslick",
+     "ort": "Mantelwald-Minen – gefangen.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Mantelwald-Minen",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.51,
+      "y": 0.313,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_xzar",
+     "name": "Xzar",
+     "ort": "Unterwegs an der nördlichen Schwertküste zusammen mit Montaron.",
+     "hinweis": "Wollen die Nashkell-Minen untersuchen.",
+     "marker": false
+    },
+    {
+     "id": "b_montaron",
+     "name": "Montaron",
+     "ort": "Zusammen mit Xzar.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "b_skie",
+     "name": "Skie",
+     "ort": "Baldurs Tor – im Anwesen ihres Vaters Entar Silbershield.",
+     "hinweis": "",
+     "marker": true,
+     "region": "Baldurs Tor",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.39,
+      "y": 0.1679,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_alora",
+     "name": "Alora",
+     "ort": "Baldurs Tor – nachts in der Halle der Wunder.",
+     "hinweis": "Hilft bei „Master Thief“.",
+     "marker": true,
+     "region": "Baldurs Tor",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4233,
+      "y": 0.1679,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "b_tiax",
+     "name": "Tiax",
+     "ort": "Baldurs Tor.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Baldurs Tor"
+    },
+    {
+     "id": "b_eldoth",
+     "name": "Eldoth",
+     "ort": "Mantelwald-Region.",
+     "hinweis": "",
+     "marker": false,
+     "region": "Mantelwald"
+    },
+    {
+     "id": "b_sharteel",
+     "name": "Shar-Teel",
+     "ort": "Südliche Schwertküste.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "b_ajantis",
+     "name": "Ajantis",
+     "ort": "Zwischen Beregost und Hoher Hecke.",
+     "hinweis": "",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "quests",
+   "name": "Trophäen-Quests",
+   "kurz": "Q",
+   "farbe": "#e06a5c",
+   "trophaee": null,
+   "quelle": "trophies.de-Leitfaden (sinngemäß)",
+   "beschreibung": "Quests mit Trophäen – vor allem die Entscheidungen, bei denen du vorher speichern solltest.",
+   "eintraege": [
+    {
+     "id": "q_silkie",
+     "name": "Silkie oder die Söldner (Beregost)",
+     "ort": "Garrick bittet vor dem „Brennenden Zauberer“ um Hilfe.",
+     "hinweis": "Trophäe A: „Mercenary of the Month“ · B: „Worst Bodyguard Ever“ – vorher speichern.",
+     "marker": true,
+     "region": "Beregost",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6167,
+      "y": 0.528,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_mantelwald",
+     "name": "Seniyad oder Aldeth (Mantelwald)",
+     "ort": "Aldeth Sashenstar und der Druide Seniyad.",
+     "hinweis": "„Forest Friend“ oder „Noble Assistant“ – mit Jaheira geht es friedlich.",
+     "marker": true,
+     "region": "Mantelwald",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.2533,
+      "y": 0.3333,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_ausgrabung",
+     "name": "Ausgrabungsstätte (Nib / Gallor / Idol)",
+     "ort": "Charleston Nib und Gallor.",
+     "hinweis": "Drei Trophäen, nur eine pro Spielstand: „This Belongs in a Museum“, „Gallor’s Plot“, „Faerûnian Idol“.",
+     "marker": true,
+     "region": "Ausgrabung",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.24,
+      "y": 0.6603,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_fischer",
+     "name": "Fischer oder Priesterin Tenya",
+     "ort": "Bei Baldurs Tor.",
+     "hinweis": "„Fishermen’s Friend“ oder „Fishermen’s Foe“.",
+     "marker": true,
+     "region": "Baldurs Tor",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.6867,
+      "y": 0.2697,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_brage",
+     "name": "Hauptmann Brage",
+     "ort": "Nashkell-Umgebung.",
+     "hinweis": "Rätsel richtig („Der Tod“) → „Second Chance“, falsch → „Judge, Jury, Executioner“.",
+     "marker": true,
+     "region": "Nashkell",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5667,
+      "y": 0.785,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_marl",
+     "name": "Marl im Feldposts Wirtshaus",
+     "ort": "Beregost.",
+     "hinweis": "Friedlich → „Use Your Words“, Kampf → „He Started It“.",
+     "marker": true,
+     "region": "Beregost",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.5833,
+      "y": 0.5178,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_dynaheir",
+     "name": "Dynaheir befreien oder töten",
+     "ort": "Gnollfestung.",
+     "hinweis": "„Witch Savior“ oder „Witch Slayer“ (mit Edwin).",
+     "marker": true,
+     "region": "Gnollfestung",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.22,
+      "y": 0.8919,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_tamoko",
+     "name": "Tamoko (Kapitel 7)",
+     "ort": "Baldurs Tor, Kapitel 7.",
+     "hinweis": "„Lover’s Sacrifice“ oder „Lover’s Redemption“ (Reaktion ≥ 15).",
+     "marker": true,
+     "region": "Baldurs Tor",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.4067,
+      "y": 0.1756,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_prism",
+     "name": "Prism und die Smaragde",
+     "ort": "Südlich von Nashkell.",
+     "hinweis": "„A Work of Art“ und danach „Philistine“ – beide möglich.",
+     "marker": false,
+     "region": "Nashkell"
+    },
+    {
+     "id": "q_cow",
+     "name": "Hulriks Kuh",
+     "ort": "Nördlich des Jahrmarkts von Nashkell.",
+     "hinweis": "„Save the Cow!“ – Xvarts töten, bevor sie die Kuh erwischen.",
+     "marker": true,
+     "region": "Jahrmarkt",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.65,
+      "y": 0.7799,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_katze",
+     "name": "Driennes Katze",
+     "ort": "Gebiet östlich der Gnollfestung, am Wasserfall.",
+     "hinweis": "„Only Mostly Dead“.",
+     "marker": false
+    },
+    {
+     "id": "q_ulcaster",
+     "name": "Geist in Ulcaster",
+     "ort": "Labyrinth unter der Schule von Ulcaster.",
+     "hinweis": "„The Written Word“.",
+     "marker": true,
+     "region": "Ulcaster",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8,
+      "y": 0.6578,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_gullykin",
+     "name": "Kobolde in Gullykin",
+     "ort": "Unter der Feuerwein-Brücke → Ausgang nach Gullykin.",
+     "hinweis": "„Scent of a Kobold“.",
+     "marker": true,
+     "region": "Gullykin",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.93,
+      "y": 0.6043,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_aecletec",
+     "name": "Aec'Letec (Ulgoths Bart)",
+     "ort": "Dolch aus Durlags Turm nach Ulgoths Bart bringen.",
+     "hinweis": "„An Ancient Evil“.",
+     "marker": true,
+     "region": "Ulgoths Bart",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.9233,
+      "y": 0.084,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_durlag",
+     "name": "Durlags Turm",
+     "ort": "Kellergewölbe bis zum Dämonenritter.",
+     "hinweis": "„The Legend of Durlag’s Tower“ – Dolch „Seelendieb“ mitnehmen.",
+     "marker": true,
+     "region": "Durlags Turm",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.8,
+      "y": 0.7443,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    },
+    {
+     "id": "q_teleskop",
+     "name": "Teleskop (Halle der Wunder)",
+     "ort": "Baldurs Tor, nachts.",
+     "hinweis": "„Master Thief“.",
+     "marker": true,
+     "region": "Baldurs Tor",
+     "pos": {
+      "k": "schwertkueste",
+      "x": 0.43,
+      "y": 0.1501,
+      "ca": true
+     },
+     "karte": "schwertkueste"
+    }
+   ]
+  },
+  {
+   "id": "zaehler",
+   "name": "Zähler",
+   "typ": "zaehler",
+   "untertitel": "Fleiß-Trophäen hochzählen",
+   "beschreibung": "Mit + und − mitzählen – das Spiel zeigt keinen Zähler für die getöteten Kreaturen.",
+   "eintraege": [
+    {
+     "id": "z_kills",
+     "name": "Murder Incarnate – Kreaturen getötet (in Hundert)",
+     "ziel": 10
+    },
+    {
+     "id": "z_lehrer",
+     "name": "Back to Basics – Lehrer in Kerzenburg",
+     "ziel": 14
+    },
+    {
+     "id": "z_prolog",
+     "name": "Completionist – Aufgaben in Kerzenburg",
+     "ziel": 6
+    }
+   ]
+  }
+ ]
+}

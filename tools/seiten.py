@@ -44,4 +44,8 @@ if __name__ == '__main__':
     (s / 'trophaeen.html').write_text(leitfaden('skyrim', 'skyrim.css', 'Skyrim'), 'utf-8')
     (s / 'sammeln.html').write_text(sammeln('skyrim', 'skyrim.css', 'Skyrim'), 'utf-8')
     (s / 'karte.html').write_text(bildkarte('skyrim', 'skyrim.css', 'Skyrim'), 'utf-8')
+    b = B / 'baldurs_gate'; b.mkdir(exist_ok=True)
+    (b / 'trophaeen.html').write_text(leitfaden('baldurs_gate', 'baldur.css', "Baldur's Gate"), 'utf-8')
+    (b / 'sammeln.html').write_text(sammeln('baldurs_gate', 'baldur.css', "Baldur's Gate").replace('Sammelobjekte', 'Gebiete &amp; Begleiter'), 'utf-8')
+    (b / 'karte.html').write_text(bildkarte('baldurs_gate', 'baldur.css', "Baldur's Gate"), 'utf-8')
     print('Seiten erzeugt')

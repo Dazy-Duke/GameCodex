@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.4.0 – 01.12.2026
+- Neues Spiel: Baldur's Gate: Enhanced Edition – Infoseite (PS4, Xbox One/Series), Trophäenleitfaden mit allen 55 Trophäen, Roadmap, Entscheidungs-Paaren und trophies.de-Link, Checkliste „Gebiete & Begleiter“ (48 Gebiete der Schwertküste mit Gebietsnummer, 29 Begleiter, 16 Trophäen-Quests, Zähler) und drei interaktive Karten (Schwertküste, Drachenspeer und Baldurs Tor aus Siege of Dragonspear, achtfach hochskaliert, alles vorplatziert).
+
 ## 1.3.3 – 01.12.2026
 - Alle Bilddaten liegen jetzt im Repository: Gwint-Kartenmotive (430 Bilder) und die Kartenkacheln der interaktiven Witcher-3-Karte. Das Update-Paket enthält damit den vollständigen Inhalt – eine Neuinstallation über die Komplett-ZIP ist nicht mehr nötig.
 

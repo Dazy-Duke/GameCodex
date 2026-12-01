@@ -1,0 +1,109 @@
+{
+ "id": "baldurs_gate",
+ "titel": "Baldur's Gate: Enhanced Edition",
+ "kurztitel": "Baldur's Gate",
+ "theme": "baldur",
+ "genre": "Rollenspiel (D&D, Echtzeit mit Pause)",
+ "entwickler": "Beamdog · BioWare (Original) · Skybound Games",
+ "release": "Original 1998 · Enhanced Edition 2012 · Konsolen 15.10.2019",
+ "plattformen": [
+  "PS4",
+  "Xbox One",
+  "Switch",
+  "PC"
+ ],
+ "dlc": [
+  "Siege of Dragonspear",
+  "Legenden der Schwertküste (enthalten)"
+ ],
+ "beschreibung": "Als Ziehkind des Magiers Gorion wächst du in der Bibliotheksfestung Kerzenburg auf – bis ein Attentat dich an die Schwertküste treibt. Eine Eisenkrise lähmt die Region, Banditen überfallen Handelszüge, und hinter allem steckt ein Geheimnis um dein eigenes Blut. Die Enhanced Edition bringt neue Begleiter (Neera, Dorn, Rasaad, Baeloth), die Erweiterung „Legenden der Schwertküste“ mit Durlags Turm und – als Fortsetzung – Siege of Dragonspear.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   55,
+   "1 Platin · 2 Gold · 6 Silber · 46 Bronze"
+  ],
+  [
+   "Xbox-Erfolge",
+   "1000 G",
+   "eigene Erfolgsliste"
+  ],
+  [
+   "Durchgänge",
+   "mind. 2",
+   "Story-Modus + „Vermächtnis des Bhaal“"
+  ],
+  [
+   "Verpassbar",
+   "18–20",
+   "viele sich ausschließende Entscheidungen"
+  ],
+  [
+   "Verbuggt",
+   1,
+   "Sacrifices Must Be Made"
+  ],
+  [
+   "Online",
+   0
+  ]
+ ],
+ "hinweis": "Viele Quests haben zwei Ausgänge, die je eine Trophäe geben – vor jeder Entscheidung manuell speichern und nach der ersten Trophäe neu laden. „Lord of Murder“ verlangt die Stufe „Vermächtnis des Bhaal“ ab Spielbeginn (danach nicht mehr änderbar) – alles andere geht im Geschichtsmodus.",
+ "cover": {
+  "steam_appid": 228280,
+  "igdb_suche": "Baldur's Gate: Enhanced Edition"
+ },
+ "igdb_suche": "Baldur's Gate: Enhanced Edition",
+ "versionen": [
+  {
+   "id": "ps4",
+   "name": "PS4",
+   "info": "Eigene Trophäenliste · 55 Trophäen inkl. Platin (auch auf PS5 spielbar)",
+   "art": "platin"
+  },
+  {
+   "id": "xone",
+   "name": "Xbox One / Series X|S",
+   "info": "Eigene Erfolgsliste · 1000 G",
+   "art": "erfolge",
+   "gamerscore": 1000
+  }
+ ],
+ "bildkarten": [
+  {
+   "id": "schwertkueste",
+   "name": "Schwertküste"
+  },
+  {
+   "id": "sod",
+   "name": "Drachenspeer (SoD)"
+  },
+  {
+   "id": "sod_stadt",
+   "name": "Baldurs Tor (SoD)"
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Trophäenleitfaden",
+   "kicker": "Leitfaden",
+   "text": "Alle 55 Trophäen mit Roadmap, Entscheidungs-Paaren und Tipps – Fortschritt automatisch aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Gebiete & Begleiter",
+   "kicker": "Checkliste",
+   "text": "Alle Gebiete der Schwertküste mit Gebietsnummer, alle Begleiter mit Fundort, Entscheidungs-Quests und Zähler.",
+   "url": "sammeln.html"
+  },
+  {
+   "id": "bildkarte",
+   "titel": "Interaktive Karte",
+   "kicker": "Karte",
+   "text": "Schwertküste, Drachenspeer und Baldurs Tor als zoombare Karten – Gebiete, Begleiter und Quests vorplatziert, eigene Marker setzen.",
+   "url": "karte.html"
+  }
+ ]
+}
