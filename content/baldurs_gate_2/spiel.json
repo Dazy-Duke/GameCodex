@@ -1,0 +1,97 @@
+{
+ "id": "baldurs_gate_2",
+ "titel": "Baldur's Gate II: Enhanced Edition",
+ "kurztitel": "Baldur's Gate II",
+ "theme": "baldur",
+ "genre": "Rollenspiel (D&D, Echtzeit mit Pause)",
+ "entwickler": "Beamdog · BioWare (Original) · Skybound Games",
+ "release": "Original 2000 · Thron des Bhaal 2001 · Enhanced Edition 2013 · Konsolen 15.10.2019",
+ "plattformen": [
+  "PS4",
+  "Xbox One",
+  "Switch",
+  "PC"
+ ],
+ "dlc": [
+  "Schatten von Amn",
+  "Thron des Bhaal (enthalten)"
+ ],
+ "beschreibung": "Kurz nach den Ereignissen von Baldurs Tor erwachst du in einem Käfig: Der Magier Jon Irenicus experimentiert mit deinem göttlichen Erbe. Nach der Flucht in die Handelsmetropole Athkatla jagst du ihm hinterher – über die Insel Brynnlaw und die Zauberfeste bis ins Unterreich und nach Suldanessellar. In „Thron des Bhaal“ entscheidet sich schließlich das Schicksal aller Kinder des Bhaal.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   58,
+   "1 Platin · 2 Gold · 3 Silber · 52 Bronze"
+  ],
+  [
+   "Geheim",
+   29,
+   "Story-Trophäen"
+  ],
+  [
+   "Durchgänge",
+   "mind. 2",
+   "zweiter Durchgang für „True Lord of Murder“"
+  ],
+  [
+   "Kapitel",
+   10,
+   "7 Schatten von Amn · 3 Thron des Bhaal"
+  ],
+  [
+   "Online",
+   0
+  ]
+ ],
+ "hinweis": "Nebenquests und Begleiter-Quests lassen sich nur in den Kapiteln 2, 3, 6 und 7 abschließen – spätestens vor dem Ende von Kapitel 7. Viele Trophäen kommen paarweise (Schattendiebe/Bodhi, Portal/Saemon, Double/Triple Cross, Thron annehmen/ablehnen): vorher manuell speichern. Den Helm des Balduran unbedingt in Kapitel 1 mitnehmen.",
+ "cover": {
+  "steam_appid": 257350,
+  "igdb_suche": "Baldur's Gate II: Enhanced Edition"
+ },
+ "igdb_suche": "Baldur's Gate II: Enhanced Edition",
+ "versionen": [
+  {
+   "id": "ps4",
+   "name": "PS4",
+   "info": "Eigene Trophäenliste · 58 Trophäen inkl. Platin (auch auf PS5 spielbar)",
+   "art": "platin"
+  },
+  {
+   "id": "xone",
+   "name": "Xbox One / Series X|S",
+   "info": "Eigene Erfolgsliste · 1000 G",
+   "art": "erfolge",
+   "gamerscore": 1000
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Trophäenleitfaden",
+   "kicker": "Leitfaden",
+   "text": "Alle 58 Trophäen mit Roadmap, Entscheidungs-Paaren, Zeitfenstern und Tipps – Fortschritt automatisch aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "loesung",
+   "titel": "Lösungsweg",
+   "kicker": "Komplettlösung",
+   "text": "Alle zehn Kapitel Schritt für Schritt zum Abhaken – mit Link zur ausführlichen Komplettlösung auf rpguides.de.",
+   "url": "loesung.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Begleiter & Sammelobjekte",
+   "kicker": "Checkliste",
+   "text": "Begleiter mit Fundort, Begleiter-Quests, Festungen je Klasse, Drachen, legendäre Gegenstände und Nebenquests mit Trophäe.",
+   "url": "sammeln.html"
+  },
+  {
+   "id": "werkzeuge",
+   "titel": "Charakterplaner & Tabellen",
+   "kicker": "Werkzeuge",
+   "text": "Charakterplaner, Attribut- und Rufauswirkungen, Klassentabellen und Schwächen-Tabelle (gemeinsam mit Baldur's Gate).",
+   "url": "/spiel/baldurs_gate/werkzeuge.html"
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "spiel": "baldurs_gate_2",
+ "kategorien": [
+  {
+   "id": "k1",
+   "name": "Kapitel 1 – Irenicus' Verlies",
+   "kurz": "1",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "rpguides.de – Kapitel 1",
+   "beschreibung": "Flucht aus dem Verlies unter Athkatla. Ausführliche Komplettlösung: https://www.rpguides.de/baldurs-gate-2/komplettloesung/kapitel-1.html",
+   "eintraege": [
+    {
+     "id": "k1_01",
+     "name": "Aus dem Käfig befreien",
+     "ort": "Imoen öffnet deinen Käfig. Heiltränke und Schlüssel in Schrank und Gemälde suchen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k1_02",
+     "name": "Minsc und Jaheira befreien",
+     "ort": "Minscs Käfig bricht er im Zorn selbst auf, Jaheiras Käfig mit dem Schlüssel öffnen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k1_03",
+     "name": "Schalterraum",
+     "ort": "Wandschalter umlegen, um die Blitzfledermäuse loszuwerden; das Dschinn-Rätsel ist optional.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k1_04",
+     "name": "Golem aktivieren",
+     "ort": "Steuerung vom Tisch, Energiezelle von Rielev – der Golem öffnet verschlossene Türen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k1_05",
+     "name": "Bibliothek und Kambion",
+     "ort": "Duergar besiegen, Maschine zweimal aktivieren und den Kambion besiegen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k1_06",
+     "name": "Otyugh",
+     "ort": "Schlüssel im Raum suchen, Otyugh besiegen.",
+     "hinweis": "Für „Wand Collector“ alle Zauberstab-Schlüssel sammeln.",
+     "marker": false
+    },
+    {
+     "id": "k1_07",
+     "name": "Ebene 2: Zauberstab-Fallen",
+     "ort": "Alle sechs Fallen entschärfen und den Helm des Balduran mitnehmen.",
+     "hinweis": "Trophäen „Wand Collector“ und Teil von „In Balduran's Image“ – nur jetzt möglich!",
+     "marker": false
+    },
+    {
+     "id": "k1_08",
+     "name": "Privatgemächer und Ausgang",
+     "ort": "Mit der Luftelementar-Statue den Nordwestausgang öffnen und nach Waukeens Promenade fliehen.",
+     "hinweis": "Trophäe „A Daring Escape“",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "name": "Kapitel 2 – Athkatla",
+   "kurz": "2",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "rpguides.de – Kapitel 2",
+   "beschreibung": "Freie Erkundung der Stadt – jetzt möglichst viele Nebenquests erledigen. Ausführliche Komplettlösung: https://www.rpguides.de/baldurs-gate-2/komplettloesung/kapitel-2.html",
+   "eintraege": [
+    {
+     "id": "k2_01",
+     "name": "Ziel: 15.000 Gold",
+     "ort": "Gaelan Bayle (Elendsviertel) bietet Hilfe gegen 15.000 Gold – Bodhi macht ein Gegenangebot.",
+     "hinweis": "Vor Erreichen der Summe speichern (Shadow Ally / Friend of Darkness).",
+     "marker": false
+    },
+    {
+     "id": "k2_02",
+     "name": "Waukeens Promenade",
+     "ort": "Zirkuszelt (Aerie), Abenteurermarkt (Robe des Vecna).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k2_03",
+     "name": "Elendsviertel",
+     "ort": "Kupferkrone (Anomen, Korgan, Nalia, Hendak), Planare Sphäre (nach Valygar).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k2_04",
+     "name": "Brückenbezirk",
+     "ort": "Häutermorde, Gasthaus Fünf Banner (Raelis, Haer'Dalis).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k2_05",
+     "name": "Tempelbezirk",
+     "ort": "Kult des Unsehenden Auges, Gedankenschinder-Nest in der Kanalisation, Bewachtes Gelände.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k2_06",
+     "name": "Hafenbezirk",
+     "ort": "Mae'Var (Edwin), Kangaxx, Cromwell, Seegaben (Jaheiras Fluch).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k2_07",
+     "name": "Regierungsbezirk",
+     "ort": "Orden des Strahlenden Herzens (Keldorn), Delon (Umar-Hügel), Jans Quest.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k2_08",
+     "name": "Friedhofsbezirk",
+     "ort": "Wellyn (nachts), Treffen mit Bodhi.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k2_09",
+     "name": "Außerhalb",
+     "ort": "De'Arnise-Feste, Umar-Hügel (Mazzy, Valygar, Tempelruinen), Handelstreff (Cernd), Windspeer-Hügel (Firkraag).",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k2_10",
+     "name": "Gold übergeben",
+     "ort": "Mit Schattendieben oder Bodhi verbünden.",
+     "hinweis": "Trophäe „Picking Sides“",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "name": "Kapitel 3 – Bündnis",
+   "kurz": "3",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "rpguides.de – Kapitel 3",
+   "beschreibung": " Ausführliche Komplettlösung: https://www.rpguides.de/baldurs-gate-2/komplettloesung/kapitel-3.html",
+   "eintraege": [
+    {
+     "id": "k3_01",
+     "name": "Aufträge des Verbündeten",
+     "ort": "Die Aufgaben der Schattendiebe bzw. Bodhis erledigen.",
+     "hinweis": "Trophäe „Shadow Ally“ oder „Friend of Darkness“",
+     "marker": false
+    },
+    {
+     "id": "k3_02",
+     "name": "Überfahrt nach Brynnlaw",
+     "ort": "Mit Saemon Havarian in See stechen.",
+     "hinweis": "Trophäe „Across the Sea“",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "name": "Kapitel 4 – Brynnlaw & Zauberfeste",
+   "kurz": "4",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "rpguides.de – Kapitel 4",
+   "beschreibung": " Ausführliche Komplettlösung: https://www.rpguides.de/baldurs-gate-2/komplettloesung/kapitel-4.html",
+   "eintraege": [
+    {
+     "id": "k4_01",
+     "name": "Brynnlaw",
+     "ort": "Zugang zur Zauberfeste finden.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k4_02",
+     "name": "Anstalt",
+     "ort": "Imoen finden; Yoshimo entpuppt sich als Verräter.",
+     "hinweis": "Trophäe „Friends Like These“ – Yoshimos Herz mitnehmen!",
+     "marker": false
+    },
+    {
+     "id": "k4_03",
+     "name": "Portal oder Saemon",
+     "ort": "Vor der Entscheidung speichern: Portal in der oberen Ebene oder zurück zu Saemon.",
+     "hinweis": "Trophäen „Unknown Risks“ / „Took a Chance“",
+     "marker": false
+    },
+    {
+     "id": "k4_04",
+     "name": "Kapitelende",
+     "ort": "Imoen retten.",
+     "hinweis": "Trophäe „Inmates Running the Asylum“",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "name": "Kapitel 5 – Unterreich",
+   "kurz": "5",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "rpguides.de – Kapitel 5",
+   "beschreibung": " Ausführliche Komplettlösung: https://www.rpguides.de/baldurs-gate-2/komplettloesung/kapitel-5.html",
+   "eintraege": [
+    {
+     "id": "k5_01",
+     "name": "Duergar-Lager",
+     "ort": "Vithal mit „Freiheit“ befreien.",
+     "hinweis": "Trophäe „Freedom“",
+     "marker": false
+    },
+    {
+     "id": "k5_02",
+     "name": "Adalon",
+     "ort": "Die Silberdrachin bittet um ihre Eier – Drow-Verkleidung erhalten.",
+     "hinweis": "Optional „Silver Dragon Slayer“ in einem eigenen Spielstand",
+     "marker": false
+    },
+    {
+     "id": "k5_03",
+     "name": "Ust Natha",
+     "ort": "Als Drow mit Solaufein und Phaere arbeiten, Solaufein verschonen.",
+     "hinweis": "Vor dem Tempel speichern: „Double Cross“ / „Triple Cross“",
+     "marker": false
+    },
+    {
+     "id": "k5_04",
+     "name": "Rückkehr an die Oberfläche",
+     "ort": "",
+     "hinweis": "Trophäe „Return to the Surface“",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "name": "Kapitel 6 – Rückkehr nach Athkatla",
+   "kurz": "6",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "rpguides.de – Kapitel 6",
+   "beschreibung": "Offene Neben- und Begleiter-Quests jetzt abschließen. Ausführliche Komplettlösung: https://www.rpguides.de/baldurs-gate-2/komplettloesung/kapitel-6.html",
+   "eintraege": [
+    {
+     "id": "k6_01",
+     "name": "Rhynn-Laterne",
+     "ort": "Die Laterne für die Elfen besorgen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k6_02",
+     "name": "Bodhi",
+     "ort": "Bodhi in ihrem Versteck im Friedhofsbezirk besiegen.",
+     "hinweis": "Trophäe „Staked“",
+     "marker": false
+    },
+    {
+     "id": "k6_03",
+     "name": "Yoshimo",
+     "ort": "Herz zum Tempel des Ilmater bringen.",
+     "hinweis": "Trophäe „Peace At Last“",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "name": "Kapitel 7 – Suldanessellar",
+   "kurz": "7",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "rpguides.de – Kapitel 7",
+   "beschreibung": " Ausführliche Komplettlösung: https://www.rpguides.de/baldurs-gate-2/komplettloesung/kapitel-7.html",
+   "eintraege": [
+    {
+     "id": "k7_01",
+     "name": "Stadt der Elfen",
+     "ort": "Durch Suldanessellar zum Tempel.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k7_02",
+     "name": "Nizidramanii'yt",
+     "ort": "Den schwarzen Drachen besiegen.",
+     "hinweis": "Trophäe „Black Dragon Slayer“",
+     "marker": false
+    },
+    {
+     "id": "k7_03",
+     "name": "Irenicus und Hölle",
+     "ort": "Irenicus besiegen, in der Hölle die Prüfungen bestehen und ihn endgültig schlagen.",
+     "hinweis": "Trophäe „To Hell and Back“ – danach keine Nebenquests aus SoA mehr",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "name": "Kapitel 8 – Saradush & Hain der Alten",
+   "kurz": "8",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "eigene Zusammenstellung",
+   "beschreibung": "Beginn von „Thron des Bhaal“.",
+   "eintraege": [
+    {
+     "id": "k8_01",
+     "name": "Hain der Alten",
+     "ort": "Illasera besiegen – Zugang zur Taschenebene.",
+     "hinweis": "Trophäe „Hell's Pocket“",
+     "marker": false
+    },
+    {
+     "id": "k8_02",
+     "name": "Sarevok",
+     "ort": "Sarevok wiedererwecken und aufnehmen; mit Imoen: Imoen überzeugen.",
+     "hinweis": "Trophäen „Welcome, Brother“ / „A Sister's Sacrifice“",
+     "marker": false
+    },
+    {
+     "id": "k8_03",
+     "name": "Saradush",
+     "ort": "Belagerte Stadt, Gromnir.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k8_04",
+     "name": "Yaga-Shura",
+     "ort": "Den Feuerriesen besiegen.",
+     "hinweis": "Trophäe „Felling the Giant“",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "name": "Kapitel 9 – Amkethran",
+   "kurz": "9",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "eigene Zusammenstellung",
+   "beschreibung": "",
+   "eintraege": [
+    {
+     "id": "k9_01",
+     "name": "Abazigal",
+     "ort": "Hort des blauen Drachen; Fil'Yissetat mit der Umkehrungsrolle befreien.",
+     "hinweis": "Trophäen „Dragon's Demise“ und „Green Dragon Saviour“",
+     "marker": false
+    },
+    {
+     "id": "k9_02",
+     "name": "Sendai",
+     "ort": "Die Drow-Bhaalsprössling besiegen.",
+     "hinweis": "Trophäe „The Seven Statues“",
+     "marker": false
+    },
+    {
+     "id": "k9_03",
+     "name": "Balthazar",
+     "ort": "Den Mönch in Amkethran besiegen.",
+     "hinweis": "Trophäe „Solar Supremacy“",
+     "marker": false
+    },
+    {
+     "id": "k9_04",
+     "name": "Fünfte Prüfung",
+     "ort": "Den Verwüster in der Taschenebene besiegen.",
+     "hinweis": "Trophäe „The Fifth Challenge“",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "name": "Kapitel 10 – Thron des Bhaal",
+   "kurz": "10",
+   "farbe": "#d9b46a",
+   "trophaee": null,
+   "quelle": "eigene Zusammenstellung",
+   "beschreibung": "",
+   "eintraege": [
+    {
+     "id": "k10_01",
+     "name": "Finale vorbereiten",
+     "ort": "Vor dem Endkampf manuell speichern.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k10_02",
+     "name": "Amelyssan",
+     "ort": "Die Verräterin am Thron des Bhaal besiegen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "k10_03",
+     "name": "Entscheidung",
+     "ort": "Göttlichkeit annehmen oder ablehnen – beide per Neuladen.",
+     "hinweis": "Trophäen „Sieze the Throne“ / „Heavy Is the Head“",
+     "marker": false
+    }
+   ]
+  }
+ ]
+}

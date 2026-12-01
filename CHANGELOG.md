@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.6.0 – 01.12.2026
+- Neues Spiel: Baldur's Gate II: Enhanced Edition – Infoseite (PS4, Xbox One/Series) im Baldur's-Gate-Design, Trophäenleitfaden mit allen 58 Trophäen (Liste nach trophies.de, Tipps nach dem Steam-Leitfaden, auf Deutsch), Roadmap und Zeitfenstern, Lösungsweg mit allen zehn Kapiteln zum Abhaken (Verweis auf rpguides.de), Checklisten für Begleiter, Quests mit Trophäe, Drachen, legendäre Gegenstände und Festungen; Charakterplaner und Tabellen gemeinsam mit Baldur's Gate.
+- Sammel-Seite kann weitere Checklisten-Dateien laden (z. B. Lösungsweg).
+
 ## 1.5.0 – 01.12.2026
 - Baldur's Gate: komplett neues Design im Baldur's-Gate-Stil – Leder, Gold und Pergament, Kopfbild Kerzenburg, Schriften IM Fell English SC, Alegreya und Uncial Antiqua (OFL).
 - Neu: Kodex mit über 3.000 Einträgen und Original-Symbolen/Porträts – Gegenstände (1.076), Zauber (309), Bestiarium (272, mit Attributen und Resistenzen), Charaktere (1.020), Quests (360), Händler, Erfolge, Zufallsschätze; Gegenstände und Charaktere mit allen Fundorten.

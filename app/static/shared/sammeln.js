@@ -4,7 +4,8 @@
   var SID = document.body.getAttribute('data-spiel');
   var root = document.getElementById('co');
   var D = null, cat = null, q = '', nurOffen = false;
-  var have = GC.store(SID, 'sammeln'), pos = GC.store(SID, 'karte_pos');
+  var DATEI = window.GC_SAMMEL_DATEI || 'sammeln';
+  var have = GC.store(SID, DATEI), pos = GC.store(SID, 'karte_pos');
   var esc = GC.esc;
   function check() { return '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" aria-hidden="true" style="color:var(--gold-ink)"><path d="M5 12l5 5 9-10"/></svg>'; }
   function cnt(k) {
@@ -59,7 +60,7 @@
     });
     if (!el.children.length) el.innerHTML = '<div class="mx-panel mx-muted">Keine Einträge für diesen Filter.</div>';
   }
-  Promise.all([GC.api('/inhalt/' + SID + '/sammeln.json'), have.load(), pos.load()]).then(function (r) {
+  Promise.all([GC.api('/inhalt/' + SID + '/' + DATEI + '.json'), have.load(), pos.load()]).then(function (r) {
     D = r[0]; var h = decodeURIComponent(location.hash.slice(1));
     cat = D.kategorien.some(function (k) { return k.id === h; }) ? h : D.kategorien[0].id;
     render();

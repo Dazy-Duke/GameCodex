@@ -51,4 +51,8 @@ if __name__ == '__main__':
     for name, titel, mid, js in [('kodex', 'Kodex', 'kx', 'kodex.js'), ('atlas', 'Gebietsatlas', 'at', 'atlas.js')]:
         (b / f'{name}.html').write_text(page('baldurs_gate', 'baldur.css', titel, "Baldur's Gate", f'<main class="mx-main" id="{mid}"><div class="mx-panel mx-muted">Lade {titel} …</div></main>', f'<script src="bg_lib.js"></script>\n<script src="{js}"></script>', '<link rel="stylesheet" href="bg_seiten.css">\n'), 'utf-8')
     (b / 'werkzeuge.html').write_text(page('baldurs_gate', 'baldur.css', 'Werkzeuge', "Baldur's Gate", '<main class="mx-main" id="wz"><div class="mx-panel mx-muted">Lade Werkzeuge …</div></main>', '<script src="werkzeuge.js"></script>', '<link rel="stylesheet" href="werkzeuge.css">\n'), 'utf-8')
+    b2 = B / 'baldurs_gate_2'; b2.mkdir(exist_ok=True)
+    (b2 / 'trophaeen.html').write_text(leitfaden('baldurs_gate_2', 'baldur2.css', "Baldur's Gate II"), 'utf-8')
+    (b2 / 'sammeln.html').write_text(sammeln('baldurs_gate_2', 'baldur2.css', "Baldur's Gate II").replace('Sammelobjekte', 'Begleiter &amp; Sammelobjekte'), 'utf-8')
+    (b2 / 'loesung.html').write_text(sammeln('baldurs_gate_2', 'baldur2.css', "Baldur's Gate II").replace('Sammelobjekte', 'Lösungsweg').replace('<script src="/shared/sammeln.js">', '<script>window.GC_SAMMEL_DATEI = "loesung";</script>\n<script src="/shared/sammeln.js">'), 'utf-8')
     print('Seiten erzeugt')

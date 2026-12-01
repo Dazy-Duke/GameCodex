@@ -11,6 +11,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 | **Gothic 1 Remake** | Infoseite (PS5, Xbox Series X\|S) · Trophäenleitfaden mit Roadmap (41 Trophäen) · Sammelobjekte (Karten, Fokussteine, Bestiarium, Chromanin, Verwandlungen, Syra, Lektionen, Zähler) · Interaktive Karte mit allen 7 Spielkarten · Truhenschloss-Löser |
 | **The Elder Scrolls V: Skyrim** | Infoseite (PS3, PS4 SE, PS4 VR, PS5 AE, Xbox 360, Xbox One/Series) · Trophäenleitfaden inkl. DLC (76 Trophäen) · Sammelobjekte (Findlinge, Daedra-Artefakte, Masken, Schwarze Bücher, Unikate, Zähler) · Interaktive Karten Himmelsrand & Solstheim |
 | **Baldur's Gate: Enhanced Edition** | Infoseite (PS4, Xbox One/Series) · Trophäenleitfaden (55 Trophäen) · Gebiete & Begleiter · Interaktive Karten Schwertküste, Drachenspeer, Baldurs Tor |
+| **Baldur's Gate II: Enhanced Edition** | Infoseite (PS4, Xbox One/Series) · Trophäenleitfaden (58 Trophäen) · Lösungsweg (10 Kapitel) · Begleiter, Quests, Drachen, Legenden, Festungen |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.

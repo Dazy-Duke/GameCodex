@@ -1,0 +1,605 @@
+{
+ "spiel": "baldurs_gate_2",
+ "kategorien": [
+  {
+   "id": "begleiter",
+   "name": "Begleiter",
+   "kurz": "B",
+   "farbe": "#7fc8ff",
+   "trophaee": null,
+   "quelle": "eigene Zusammenstellung",
+   "beschreibung": "Wo du die Begleiter in Schatten von Amn und Thron des Bhaal triffst.",
+   "eintraege": [
+    {
+     "id": "b_imoen",
+     "name": "Imoen",
+     "ort": "Kapitel 1 in Irenicus' Verlies; ab Kapitel 4 wieder (Zauberfeste).",
+     "hinweis": "Diebin/Magierin · Neutral gut",
+     "marker": false
+    },
+    {
+     "id": "b_minsc",
+     "name": "Minsc",
+     "ort": "Irenicus' Verlies – im Käfig nahe dem Start.",
+     "hinweis": "Waldläufer · Chaotisch gut",
+     "marker": false
+    },
+    {
+     "id": "b_jaheira",
+     "name": "Jaheira",
+     "ort": "Irenicus' Verlies – im Käfig nahe dem Start.",
+     "hinweis": "Kämpferin/Druidin · Wahrhaft neutral",
+     "marker": false
+    },
+    {
+     "id": "b_yoshimo",
+     "name": "Yoshimo",
+     "ort": "Irenicus' Verlies, Ebene 1.",
+     "hinweis": "Kopfgeldjäger · Wahrhaft neutral · Trophäen „Friends Like These“ und „Peace At Last“",
+     "marker": false
+    },
+    {
+     "id": "b_aerie",
+     "name": "Aerie",
+     "ort": "Waukeens Promenade – Zirkuszelt (Quest im Zelt lösen).",
+     "hinweis": "Klerikerin/Magierin · Neutral gut",
+     "marker": false
+    },
+    {
+     "id": "b_anomen",
+     "name": "Anomen",
+     "ort": "Elendsviertel – Kupferkrone.",
+     "hinweis": "Kämpfer/Kleriker · Trophäe „I Dub Thee“",
+     "marker": false
+    },
+    {
+     "id": "b_korgan",
+     "name": "Korgan",
+     "ort": "Elendsviertel – Kupferkrone.",
+     "hinweis": "Berserker · Chaotisch böse · Trophäe „The Book of Kaza“",
+     "marker": false
+    },
+    {
+     "id": "b_nalia",
+     "name": "Nalia",
+     "ort": "Elendsviertel – Kupferkrone (bittet um Hilfe für die De'Arnise-Feste).",
+     "hinweis": "Diebin/Magierin · Trophäe „Absolute Power“",
+     "marker": false
+    },
+    {
+     "id": "b_hexxat",
+     "name": "Hexxat",
+     "ort": "Elendsviertel – Kupferkrone (Enhanced Edition).",
+     "hinweis": "Vampirin · Diebin",
+     "marker": false
+    },
+    {
+     "id": "b_keldorn",
+     "name": "Keldorn",
+     "ort": "Regierungsbezirk – Orden des Strahlenden Herzens.",
+     "hinweis": "Inquisitor · Trophäe „Family Matters“",
+     "marker": false
+    },
+    {
+     "id": "b_jan",
+     "name": "Jan Jansen",
+     "ort": "Athkatla (Regierungsbezirk/Elendsviertel).",
+     "hinweis": "Illusionist/Dieb · Trophäe „Homecoming“",
+     "marker": false
+    },
+    {
+     "id": "b_edwin",
+     "name": "Edwin",
+     "ort": "Hafenbezirk – im Zuge von „Beweise für Mae'Vars Verrat“.",
+     "hinweis": "Beschwörer · Trophäe „The Nether Scroll“",
+     "marker": false
+    },
+    {
+     "id": "b_haerdalis",
+     "name": "Haer'Dalis",
+     "ort": "Quest von Raelis Shai (Gasthaus Fünf Banner, Brückenbezirk) – aus Mekraths Gefangenschaft befreien.",
+     "hinweis": "Klingensänger · Trophäe „Planehopper“",
+     "marker": false
+    },
+    {
+     "id": "b_viconia",
+     "name": "Viconia",
+     "ort": "Athkatla – soll verbrannt werden; eingreifen und retten.",
+     "hinweis": "Klerikerin · Neutral böse",
+     "marker": false
+    },
+    {
+     "id": "b_mazzy",
+     "name": "Mazzy",
+     "ort": "Umar-Hügel – Tempelruinen (gefangen).",
+     "hinweis": "Halblings-Kämpferin · Trophäe „Sisters“",
+     "marker": false
+    },
+    {
+     "id": "b_valygar",
+     "name": "Valygar",
+     "ort": "Umar-Hügel – Hütte (Quest „Die Jagd auf Valygar Corthala“).",
+     "hinweis": "Pirscher",
+     "marker": false
+    },
+    {
+     "id": "b_cernd",
+     "name": "Cernd",
+     "ort": "Handelstreff – im Gefängnis.",
+     "hinweis": "Gestaltwandler · Trophäe „Reunited“",
+     "marker": false
+    },
+    {
+     "id": "b_neera",
+     "name": "Neera",
+     "ort": "Athkatla (Enhanced Edition).",
+     "hinweis": "Wilde Magierin",
+     "marker": false
+    },
+    {
+     "id": "b_rasaad",
+     "name": "Rasaad",
+     "ort": "Athkatla (Enhanced Edition).",
+     "hinweis": "Mönch",
+     "marker": false
+    },
+    {
+     "id": "b_dorn",
+     "name": "Dorn",
+     "ort": "Athkatla (Enhanced Edition).",
+     "hinweis": "Schwarzer Wächter",
+     "marker": false
+    },
+    {
+     "id": "b_wilson",
+     "name": "Wilson",
+     "ort": "Zauberfeste – Kapitel 4 (Bär).",
+     "hinweis": "Tiergefährte",
+     "marker": false
+    },
+    {
+     "id": "b_sarevok",
+     "name": "Sarevok",
+     "ort": "Taschenebene – Kapitel 8.",
+     "hinweis": "Thron des Bhaal · Trophäe „Welcome, Brother“",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "quests",
+   "name": "Quests mit Trophäe",
+   "kurz": "Q",
+   "farbe": "#e06a5c",
+   "trophaee": null,
+   "quelle": "Steam-Leitfaden (sinngemäß)",
+   "beschreibung": "Neben- und Begleiter-Quests, die eine Trophäe geben – nur in den Kapiteln 2, 3, 6 und 7 abschließbar.",
+   "eintraege": [
+    {
+     "id": "n_bg2_07",
+     "name": "Wand Collector",
+     "ort": "Kapitel 1: alle sechs Zauberstab-Fallen auf Ebene 2 von Irenicus' Verlies entschärfen, bevor du gehst. Schlüssel: beim Otyugh und im Schlafzimmer dahinter (Ebene 1), drei in Khalids Raum und einer beim Ellesime-Klon (Ebene 2).",
+     "hinweis": "Entschärfe die Fallen auf der unteren Ebene des Magierverlieses.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_08",
+     "name": "The Great Detective",
+     "ort": "Brückenbezirk – startet beim ersten Betreten.",
+     "hinweis": "Kläre die Häutermorde auf.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_09",
+     "name": "Best Friends",
+     "ort": "Friedhofsbezirk, nachts: der Geist des Kindes Wellyn.",
+     "hinweis": "Bringe Wellyn seinen verlorenen Bären zurück.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_10",
+     "name": "New Ownership",
+     "ort": "Kupferkrone (Elendsviertel): Hendak und die Sklaven befreien – Zugang über Lehtinan.",
+     "hinweis": "Setze Hendak als Besitzer der Kupferkrone ein.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_11",
+     "name": "Heart of the Abyss",
+     "ort": "Elendsviertel. Setzt die Quest „Die Jagd auf Valygar Corthala“ voraus.",
+     "hinweis": "Lüfte die Geheimnisse der Planaren Sphäre.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_12",
+     "name": "Close the Eye",
+     "ort": "Tempelbezirk – startet nach einer Szene vor dem Tempel des Lathander.",
+     "hinweis": "Zerschlage den Kult des Unsehenden Auges.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_13",
+     "name": "Trade Must Flow",
+     "ort": "Flydian an den Stadttoren schaltet Handelstreff frei – Quest um die Dschinn-Händler.",
+     "hinweis": "Brich das Handelsmonopol in Handelstreff.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_14",
+     "name": "Fang and Claw",
+     "ort": "Quest „Tierplage in Handelstreff“ – führt zu Faldorns Hain.",
+     "hinweis": "Beende die Tierangriffe in Handelstreff.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_15",
+     "name": "Light in Darkness",
+     "ort": "Delon im Regierungsbezirk ansprechen (oder er spricht Minsc an) – „Die Todesfälle in den Umar-Hügeln“.",
+     "hinweis": "Finde die Quelle des Bösen in den Ruinen hinter den Umar-Hügeln.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_16",
+     "name": "No Child Left Behind",
+     "ort": "Windspeer-Hügel: Iltha im Verlies befreien – Firkraag muss dafür nicht sterben.",
+     "hinweis": "Finde Garren Windspeers verschwundenes Kind und bringe es zurück.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_17",
+     "name": "Freedom",
+     "ort": "Kapitel 5: „Freiheit“ auf Vithal nördlich des Duergar-Lagers wirken – die Schriftrolle gibt es im Lager zu kaufen.",
+     "hinweis": "Befreie den Magier Vithal im Unterreich.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_18",
+     "name": "A Battle for the Ages",
+     "ort": "Hafenbezirk, Gebäude zwischen „Seegaben“ und Mae'Vars Gildenhalle: „Kangaxx' Körper wiederherstellen“.",
+     "hinweis": "Besiege den Demilich Kangaxx.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_19",
+     "name": "I Dub Thee",
+     "ort": "Ruf über 16 halten und Anomen nach dem Tod seiner Schwester zu Gerechtigkeit statt Rache raten; etwa zehn Spieltage später zum Orden bringen.",
+     "hinweis": "Sieh zu, wie Anomen in den Orden des Strahlenden Herzens aufgenommen wird.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_20",
+     "name": "Reunited",
+     "ort": "Cernd in Handelstreff aufnehmen, dann in einem Bezirk von Athkatla (nicht Stadttore) „Cernds Kind“ – Cernd beim Drohen gegen Deril unterstützen.",
+     "hinweis": "Vereine Cernd mit seiner Familie.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_21",
+     "name": "The Nether Scroll",
+     "ort": "Edwin über „Beweise für Mae'Vars Verrat“ aufnehmen und in den Friedhofsbezirk bringen.",
+     "hinweis": "Hilf Edwin, die Nether-Schriftrolle aufzuspüren.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_22",
+     "name": "Planehopper",
+     "ort": "Erst Haer'Dalis aus Mekraths Gefangenschaft befreien, dann „Raelis und Haer'Dalis aus dem planaren Gefängnis retten“.",
+     "hinweis": "Rette Haer'Dalis vor einem schrecklichen Schicksal.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_23",
+     "name": "Restored",
+     "ort": "„Jaheira von Baron Ployers Fluch befreien“ – startet mit Jaheira in der Gruppe in der „Seegaben“-Taverne.",
+     "hinweis": "Finde einen Weg, Jaheiras Fluch zu brechen.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_24",
+     "name": "Homecoming",
+     "ort": "Jan im Regierungsbezirk beistehen; 15–18 Spieltage später startet „Jan Jansen kehrt heim“.",
+     "hinweis": "Hilf Jans Liebsten.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_25",
+     "name": "Family Matters",
+     "ort": "Keldorn aufnehmen und in den Regierungsbezirk bringen.",
+     "hinweis": "Hilf Keldorn, die Dinge mit seiner Familie zu klären.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_26",
+     "name": "The Book of Kaza",
+     "ort": "Korgan muss in der Gruppe sein, um die Quest zu beginnen und abzuschließen.",
+     "hinweis": "Spüre das Buch von Kaza für Korgan auf.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_27",
+     "name": "Sisters",
+     "ort": "Mazzy in oder nach den Umar-Hügeln aufnehmen, „Mazzys Schwester Pala retten“. Die erste Aufgabe zügig erledigen, sonst geht Mazzy.",
+     "hinweis": "Hilf Mazzy Fentans Schwester.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_28",
+     "name": "Absolute Power",
+     "ort": "De'Arnise-Feste befreien, Nalia aufnehmen, auf ihre Bitte in den Friedhofsbezirk – einige Tage später verschwindet sie und die Quest startet.",
+     "hinweis": "Hilf Nalia, die Korruption der Familie Roenall aufzudecken.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_45",
+     "name": "Twisted Victory",
+     "ort": "Kapitel 2–3 oder 5–7: Ein Schurkenstein öffnet die verschlossene Tür nahe Delosars Gasthaus. Kampf gewinnen, Betrachterauge am Kessel einsetzen, mit der Maschine an der Nordwand hinaus.",
+     "hinweis": "Finde und besiege die Verdrehte Rune.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_48",
+     "name": "Don't Mind Us",
+     "ort": "Tazok lässt in den Windspeer-Hügeln einen Schlüssel fallen – damit die Geheimtür in der Kanalisation des Tempelbezirks öffnen.",
+     "hinweis": "Finde und zerstöre ein verborgenes Gedankenschinder-Nest.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_49",
+     "name": "To the Limit",
+     "ort": "„Der Gong von Dennis' Mutter“ abschließen, dann „Begrenzter Wunsch“ wirken und die Dschinn-Option zum unvergesslichen Abenteuer wählen.",
+     "hinweis": "Wirke „Begrenzter Wunsch“ und lebe mit den Folgen.",
+     "marker": false,
+     "region": "Nebenquest"
+    },
+    {
+     "id": "n_bg2_50",
+     "name": "Friends Like These",
+     "ort": "Yoshimo bis Kapitel 4 in der Gruppe behalten und in der Zauberfeste besiegen. Sein Herz mitnehmen!",
+     "hinweis": "Decke einen Verräter in deinen Reihen auf.",
+     "marker": false,
+     "region": "Begleiter"
+    },
+    {
+     "id": "n_bg2_51",
+     "name": "Peace At Last",
+     "ort": "Kapitel 6: Yoshimos Herz zum Tempel des Ilmater (Elendsviertel oder Promenade) bringen.",
+     "hinweis": "Lass Yoshimos Seele zur Ruhe kommen.",
+     "marker": false,
+     "region": "Begleiter"
+    }
+   ]
+  },
+  {
+   "id": "drachen",
+   "name": "Drachen",
+   "kurz": "D",
+   "farbe": "#d6b25e",
+   "trophaee": null,
+   "quelle": "Steam-Leitfaden",
+   "beschreibung": "Die Drachen von Schatten von Amn und Thron des Bhaal.",
+   "eintraege": [
+    {
+     "id": "d_firkraag",
+     "name": "Firkraag (rot)",
+     "ort": "Windspeer-Hügel",
+     "hinweis": "Trophäe „Red Dragon Slayer“ · Beute: Carsomyr +5",
+     "marker": false
+    },
+    {
+     "id": "d_thax",
+     "name": "Thaxll'ssillyia (Schatten)",
+     "ort": "Tempelruinen, Umar-Hügel",
+     "hinweis": "Trophäe „Shadow Dragon Slayer“ · Beute: Schriftrolle von Crom Faeyr",
+     "marker": false
+    },
+    {
+     "id": "d_adalon",
+     "name": "Adalon (silber)",
+     "ort": "Unterreich, Kapitel 5",
+     "hinweis": "Trophäe „Silver Dragon Slayer“ – nicht feindlich, nur per erzwungenem Angriff",
+     "marker": false
+    },
+    {
+     "id": "d_nizi",
+     "name": "Nizidramanii'yt (schwarz)",
+     "ort": "Suldanessellar, Kapitel 7",
+     "hinweis": "Trophäe „Black Dragon Slayer“",
+     "marker": false
+    },
+    {
+     "id": "d_abazigal",
+     "name": "Abazigal (blau)",
+     "ort": "Abazigals Hort, Kapitel 9",
+     "hinweis": "Trophäe „Dragon's Demise“",
+     "marker": false
+    },
+    {
+     "id": "d_fil",
+     "name": "Fil'Yissetat (grün) befreien",
+     "ort": "Abazigals Hort, Kapitel 9",
+     "hinweis": "Trophäe „Green Dragon Saviour“ – Schriftrolle der Umkehrung",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "legenden",
+   "name": "Legendäre Gegenstände",
+   "kurz": "L",
+   "farbe": "#c9a0ff",
+   "trophaee": "In Balduran's Image",
+   "quelle": "Steam-Leitfaden",
+   "beschreibung": "Balduran-Set für die Trophäe sowie Crom Faeyr und weitere berühmte Waffen.",
+   "eintraege": [
+    {
+     "id": "l_helm",
+     "name": "Helm des Balduran",
+     "ort": "Irenicus' Verlies, Kapitel 1",
+     "hinweis": "Für „In Balduran's Image“ – nur in Kapitel 1 erhältlich!",
+     "marker": false
+    },
+    {
+     "id": "l_schwert",
+     "name": "Schwert des Balduran",
+     "ort": "Athkatla",
+     "hinweis": "Für „In Balduran's Image“",
+     "marker": false
+    },
+    {
+     "id": "l_schild",
+     "name": "Schild des Balduran",
+     "ort": "Athkatla",
+     "hinweis": "Für „In Balduran's Image“",
+     "marker": false
+    },
+    {
+     "id": "l_platte",
+     "name": "Plattenpanzer des Balduran",
+     "ort": "Athkatla",
+     "hinweis": "Für „In Balduran's Image“",
+     "marker": false
+    },
+    {
+     "id": "l_crom",
+     "name": "Crom Faeyr – Schriftrolle",
+     "ort": "Thaxll'ssillyia (Tempelruinen)",
+     "hinweis": "Schmied Cromwell im Hafenbezirk: dazu Hammer der Donnerkeile +3, Gürtel der Frostriesenstärke, Stulpen der Ogerkraft und 10.000 Gold",
+     "marker": false
+    },
+    {
+     "id": "l_hammer",
+     "name": "Hammer der Donnerkeile +3",
+     "ort": "Gedankenschinder-Nest (Kanalisation Tempelbezirk)",
+     "hinweis": "Teil von Crom Faeyr",
+     "marker": false
+    },
+    {
+     "id": "l_guertel",
+     "name": "Gürtel der Frostriesenstärke",
+     "ort": "Dämonenritter im Kuo-Toa-Verlies",
+     "hinweis": "Teil von Crom Faeyr",
+     "marker": false
+    },
+    {
+     "id": "l_stulpen",
+     "name": "Stulpen der Ogerkraft",
+     "ort": "Halbling-Krieger in der Planaren Sphäre",
+     "hinweis": "Teil von Crom Faeyr (alternativ Hände von Takkok)",
+     "marker": false
+    },
+    {
+     "id": "l_carsomyr",
+     "name": "Carsomyr +5",
+     "ort": "Firkraags Beute",
+     "hinweis": "Heiliges Schwert der Paladine",
+     "marker": false
+    },
+    {
+     "id": "l_celestial",
+     "name": "Himmlische Wut +3",
+     "ort": "Bewachtes Gelände, Tempelbezirk",
+     "hinweis": "Katana",
+     "marker": false
+    },
+    {
+     "id": "l_vecna",
+     "name": "Robe des Vecna",
+     "ort": "Abenteurermarkt, Waukeens Promenade (kaufen)",
+     "hinweis": "",
+     "marker": false
+    }
+   ]
+  },
+  {
+   "id": "festungen",
+   "name": "Festungen",
+   "kurz": "F",
+   "farbe": "#8fb39a",
+   "trophaee": null,
+   "quelle": "Steam-Leitfaden, rpguides.de",
+   "beschreibung": "Jede Klasse erhält eine eigene Festung – immer nur eine pro Hauptcharakter.",
+   "eintraege": [
+    {
+     "id": "f_kaempfer",
+     "name": "De'Arnise-Feste (Kämpfer, Mönch, Barbar)",
+     "ort": "„Die De'Arnise-Feste wurde überfallen“ abschließen und die Feste von Nalia annehmen.",
+     "hinweis": "Nur mit passender Klasse des Hauptcharakters.",
+     "marker": false
+    },
+    {
+     "id": "f_magier",
+     "name": "Planare Sphäre (Magier, Hexenmeister)",
+     "ort": "„In der Planaren Sphäre“ abschließen und von Lavok annehmen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "f_dieb",
+     "name": "Diebesgilde (Dieb)",
+     "ort": "„Beweise für Mae'Vars Verrat“ abschließen und von Renal annehmen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "f_kleriker",
+     "name": "Tempel (Kleriker)",
+     "ort": "Kult des Unsehenden Auges zerschlagen und einen Platz im zugehörigen Tempel annehmen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "f_paladin",
+     "name": "Orden des Strahlenden Herzens (Paladin)",
+     "ort": "Gerrans Kind von Firkraag retten, dann Prälat Wesslens Angebot annehmen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "f_waldlaeufer",
+     "name": "Hütte in den Umar-Hügeln (Waldläufer)",
+     "ort": "„Die Todesfälle in den Umar-Hügeln“ abschließen und von Minister Lloyd annehmen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "f_druide",
+     "name": "Druidenhain (Druide)",
+     "ort": "Tierplage in Handelstreff lösen, Faldorn besiegen und den Hain übernehmen.",
+     "hinweis": "",
+     "marker": false
+    },
+    {
+     "id": "f_barde",
+     "name": "Schauspielhaus (Barde)",
+     "ort": "Raelis und Haer'Dalis aus dem planaren Gefängnis retten – Urkunde im Gasthaus Fünf Banner.",
+     "hinweis": "",
+     "marker": false
+    }
+   ]
+  }
+ ]
+}
