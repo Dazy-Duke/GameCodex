@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.20.0 – 02.12.2026
+- Neues Spiel: Dragon Age II (PS3, Xbox 360, PC) – Infoseite im Kirkwall-Design (Schwarz/Silber/Blutrot, Schrift IM Fell English SC).
+- Platin-Leitfaden auf Deutsch (trophies.de + playstationtrophies.org): Roadmap, Akt-Fallen und alle 51 Hauptspiel-Trophäen plus 15 DLC-Trophäen (Der verbannte Prinz, Das Vermächtnis, Das Zeichen der Assassinin) mit deutschem/englischem Namen, Voraussetzungen und Tipps.
+- Platin-Checkliste: 8 Magier/Templer-Entscheidungen, 7 Schritte für den Respekt des Arishok, Gefährten-Vorlieben, Geschenke, 26 Rüstungsverbesserungen, 12 Rätsel von Kirkwall, Genitivi-Kapitel, Bücher des Bösen, Awierganische Schriftrollen, 12 Höhlen, Rohstoff-Zähler (66) sowie Gefängnisturm und Wyvern-Köder aus den DLCs.
+
 ## 1.19.1 – 02.12.2026
 - Cover für Knights Contract mitgeliefert.
 

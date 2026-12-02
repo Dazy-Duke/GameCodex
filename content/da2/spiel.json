@@ -1,0 +1,93 @@
+{
+ "id": "da2",
+ "titel": "Dragon Age II",
+ "kurztitel": "Dragon Age II",
+ "theme": "da2",
+ "genre": "Action-Rollenspiel (Dark Fantasy)",
+ "entwickler": "BioWare · Publisher Electronic Arts",
+ "release": "2011",
+ "plattformen": [
+  "PS3",
+  "Xbox 360",
+  "PC"
+ ],
+ "beschreibung": "Zehn Jahre in Kirkwall: Als Flüchtling vor der Verderbnis steigst du zum Champion der Stadt auf – zwischen Qunari, Templern und Magiern. Varric erzählt die Geschichte in drei Akten.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   51,
+   "1 Platin · 1 Gold · 15 Silber · 34 Bronze"
+  ],
+  [
+   "DLC-Trophäen",
+   15,
+   "3 Erweiterungen"
+  ],
+  [
+   "Akte",
+   3
+  ],
+  [
+   "Durchgänge",
+   "2–3",
+   "plus Origins-Import"
+  ],
+  [
+   "Verpassbar",
+   "viele",
+   "Akt-Grenzen beachten"
+  ]
+ ],
+ "hinweis": "Mit dem Start von „Expedition in die Tiefen Wege“, „Anforderungen des Qun“ und „Der letzte Strohhalm“ verfallen offene Quests des Akts. Origins-Spielstand importieren sichert „Episch“.",
+ "cover": {
+  "steam_appid": 1238040,
+  "igdb_suche": "Dragon Age II"
+ },
+ "igdb_suche": "Dragon Age II",
+ "versionen": [
+  {
+   "id": "ps3",
+   "name": "PS3",
+   "info": "51 Trophäen inkl. Platin + 15 DLC",
+   "art": "platin"
+  },
+  {
+   "id": "x360",
+   "name": "Xbox 360",
+   "info": "Erfolge",
+   "art": "erfolge"
+  },
+  {
+   "id": "pc",
+   "name": "PC",
+   "info": "Erfolge (Steam/EA)",
+   "art": "erfolge"
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Platin-Leitfaden",
+   "kicker": "Leitfaden",
+   "text": "Deutscher Leitfaden mit Roadmap, Akt-Fallen und allen 51 Hauptspiel- plus 15 DLC-Trophäen samt Voraussetzungen – Fortschritt aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Platin-Checkliste",
+   "kicker": "Checkliste",
+   "text": "Magier/Templer-Entscheidungen, Arishok-Respekt, Gefährten, Geschenke, Rüstungsverbesserungen, Rätsel von Kirkwall, Genitivi, Bücher, Schriftrollen, Höhlen, Rohstoffe und DLC-Listen.",
+   "url": "sammeln.html"
+  }
+ ],
+ "links": [
+  [
+   "Trophäen-Leitfaden (trophies.de)",
+   "https://www.trophies.de/forum/thema/56087-troph%C3%A4en-leitfaden-dragon-age-ii/"
+  ],
+  [
+   "Trophy Guide & Roadmap (playstationtrophies.org)",
+   "https://www.playstationtrophies.org/forum/topic/88722-dragon-age-ii-trophy-guide-and-road-map-with-dlc/"
+  ]
+ ]
+}

@@ -1,0 +1,911 @@
+{
+"spiel": "da2",
+"kategorien": [
+{
+"id": "entscheidungen",
+"name": "Magier oder Templer",
+"kurz": "M",
+"farbe": "#8e44ad",
+"trophaee": "Arkaner Verteidiger / Magierjäger",
+"quelle": "playstationtrophies.org, übersetzt",
+"beschreibung": "Acht Entscheidungen – 5× eine Seite pro Trophäe.",
+"eintraege": [
+{
+"id": "mt_01",
+"name": "Akt 1 – „Der eigensinnige Sohn“ (Feynriel)",
+"ort": "Templer: zum Zirkel schicken · Magier: tun lassen, was er für richtig hält",
+"hinweis": ""
+},
+{
+"id": "mt_02",
+"name": "Akt 1 – „Akt der Gnade“ (Thrask)",
+"ort": "Templer: Magier ausliefern · Magier: Magier freilassen",
+"hinweis": ""
+},
+{
+"id": "mt_03",
+"name": "Akt 1 – „Feinde unter uns“ (Keran)",
+"ort": "Templer: Keran rauswerfen lassen · Magier: für Keran bürgen",
+"hinweis": ""
+},
+{
+"id": "mt_04",
+"name": "Akt 2 – „Nächtliche Schrecken“ (Feynriel im Nichts)",
+"ort": "Templer: Feynriel im Nichts töten · Magier: ihm raten, seine Kraft zu meistern",
+"hinweis": "Nur wenn „Der eigensinnige Sohn“ erledigt ist."
+},
+{
+"id": "mt_05",
+"name": "Akt 3 – Beginn (nach dem Arishok)",
+"ort": "Templer: Meredith zustimmen · Magier: Orsino zustimmen",
+"hinweis": ""
+},
+{
+"id": "mt_06",
+"name": "Akt 3 – „Auf freiem Fuß“ (Emile)",
+"ort": "Templer: dem Zirkel übergeben · Magier: laufen lassen und Meredith sagen, er sei tot",
+"hinweis": ""
+},
+{
+"id": "mt_07",
+"name": "Akt 3 – „Am besten kalt serviert“ (Cullen)",
+"ort": "Templer: alle töten · Magier: Samson eine zweite Chance geben",
+"hinweis": ""
+},
+{
+"id": "mt_08",
+"name": "Akt 3 – „Der letzte Strohhalm“",
+"ort": "Templer: Meredith · Magier: Orsino",
+"hinweis": ""
+}
+]
+},
+{
+"id": "arishok",
+"name": "Respekt des Arishok",
+"kurz": "A",
+"farbe": "#c0392b",
+"trophaee": "Ein würdiger Gegner",
+"quelle": "playstationtrophies.org, übersetzt",
+"beschreibung": "Alle Schritte in der richtigen Reihenfolge.",
+"eintraege": [
+{
+"id": "ar_01",
+"name": "Akt 1 – „Schwarzpulver-Versprechen“",
+"ort": "Beim Treffen von Javaris und dem Arishok „zukünftige Gewinne“ ansprechen.",
+"hinweis": ""
+},
+{
+"id": "ar_02",
+"name": "Akt 1 – nach „Wölfe hüten“",
+"ort": "Dem Arishok berichten, dass die Saarebas und die Qunari tot sind, und zugeben, sie getötet zu haben.",
+"hinweis": ""
+},
+{
+"id": "ar_03",
+"name": "Akt 2 – „Angeboten und verloren“",
+"ort": "Bevor du losziehst, zum Arishok an die Docks: „Euer Gesandter wird vermisst.“",
+"hinweis": ""
+},
+{
+"id": "ar_04",
+"name": "Akt 2 – Ser Varnells Zuflucht",
+"ort": "Vicomte Dumar raten: „Verbergt es nicht, er wird es wissen.“",
+"hinweis": ""
+},
+{
+"id": "ar_05",
+"name": "Akt 2 – nach „Angeboten und verloren“",
+"ort": "Dem Arishok vom Schicksal seines Gesandten berichten.",
+"hinweis": ""
+},
+{
+"id": "ar_06",
+"name": "Akt 2 – „Dem Qun folgen“",
+"ort": "Falls Isabela dabei war: zugeben, dass du von ihrer Beteiligung am Diebstahl weißt.",
+"hinweis": ""
+},
+{
+"id": "ar_07",
+"name": "Akt 2 – „Dem Qun folgen“",
+"ort": "Zu den Elfen sagen, dass sie recht hatten und du sie behalten würdest.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "gefaehrten",
+"name": "Gefährten (Freundschaft/Feindschaft)",
+"kurz": "G",
+"farbe": "#d4a24c",
+"trophaee": "Freund · Feind · Große Geister denken gleich",
+"quelle": "playstationtrophies.org, übersetzt",
+"beschreibung": "Abhaken, wenn 100 % erreicht – für „Große Geister“ vier auf derselben Seite.",
+"eintraege": [
+{
+"id": "gf_01",
+"name": "Anders",
+"ort": "Mag: Magier, Nettigkeit · Hasst: Templer, Blutmagie",
+"hinweis": "Gut mit Aveline, Bethany, Isabela, Varric, Sebastian"
+},
+{
+"id": "gf_02",
+"name": "Aveline",
+"ort": "Mag: Recht, Ordnung, Nettigkeit · Hasst: Böses, Korruption, Blutmagie, Mord, kriminelle Quests",
+"hinweis": "Kommt mit fast allen aus"
+},
+{
+"id": "gf_03",
+"name": "Bethany",
+"ort": "Mag: Magier, Nettigkeit · Hasst: Templer, Blutmagie, Gemeinheit",
+"hinweis": "Gut mit Anders, Aveline, Isabela, Varric, Sebastian"
+},
+{
+"id": "gf_04",
+"name": "Carver",
+"ort": "Mag: Gemeinheit, Templer · Hasst: Magier, Blutmagie",
+"hinweis": "Gut mit Aveline, Fenris, Isabela, Varric, Sebastian"
+},
+{
+"id": "gf_05",
+"name": "Fenris",
+"ort": "Mag: Templer, Qun, seinen Willen (lass ihn töten) · Hasst: Magier, Sklaverei, Hawke als Magier",
+"hinweis": "Feindschaft als Magier-Hawke am leichtesten"
+},
+{
+"id": "gf_06",
+"name": "Isabela",
+"ort": "Mag: Freiheit, Nettigkeit · Hasst: Bindung, Gemeinheit",
+"hinweis": "Pflegeleicht"
+},
+{
+"id": "gf_07",
+"name": "Merrill",
+"ort": "Mag: Magier, Blutmagie, Dämonen · Hasst: Templer, Unterdrückung von Magiern",
+"hinweis": "Verbotenes Wissen: jedes zerstörte Buch → Feindschaft"
+},
+{
+"id": "gf_08",
+"name": "Varric",
+"ort": "Mag: Witze, Gelassenheit, Nettigkeit · Hasst: Gemeinheit",
+"hinweis": "Pflegeleicht"
+},
+{
+"id": "gf_09",
+"name": "Sebastian (DLC)",
+"ort": "Mag: alles Kirchliche · Hasst: alles gegen die Kirche, Blutmagie, Magierflucht",
+"hinweis": "Mag Anders, aber nicht Gerechtigkeit"
+}
+]
+},
+{
+"id": "geschenke",
+"name": "Geschenke",
+"kurz": "♥",
+"farbe": "#e74c3c",
+"trophaee": "Schenkender",
+"quelle": "trophies.de / playstationtrophies.org",
+"beschreibung": "Persönliche Geschenke mit Fundort.",
+"eintraege": [
+{
+"id": "gs_01",
+"name": "Porträt der Mutter",
+"region": "Bethany (nur wenn sie den Prolog überlebt)",
+"ort": "Akt 1 – „Geburtsrecht“, Truhe im Lagerraum des Amell-Anwesens.",
+"hinweis": ""
+},
+{
+"id": "gs_02",
+"name": "Brief des Vaters",
+"region": "Carver",
+"ort": "Akt 1 – Quest „Familiengeschichte“ im Amell-Anwesen; Brief zu Tobrius in die Galgenburg.",
+"hinweis": ""
+},
+{
+"id": "gs_03",
+"name": "Halla-Statuette",
+"region": "Merrill",
+"ort": "Akt 2 – kaufen bei Meister Ilen (Sunderhügel).",
+"hinweis": ""
+},
+{
+"id": "gs_04",
+"name": "Sylvanholzring",
+"region": "Merrill",
+"ort": "Akt 3 – „Krähenmord“, beim Anführer der Diebe (Sunderhügel).",
+"hinweis": ""
+},
+{
+"id": "gs_05",
+"name": "Siegelring",
+"region": "Varric",
+"ort": "Akt 2 – kaufen bei „Wunderwelt des Schmucks“ (Unterstadt).",
+"hinweis": ""
+},
+{
+"id": "gs_06",
+"name": "Modellschiff",
+"region": "Isabela",
+"ort": "Akt 2 – „Schwarzpulver-Gefälligkeit“, Schmugglerstieg, Truhe südlich des Ausgangs.",
+"hinweis": ""
+},
+{
+"id": "gs_07",
+"name": "Amulett der Kirche von Tevinter",
+"region": "Anders",
+"ort": "Akt 2 – „Eine bittere Pille“, verlassenes Sklavenhändlerversteck, Truhe im Nordwesten des Mittelraums.",
+"hinweis": ""
+},
+{
+"id": "gs_08",
+"name": "Schild der ersten Ritterin",
+"region": "Aveline",
+"ort": "Akt 2 – Ser Varnells Zuflucht („Angeboten und verloren“), Kiste am Ausgang.",
+"hinweis": ""
+},
+{
+"id": "gs_09",
+"name": "Gnadenklinge",
+"region": "Fenris",
+"ort": "Akt 3 – „Am besten kalt serviert“, geheimer Treffpunkt an den Docks, Truhe im Erdgeschoss.",
+"hinweis": ""
+},
+{
+"id": "gs_10",
+"name": "Starkhaven-Langbogen",
+"region": "Sebastian (DLC)",
+"ort": "Akt 2 – „Buße“, Harimann-Anwesen, Leiche eines Flint-Söldners im Weinkeller.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "ruestung",
+"name": "Rüstungsverbesserungen",
+"kurz": "R",
+"farbe": "#5dade2",
+"trophaee": "Ein Freund in Not · Die Sicherheit anderer",
+"quelle": "trophies.de, zusammengefasst",
+"beschreibung": "Vier Verbesserungen bei einem Gefährten reichen.",
+"eintraege": [
+{
+"id": "up_varric_1",
+"name": "Beschrifteter Lederharnisch",
+"region": "Varric",
+"ort": "Akt 1 – kaufen: Bekleidungsgeschäft, Unterstadt",
+"hinweis": ""
+},
+{
+"id": "up_varric_2",
+"name": "Mantelfutter mit verborgenen Taschen",
+"region": "Varric",
+"ort": "Akt 2 – kaufen: Zwielichtige Waren, Docks",
+"hinweis": ""
+},
+{
+"id": "up_varric_3",
+"name": "Silberitverstärkte Verschlüsse",
+"region": "Varric",
+"ort": "Akt 2 – „Familienangelegenheiten“, Bartrands Anwesen",
+"hinweis": ""
+},
+{
+"id": "up_varric_4",
+"name": "Unterkleid aus Drachenhaut",
+"region": "Varric",
+"ort": "Akt 3 – „Suche nach Nathaniel“, Tiefe Wege, Truhe (nur mit Awakening-Import)",
+"hinweis": ""
+},
+{
+"id": "up_anders_1",
+"name": "Rüstungsbänder",
+"region": "Anders",
+"ort": "Akt 2 – kaufen: Lirenes fereldische Importwaren",
+"hinweis": ""
+},
+{
+"id": "up_anders_2",
+"name": "Lyriumgewebe",
+"region": "Anders",
+"ort": "Akt 2 – kaufen: Waren für Magier",
+"hinweis": ""
+},
+{
+"id": "up_anders_3",
+"name": "Geistessenz",
+"region": "Anders",
+"ort": "Akt 2 – „Unstimmigkeiten“, Kerker der Galgenburg, Kiste",
+"hinweis": ""
+},
+{
+"id": "up_anders_4",
+"name": "Siegel der Untergrundbewegung der Magier",
+"region": "Anders",
+"ort": "Akt 3 – „Am besten kalt serviert“, geheimer Treffpunkt, Kiste",
+"hinweis": ""
+},
+{
+"id": "up_aveline_1",
+"name": "Polsterung",
+"region": "Aveline",
+"ort": "Akt 1 – kaufen: Rüstungsladen, Unterstadt",
+"hinweis": ""
+},
+{
+"id": "up_aveline_2",
+"name": "Wuchtpanzerung",
+"region": "Aveline",
+"ort": "Akt 2 – kaufen: Rüstungsladen, Unterstadt",
+"hinweis": ""
+},
+{
+"id": "up_aveline_3",
+"name": "Biegsame Kette",
+"region": "Aveline",
+"ort": "Akt 2 – „Seeräuber auf den Klippen“, Verwundete Küste",
+"hinweis": ""
+},
+{
+"id": "up_aveline_4",
+"name": "Ableitende Nähte",
+"region": "Aveline",
+"ort": "Akt 3 – „Gefälligkeiten und Schuld“, bei Jeven (erscheint nicht immer)",
+"hinweis": ""
+},
+{
+"id": "up_isabela_1",
+"name": "Feste Verschnürung",
+"region": "Isabela",
+"ort": "Akt 2 – kaufen: Bekleidungsgeschäft, Unterstadt",
+"hinweis": ""
+},
+{
+"id": "up_isabela_2",
+"name": "Stützende Korsage",
+"region": "Isabela",
+"ort": "Akt 2 – kaufen: Roben von Jean Luc, Oberstadt",
+"hinweis": ""
+},
+{
+"id": "up_isabela_3",
+"name": "Innensohlen aus Lammwolle",
+"region": "Isabela",
+"ort": "Akt 2 – „Auf der Jagd nach Dieben“, Gießerei, Kiste",
+"hinweis": ""
+},
+{
+"id": "up_isabela_4",
+"name": "Gesiedete Lederplatten",
+"region": "Isabela",
+"ort": "Akt 3 – „Krähenmord“, Berghöhle, Knochenberg",
+"hinweis": ""
+},
+{
+"id": "up_merrill_1",
+"name": "Samit-Futter",
+"region": "Merrill",
+"ort": "Akt 2 – kaufen: Roben von Jean Luc, Oberstadt",
+"hinweis": ""
+},
+{
+"id": "up_merrill_2",
+"name": "Geschnitzte Knöpfe aus Eisenborke",
+"region": "Merrill",
+"ort": "Akt 2 – kaufen: Meister Ilens Laden, Sunderhügel",
+"hinweis": ""
+},
+{
+"id": "up_merrill_3",
+"name": "Silberdurchsetzte Dalish-Stickerei",
+"region": "Merrill",
+"ort": "Akt 2 – Sunderhügel, oberes Ende des Pfads vom Berg-Friedhof, Knochenberg",
+"hinweis": ""
+},
+{
+"id": "up_merrill_4",
+"name": "Verschlüsse aus Halla-Horn",
+"region": "Merrill",
+"ort": "Akt 3 – „Ein neuer Weg“, Ende des Stolzes, Leiche",
+"hinweis": ""
+},
+{
+"id": "up_fenris_1",
+"name": "Tevinter-Geistsymbol",
+"region": "Fenris",
+"ort": "Akt 2 – kaufen: Roben von Jean Luc, Oberstadt",
+"hinweis": ""
+},
+{
+"id": "up_fenris_2",
+"name": "Lyriumschuppen",
+"region": "Fenris",
+"ort": "Akt 2 – kaufen: Zwielichtige Waren, Docks",
+"hinweis": ""
+},
+{
+"id": "up_fenris_3",
+"name": "Verstärkter Riemen",
+"region": "Fenris",
+"ort": "Akt 2 – „Eine bittere Pille“, Sklavenhändlerversteck, Truhe",
+"hinweis": ""
+},
+{
+"id": "up_fenris_4",
+"name": "Verzaubertes Harz",
+"region": "Fenris",
+"ort": "Akt 3 – „Minenmassaker“, Beute vom Hohen Drachen",
+"hinweis": ""
+},
+{
+"id": "up_sebastiandlc_1",
+"name": "Verstärkte Armschützer",
+"region": "Sebastian (DLC)",
+"ort": "Akt 2 – kaufen: Olafs Waffenkammer, Oberstadt-Markt",
+"hinweis": ""
+},
+{
+"id": "up_sebastiandlc_2",
+"name": "Verbesserte Scharniere",
+"region": "Sebastian (DLC)",
+"ort": "Akt 2 – kaufen: Rüstungshändler, Hof der Galgenburg",
+"hinweis": ""
+}
+]
+},
+{
+"id": "raetsel",
+"name": "Rätsel von Kirkwall",
+"kurz": "?",
+"farbe": "#27ae60",
+"trophaee": "Archäologe",
+"quelle": "playstationtrophies.org / trophies.de",
+"beschreibung": "Je Akt 3 von 4 nötig.",
+"eintraege": [
+{
+"id": "rk_01",
+"name": "Akt 1 · Unterstadt (nachts)",
+"ort": "Abwassergitter im Gesindeviertel.",
+"hinweis": "",
+"region": "Akt 1"
+},
+{
+"id": "rk_02",
+"name": "Akt 1 · Galgenburg",
+"ort": "Nördlicher Platz, am östlichen Tor suchen.",
+"hinweis": "",
+"region": "Akt 1"
+},
+{
+"id": "rk_03",
+"name": "Akt 1 · Feste des Vicomte",
+"ort": "Raum ganz im Nordwesten: Vase zwischen den zwei Bildern (Markierung erscheint nicht – Taste mehrfach drücken).",
+"hinweis": "",
+"region": "Akt 1"
+},
+{
+"id": "rk_04",
+"name": "Akt 1 · Knochengrube",
+"ort": "Sackgasse ganz im Südosten.",
+"hinweis": "",
+"region": "Akt 1"
+},
+{
+"id": "rk_05",
+"name": "Akt 2 · Dunkelstadt",
+"ort": "Südwestecke, ganz nah am westlichen Ausgang.",
+"hinweis": "",
+"region": "Akt 2"
+},
+{
+"id": "rk_06",
+"name": "Akt 2 · Kirche",
+"ort": "Oberstes Stockwerk, Ostseite: Buch auf dem Tisch beim Kamin.",
+"hinweis": "",
+"region": "Akt 2"
+},
+{
+"id": "rk_07",
+"name": "Akt 2 · Docks",
+"ort": "Im Qunari-Areal die Treppe hoch, links auf Schutt.",
+"hinweis": "",
+"region": "Akt 2"
+},
+{
+"id": "rk_08",
+"name": "Akt 2 · Kerker der Galgenburg („Unstimmigkeiten“)",
+"ort": "Nach Ser Alrik die Treppe hoch, ganz in der Westecke.",
+"hinweis": "",
+"region": "Akt 2"
+},
+{
+"id": "rk_09",
+"name": "Akt 3 · Kanalisation („Gerechtigkeit“)",
+"ort": "Kleine Nische im südöstlichen Raum.",
+"hinweis": "",
+"region": "Akt 3"
+},
+{
+"id": "rk_10",
+"name": "Akt 3 · Templerhalle („Auf freiem Fuß“)",
+"ort": "Westlicher Flur, zweiter Raum rechts: Fackel links neben dem Eingang.",
+"hinweis": "",
+"region": "Akt 3"
+},
+{
+"id": "rk_11",
+"name": "Akt 3 · Smettys Fischverarbeitung („Gamlens größter Schatz“)",
+"ort": "Auf dem Steg neben Lieferung 1039. Quest: Notiz auf Gamlens Tisch lesen und ihn ansprechen.",
+"hinweis": "",
+"region": "Akt 3"
+},
+{
+"id": "rk_12",
+"name": "Akt 3 · Docks („Der letzte Strohhalm“)",
+"ort": "An der großen Statue rechts, bei den gestapelten Kisten.",
+"hinweis": "",
+"region": "Akt 3"
+}
+]
+},
+{
+"id": "genitivi",
+"name": "Geschichte der Kirche",
+"kurz": "K",
+"farbe": "#f1c40f",
+"trophaee": "Kirchen-Historiker",
+"quelle": "trophies.de / playstationtrophies.org",
+"beschreibung": "Vier Kapitel von Bruder Genitivi.",
+"eintraege": [
+{
+"id": "gk_01",
+"name": "Kapitel 1 (Akt 1)",
+"ort": "Kirche, tagsüber: rechte äußere Treppe hoch, im Korridor rechts auf einem Tisch beim Kamin.",
+"hinweis": ""
+},
+{
+"id": "gk_02",
+"name": "Kapitel 2 (Akt 2)",
+"ort": "Kirche, tagsüber: vor der großen Andraste-Statue neben dem kleinen Rednerpult auf dem Boden.",
+"hinweis": ""
+},
+{
+"id": "gk_03",
+"name": "Kapitel 3 (Akt 2)",
+"ort": "Kirche, nachts während „Dem Qun folgen“: direkt nach der Seamus-Sequenz am Rednerpult – nur kurz verfügbar!",
+"hinweis": "⚠ Verpassbar"
+},
+{
+"id": "gk_04",
+"name": "Kapitel 4 (Akt 3)",
+"ort": "Kirche, tagsüber: linke äußere Treppe hoch, im Korridor links auf den Lagerkisten.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "buecher",
+"name": "Bücher des Bösen",
+"kurz": "B",
+"farbe": "#7f8c8d",
+"trophaee": "Exorzist",
+"quelle": "playstationtrophies.org, übersetzt",
+"beschreibung": "Akt 2: alle fünf sofort zerstören. Start per Brief am Schreibtisch (wenn Tarohne verschont) oder durch Untersuchen eines Buchs.",
+"eintraege": [
+{
+"id": "bb_01",
+"name": "Kirche",
+"ort": "Treppe an der Südwand, südlicher Raum – auf einem Tisch.",
+"hinweis": ""
+},
+{
+"id": "bb_02",
+"name": "Feste des Vicomte",
+"ort": "Hinterer, in Akt 1 verschlossener Bereich – Bank an der Nordseite des quadratischen Raums.",
+"hinweis": ""
+},
+{
+"id": "bb_03",
+"name": "Knochengrube",
+"ort": "Ganz im Osten Eingang zu einer „Höhle“.",
+"hinweis": ""
+},
+{
+"id": "bb_04",
+"name": "Verwundete Küste",
+"ort": "Nördlicher Weg, an der dritten Abzweigung nach Süden links – „Feuchte Höhle“ in der Felswand.",
+"hinweis": ""
+},
+{
+"id": "bb_05",
+"name": "Sunderhügel",
+"ort": "Hinter dem Dalish-Lager den westlichen Weg – „Kürzlich geöffneter Durchgang“.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "hybris",
+"name": "Awierganische Schriftrollen",
+"kurz": "S",
+"farbe": "#e67e22",
+"trophaee": "Dämonentöter",
+"quelle": "playstationtrophies.org, übersetzt",
+"beschreibung": "Akt 3.",
+"eintraege": [
+{
+"id": "aw_01",
+"name": "Schriftrolle: Erster Aspekt",
+"ort": "Verwundete Küste: erste südliche Abzweigung, Sackgasse. Versteck: südlicher Weg nach Westen – Leichen und „Medan“.",
+"hinweis": ""
+},
+{
+"id": "aw_02",
+"name": "Schriftrolle: Dritter Aspekt",
+"ort": "Sunderhügel: vor dem Dalish-Lager die südliche Abzweigung, offen auf dem Boden. Versteck: hinter dem Lager den Bergweg – Schatten und ein Arkaner Schrecken.",
+"hinweis": ""
+},
+{
+"id": "aw_03",
+"name": "Schriftrolle: Zweiter Aspekt",
+"ort": "Sunderhügel: Bergweg, Lichtung mit Lagerfeuer hinter einer kleinen Mauer. Versteck: weiter durch die Höhlen am Schrein vorbei – Bysmor, Beacon und Girfe.",
+"hinweis": ""
+},
+{
+"id": "aw_04",
+"name": "Hybris",
+"ort": "Danach das Versteck direkt vor Anders’ Klinik in Dunkelstadt.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "hoehlen",
+"name": "Höhlen",
+"kurz": "H",
+"farbe": "#a0785a",
+"trophaee": "Höhlenforscher",
+"quelle": "playstationtrophies.org, übersetzt",
+"beschreibung": "10 von 12 nötig.",
+"eintraege": [
+{
+"id": "hl_01",
+"name": "Sunderhügel-Durchgang",
+"ort": "Akt 1 – „Ein langer Heimweg“",
+"hinweis": ""
+},
+{
+"id": "hl_02",
+"name": "Tal-Vashoth-Höhle (Verwundete Küste)",
+"ort": "Akt 1 – „Schwarzpulver-Versprechen“",
+"hinweis": ""
+},
+{
+"id": "hl_03",
+"name": "Minen der Knochengrube",
+"ort": "Akt 1 – „Die Knochengrube“",
+"hinweis": ""
+},
+{
+"id": "hl_04",
+"name": "Sklavenhändler-Höhlen (Verwundete Küste)",
+"ort": "Akt 1 – „Der eigensinnige Sohn“",
+"hinweis": ""
+},
+{
+"id": "hl_05",
+"name": "Höhle der Flüchtigen",
+"ort": "Akt 2 – „Akt der Gnade“",
+"hinweis": ""
+},
+{
+"id": "hl_06",
+"name": "Varterral-Jagdgebiet (Sunderhügel)",
+"ort": "Akt 2 – „Spiegelbild“",
+"hinweis": ""
+},
+{
+"id": "hl_07",
+"name": "Verlassenes Sklavenhändlerversteck",
+"ort": "Akt 2 – „Eine bittere Pille“",
+"hinweis": ""
+},
+{
+"id": "hl_08",
+"name": "Kürzlich geöffneter Durchgang (Sunderhügel)",
+"ort": "Akt 2 – „Verbotenes Wissen“",
+"hinweis": ""
+},
+{
+"id": "hl_09",
+"name": "Feuchte Höhle (Verwundete Küste)",
+"ort": "Akt 2 – „Verbotenes Wissen“",
+"hinweis": ""
+},
+{
+"id": "hl_10",
+"name": "Höhle (Knochengrube)",
+"ort": "Akt 2 – „Verbotenes Wissen“",
+"hinweis": ""
+},
+{
+"id": "hl_11",
+"name": "Drachenstein-Mine (Knochengrube)",
+"ort": "Akt 3 – „Gerechtigkeit“",
+"hinweis": ""
+},
+{
+"id": "hl_12",
+"name": "Ende des Stolzes (Sunderhügel)",
+"ort": "Akt 3 – „Ein neuer Weg“",
+"hinweis": ""
+}
+]
+},
+{
+"id": "rohstoffe",
+"name": "Rohstoffe",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#95a5a6",
+"trophaee": "Lieferant",
+"quelle": "trophies.de, zusammengefasst",
+"beschreibung": "66 Fundorte in 12 Rohstoffarten. Zähler je Rohstoff.",
+"eintraege": [
+{
+"id": "rs_01",
+"name": "Elfenwurzel",
+"ziel": 9,
+"ort": "A1: Knochengrube („So wie es sein sollte“), 2× Verwundete Küste, 2× Sunderhügel · A2: Sunderhügel, Verwundete Küste · A3: Verwundete Küste",
+"hinweis": ""
+},
+{
+"id": "rs_02",
+"name": "Lyrium",
+"ziel": 9,
+"ort": "A1: Mine der Knochengrube, Höhle „Akt der Gnade“, Tal-Vashoth-Höhle, 2× Tiefe Wege · A2: Mine der Knochengrube („Höhlenkrabbler“), Feuchte Höhle, Modrige Höhle („Verbotenes Wissen“) · A3: Sunderhügel-Weg",
+"hinweis": ""
+},
+{
+"id": "rs_03",
+"name": "Tiefenpilz",
+"ziel": 9,
+"ort": "A1: Sunderhügel (Berg-Friedhof), Mine der Knochengrube, Sklavenhändler-Höhle, 2× Tiefe Wege · A2: Schmugglerversteck, Galgenburg-Kerker, Varterral-Jagdgebiet · A3: Drachenstein-Mine („Gerechtigkeit“)",
+"hinweis": ""
+},
+{
+"id": "rs_04",
+"name": "Todeswurzel",
+"ziel": 6,
+"ort": "A1: Docks (stillgelegter Gang, nachts), Dunkelstadt, Zuflucht („Feinde unter uns“) · A2: Dunkelstadt (vor Anders’ Klinik), Knochengrube · A3: Dunkelstadt",
+"hinweis": ""
+},
+{
+"id": "rs_05",
+"name": "Embrium",
+"ziel": 6,
+"ort": "A1: Verwundete Küste (Pass des toten Mannes) · A2: Sunderhügel (Berg-Friedhof), 2× Verwundete Küste, Befestigte Höhlen („Eine bittere Pille“) · A3: Verwundete Küste",
+"hinweis": ""
+},
+{
+"id": "rs_06",
+"name": "Glitzerstaub",
+"ziel": 6,
+"ort": "A1: Verwundete Küste · A2: Sunderhügel, Knochengrube (vor der zweiten Höhle), Varterral-Jagdgebiet, Befestigte Höhlen · A3: Sunderhügel (Berg-Friedhof)",
+"hinweis": ""
+},
+{
+"id": "rs_07",
+"name": "Silberit",
+"ziel": 6,
+"ort": "A1: Sunderhügel-Weg, Tiefe Wege, Tal-Vashoth-Höhle, Vimmark-Gebirgspass („Wölfe hüten“) · A2: Sunderhügel-Weg, Schmugglerversteck",
+"hinweis": ""
+},
+{
+"id": "rs_08",
+"name": "Spindelkraut",
+"ziel": 6,
+"ort": "A1: Unterstadt (Gießereienviertel, tags), Verwundete Küste, Sklavenhändler-Höhle · A2: Unterstadt (tags), Galgenburg-Kerker · A3: Unterstadt (tags)",
+"hinweis": ""
+},
+{
+"id": "rs_09",
+"name": "Orichalcum",
+"ziel": 6,
+"ort": "A1: Tiefe Wege (urzeitliche Ruine) · A2: 2× Sunderhügel-Weg, Varterral-Jagdgebiet, Versteck des Mörders („Alles, was bleibt“) · A3: Sunderhügel-Weg",
+"hinweis": ""
+},
+{
+"id": "rs_10",
+"name": "Drachenblut",
+"ziel": 1,
+"ort": "A3: Knochengrube – vom Hohen Drachen („Minenmassaker“)",
+"hinweis": ""
+},
+{
+"id": "rs_11",
+"name": "Felandaris",
+"ziel": 1,
+"ort": "A3: Ende des Stolzes (Merrills „Ein neuer Weg“)",
+"hinweis": ""
+},
+{
+"id": "rs_12",
+"name": "Ambrosia",
+"ziel": 1,
+"ort": "A3: Castillons Anlegestelle (Isabelas „Keine Pause für die Verruchten“)",
+"hinweis": ""
+}
+]
+},
+{
+"id": "vermaechtnis",
+"name": "DLC Vermächtnis: Gefängnisturm",
+"kurz": "V",
+"farbe": "#16a085",
+"trophaee": "Turm-Abräumer",
+"quelle": "trophies.de, zusammengefasst",
+"beschreibung": "Drei Nebenquests.",
+"eintraege": [
+{
+"id": "vt_01",
+"name": "Dumats Altar",
+"ort": "Vier Opfergaben finden (je eine in den ersten beiden Etagen, zwei in der untersten) und auf den Altar in der untersten Etage legen.",
+"hinweis": ""
+},
+{
+"id": "vt_02",
+"name": "Malcolms Testament",
+"ort": "In jeder Etage einen Geist befreien und besiegen: Perlen aus den zwei Wächter-Wappen nehmen, zum Gefängnis zurück und öffnen.",
+"hinweis": ""
+},
+{
+"id": "vt_03",
+"name": "Das Erbe des Paragon",
+"ort": "Drei Leichen der Legion der Toten mit Zetteln in der untersten Etage – danach den markierten toten Paragon ansprechen.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "koeder",
+"name": "DLC Assassinin: Wyvern-Köder",
+"kurz": "W",
+"farbe": "#2c3e50",
+"trophaee": "Jagd auf die Beute",
+"quelle": "trophies.de, zusammengefasst",
+"beschreibung": "Fünf Köder, dann im Norden alle auf einmal auslegen.",
+"eintraege": [
+{
+"id": "wk_01",
+"name": "Drachenjungen-Kadaver",
+"ort": "Jagdgebiet West: nach dem Drachenkampf auf dem Weg nach Norden.",
+"hinweis": ""
+},
+{
+"id": "wk_02",
+"name": "Blut",
+"ort": "Jagdgebiet West: ganz im Westen.",
+"hinweis": ""
+},
+{
+"id": "wk_03",
+"name": "Wyvern-Balzruf",
+"ort": "Jagdgebiet West: etwa Kartenmitte (Abzweig nach Norden ist eine Sackgasse).",
+"hinweis": ""
+},
+{
+"id": "wk_04",
+"name": "Überreste",
+"ort": "Jagdgebiet Ost: Südwesten der großen Lichtung.",
+"hinweis": ""
+},
+{
+"id": "wk_05",
+"name": "Nug-Schrei",
+"ort": "Jagdgebiet Ost: nördlicher Weg kurz vor dem Kampfplatz.",
+"hinweis": ""
+}
+]
+}
+]
+}
