@@ -1,0 +1,1222 @@
+{
+"spiel": "dao",
+"kategorien": [
+{
+"id": "durchgaenge",
+"name": "Herkünfte & Klassen",
+"kurz": "H",
+"farbe": "#c0392b",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Alle sechs Herkünfte und alle drei Klassen auf Stufe 20.",
+"eintraege": [
+{
+"id": "h_menschlicher_adeliger",
+"name": "Menschlicher Adeliger",
+"ort": "Der Letzte deiner Linie",
+"hinweis": ""
+},
+{
+"id": "h_dalish_elf",
+"name": "Dalish-Elf",
+"ort": "Verderbt",
+"hinweis": ""
+},
+{
+"id": "h_stadtelf",
+"name": "Stadtelf",
+"ort": "Zwangsverpflichtet",
+"hinweis": ""
+},
+{
+"id": "h_magier",
+"name": "Magier",
+"ort": "Gequält",
+"hinweis": ""
+},
+{
+"id": "h_buergerlicher_zwerg",
+"name": "Bürgerlicher Zwerg",
+"ort": "Kastenlos",
+"hinweis": ""
+},
+{
+"id": "h_adeliger_zwerg",
+"name": "Adeliger Zwerg",
+"ort": "Königsmörder",
+"hinweis": ""
+},
+{
+"id": "h_krieger_auf_stufe_20",
+"name": "Krieger auf Stufe 20",
+"ort": "Waffenmeister",
+"hinweis": ""
+},
+{
+"id": "h_schurke_auf_stufe_20",
+"name": "Schurke auf Stufe 20",
+"ort": "Schatten",
+"hinweis": ""
+},
+{
+"id": "h_magier_auf_stufe_20",
+"name": "Magier auf Stufe 20",
+"ort": "Erzmagier",
+"hinweis": ""
+}
+]
+},
+{
+"id": "gefaehrten",
+"name": "Gefährten & Romanzen",
+"kurz": "G",
+"farbe": "#d4a24c",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Für „Rekrutierer“ und „Hoffnungsloser Romantiker“ – über Durchgänge verteilbar.",
+"eintraege": [
+{
+"id": "r_alistair",
+"name": "Rekrutiert: Alistair",
+"ort": "Rekrutierer",
+"hinweis": ""
+},
+{
+"id": "r_morrigan",
+"name": "Rekrutiert: Morrigan",
+"ort": "Rekrutierer",
+"hinweis": ""
+},
+{
+"id": "r_hund",
+"name": "Rekrutiert: Hund",
+"ort": "Rekrutierer",
+"hinweis": ""
+},
+{
+"id": "r_leliana",
+"name": "Rekrutiert: Leliana",
+"ort": "Rekrutierer",
+"hinweis": ""
+},
+{
+"id": "r_sten",
+"name": "Rekrutiert: Sten",
+"ort": "Rekrutierer",
+"hinweis": ""
+},
+{
+"id": "r_wynne",
+"name": "Rekrutiert: Wynne",
+"ort": "Rekrutierer",
+"hinweis": ""
+},
+{
+"id": "r_oghren",
+"name": "Rekrutiert: Oghren",
+"ort": "Rekrutierer",
+"hinweis": ""
+},
+{
+"id": "r_zevran",
+"name": "Rekrutiert: Zevran",
+"ort": "Rekrutierer",
+"hinweis": ""
+},
+{
+"id": "r_loghain",
+"name": "Rekrutiert: Loghain",
+"ort": "Rekrutierer",
+"hinweis": "Schließt Alistair aus"
+},
+{
+"id": "ro_alistair",
+"name": "Romanze: Alistair",
+"ort": "Erster Ritter",
+"hinweis": "Nur weiblich"
+},
+{
+"id": "ro_morrigan",
+"name": "Romanze: Morrigan",
+"ort": "Wildgewordene Hexe",
+"hinweis": "Nur männlich, Zuneigung max. 90"
+},
+{
+"id": "ro_zevran",
+"name": "Romanze: Zevran",
+"ort": "Lässiger Liebhaber",
+"hinweis": ""
+},
+{
+"id": "ro_leliana",
+"name": "Romanze: Leliana",
+"ort": "Wein, Weib und Gesang",
+"hinweis": "Vertrauen 100 nach „Marjolaine“"
+}
+]
+},
+{
+"id": "entscheidungen",
+"name": "Entscheidungen & Enden",
+"kurz": "E",
+"farbe": "#8e44ad",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Jedes Paar schließt sich in einem Durchgang gegenseitig aus.",
+"eintraege": [
+{
+"id": "e_magier_unterstuetzt",
+"name": "Magier unterstützt",
+"ort": "Freund der Magie",
+"hinweis": "Zerbrochener Zirkel"
+},
+{
+"id": "e_templer_unterstuetzt",
+"name": "Templer unterstützt",
+"ort": "Templergünstling",
+"hinweis": "Zerbrochener Zirkel"
+},
+{
+"id": "e_werwoelfe_unterstuetzt",
+"name": "Werwölfe unterstützt",
+"ort": "Bestie",
+"hinweis": "Wesen der Bestie"
+},
+{
+"id": "e_elfen_unterstuetzt",
+"name": "Elfen unterstützt",
+"ort": "Wilderer",
+"hinweis": "Wesen der Bestie"
+},
+{
+"id": "e_asche_entweiht",
+"name": "Asche entweiht",
+"ort": "Frevlerisch",
+"hinweis": "Urne"
+},
+{
+"id": "e_asche_bewahrt",
+"name": "Asche bewahrt",
+"ort": "Zeremonienmeister",
+"hinweis": "Urne"
+},
+{
+"id": "e_bhelen_gekroent",
+"name": "Bhelen gekrönt",
+"ort": "Bhelens Verbündeter",
+"hinweis": "Orzammar"
+},
+{
+"id": "e_harrowmont_gekroent",
+"name": "Harrowmont gekrönt",
+"ort": "Harrowmonts Verbündeter",
+"hinweis": "Orzammar"
+},
+{
+"id": "e_amboss_zerstoert",
+"name": "Amboss zerstört",
+"ort": "Befreier",
+"hinweis": "Tiefe Wege"
+},
+{
+"id": "e_amboss_bewahrt",
+"name": "Amboss bewahrt",
+"ort": "Pragmatiker",
+"hinweis": "Tiefe Wege"
+},
+{
+"id": "e_ende_selbstopfer",
+"name": "Ende: Selbstopfer",
+"ort": "Das Ultimative Opfer",
+"hinweis": ""
+},
+{
+"id": "e_ende_morrigans_ritual",
+"name": "Ende: Morrigans Ritual",
+"ort": "Ein dunkles Versprechen",
+"hinweis": ""
+},
+{
+"id": "e_ende_alistair_opfert_sich",
+"name": "Ende: Alistair opfert sich",
+"ort": "Perfektionist",
+"hinweis": ""
+},
+{
+"id": "e_ende_loghain_opfert_sich",
+"name": "Ende: Loghain opfert sich",
+"ort": "Perfektionist",
+"hinweis": ""
+}
+]
+},
+{
+"id": "reisender",
+"name": "Reisender – oft vergessene Orte",
+"kurz": "R",
+"farbe": "#27ae60",
+"trophaee": null,
+"quelle": "trophies.de-Leitfaden (Kurzliste)",
+"beschreibung": "Alle Gebiete in einem Durchgang – jeder Raum zählt. Diese Orte werden am häufigsten verpasst.",
+"eintraege": [
+{
+"id": "rs_01",
+"name": "Lothering: Taverne „Danes Zuflucht“",
+"ort": "Lothering",
+"hinweis": ""
+},
+{
+"id": "rs_02",
+"name": "Redcliffe: Schmiede",
+"ort": "Redcliffe",
+"hinweis": ""
+},
+{
+"id": "rs_03",
+"name": "Redcliffe: Dwyns Haus",
+"ort": "Redcliffe",
+"hinweis": ""
+},
+{
+"id": "rs_04",
+"name": "Redcliffe: Kaitlyns Haus",
+"ort": "Redcliffe",
+"hinweis": ""
+},
+{
+"id": "rs_05",
+"name": "Redcliffe: Kaitlyns Haus, Obergeschoss",
+"ort": "Redcliffe",
+"hinweis": ""
+},
+{
+"id": "rs_06",
+"name": "Redcliffe: Taverne",
+"ort": "Redcliffe",
+"hinweis": ""
+},
+{
+"id": "rs_07",
+"name": "Redcliffe: Gemischtwarenladen",
+"ort": "Redcliffe",
+"hinweis": ""
+},
+{
+"id": "rs_08",
+"name": "Haven: Laden",
+"ort": "Haven",
+"hinweis": ""
+},
+{
+"id": "rs_09",
+"name": "Haven: Haus",
+"ort": "Haven",
+"hinweis": ""
+},
+{
+"id": "rs_10",
+"name": "Orzammar: Halle der Bewahrer",
+"ort": "Orzammar",
+"hinweis": ""
+},
+{
+"id": "rs_11",
+"name": "Orzammar: Figors Laden",
+"ort": "Orzammar",
+"hinweis": ""
+},
+{
+"id": "rs_12",
+"name": "Orzammar: Janars Rüstungsschmiede",
+"ort": "Orzammar",
+"hinweis": ""
+},
+{
+"id": "rs_13",
+"name": "Orzammar: Tornai-Gelände",
+"ort": "Orzammar",
+"hinweis": ""
+},
+{
+"id": "rs_14",
+"name": "Denerim: Die Perle",
+"ort": "Denerim",
+"hinweis": ""
+},
+{
+"id": "rs_15",
+"name": "Denerim: Taverne „Zum Müden Adeligen“",
+"ort": "Denerim",
+"hinweis": ""
+},
+{
+"id": "rs_16",
+"name": "Denerim: Wunder von Thedas",
+"ort": "Denerim",
+"hinweis": ""
+},
+{
+"id": "rs_17",
+"name": "Denerim: Lagerhaus",
+"ort": "Denerim",
+"hinweis": ""
+},
+{
+"id": "rs_18",
+"name": "Denerim: Wades Laden",
+"ort": "Denerim",
+"hinweis": ""
+},
+{
+"id": "rs_19",
+"name": "Denerim: Waisenhaus im Gesindeviertel",
+"ort": "Denerim",
+"hinweis": ""
+},
+{
+"id": "rs_20",
+"name": "Denerim: die drei Seitengassen der Aufgabe „Das Gesetz der Gassen“",
+"ort": "Denerim",
+"hinweis": ""
+},
+{
+"id": "rs_21",
+"name": "Endkampf: Dach von Fort Drakon",
+"ort": "Endkampf",
+"hinweis": ""
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Zähler",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#95a5a6",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Pro Durchgang eintragen.",
+"eintraege": [
+{
+"id": "z_brut",
+"name": "Dunkle Brut (Hauptcharakter)",
+"ziel": 1000,
+"ort": "Grauer Wächter · Meisterwächter · Verderbnis-Bezwinger",
+"hinweis": ""
+},
+{
+"id": "z_brett",
+"name": "Aufträge vom Anschlagbrett",
+"ziel": 15,
+"ort": "Söldner",
+"hinweis": ""
+},
+{
+"id": "z_ueber",
+"name": "Schwierige Überzeugungen",
+"ziel": 25,
+"ort": "Überzeuger · Silberzunge",
+"hinweis": ""
+},
+{
+"id": "z_einsch",
+"name": "Schwierige Einschüchterungen",
+"ziel": 10,
+"ort": "Rüpel · Bedrohlich",
+"hinweis": ""
+},
+{
+"id": "z_spez",
+"name": "Spezialisierungen",
+"ziel": 2,
+"ort": "Veteran · Elite",
+"hinweis": ""
+}
+]
+},
+{
+"id": "geschenke",
+"name": "Geschenke je Gefährte",
+"kurz": "♥",
+"farbe": "#e74c3c",
+"trophaee": null,
+"quelle": "Dragon-Age-Wiki (Gifts (Origins)), übersetzt",
+"beschreibung": "Persönliche Geschenke bringen viel Zuneigung (Wirkung nimmt mit jedem weiteren Geschenk ab) – wichtig für die Romanzen. Namen englisch wie im Wiki.",
+"eintraege": [
+{
+"id": "g_alistair_s_mother_s_amulet",
+"name": "Alistair's Mother's Amulet",
+"region": "Alistair",
+"ort": "Schloss Redcliffe – Quest-Gegenstand",
+"hinweis": "Quest-Geschenk mit besonderer Wirkung.",
+"bild": "/inhalt/dao/bilder/g_alistair_s_mother_s_amulet.webp"
+},
+{
+"id": "g_black_runestone",
+"name": "Black Runestone",
+"region": "Alistair",
+"ort": "Aeducan-Thaig",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_black_runestone.webp"
+},
+{
+"id": "g_duncan_s_shield",
+"name": "Duncan's Shield",
+"region": "Alistair",
+"ort": "Gewölbe der Grauen Wächter (Denerim) – Quest-Gegenstand, wird zu Duncans Schild",
+"hinweis": "Quest-Geschenk mit besonderer Wirkung.",
+"bild": "/inhalt/dao/bilder/g_duncan_s_shield.webp"
+},
+{
+"id": "g_joining_chalice",
+"name": "Joining Chalice",
+"region": "Alistair",
+"ort": "Ostagar – benötigt DLC „Rückkehr nach Ostagar“",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_joining_chalice.webp"
+},
+{
+"id": "g_onyx_demon_statuette",
+"name": "Onyx Demon Statuette",
+"region": "Alistair",
+"ort": "Östlicher Brecilianwald",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_onyx_demon_statuette.webp"
+},
+{
+"id": "g_small_carved_statuette",
+"name": "Small Carved Statuette",
+"region": "Alistair",
+"ort": "Lothering",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_small_carved_statuette.webp"
+},
+{
+"id": "g_stone_dragon_statuette",
+"name": "Stone Dragon Statuette",
+"region": "Alistair",
+"ort": "Schloss Redcliffe",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_stone_dragon_statuette.webp"
+},
+{
+"id": "g_stone_warrior_statuette",
+"name": "Stone Warrior Statuette",
+"region": "Alistair",
+"ort": "Berghöhlen (Haven)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_stone_warrior_statuette.webp"
+},
+{
+"id": "g_white_runestone",
+"name": "White Runestone",
+"region": "Alistair",
+"ort": "Turm des Zirkels",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_white_runestone.webp"
+},
+{
+"id": "g_beef_bone",
+"name": "Beef Bone",
+"region": "Hund",
+"ort": "Ostagar und Turm des Zirkels",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_beef_bone.webp"
+},
+{
+"id": "g_found_cake",
+"name": "Found Cake",
+"region": "Hund",
+"ort": "Findet der Hund (nach einem Geschenk an ihn mit ihm sprechen).",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_found_cake.webp"
+},
+{
+"id": "g_lamb_bone",
+"name": "Lamb Bone",
+"region": "Hund",
+"ort": "Schloss Redcliffe",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_lamb_bone.webp"
+},
+{
+"id": "g_large_bone",
+"name": "Large Bone",
+"region": "Hund",
+"ort": "Haven und Soldatengipfel (DLC Wächter-Festung)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_large_bone.webp"
+},
+{
+"id": "g_ox_bone",
+"name": "Ox Bone",
+"region": "Hund",
+"ort": "Westlicher Brecilianwald",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_ox_bone.webp"
+},
+{
+"id": "g_tangled_ball_of_yarn",
+"name": "Tangled Ball of Yarn",
+"region": "Hund",
+"ort": "Findet der Hund (nach einem Geschenk an ihn mit ihm sprechen).",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_tangled_ball_of_yarn.webp"
+},
+{
+"id": "g_veal_bone",
+"name": "Veal Bone",
+"region": "Hund",
+"ort": "Gesindeviertel in Denerim",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_veal_bone.webp"
+},
+{
+"id": "g_andraste_s_grace",
+"name": "Andraste's Grace",
+"region": "Leliana",
+"ort": "Fundort im Wiki nicht angegeben (Wildblume, u. a. in der Wildnis).",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_andraste_s_grace.webp"
+},
+{
+"id": "g_blue_satin_shoes",
+"name": "Blue Satin Shoes",
+"region": "Leliana",
+"ort": "Bei Händler „Old Tegrin“ (Orzammar) – kaufen",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_blue_satin_shoes.webp"
+},
+{
+"id": "g_bronze_symbol_of_andraste",
+"name": "Bronze Symbol of Andraste",
+"region": "Leliana",
+"ort": "Kirche von Lothering",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_bronze_symbol_of_andraste.webp"
+},
+{
+"id": "g_chantry_amulet",
+"name": "Chantry Amulet",
+"region": "Leliana",
+"ort": "Turm des Zirkels",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_chantry_amulet.webp"
+},
+{
+"id": "g_etched_silver_symbol",
+"name": "Etched Silver Symbol",
+"region": "Leliana",
+"ort": "Ortan-Thaig",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_etched_silver_symbol.webp"
+},
+{
+"id": "g_golden_symbol_of_andraste",
+"name": "Golden Symbol of Andraste",
+"region": "Leliana",
+"ort": "Verkauft von Legnar im Gemeinviertel von Orzammar.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_golden_symbol_of_andraste.webp"
+},
+{
+"id": "g_cute_nug",
+"name": "Cute Nug",
+"region": "Leliana",
+"ort": "Vom untätigen Zwerg in der Staubstadt (Orzammar).",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_cute_nug.webp"
+},
+{
+"id": "g_silver_sword_of_mercy",
+"name": "Silver Sword of Mercy",
+"region": "Leliana",
+"ort": "Bei Händler „Old Tegrin“ (Orzammar) – kaufen",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_silver_sword_of_mercy.webp"
+},
+{
+"id": "g_steel_symbol_of_andraste",
+"name": "Steel Symbol of Andraste",
+"region": "Leliana",
+"ort": "Genitivis Haus (Denerim)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_steel_symbol_of_andraste.webp"
+},
+{
+"id": "g_black_grimoire",
+"name": "Black Grimoire",
+"region": "Morrigan",
+"ort": "Quartiere der Erfahrenen Magier – Quest-Gegenstand",
+"hinweis": "Quest-Geschenk mit besonderer Wirkung.",
+"bild": "/inhalt/dao/bilder/g_black_grimoire.webp"
+},
+{
+"id": "g_flemeth_s_grimoire",
+"name": "Flemeth's Grimoire",
+"region": "Morrigan",
+"ort": "Flemeths Hütte – Quest-Gegenstand",
+"hinweis": "Quest-Geschenk mit besonderer Wirkung.",
+"bild": "/inhalt/dao/bilder/g_flemeth_s_grimoire.webp"
+},
+{
+"id": "g_gold_amulet",
+"name": "Gold Amulet",
+"region": "Morrigan",
+"ort": "Gemeinviertel von Orzammar",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_gold_amulet.webp"
+},
+{
+"id": "g_golden_demon_pendant",
+"name": "Golden Demon Pendant",
+"region": "Morrigan",
+"ort": "Der Spießrutenlauf (Urne der heiligen Asche)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_golden_demon_pendant.webp"
+},
+{
+"id": "g_golden_mirror",
+"name": "Golden Mirror",
+"region": "Morrigan",
+"ort": "Gemeinviertel von Orzammar – Quest-Gegenstand",
+"hinweis": "Quest-Geschenk mit besonderer Wirkung.",
+"bild": "/inhalt/dao/bilder/g_golden_mirror.webp"
+},
+{
+"id": "g_golden_rope_necklace",
+"name": "Golden Rope Necklace",
+"region": "Morrigan",
+"ort": "Lothering, Lager",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_golden_rope_necklace.webp"
+},
+{
+"id": "g_locket",
+"name": "Locket",
+"region": "Morrigan",
+"ort": "Dorfladen in Haven",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_locket.webp"
+},
+{
+"id": "g_silver_brooch",
+"name": "Silver Brooch",
+"region": "Morrigan",
+"ort": "Lager der Dalish",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_silver_brooch.webp"
+},
+{
+"id": "g_silver_chain",
+"name": "Silver Chain",
+"region": "Morrigan",
+"ort": "Quartiere der Erfahrenen Magier (Turm des Zirkels)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_silver_chain.webp"
+},
+{
+"id": "g_silver_medallion",
+"name": "Silver Medallion",
+"region": "Morrigan",
+"ort": "Obere Ruinen (Brecilianwald)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_silver_medallion.webp"
+},
+{
+"id": "g_ale",
+"name": "Ale",
+"region": "Oghren",
+"ort": "Bei verschiedenen Wirten.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_ale.webp"
+},
+{
+"id": "g_alley_king_s_flagon",
+"name": "Alley King's Flagon",
+"region": "Oghren",
+"ort": "Im Gemeinviertel von Orzammar.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_alley_king_s_flagon.webp"
+},
+{
+"id": "g_chasind_sack_mead",
+"name": "Chasind Sack Mead",
+"region": "Oghren",
+"ort": "Im verfallenen Tempel.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_chasind_sack_mead.webp"
+},
+{
+"id": "g_garbolg_s_backcountry_reserve",
+"name": "Garbolg's Backcountry Reserve",
+"region": "Oghren",
+"ort": "Findet der Hund (nach einem Geschenk an ihn mit ihm sprechen).",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_garbolg_s_backcountry_reserve.webp"
+},
+{
+"id": "g_golden_scythe_4_90_black",
+"name": "Golden Scythe 4:90 Black",
+"region": "Oghren",
+"ort": "In einer Kiste in Lothering.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_golden_scythe_4_90_black.webp"
+},
+{
+"id": "g_legacy_white_shear",
+"name": "Legacy White Shear",
+"region": "Oghren",
+"ort": "In den unteren Ruinen (Brecilianwald).",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_legacy_white_shear.webp"
+},
+{
+"id": "g_sun_blonde_vint_1",
+"name": "Sun Blonde Vint-1",
+"region": "Oghren",
+"ort": "In den Templerquartieren (Turm des Zirkels).",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_sun_blonde_vint_1.webp"
+},
+{
+"id": "g_wilhelm_s_special_brew",
+"name": "Wilhelm's Special Brew",
+"region": "Oghren",
+"ort": "In Honnleath (DLC „In Stein gefangen“).",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_wilhelm_s_special_brew.webp"
+},
+{
+"id": "g_remarkable_amethyst",
+"name": "Remarkable Amethyst",
+"region": "Shale (DLC „In Stein gefangen“)",
+"ort": "Bei Alimar (Orzammar, Staubstadt) – kaufen",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_remarkable_amethyst.webp"
+},
+{
+"id": "g_remarkable_diamond",
+"name": "Remarkable Diamond",
+"region": "Shale (DLC „In Stein gefangen“)",
+"ort": "PS3/Xbox 360: bei Garin (Orzammar) kaufen.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_remarkable_diamond.webp"
+},
+{
+"id": "g_remarkable_emerald",
+"name": "Remarkable Emerald",
+"region": "Shale (DLC „In Stein gefangen“)",
+"ort": "Bei Figor (Orzammar) – kaufen",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_remarkable_emerald.webp"
+},
+{
+"id": "g_remarkable_garnet",
+"name": "Remarkable Garnet",
+"region": "Shale (DLC „In Stein gefangen“)",
+"ort": "Auf normalem Weg nicht erhältlich.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_remarkable_garnet.webp"
+},
+{
+"id": "g_remarkable_greenstone",
+"name": "Remarkable Greenstone",
+"region": "Shale (DLC „In Stein gefangen“)",
+"ort": "Dorf Honnleath (DLC „In Stein gefangen“)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_remarkable_greenstone.webp"
+},
+{
+"id": "g_remarkable_malachite",
+"name": "Remarkable Malachite",
+"region": "Shale (DLC „In Stein gefangen“)",
+"ort": "Turm des Zirkels",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_remarkable_malachite.webp"
+},
+{
+"id": "g_remarkable_ruby",
+"name": "Remarkable Ruby",
+"region": "Shale (DLC „In Stein gefangen“)",
+"ort": "Gesindeviertel in Denerim und Cadash-Thaig",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_remarkable_ruby.webp"
+},
+{
+"id": "g_remarkable_sapphire",
+"name": "Remarkable Sapphire",
+"region": "Shale (DLC „In Stein gefangen“)",
+"ort": "Bei Legnar (Orzammar) – kaufen",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_remarkable_sapphire.webp"
+},
+{
+"id": "g_remarkable_topaz",
+"name": "Remarkable Topaz",
+"region": "Shale (DLC „In Stein gefangen“)",
+"ort": "Bei Faryn (Frostgipfelpass) – kaufen",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_remarkable_topaz.webp"
+},
+{
+"id": "g_painting_of_the_rebel_queen",
+"name": "Painting of the Rebel Queen",
+"region": "Sten",
+"ort": "Bei Händler „Old Tegrin“ (Orzammar) – kaufen",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_painting_of_the_rebel_queen.webp"
+},
+{
+"id": "g_portrait_of_a_goosegirl",
+"name": "Portrait of a Goosegirl",
+"region": "Sten",
+"ort": "Frostgipfelpass",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_portrait_of_a_goosegirl.webp"
+},
+{
+"id": "g_silver_framed_still_life",
+"name": "Silver-Framed Still Life",
+"region": "Sten",
+"ort": "Schloss Redcliffe",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_silver_framed_still_life.webp"
+},
+{
+"id": "g_sten_s_sword",
+"name": "Sten's Sword",
+"region": "Sten",
+"ort": "In Dwyns Truhe in seinem Haus im Dorf Redcliffe.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_sten_s_sword.webp"
+},
+{
+"id": "g_totem",
+"name": "Totem",
+"region": "Sten",
+"ort": "Caridins Kreuzung (Hauptspiel) bzw. Palastviertel (Chroniken der Dunklen Brut)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_totem.webp"
+},
+{
+"id": "g_water_stained_portrait",
+"name": "Water-Stained Portrait",
+"region": "Sten",
+"ort": "Quartiere der Erfahrenen Magier (Turm des Zirkels)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_water_stained_portrait.webp"
+},
+{
+"id": "g_discovering_dragon_s_blood_potions_tin",
+"name": "Discovering Dragon's Blood: Potions, Tinctures, and Spicy Sauces",
+"region": "Wynne",
+"ort": "Verfallener Tempel",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_discovering_dragon_s_blood_potions_tin.webp"
+},
+{
+"id": "g_fancy_scroll",
+"name": "Fancy Scroll",
+"region": "Wynne",
+"ort": "Untere Ruinen (Brecilianwald)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_fancy_scroll.webp"
+},
+{
+"id": "g_tattered_notebook",
+"name": "Tattered Notebook",
+"region": "Wynne",
+"ort": "Auf normalem Weg nicht erhältlich.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_tattered_notebook.webp"
+},
+{
+"id": "g_the_guerrins_of_ferelden",
+"name": "The Guerrins of Ferelden",
+"region": "Wynne",
+"ort": "Schloss Redcliffe",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_the_guerrins_of_ferelden.webp"
+},
+{
+"id": "g_the_rose_of_orlais",
+"name": "The Rose of Orlais",
+"region": "Wynne",
+"ort": "Turm des Zirkels",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_the_rose_of_orlais.webp"
+},
+{
+"id": "g_the_search_for_the_true_prophet",
+"name": "The Search for the True Prophet",
+"region": "Wynne",
+"ort": "Orzammar",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_the_search_for_the_true_prophet.webp"
+},
+{
+"id": "g_wine",
+"name": "Wine",
+"region": "Wynne",
+"ort": "Bei verschiedenen Händlern.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_wine.webp"
+},
+{
+"id": "g_antivan_leather_boots",
+"name": "Antivan Leather Boots",
+"region": "Zevran",
+"ort": "Haven – Quest-Gegenstand, wird zu Antivanischen Lederstiefeln",
+"hinweis": "Quest-Geschenk mit besonderer Wirkung.",
+"bild": "/inhalt/dao/bilder/g_antivan_leather_boots.webp"
+},
+{
+"id": "g_dalish_gloves",
+"name": "Dalish Gloves",
+"region": "Zevran",
+"ort": "Westlicher Brecilianwald – Quest-Gegenstand, wird zu Dalish-Handschuhen",
+"hinweis": "Quest-Geschenk mit besonderer Wirkung.",
+"bild": "/inhalt/dao/bilder/g_dalish_gloves.webp"
+},
+{
+"id": "g_medium_gold_bar",
+"name": "Medium Gold Bar",
+"region": "Zevran",
+"ort": "Anwesen des Arls von Denerim (innen)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_medium_gold_bar.webp"
+},
+{
+"id": "g_medium_silver_bar",
+"name": "Medium Silver Bar",
+"region": "Zevran",
+"ort": "Amboss der Leere",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_medium_silver_bar.webp"
+},
+{
+"id": "g_small_gold_bar",
+"name": "Small Gold Bar",
+"region": "Zevran",
+"ort": "Turm des Zirkels",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_small_gold_bar.webp"
+},
+{
+"id": "g_small_silver_bar",
+"name": "Small Silver Bar",
+"region": "Zevran",
+"ort": "Kirche von Haven",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_small_silver_bar.webp"
+},
+{
+"id": "g_botanist_s_map_of_thedas",
+"name": "Botanist's Map of Thedas",
+"region": "Geheimer Gefährte (Loghain)",
+"ort": "Auf normalem Weg nicht erhältlich.",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_botanist_s_map_of_thedas.webp"
+},
+{
+"id": "g_current_map_of_ferelden",
+"name": "Current Map of Ferelden",
+"region": "Geheimer Gefährte (Loghain)",
+"ort": "Gesindeviertel in Denerim",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_current_map_of_ferelden.webp"
+},
+{
+"id": "g_ancient_map_of_the_imperium",
+"name": "Ancient Map of the Imperium",
+"region": "Geheimer Gefährte (Loghain)",
+"ort": "Marktviertel in Denerim",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_ancient_map_of_the_imperium.webp"
+},
+{
+"id": "g_map_of_occupied_ferelden",
+"name": "Map of Occupied Ferelden",
+"region": "Geheimer Gefährte (Loghain)",
+"ort": "Schloss Redcliffe",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_map_of_occupied_ferelden.webp"
+},
+{
+"id": "g_map_of_the_anderfels",
+"name": "Map of the Anderfels",
+"region": "Geheimer Gefährte (Loghain)",
+"ort": "Gewölbe der Grauen Wächter (Denerim)",
+"hinweis": "Spezielles Geschenk: +10 Zuneigung (mit abnehmender Wirkung).",
+"bild": "/inhalt/dao/bilder/g_map_of_the_anderfels.webp"
+}
+]
+},
+{
+"id": "briefe",
+"name": "Liebesbriefe (Nebenquest)",
+"kurz": "L",
+"farbe": "#f39c12",
+"trophaee": null,
+"quelle": "gamepressure.com, übersetzt",
+"beschreibung": "Nebenquest „Korrespondenz-Unterbrechung“ vom Wirt im „Müden Adeligen“ (Denerim): 12 Liebesbriefe, meist in verschlossenen Truhen – Schlossknacken lernen.",
+"eintraege": [
+{
+"id": "lb_01",
+"name": "Brief 1: Wades Laden (Marktviertel Denerim)",
+"ort": "In einer der Truhen im Laden.",
+"hinweis": ""
+},
+{
+"id": "lb_02",
+"name": "Brief 2: Die Perle (Denerim)",
+"ort": "Truhe in einem der kleineren Räume.",
+"hinweis": ""
+},
+{
+"id": "lb_03",
+"name": "Brief 3: Anwesen von Arl Eamon (Denerim)",
+"ort": "Truhe im Schlafzimmer.",
+"hinweis": ""
+},
+{
+"id": "lb_04",
+"name": "Brief 4: Dalish-Lager (Brecilianwald)",
+"ort": "Truhe nahe Varathorn.",
+"hinweis": ""
+},
+{
+"id": "lb_05",
+"name": "Brief 5: Obere Ruinen (Brecilianwald)",
+"ort": "Den südlichen versteckten Gang untersuchen.",
+"hinweis": ""
+},
+{
+"id": "lb_06",
+"name": "Brief 6: Königspalast (Diamantviertel, Orzammar)",
+"ort": "Verschlossene Truhe in einem kleineren Raum im Ostteil des Palasts.",
+"hinweis": ""
+},
+{
+"id": "lb_07",
+"name": "Brief 7: Versteck der Carta (Gemeinviertel, Orzammar)",
+"ort": "Jarvia besiegen und ihr Büro durchsuchen.",
+"hinweis": ""
+},
+{
+"id": "lb_08",
+"name": "Brief 8: Taverne „Die verwöhnte Prinzessin“ (Calenhad-See)",
+"ort": "Verschlossene Truhe in der Taverne aufbrechen.",
+"hinweis": ""
+},
+{
+"id": "lb_09",
+"name": "Brief 9: Dorf Redcliffe",
+"ort": "Truhe in der Windmühle auf dem Hügel.",
+"hinweis": ""
+},
+{
+"id": "lb_10",
+"name": "Brief 10: Keller von Schloss Redcliffe",
+"ort": "Truhe im Kellerbereich zwischen Hauptebene und Burghof.",
+"hinweis": ""
+},
+{
+"id": "lb_11",
+"name": "Brief 11: Quartiere der Erfahrenen Magier (Turm des Zirkels)",
+"ort": "Verschlossene Truhe in einem der östlichen Räume.",
+"hinweis": ""
+},
+{
+"id": "lb_12",
+"name": "Brief 12: Haven",
+"ort": "Truhe in einer der Hütten.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "macht",
+"name": "Orte der Macht (Nebenquest)",
+"kurz": "M",
+"farbe": "#3498db",
+"trophaee": null,
+"quelle": "gamepressure.com, übersetzt",
+"beschreibung": "Nebenquest des Magierkollektivs (Anschlagbrett an den Docks des Calenhad-Sees): vier Orte aufsuchen.",
+"eintraege": [
+{
+"id": "om_1",
+"name": "Grab im Westlichen Brecilianwald",
+"ort": "Im zentralen Teil des Gebiets.",
+"hinweis": ""
+},
+{
+"id": "om_2",
+"name": "Sessel in den Lehrlingsquartieren (Turm des Zirkels)",
+"ort": "Im mittleren Raum. Auf PS3/Xbox 360 manchmal verbuggt – aus einem anderen Winkel versuchen.",
+"hinweis": ""
+},
+{
+"id": "om_3",
+"name": "Altar im Ortan-Thaig",
+"ort": "Auch Ort der Quest „Zerrissen“ (Orzammar).",
+"hinweis": ""
+},
+{
+"id": "om_4",
+"name": "Großer Baum im Gesindeviertel (Denerim)",
+"ort": "Das Gesindeviertel öffnet sich erst im Storyverlauf (nach der Ankunft mit Arl Eamon in Denerim).",
+"hinweis": ""
+}
+]
+},
+{
+"id": "rucksaecke",
+"name": "Rucksäcke",
+"kurz": "B",
+"farbe": "#a0785a",
+"trophaee": null,
+"quelle": "gamepressure.com, übersetzt",
+"beschreibung": "Jeder Rucksack bringt 10 Inventarplätze. Die beiden aus Ostagar sind verpassbar.",
+"eintraege": [
+{
+"id": "rk_1",
+"name": "Quartiermeister in Ostagar (1)",
+"ort": "Ersten Rucksack VOR der Abgabe von Duncans Gegenständen aus der Korcari-Wildnis kaufen.",
+"hinweis": "⚠ Verpassbar"
+},
+{
+"id": "rk_2",
+"name": "Quartiermeister in Ostagar (2)",
+"ort": "Zweiten Rucksack NACH dem Ritual, aber VOR dem Turm von Ishal kaufen – später kein Zurück.",
+"hinweis": "⚠ Verpassbar"
+},
+{
+"id": "rk_3",
+"name": "Bodahn im Lager",
+"ort": "Kaufen.",
+"hinweis": ""
+},
+{
+"id": "rk_4",
+"name": "Quartiermeister im Turm des Zirkels",
+"ort": "Kaufen.",
+"hinweis": ""
+},
+{
+"id": "rk_5",
+"name": "Varathorn im Dalish-Lager",
+"ort": "Kaufen.",
+"hinweis": ""
+},
+{
+"id": "rk_6",
+"name": "Gorim im Marktviertel von Denerim",
+"ort": "Kaufen.",
+"hinweis": ""
+}
+]
+}
+]
+}

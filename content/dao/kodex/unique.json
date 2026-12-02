@@ -1,0 +1,1827 @@
+{
+"titel": "Unique-Ausrüstung",
+"gruppen": {
+"einhandwaffen": "Einhandwaffen",
+"zweihandwaffen": "Zweihandwaffen",
+"staebe": "Stäbe",
+"boegen_armbrueste": "Bögen & Armbrüste",
+"kleidung": "Kleidung",
+"leichte_ruestung": "Leichte Rüstung",
+"schwere_ruestung": "Schwere Rüstung",
+"massive_ruestung": "Massive Rüstung",
+"accessoires": "Accessoires"
+},
+"quelle": "Daten: Dragon-Age-Wiki (dragonage.fandom.com, CC BY-SA), übersetzt. Gegenstandsnamen englisch wie im Wiki.",
+"eintraege": [
+{
+"id": "aodh",
+"name": "Aodh",
+"g": "einhandwaffen",
+"k": "Einhandwaffen",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Voraussetzung",
+"27 Stärke"
+],
+[
+"Schaden",
+"9.00"
+],
+[
+"Kritische Trefferchance",
+"1.50%"
+],
+[
+"Rüstungsdurchdringung",
+"3.50"
+],
+[
+"Stärkemodifikator",
+"1.10"
+],
+[
+"Runenplätze",
+"2"
+],
+[
+"Boni",
+"+3% Nahkampf-Krit-Chance +20% Feuerresistenz -5% Kälteresistenz +1 Feuerschaden"
+]
+],
+"n": [
+"Beute von Cristof in den Straßen von Denerim nach der Quest „Perlen vor die Säue“. In Awakening bei Glassric in Amaranthine."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "fang",
+"name": "Fang",
+"g": "einhandwaffen",
+"k": "Einhandwaffen",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Voraussetzung",
+"18 Geschicklichkeit"
+],
+[
+"Schaden",
+"5.20"
+],
+[
+"Kritische Trefferchance",
+"3.90%"
+],
+[
+"Rüstungsdurchdringung",
+"5.80"
+],
+[
+"Stärkemodifikator",
+"0.85"
+],
+[
+"Runenplätze",
+"1-3"
+],
+[
+"Boni",
+"PC: +6 Angriff +6 Schaden gegen Bestien Konsole: +3 Klugheit +5% Nahkampf-Krit-Chance +6 Angriff +10% Schaden bei kritischen Treffern/Rückenstichen +1 Naturschaden"
+]
+],
+"n": [
+"Als Stadtelf von Cyrion nach der Rückkehr ins Gesindeviertel – nur wenn Vaughans Bestechung abgelehnt wurde."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "keening_blade",
+"name": "Keening Blade",
+"g": "einhandwaffen",
+"k": "Einhandwaffen",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"31 Stärke"
+],
+[
+"Schaden",
+"11.20"
+],
+[
+"Kritische Trefferchance",
+"3.20%"
+],
+[
+"Rüstungsdurchdringung",
+"4.00"
+],
+[
+"Stärkemodifikator",
+"1.00"
+],
+[
+"Runenplätze",
+"3"
+],
+[
+"Boni",
+"+2 Rüstungsdurchdringung +6 Angriff +3 Kälteschaden"
+]
+],
+"n": [
+"Beute von Gaxkang am Ende der Nebenquest „Ungebunden“. Nur Krieger."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "maric_s_blade",
+"name": "Maric's Blade",
+"g": "einhandwaffen",
+"k": "Einhandwaffen",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Schaden",
+"9.80-11.20"
+],
+[
+"Kritische Trefferchance",
+"2.80%-3.20%"
+],
+[
+"Rüstungsdurchdringung",
+"3.20-4.00"
+],
+[
+"Stärkemodifikator",
+"1.00"
+],
+[
+"Runenplätze",
+"2-3"
+],
+[
+"Boni",
+"+0.75/1.5 Gesundheit regeneration in combat Schwächt Dunkle Brut in der Nähe +0.75/1.5 Ausdauerregeneration im Kampf +6 Schaden gegen Dunkle Brut"
+]
+],
+"n": [
+"In Cailans Truhe in „Rückkehr nach Ostagar“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "starfang_longsword",
+"name": "Starfang (longsword)",
+"g": "einhandwaffen",
+"k": "Einhandwaffen",
+"w": [
+[
+"Material",
+"Sternenmetall"
+],
+[
+"Voraussetzung",
+"31 Stärke"
+],
+[
+"Schaden",
+"11.90"
+],
+[
+"Kritische Trefferchance",
+"3.40%"
+],
+[
+"Rüstungsdurchdringung",
+"4.20"
+],
+[
+"Stärkemodifikator",
+"1.00"
+],
+[
+"Runenplätze",
+"3"
+],
+[
+"Boni",
+"+3 Geschicklichkeit +3 Schaden +2.5 Rüstungsdurchdringung"
+]
+],
+"n": [
+"Benötigt DLC „Wächter-Festung“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "spellweaver",
+"name": "Spellweaver",
+"g": "einhandwaffen",
+"k": "Einhandwaffen",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Voraussetzung",
+"27 Stärke"
+],
+[
+"Schaden",
+"10.50"
+],
+[
+"Kritische Trefferchance",
+"3.00%"
+],
+[
+"Rüstungsdurchdringung",
+"3.50"
+],
+[
+"Stärkemodifikator",
+"1.00"
+],
+[
+"Runenplätze",
+"2"
+],
+[
+"Boni",
+"+5 Magie +1 oder +2 Manaregeneration im Kampf +10% Zauberresistenz +3 Elektrizitätsschaden"
+]
+],
+"n": [
+"Beute vom Kultisten-Aufseher (Arkaner Krieger) in den Berghöhlen während „Die Urne der heiligen Asche“. Nur Arkaner Krieger."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "the_rose_s_thorn",
+"name": "The Rose's Thorn",
+"g": "einhandwaffen",
+"k": "Einhandwaffen",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"30 Geschicklichkeit"
+],
+[
+"Schaden",
+"6.40"
+],
+[
+"Kritische Trefferchance",
+"4.80%"
+],
+[
+"Rüstungsdurchdringung",
+"8.00"
+],
+[
+"Stärkemodifikator",
+"0.85"
+],
+[
+"Runenplätze",
+"3"
+],
+[
+"Boni",
+"+2 Geschicklichkeit +1/+2 Gesundheit regeneration in combat +3 Schaden +5% Nahkampf-Krit-Chance +30% Schaden bei kritischen Treffern/Rückenstichen"
+]
+],
+"n": [
+"Bei Garin im Gemeinviertel von Orzammar. In Awakening seltene Beute des Schmugglerführers („Recht und Ordnung“)."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "the_veshialle",
+"name": "The Veshialle",
+"g": "einhandwaffen",
+"k": "Einhandwaffen",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"31 Stärke"
+],
+[
+"Schaden",
+"9.60"
+],
+[
+"Kritische Trefferchance",
+"1.60%"
+],
+[
+"Rüstungsdurchdringung",
+"4.00"
+],
+[
+"Stärkemodifikator",
+"1.10"
+],
+[
+"Runenplätze",
+"3"
+],
+[
+"Boni",
+"+2 Stärke +5% Nahkampf-Krit-Chance +1/+2 Ausdauerregeneration im Kampf +10% Schaden bei kritischen Treffern/Rückenstichen +2 Naturschaden"
+]
+],
+"n": [
+"Bei Bodahn Feddic im Lager."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "topsider_s_honor",
+"name": "Topsider's Honor",
+"g": "einhandwaffen",
+"k": "Einhandwaffen",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"31 Stärke"
+],
+[
+"Schaden",
+"11.20"
+],
+[
+"Kritische Trefferchance",
+"3.20%"
+],
+[
+"Rüstungsdurchdringung",
+"4.00"
+],
+[
+"Stärkemodifikator",
+"1.00"
+],
+[
+"Runenplätze",
+"3"
+],
+[
+"Boni",
+"+20% Geistresistenz +6 Schaden gegen Untote"
+]
+],
+"n": [
+"Belohnung der Quest „Ein bewundernswerter Oberflächler“ – im Kriegergrab im Ortan-Thaig."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "ageless",
+"name": "Ageless",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Voraussetzung",
+"34 Stärke"
+],
+[
+"Schaden",
+"16.50"
+],
+[
+"Kritische Trefferchance",
+"2.25%"
+],
+[
+"Rüstungsdurchdringung",
+"5.25"
+],
+[
+"Stärkemodifikator",
+"1.10"
+],
+[
+"Runenplätze",
+"0 or 2"
+],
+[
+"Boni",
+"Schwächt Dunkle Brut in der Nähe Blutige Tötungen Erhöht Feindseligkeit and intimidation +0.25/+0.5 Ausdauerregeneration im Kampf +4 Schaden gegen Dunkle Brut"
+]
+],
+"n": [
+"Drache, der erscheint, wenn je ein Gefährte auf den drei Druckplatten steht und du den Thron im Königspalast von Orzammar untersuchst."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "butterfly_sword",
+"name": "Butterfly Sword",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Voraussetzung",
+"18-38 Stärke"
+],
+[
+"Schaden",
+"11.00-17.60"
+],
+[
+"Kritische Trefferchance",
+"1.50%-2.40%"
+],
+[
+"Rüstungsdurchdringung",
+"3.00-6.00"
+],
+[
+"Stärkemodifikator",
+"1.10"
+],
+[
+"Runenplätze",
+"0-3"
+],
+[
+"Boni",
+"+1.5 Rüstungsdurchdringung +12 Angriff Niedrige Moral Regenbogenkraft Lockt Schmetterlinge an"
+]
+],
+"n": [
+"Ehemals das Geschenk „Schmetterlingsschwert“ – benötigt das Paket „Feastday Pranks“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "chasind_great_maul",
+"name": "Chasind Great Maul",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"38 Stärke"
+],
+[
+"Schaden",
+"14.40 (PC) 12.80 (Konsole)"
+],
+[
+"Kritische Trefferchance",
+"0.80%"
+],
+[
+"Rüstungsdurchdringung",
+"14.00"
+],
+[
+"Stärkemodifikator",
+"1.25"
+],
+[
+"Runenplätze",
+"3"
+],
+[
+"Boni",
+"+5 Schaden +2.5 Rüstungsdurchdringung +0.5/+1 Ausdauerregeneration im Kampf +75 Ausdauer"
+]
+],
+"n": [
+"Bei Gorim nach drei abgeschlossenen Hauptquests."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "faith_s_edge",
+"name": "Faith's Edge",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Voraussetzung",
+"34 Stärke"
+],
+[
+"Schaden",
+"15.00 (PC) 13.50 (Konsole)"
+],
+[
+"Kritische Trefferchance",
+"4.50%"
+],
+[
+"Rüstungsdurchdringung",
+"5.25"
+],
+[
+"Stärkemodifikator",
+"1.10"
+],
+[
+"Runenplätze",
+"2"
+],
+[
+"Boni",
+"+2 Willenskraft +5% Schaden bei kritischen Treffern/Rückenstichen"
+]
+],
+"n": [
+"Beute von Kolgrim in den Höhlen während „Die Urne der heiligen Asche“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "nug_crusher",
+"name": "Nug Crusher",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Voraussetzung",
+"32-38 Stärke"
+],
+[
+"Schaden",
+"12.60-14.40"
+],
+[
+"Kritische Trefferchance",
+"0.70%-0.80%"
+],
+[
+"Rüstungsdurchdringung",
+"11.20-14.00"
+],
+[
+"Stärkemodifikator",
+"1.25"
+],
+[
+"Runenplätze",
+"2 or 3"
+],
+[
+"Boni",
+"+4 Geschicklichkeit +100 Ausdauer Chance zu betäuben"
+]
+],
+"n": [
+"Benötigt DLC „Rückkehr nach Ostagar“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "starfang_greatsword",
+"name": "Starfang (greatsword)",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen",
+"w": [
+[
+"Material",
+"Sternenmetall"
+],
+[
+"Voraussetzung",
+"38 Stärke"
+],
+[
+"Schaden",
+"18.70 (PC) 17.00 (Konsole)"
+],
+[
+"Kritische Trefferchance",
+"2.55%"
+],
+[
+"Rüstungsdurchdringung",
+"6.30"
+],
+[
+"Stärkemodifikator",
+"1.10"
+],
+[
+"Runenplätze",
+"3"
+],
+[
+"Boni",
+"+3 Stärke +2.5 Rüstungsdurchdringung +8 Angriff"
+]
+],
+"n": [
+"Vom Schmied Mikhael Dryden im Soldatengipfel geschmiedet, nachdem du das Meteor-Erz aus der Kartenbegegnung „Der Krater“ hast. Benötigt DLC „Wächter-Festung“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "the_summer_sword",
+"name": "The Summer Sword",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Voraussetzung",
+"34 Stärke"
+],
+[
+"Schaden",
+"16.50"
+],
+[
+"Kritische Trefferchance",
+"2.25%"
+],
+[
+"Rüstungsdurchdringung",
+"5.25"
+],
+[
+"Stärkemodifikator",
+"1.10"
+],
+[
+"Runenplätze",
+"2"
+],
+[
+"Boni",
+"+20 physische Resistenz Chance, das Ziel zurückzustoßen"
+]
+],
+"n": [
+"Bei der Leiche von Ser Cauthrien."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "yusaris",
+"name": "Yusaris",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Voraussetzung",
+"34 Stärke"
+],
+[
+"Schaden",
+"16.50"
+],
+[
+"Kritische Trefferchance",
+"2.25%"
+],
+[
+"Rüstungsdurchdringung",
+"5.25"
+],
+[
+"Stärkemodifikator",
+"1.10"
+],
+[
+"Runenplätze",
+"2"
+],
+[
+"Boni",
+"+20% Feuerresistenz +10 Schaden gegen Drachen"
+]
+],
+"n": [
+"Bei Shah Wyrds Überresten in „Wache der Weite“. In Awakening bei Glassric."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "staff_of_the_magister_lord",
+"name": "Staff of the Magister Lord",
+"g": "staebe",
+"k": "Stäbe",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"36 Magie"
+],
+[
+"Schaden",
+"6.40 (Cold)"
+],
+[
+"Rüstungsdurchdringung",
+"40.00"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+6 Willenskraft +2/+4 Manaregeneration im Kampf +6 Zauberkraft +10% Geistschaden +10% Feuerschaden"
+]
+],
+"n": [
+"Beim Quartiermeister im Turm des Zirkels (128 Gold 88 Silber). Nur Magier."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "winter_s_breath",
+"name": "Winter's Breath",
+"g": "staebe",
+"k": "Stäbe",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"36 Magie"
+],
+[
+"Schaden",
+"6.40 (Cold)"
+],
+[
+"Rüstungsdurchdringung",
+"40.00"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+25% Kälteresistenz +15% Kälteschaden Strahlt Kälte aus"
+]
+],
+"n": [
+"Bei der Leiche des Zorndämons in der großen Halle des Soldatengipfels. Benötigt DLC „Wächter-Festung“. Nur Magier."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "wintersbreath",
+"name": "Wintersbreath",
+"g": "staebe",
+"k": "Stäbe",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"36 Magie"
+],
+[
+"Schaden",
+"6.40 (Cold)"
+],
+[
+"Rüstungsdurchdringung",
+"40.00"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+25% Kälteresistenz +3 Zauberkraft +10% Kälteschaden Strahlt Kälte aus"
+]
+],
+"n": [
+"Bei „Wunder von Thedas“ (Denerim); in Awakening bei Octham. Nur Magier."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "corrupted_magister_s_staff",
+"name": "Corrupted Magister's Staff",
+"g": "staebe",
+"k": "Stäbe",
+"w": [
+[
+"Material",
+"Rotstahl"
+],
+[
+"Voraussetzung",
+"30 Magie"
+],
+[
+"Schaden",
+"5.60 (Physical)"
+],
+[
+"Rüstungsdurchdringung",
+"32.00"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+5 Zauberkraft +15% Geistschaden Mögliche Lähmung (5%)"
+]
+],
+"n": [
+"Benötigt DLC „Rückkehr nach Ostagar“. Nur Magier."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "dwarven_defender",
+"name": "Dwarven Defender",
+"g": "boegen_armbrueste",
+"k": "Bögen & Armbrüste",
+"w": [
+[
+"Material",
+"Sylvanholz"
+],
+[
+"Voraussetzung",
+"26 Stärke"
+],
+[
+"Schaden",
+"12.00"
+],
+[
+"Kritische Trefferchance",
+"3.00%"
+],
+[
+"Rüstungsdurchdringung",
+"10.00"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+3 Geschicklichkeit +6 Schaden gegen Dunkle Brut"
+]
+],
+"n": [
+"Auf normalem Weg nicht erhältlich."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "imperium_crossbow",
+"name": "Imperium Crossbow",
+"g": "boegen_armbrueste",
+"k": "Bögen & Armbrüste",
+"w": [
+[
+"Material",
+"Drachendorn"
+],
+[
+"Voraussetzung",
+"30 Stärke"
+],
+[
+"Schaden",
+"12.80"
+],
+[
+"Kritische Trefferchance",
+"3.20%"
+],
+[
+"Rüstungsdurchdringung",
+"11.00"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Mehr Schaden gegen Dämonen (PC) + 2 Schaden -1 Geschicklichkeit (Konsole)"
+]
+],
+"n": [
+"Vom Händler in Lothering taschendiebstahlen."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "far_song",
+"name": "Far Song",
+"g": "boegen_armbrueste",
+"k": "Bögen & Armbrüste",
+"w": [
+[
+"Material",
+"Drachendorn"
+],
+[
+"Voraussetzung",
+"34 Geschicklichkeit"
+],
+[
+"Schaden",
+"9.60"
+],
+[
+"Kritische Trefferchance",
+"1.60%"
+],
+[
+"Rüstungsdurchdringung",
+"8.80"
+],
+[
+"Stärkemodifikator",
+"1.00"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+2 Schaden Schnelles Zielen +3% Fernkampf-Krit-Chance +10 Angriff +10% Schaden bei kritischen Treffern/Rückenstichen"
+]
+],
+"n": [
+"Beim Schmied im Dorf Redcliffe (120 Gold 50 Silber)."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "mage_s_eye",
+"name": "Mage's Eye",
+"g": "boegen_armbrueste",
+"k": "Bögen & Armbrüste",
+"w": [
+[
+"Material",
+"Drachendorn"
+],
+[
+"Voraussetzung",
+"34 Geschicklichkeit"
+],
+[
+"Schaden",
+"9.60"
+],
+[
+"Kritische Trefferchance",
+"1.60%"
+],
+[
+"Rüstungsdurchdringung",
+"8.80"
+],
+[
+"Stärkemodifikator",
+"1.00"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+3% Fernkampf-Krit-Chance +4 Angriff"
+]
+],
+"n": [
+"In der Eisentruhe im Dorfladen von Haven."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "the_sorrows_of_arlathan",
+"name": "The Sorrows of Arlathan",
+"g": "boegen_armbrueste",
+"k": "Bögen & Armbrüste",
+"w": [
+[
+"Material",
+"Drachendorn"
+],
+[
+"Voraussetzung",
+"34 Geschicklichkeit"
+],
+[
+"Schaden",
+"9.60"
+],
+[
+"Kritische Trefferchance",
+"1.60%"
+],
+[
+"Rüstungsdurchdringung",
+"8.80"
+],
+[
+"Stärkemodifikator",
+"1.00"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+3 Schaden Schnelles Zielen (-1.0s) +6% Fernkampf-Krit-Chance +3 Rüstungsdurchdringung"
+]
+],
+"n": [
+"Belohnung zur Trophäe „Hinter dem Spiegel“ im DLC „Hexenjagd“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "reaper_s_vestments",
+"name": "Reaper's Vestments",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+6 Konstitution +20% Feuerresistenz +16% Zauberresistenz +10% Chance, Angriffen auszuweichen +12 Rüstung"
+]
+],
+"n": [
+"Beim besänftigten Händler in „Wunder von Thedas“ (Denerim). Nur Magier."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "battledress_of_the_provocateur",
+"name": "Battledress of the Provocateur",
+"g": "leichte_ruestung",
+"k": "Leichte Rüstung",
+"w": [
+[
+"Material",
+"Drachlingshaut"
+],
+[
+"Voraussetzung",
+"20 Stärke"
+],
+[
+"Rüstung",
+"9.00"
+],
+[
+"Ermüdung",
+"2.30%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+4 Geschicklichkeit +5 Rüstung +15% Chance, Angriffen auszuweichen +0.5/+1 Ausdauerregeneration im Kampf +50 Ausdauer"
+]
+],
+"n": [
+"Benötigt DLC „Lelianas Lied“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "bard_s_dancing_shoes",
+"name": "Bard's Dancing Shoes",
+"g": "leichte_ruestung",
+"k": "Leichte Rüstung",
+"w": [
+[
+"Material",
+"Drachlingshaut"
+],
+[
+"Rüstung",
+"2.25"
+],
+[
+"Ermüdung",
+"0.57%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+6 Verteidigung Senkt Feindseligkeit"
+]
+],
+"n": [
+"Bei Bodahn Feddic im Lager."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "cadash_stompers",
+"name": "Cadash Stompers",
+"g": "leichte_ruestung",
+"k": "Leichte Rüstung",
+"w": [
+[
+"Material",
+"Beschriftetes Leder"
+],
+[
+"Voraussetzung",
+"22 Stärke"
+],
+[
+"Rüstung",
+"2.66"
+],
+[
+"Ermüdung",
+"1. ** %"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+2 Geschicklichkeit +2 Rüstung +2% Fernkampf-Krit-Chance +2% Nahkampf-Krit-Chance Erhöht Feindseligkeit"
+]
+],
+"n": [
+"Beim Oger-Alpha im Cadash-Thaig. Benötigt DLC „In Stein gefangen“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "pushback_strikers",
+"name": "Pushback Strikers",
+"g": "leichte_ruestung",
+"k": "Leichte Rüstung",
+"w": [
+[
+"Material",
+"Drachlingshaut"
+],
+[
+"Voraussetzung",
+"20 Stärke"
+],
+[
+"Rüstung",
+"1.50"
+],
+[
+"Ermüdung",
+"1.15%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+5% Nahkampf-Krit-Chance"
+]
+],
+"n": [
+"Beute von Jarvia. Nur Schurke."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "red_jenny_seekers",
+"name": "Red Jenny Seekers",
+"g": "leichte_ruestung",
+"k": "Leichte Rüstung",
+"w": [
+[
+"Material",
+"Drachlingshaut"
+],
+[
+"Voraussetzung",
+"20 Stärke"
+],
+[
+"Rüstung",
+"1.50"
+],
+[
+"Ermüdung",
+"1.15%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+15% Schaden bei kritischen Treffern/Rückenstichen"
+]
+],
+"n": [
+"Nur Schurke."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "the_felon_s_coat",
+"name": "The Felon's Coat",
+"g": "leichte_ruestung",
+"k": "Leichte Rüstung",
+"w": [
+[
+"Material",
+"Drachlingshaut"
+],
+[
+"Voraussetzung",
+"20 Stärke"
+],
+[
+"Rüstung",
+"9.00"
+],
+[
+"Ermüdung",
+"2.30%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+6 Geschicklichkeit +9 Verteidigung +4 Rüstung +1/+2 Ausdauerregeneration im Kampf +15 physische Resistenz"
+]
+],
+"n": [
+"Bei Herren in Wades Laden (Denerim). In Awakening Zufallsbeute des Schmugglerführers."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "repeater_gloves",
+"name": "Repeater Gloves",
+"g": "leichte_ruestung",
+"k": "Leichte Rüstung",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Voraussetzung",
+"14 Stärke"
+],
+[
+"Rüstung",
+"1.50"
+],
+[
+"Ermüdung",
+"1.08%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Schnelles Zielen +1 Rüstungsdurchdringung"
+]
+],
+"n": [
+"Benötigt DLC „Rückkehr nach Ostagar“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "wade_s_drakeskin_armor_set",
+"name": "Wade's Drakeskin armor set",
+"g": "leichte_ruestung",
+"k": "Leichte Rüstung",
+"w": [
+[
+"Material",
+"Drachlingshaut"
+],
+[
+"Rüstung",
+"12.75"
+],
+[
+"Ermüdung",
+"4.02% (before set bonus)"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+35% Feuerresistenz Set-Bonus: -10% Ermüdung"
+]
+],
+"n": [
+"Von Wade geschmiedet."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "cinderfel_gauntlets",
+"name": "Cinderfel Gauntlets",
+"g": "leichte_ruestung",
+"k": "Leichte Rüstung",
+"w": [
+[
+"Material",
+"Beschriftetes Leder"
+],
+[
+"Rüstung",
+"1.33"
+],
+[
+"Ermüdung",
+"1.13%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+20% Feuerschaden"
+]
+],
+"n": [
+"Beute von Uldred am Ende von „Der Zerbrochene Zirkel“. In Awakening bei Octham. Nur Magier."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "evon_the_great_s_mail",
+"name": "Evon the Great's Mail",
+"g": "schwere_ruestung",
+"k": "Schwere Rüstung",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"38 Stärke"
+],
+[
+"Rüstung",
+"15.63"
+],
+[
+"Ermüdung",
+"18.20%"
+],
+[
+"Runenplätze",
+"3"
+],
+[
+"Boni",
+"+1/+2 Gesundheit regeneration in combat +6 Rüstung +10% Chance, Angriffen auszuweichen +1/+2 Ausdauerregeneration im Kampf +10 Verteidigung gegen Geschosse"
+]
+],
+"n": [
+"Im aufgefüllten Sortiment von Herren in Wades Laden (Marktviertel Denerim)."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "helm_of_honnleath",
+"name": "Helm of Honnleath",
+"g": "schwere_ruestung",
+"k": "Schwere Rüstung",
+"w": [
+[
+"Material",
+"Grau-Eisen"
+],
+[
+"Voraussetzung",
+"20 Stärke"
+],
+[
+"Rüstung",
+"1.50"
+],
+[
+"Ermüdung",
+"2.36%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+2 auf alle Attribute +3 Rüstung"
+]
+],
+"n": [
+"Beute von „Kitty“, dem Dämon der Begierde in Wilhelms Keller in Honnleath. Benötigt DLC „In Stein gefangen“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "corruption",
+"name": "Corruption",
+"g": "massive_ruestung",
+"k": "Massive Rüstung",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"42 Stärke"
+],
+[
+"Rüstung",
+"3.75"
+],
+[
+"Ermüdung",
+"3.90%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+5 Geschicklichkeit +1 Rüstung +75% Geistresistenz"
+]
+],
+"n": [
+"Beute vom Hurlock-General im Marktviertel von Denerim während der Schlacht um Denerim."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "effort_armor_set",
+"name": "Effort armor set",
+"g": "massive_ruestung",
+"k": "Massive Rüstung",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Rüstung",
+"27.31"
+],
+[
+"Ermüdung",
+"37.50%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+2 Konstitution +15% auf erhaltene Heilung +1 Stärke +1 Rüstung Set-Bonus: -10% Ermüdung"
+]
+],
+"n": [
+"In der Staubstadt (Orzammar), den Toten Gräben und Caridins Kreuzung. Brust, Helm, Handschuhe und Stiefel."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "juggernaut_armor_set",
+"name": "Juggernaut armor set",
+"g": "massive_ruestung",
+"k": "Massive Rüstung",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Rüstung",
+"27.31"
+],
+[
+"Ermüdung",
+"37.50%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+20% Feuerresistenz +20% Kälteresistenz +20% Elektrizitätsresistenz +20% Naturresistenz +20% Geistresistenz +1 Rüstung +10 mentale Resistenz Set-Bonus: +3 Stärke Set-Bonus: +3 Konstitution"
+]
+],
+"n": [
+"Im Brecilianwald über die Quest „Der Schatz des Magiers“. Brust, Helm, Handschuhe und Stiefel."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "legion_of_the_dead_armor_set",
+"name": "Legion of the Dead armor set",
+"g": "massive_ruestung",
+"k": "Massive Rüstung",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Rüstung",
+"28.76"
+],
+[
+"Ermüdung",
+"35.10%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+3 Willenskraft +4 Angriff Set-Bonus: +3 Schaden Set-Bonus: +3 Konstitution"
+]
+],
+"n": [
+"In den Toten Gräben. Brust, Handschuhe und Stiefel (Helm und Schild nicht nötig)."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "wade_s_superior_dragonbone_plate_armor",
+"name": "Wade's Superior Dragonbone Plate armor set",
+"g": "massive_ruestung",
+"k": "Massive Rüstung",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"42 Strength"
+],
+[
+"Rüstung",
+"28.76"
+],
+[
+"Ermüdung",
+"35.10%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+70% Feuerresistenz +2/+4 Ausdauerregeneration im Kampf +25 Ausdauer Set-Bonus: -15% Ermüdung Set-Bonus: +5 Verteidigung"
+]
+],
+"n": [
+"In Denerim. Brust, Handschuhe und Stiefel."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "warden_commander_armor_set",
+"name": "Warden Commander armor set",
+"g": "massive_ruestung",
+"k": "Massive Rüstung",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Voraussetzung",
+"42 Stärke"
+],
+[
+"Rüstung",
+"13.80"
+],
+[
+"Ermüdung",
+"28.35"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+1 Rüstung +0.5/+1 Ausdauerregeneration im Kampf +15% Schaden bei kritischen Treffern/Rückenstichen +10 physische Resistenz +50 Ausdauer +10% Feuerresistenz Set-Bonus: -12% Ermüdung Set-Bonus: +2 Konstitution"
+]
+],
+"n": [
+"Benötigt DLC „Wächter-Festung“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "ring_of_ages",
+"name": "Ring of Ages",
+"g": "accessoires",
+"k": "Accessoires",
+"w": [
+[
+"Boni",
+"+20% Feuerresistenz +20% Kälteresistenz +20% Elektrizitätsresistenz +20% Naturresistenz +20% Geistresistenz"
+],
+[
+"Acquisition",
+"Purchased from the Tranquil Proprietor in the Wonders of Thedas shop in Denerim Market District ."
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "lifegiver",
+"name": "Lifegiver",
+"g": "accessoires",
+"k": "Accessoires",
+"w": [
+[
+"Boni",
+"+10 Konstitution +3/+6 Gesundheit regeneration in combat +10 Gesundheit regeneration while exploring +3 Rüstung +20% auf erhaltene Heilung"
+],
+[
+"Acquisition",
+"Purchased from Garin in Orzammar Commons and Sandal in the Circle Tower in Witch Hunt ."
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "andruil_s_blessing",
+"name": "Andruil's Blessing",
+"g": "accessoires",
+"k": "Accessoires",
+"w": [
+[
+"Boni",
+"+2 auf alle Attribute +20% Naturresistenz +1/+2 Manaregeneration im Kampf +1/+2 Ausdauerregeneration im Kampf +10 physische Resistenz"
+],
+[
+"Acquisition",
+"Purchased from Quartermaster in the Apprentice Quarters of the Circle Tower"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "the_spellward",
+"name": "The Spellward",
+"g": "accessoires",
+"k": "Accessoires",
+"w": [
+[
+"Boni",
+"+5 Willenskraft +8 Gesundheit regeneration while exploring +30% Zauberresistenz +10% Chance, Angriffen auszuweichen +6 Verteidigung gegen Geschosse"
+],
+[
+"Acquisition",
+"Origins: Sold by Bodahn Feddic at the Party Camp Leliana's Song: Dropped by Weapon Master in the Noble's Estate (2nd time) Witch Hunt: Sold by Sandal in the Apprentice Quarters"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "key_to_the_city",
+"name": "Key to the City",
+"g": "accessoires",
+"k": "Accessoires",
+"w": [
+[
+"Boni",
+"+2 auf alle Attribute +4% Zauberresistenz +10% auf erhaltene Heilung"
+],
+[
+"Acquisition",
+"Found in the Assembly Cache in the Chamber of the Assembly , Orzammar Diamond Quarter after completing The Key to the City side quest."
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+},
+{
+"id": "magister_s_shield",
+"name": "Magister's Shield",
+"g": "accessoires",
+"k": "Accessoires",
+"w": [
+[
+"Boni",
+"+6 Verteidigung +12 Verteidigung gegen Geschosse +4% Zauberresistenz -10% Naturresistenz"
+],
+[
+"Acquisition",
+"Found in a chest in the Deserted Building in Denerim during The Last Request side quest"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Unique_equipment_(Origins)"
+}
+]
+}

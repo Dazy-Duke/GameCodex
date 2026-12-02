@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.18.0 – 02.12.2026
+- Neues Spiel: Dragon Age: Origins (PS3, Xbox 360, PC) – Infoseite im Ferelden-Design (Dunkelrot/Gold, Schrift IM Fell English SC, OFL).
+- Platin-Leitfaden auf Deutsch nach trophies.de: Roadmap über drei Durchgänge plus Herkünfte, Hinweise zu verbuggten Zählern und alle 51 Hauptspiel-Trophäen plus 26 DLC-Trophäen (Wächter-Festung, In Stein gefangen, Rückkehr nach Ostagar, Awakening, Chroniken der Dunklen Brut, Lelianas Lied, Golems von Amgarrak, Hexenjagd) mit Voraussetzungen und Tipps.
+- Platin-Checkliste: Herkünfte & Klassen, Gefährten & Romanzen, Entscheidungs-Paare & Enden, 21 oft vergessene „Reisender“-Orte, Zähler (Dunkle Brut, Aufträge, Überreden, Einschüchtern), 76 Geschenke je Gefährte mit Symbol, 12 Liebesbriefe, 4 Orte der Macht, 6 Rucksäcke.
+- Ausrüstungs-Kodex: 50 Unique-Gegenstände und 42 Rüstungssets aus dem Dragon-Age-Wiki mit Werten, übersetzten Boni und deutschem Fundort.
+
 ## 1.17.1 – 02.12.2026
 - Cover für Sacred 2 Remaster und Naughty Bear mitgeliefert (Sacred 2 lädt kein Steam-Cover mehr).
 

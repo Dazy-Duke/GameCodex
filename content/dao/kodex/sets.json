@@ -1,0 +1,1220 @@
+{
+"titel": "Ausrüstungssets",
+"gruppen": {
+"sets_leicht": "Sets: leicht",
+"sets_mittel": "Sets: mittel",
+"sets_schwer": "Sets: schwer",
+"sets_massiv": "Sets: massiv",
+"sets_sonstige": "Sets: Sonstige",
+"sets_shale": "Sets: Shale"
+},
+"quelle": "Daten: Dragon-Age-Wiki (dragonage.fandom.com, CC BY-SA), übersetzt. Gegenstandsnamen englisch wie im Wiki.",
+"eintraege": [
+{
+"id": "leather_armor_set",
+"name": "Leather armor set",
+"g": "sets_leicht",
+"k": "Sets: leicht",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"4.25"
+],
+[
+"Ermüdung",
+"3.50%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: -5% Ermüdung"
+]
+],
+"n": [
+"Grobe Version (Stufe 1) ist Startausrüstung menschlicher adliger Schurken."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "dalish_leather_armor_set",
+"name": "Dalish Leather armor set",
+"g": "sets_leicht",
+"k": "Sets: leicht",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"4.25"
+],
+[
+"Ermüdung",
+"3.50%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+2 Geschicklichkeit +3 Verteidigung Set-Bonus: +5 Verteidigung"
+]
+],
+"n": [
+"Grobe Version ist Startrüstung der Dalish-Elfen."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "duster_leather_armor_set",
+"name": "Duster Leather armor set",
+"g": "sets_leicht",
+"k": "Sets: leicht",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"4.25"
+],
+[
+"Ermüdung",
+"3.50%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: +2 Rüstung"
+]
+],
+"n": [
+"Grobe Version ist Startrüstung bürgerlicher Zwerge."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "studded_leather_armor_set",
+"name": "Studded Leather armor set",
+"g": "sets_leicht",
+"k": "Sets: leicht",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"4.25"
+],
+[
+"Ermüdung",
+"3.50%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: +1 Verteidigung"
+]
+],
+"n": [
+"Grobe Version ist Startausrüstung menschlicher adliger Krieger."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "wade_s_drakeskin_armor_set_2",
+"name": "Wade's Drakeskin armor set",
+"g": "sets_leicht",
+"k": "Sets: leicht",
+"w": [
+[
+"Material",
+"Drachlingshaut"
+],
+[
+"Rüstung",
+"12.75"
+],
+[
+"Ermüdung",
+"4.02% (before set bonus)"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+35% Feuerresistenz Set-Bonus: -10% Ermüdung"
+]
+],
+"n": [
+"Von Wade geschmiedet."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "wade_s_superior_drakeskin_armor_set",
+"name": "Wade's Superior Drakeskin armor set",
+"g": "sets_leicht",
+"k": "Sets: leicht",
+"w": [
+[
+"Material",
+"Drachlingshaut"
+],
+[
+"Rüstung",
+"12.75"
+],
+[
+"Ermüdung",
+"4.02%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+4 Geschicklichkeit +70% Feuerresistenz Set-Bonus: -10% Ermüdung Set-Bonus: +5 Verteidigung"
+]
+],
+"n": [
+"Von Wade geschmiedet, nachdem du drei Drachenschuppen besorgt hast."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "chainmail_armor_set",
+"name": "Chainmail armor set",
+"g": "sets_mittel",
+"k": "Sets: mittel",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"6.00"
+],
+[
+"Ermüdung",
+"9.75%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: -2.5% Ermüdung"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "scale_armor_set",
+"name": "Scale armor set",
+"g": "sets_mittel",
+"k": "Sets: mittel",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"6.00"
+],
+[
+"Ermüdung",
+"9.75%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: +4.50 Geschossabwehr"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "splintmail_armor_set",
+"name": "Splintmail armor set",
+"g": "sets_mittel",
+"k": "Sets: mittel",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"6.00"
+],
+[
+"Ermüdung",
+"9.75%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: +1 Rüstung"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "dwarven_medium_armor_set",
+"name": "Dwarven Medium armor set",
+"g": "sets_mittel",
+"k": "Sets: mittel",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"6.00"
+],
+[
+"Ermüdung",
+"9.75%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: +1 Rüstung"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "ancient_elven_armor_set",
+"name": "Ancient Elven armor set",
+"g": "sets_mittel",
+"k": "Sets: mittel",
+"w": [
+[
+"Material",
+"Veridium"
+],
+[
+"Rüstung",
+"11.20"
+],
+[
+"Ermüdung",
+"12.95%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+1 Konstitution +2 Geschicklichkeit +4 Rüstung +4% Zauberresistenz +35% Geistresistenz Set-Bonus: +5 Verteidigung"
+]
+],
+"n": [
+"Im Brecilianwald („Das Wesen der Bestie“), im verfallenen Tempel („Die Urne der heiligen Asche“) und in der Kirche von Lothering."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "wade_s_dragonskin_armor_set",
+"name": "Wade's Dragonskin armor set",
+"g": "sets_mittel",
+"k": "Sets: mittel",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Rüstung",
+"15.01"
+],
+[
+"Ermüdung",
+"12.68%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+35% Feuerresistenz Set-Bonus: -25% Ermüdung"
+]
+],
+"n": [
+"Von Wade geschmiedet."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "wade_s_superior_dragonskin_armor_set",
+"name": "Wade's Superior Dragonskin armor set",
+"g": "sets_mittel",
+"k": "Sets: mittel",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"34 Strength"
+],
+[
+"Rüstung",
+"15.01"
+],
+[
+"Ermüdung",
+"12.68%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+70% Feuerresistenz +2/+4 Ausdauerregeneration im Kampf +25 Ausdauer Set-Bonus: -25% Ermüdung Set-Bonus: +5 Verteidigung"
+]
+],
+"n": [
+"Von Wade geschmiedet."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "darkspawn_plate_armor_set",
+"name": "Darkspawn plate armor set",
+"g": "sets_schwer",
+"k": "Sets: schwer",
+"w": [
+[
+"Material",
+"Stahl"
+],
+[
+"Rüstung",
+"12.00"
+],
+[
+"Ermüdung",
+"7.90%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: +3 Verteidigung Set-Bonus: +2 Konstitution"
+]
+],
+"n": [
+"Tragen alle versklavten Hurlocks und Genlocks in „Die Chroniken der Dunklen Brut“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "dwarven_heavy_armor_set",
+"name": "Dwarven Heavy armor set",
+"g": "sets_schwer",
+"k": "Sets: schwer",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"8.50"
+],
+[
+"Ermüdung",
+"18.00%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: +1 Rüstung"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "heavy_chainmail_armor_set",
+"name": "Heavy Chainmail armor set",
+"g": "sets_schwer",
+"k": "Sets: schwer",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"8.50"
+],
+[
+"Ermüdung",
+"18.00%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: -3% Ermüdung"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "ceremonial_armor_set",
+"name": "Ceremonial armor set",
+"g": "sets_schwer",
+"k": "Sets: schwer",
+"w": [
+[
+"Material",
+"Rotstahl"
+],
+[
+"Rüstung",
+"15.30"
+],
+[
+"Ermüdung",
+"21.6%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"-3 Rüstung +10 mentale Resistenz Set-Bonus: +6 Geschossabwehr"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "diligence_armor_set",
+"name": "Diligence armor set",
+"g": "sets_schwer",
+"k": "Sets: schwer",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Voraussetzung",
+"34 Stärke"
+],
+[
+"Rüstung",
+"18.03"
+],
+[
+"Ermüdung",
+"22.5%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+0.5/+1 Gesundheit regeneration in combat +8 Rüstung +6 Verteidigung Set-Bonus: +5 Willenskraft"
+]
+],
+"n": [
+"In Redcliffe, Orzammar und im verfallenen Tempel."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "wade_s_heavy_dragonscale_armor_set",
+"name": "Wade's Heavy Dragonscale armor set",
+"g": "sets_schwer",
+"k": "Sets: schwer",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Rüstung",
+"21.26"
+],
+[
+"Ermüdung",
+"23.40%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+35% Feuerresistenz Set-Bonus: -20% Ermüdung"
+]
+],
+"n": [
+"Von Wade geschmiedet."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "wade_s_superior_heavy_dragonscale_armo",
+"name": "Wade's Superior Heavy Dragonscale armor set",
+"g": "sets_schwer",
+"k": "Sets: schwer",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"38 Strength"
+],
+[
+"Rüstung",
+"21.26"
+],
+[
+"Ermüdung",
+"23.40%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+70% Feuerresistenz +2/+4 Ausdauerregeneration im Kampf +25 Ausdauer Set-Bonus: -20% Ermüdung Set-Bonus: +5 Verteidigung"
+]
+],
+"n": [
+"Von Wade geschmiedet."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "heavy_plate_armor_set",
+"name": "Heavy Plate armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Voraussetzung",
+"22 Stärke"
+],
+[
+"Rüstung",
+"11.50"
+],
+[
+"Ermüdung",
+"27.00%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: +7.5% Geschossabwehr"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "commander_s_plate_armor_set",
+"name": "Commander's Plate armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Voraussetzung",
+"22-42 Stärke"
+],
+[
+"Rüstung",
+"11.50 to 28.76"
+],
+[
+"Ermüdung",
+"27.00% to 35.10%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: +5 Willenskraft"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "dwarven_massive_armor_set",
+"name": "Dwarven Massive armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Voraussetzung",
+"22 Stärke"
+],
+[
+"Rüstung",
+"11.50"
+],
+[
+"Ermüdung",
+"27.00%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+1 Rüstung Set-Bonus: +2 Rüstung"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "chevalier_armor_set",
+"name": "Chevalier armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"11.50"
+],
+[
+"Ermüdung",
+"27.00%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"Set-Bonus: -3 Willenskraft Set-Bonus: +3 Konstitution"
+]
+],
+"n": [
+"Am Frostgipfelpass und zufällig an Orten in Denerim. Die Qualität hängt von deiner Stufe beim Fund ab."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "warden_commander_armor_set_2",
+"name": "Warden Commander armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Voraussetzung",
+"42 Stärke"
+],
+[
+"Rüstung",
+"13.80"
+],
+[
+"Ermüdung",
+"28.35"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+1 Rüstung +0.5/+1 Ausdauerregeneration im Kampf +15% Schaden bei kritischen Treffern/Rückenstichen +10 physische Resistenz +50 Ausdauer +10% Feuerresistenz Set-Bonus: -12% Ermüdung Set-Bonus: +2 Konstitution"
+]
+],
+"n": [
+"Benötigt DLC „Wächter-Festung“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "cailan_s_armor_set",
+"name": "Cailan's armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"variiert"
+],
+[
+"Rüstung",
+"23.40"
+],
+[
+"Ermüdung",
+"39.00%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+4 Rüstung +10 mentale Resistenz +15% Schaden bei kritischen Treffern/Rückenstichen +15 physische Resistenz 20% Chance, Angriffen auszuweichen Set-Bonus: -25% Ermüdung Set-Bonus: +5 Gesundheit regeneration in combat"
+]
+],
+"n": [
+"Beute der Dunkle-Brut-Generäle in Ostagar (DLC „Rückkehr nach Ostagar“). Brust, Helm, Handschuhe und Stiefel."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "juggernaut_armor_set_2",
+"name": "Juggernaut armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Rüstung",
+"27.31"
+],
+[
+"Ermüdung",
+"37.50%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+20% Feuerresistenz +20% Kälteresistenz +20% Elektrizitätsresistenz +20% Naturresistenz +20% Geistresistenz +1 Rüstung +10 mentale Resistenz Set-Bonus: +3 Stärke Set-Bonus: +3 Konstitution"
+]
+],
+"n": [
+"Im Brecilianwald über die Quest „Der Schatz des Magiers“. Brust, Helm, Handschuhe und Stiefel."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "effort_armor_set_2",
+"name": "Effort armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Rüstung",
+"27.31"
+],
+[
+"Ermüdung",
+"37.50%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+2 Konstitution +15% auf erhaltene Heilung +1 Stärke +1 Rüstung Set-Bonus: -10% Ermüdung"
+]
+],
+"n": [
+"In der Staubstadt (Orzammar), den Toten Gräben und Caridins Kreuzung. Brust, Helm, Handschuhe und Stiefel."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "blood_dragon_armor_set_v1_0",
+"name": "Blood Dragon armor set (v1.0)",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Rüstung",
+"27.31"
+],
+[
+"Ermüdung",
+"37.5%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+3 Stärke +3 Willenskraft +4 Rüstung +50 Gesundheit -10% Ermüdung Set-Bonus: +3 Rüstung Set-Bonus: +1 Verteidigung"
+]
+],
+"n": [
+"Blutdrachen-Rüstung Version 1.0 (Bonus-DLC). Brust liegt im Inventar, Helm, Stiefel und Handschuhe bei Bodahn Feddic."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "blood_dragon_armor_set_v1_1",
+"name": "Blood Dragon armor set (v1.1)",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"Silberit"
+],
+[
+"Rüstung",
+"27.31"
+],
+[
+"Ermüdung",
+"37.5%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+6 Verteidigung +40 Gesundheit Set-Bonus: +3 Rüstung Set-Bonus: +1 Verteidigung"
+]
+],
+"n": [
+"Blutdrachen-Rüstung Version 1.1 (Bonus-DLC). Brust liegt im Inventar, Helm, Stiefel und Handschuhe bei Bodahn Feddic."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "legion_of_the_dead_armor_set_2",
+"name": "Legion of the Dead armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Rüstung",
+"28.76"
+],
+[
+"Ermüdung",
+"35.10%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+3 Willenskraft +4 Angriff Set-Bonus: +3 Schaden Set-Bonus: +3 Konstitution"
+]
+],
+"n": [
+"In den Toten Gräben. Brust, Handschuhe und Stiefel (Helm und Schild nicht nötig)."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "wade_s_dragonbone_plate_armor_set",
+"name": "Wade's Dragonbone Plate armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Rüstung",
+"28.76"
+],
+[
+"Ermüdung",
+"35.10%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+35% Feuerresistenz Set-Bonus: -15% Ermüdung"
+]
+],
+"n": [
+"In Denerim. Brust, Handschuhe und Stiefel."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "wade_s_superior_dragonbone_plate_armor_2",
+"name": "Wade's Superior Dragonbone Plate armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"Drachenknochen"
+],
+[
+"Voraussetzung",
+"42 Strength"
+],
+[
+"Rüstung",
+"28.76"
+],
+[
+"Ermüdung",
+"35.10%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+70% Feuerresistenz +2/+4 Ausdauerregeneration im Kampf +25 Ausdauer Set-Bonus: -15% Ermüdung Set-Bonus: +5 Verteidigung"
+]
+],
+"n": [
+"In Denerim. Brust, Handschuhe und Stiefel."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "vanguard_plate_armor_set",
+"name": "Vanguard plate armor set",
+"g": "sets_massiv",
+"k": "Sets: massiv",
+"w": [
+[
+"Material",
+"Veridium"
+],
+[
+"Rüstung",
+"20.80"
+],
+[
+"Ermüdung",
+"34.50%"
+],
+[
+"Runenplätze",
+"0"
+],
+[
+"Boni",
+"+6 Verteidigung +10 mentale Resistenz +10 physische Resistenz +2 Angriff +3 Konstitution Set-Bonus: +3 Verteidigung Set-Bonus: +2 Konstitution"
+]
+],
+"n": [
+"Trägt der Hurlock-Vorhut zu Beginn von „Die Chroniken der Dunklen Brut“."
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "cailan_s_arms",
+"name": "Cailan's Arms",
+"g": "sets_sonstige",
+"k": "Sets: Sonstige",
+"w": [
+[
+"Boni",
+"+1 Rüstung Chance, Geschossen auszuweichen +0.75/+1.5 Gesundheit regeneration in combat +6 Schaden gegen Dunkle Brut Schwächt Dunkle Brut in der Nähe +0.75/+1.5 Ausdauerregeneration im Kampf Set-Bonus: +5 Schaden Set-Bonus: +5 Ausdauerregeneration im Kampf"
+],
+[
+"Acquisition",
+"It can be acquired in Ostagar as loot in the Return to Ostagar DLC mission. This set consists of Maric's Blade and Cailan's Shield ."
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "imperium_ring_set",
+"name": "Imperium ring set",
+"g": "sets_sonstige",
+"k": "Sets: Sonstige",
+"w": [
+[
+"Boni",
+"+4 Stärke +3 Klugheit -1 Klugheit -1 Stärke Set-Bonus: +2 Rüstung"
+],
+[
+"Acquisition",
+"It can be acquired in Brecilian Forest and during The Final Battle . This set consists of two rings - Dawn and Dusk ."
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "griffon_s_ensemble",
+"name": "Griffon's Ensemble",
+"g": "sets_sonstige",
+"k": "Sets: Sonstige",
+"w": [
+[
+"Boni",
+"+15% Elektrizitätsresistenz Set-Bonus: Immun gegen Flankenangriffe"
+],
+[
+"Acquisition",
+"This set can be acquired as a reward from Zathrian for the quest Nature of the Beast and from the Grey Warden Vault . This set consists of Griffon's Beak and Griffon's Helm ."
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "fire_crystals_set",
+"name": "Fire crystals set",
+"g": "sets_shale",
+"k": "Sets: Shale",
+"w": [
+[
+"Boni",
+"Varies Set-Bonus: +10% Feuerresistenz"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "ice_crystals_set",
+"name": "Ice crystals set",
+"g": "sets_shale",
+"k": "Sets: Shale",
+"w": [
+[
+"Boni",
+"Varies Set-Bonus: +10% Kälteresistenz"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "lightning_crystals_set",
+"name": "Lightning crystals set",
+"g": "sets_shale",
+"k": "Sets: Shale",
+"w": [
+[
+"Boni",
+"Varies Set-Bonus: +10% Elektrizitätsresistenz"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "natural_crystals_set",
+"name": "Natural crystals set",
+"g": "sets_shale",
+"k": "Sets: Shale",
+"w": [
+[
+"Boni",
+"Varies Set-Bonus: +10% Naturresistenz"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+},
+{
+"id": "spirit_crystals_set",
+"name": "Spirit crystals set",
+"g": "sets_shale",
+"k": "Sets: Shale",
+"w": [
+[
+"Boni",
+"Varies Set-Bonus: +10% Geistresistenz"
+]
+],
+"wiki": "https://dragonage.fandom.com/wiki/Item_sets_(Origins)"
+}
+]
+}
