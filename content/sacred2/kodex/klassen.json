@@ -1,0 +1,1606 @@
+{
+"titel": "Klassen-Uniques",
+"gruppen": {
+"hochelfe_ruestung": "Hochelfe · Rüstung",
+"hochelfe_schmuck": "Hochelfe · Schmuck",
+"inquisitor_alle": "Inquisitor",
+"tempelwaechter_alle": "Tempelwächter",
+"schattenkrieger_alle": "Schattenkrieger",
+"seraphim_ruestung": "Seraphim · Rüstung",
+"seraphim_schwerter": "Seraphim · Schwerter",
+"seraphim_stangenwaffen": "Seraphim · Stangenwaffen",
+"seraphim_schmuck": "Seraphim · Schmuck",
+"dryade_alle": "Dryade",
+"drachenmagier_alle": "Drachenmagier"
+},
+"quelle": "Daten und Bilder: SacredWiki (sacredwiki.org, „Uniques Database“, CC BY-NC-SA). Werte-Tooltips englisch, Stand Sacred 2 (Original/Community Patch) – im Remaster können Werte abweichen.",
+"eintraege": [
+{
+"id": "co_nahn_s_chestguard",
+"name": "Co'Nahn's Chestguard",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+],
+[
+"Hinweis",
+"Diese Fertigkeit wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_co_nahn_s_chestguard.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_co_nahn_s_chestguard_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Co'Nahn's_Chestguard"
+},
+{
+"id": "dwarvensilver_tunic",
+"name": "Dwarvensilver Tunic",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+],
+[
+"Hinweis",
+"Diese Fertigkeit wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_dwarvensilver_tunic.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dwarvensilver_tunic_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Dwarvensilver_Tunic"
+},
+{
+"id": "finrohil_s_agility",
+"name": "Finrohil's Agility",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 11 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_finrohil_s_agility.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_finrohil_s_agility_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Finrohil's_Agility"
+},
+{
+"id": "helmet_of_insanity",
+"name": "Helmet of Insanity",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 20 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_helmet_of_insanity.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_helmet_of_insanity_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Helmet_of_Insanity"
+},
+{
+"id": "nishinku_s_bracers",
+"name": "Nishinku's Bracers",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+],
+[
+"Hinweis",
+"Diese Fertigkeit wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_nishinku_s_bracers.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_nishinku_s_bracers_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Nishinku's_Bracers"
+},
+{
+"id": "omegranas",
+"name": "Omegranas",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_omegranas.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_omegranas_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Omegranas"
+},
+{
+"id": "rendal_s_ruse",
+"name": "Rendal's Ruse",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+],
+[
+"Hinweis",
+"Diese Fertigkeit wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_rendal_s_ruse.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_rendal_s_ruse_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Rendal's_Ruse"
+},
+{
+"id": "scribe_bracers_of_atherton_2",
+"name": "Scribe Bracers of Atherton",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_bracers_of_atherton_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_bracers_of_atherton_2_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Scribe_Bracers_of_Atherton"
+},
+{
+"id": "the_impervious",
+"name": "The Impervious",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_the_impervious.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_the_impervious_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#The_Impervious"
+},
+{
+"id": "tiara_of_ardal",
+"name": "Tiara of Ardal",
+"g": "hochelfe_ruestung",
+"k": "Hochelfe · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_tiara_of_ardal.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_tiara_of_ardal_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Tiara_of_Ardal"
+},
+{
+"id": "ring_of_swirling_mist",
+"name": "Ring of Swirling Mist",
+"g": "hochelfe_schmuck",
+"k": "Hochelfe · Schmuck",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 30 Stufen"
+]
+],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ring_of_swirling_mist_0.gif"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_ring_of_swirling_mist_0.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:High_Elf_Uniques#Ring_of_Swirling_Mist"
+},
+{
+"id": "buddy_s_slice_guard",
+"name": "Buddy's Slice Guard",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_buddy_s_slice_guard.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#Buddy's_Slice_Guard"
+},
+{
+"id": "chillon_s_might",
+"name": "Chillon's Might",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_chillon_s_might.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_chillon_s_might_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#Chillon's_Might"
+},
+{
+"id": "gloves_of_the_executor",
+"name": "Gloves of the Executor",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_gloves_of_the_executor.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_gloves_of_the_executor_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#Gloves_of_the_Executor"
+},
+{
+"id": "helmet_of_insanity_2",
+"name": "Helmet of Insanity",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_helmet_of_insanity_2.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#Helmet_of_Insanity"
+},
+{
+"id": "runic_robe",
+"name": "Runic Robe",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_runic_robe.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_runic_robe_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#Runic_Robe"
+},
+{
+"id": "scribe_gauntlets_of_atherton",
+"name": "Scribe Gauntlets of Atherton",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_gauntlets_of_atherton.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_gauntlets_of_atherton_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#Scribe_Gauntlets_of_Atherton"
+},
+{
+"id": "ta_nnk_s_plate",
+"name": "Ta Nnk's Plate",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_ta_nnk_s_plate.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ta_nnk_s_plate_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#Ta_Nnk's_Plate"
+},
+{
+"id": "the_wayfarer",
+"name": "The Wayfarer",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_the_wayfarer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_the_wayfarer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#The_Wayfarer"
+},
+{
+"id": "uurshu_s_command",
+"name": "Uurshu's Command",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_uurshu_s_command.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#Uurshu's_Command"
+},
+{
+"id": "uurshu_s_inqusition",
+"name": "Uurshu's Inqusition",
+"g": "inquisitor_alle",
+"k": "Inquisitor",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_uurshu_s_inqusition.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_uurshu_s_inqusition_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Inquisitor_Uniques#Uurshu's_Inqusition"
+},
+{
+"id": "4_mile_boots",
+"name": "4 Mile Boots",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_4_mile_boots.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#4_Mile_Boots"
+},
+{
+"id": "beater_s_grin",
+"name": "Beater's Grin",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_beater_s_grin.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Beater's_Grin"
+},
+{
+"id": "beater_s_mighty_spaulders",
+"name": "Beater's Mighty Spaulders",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_beater_s_mighty_spaulders.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_beater_s_mighty_spaulders_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Beater's_Mighty_Spaulders"
+},
+{
+"id": "gleaming_plate_armor_from_ahil_tar",
+"name": "Gleaming Plate Armor from Ahil Tar",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_gleaming_plate_armor_from_ahil_tar.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_gleaming_plate_armor_from_ahil_tar_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Gleaming_Plate_Armor_from_Ahil_Tar"
+},
+{
+"id": "helmet_of_insanity_2_2",
+"name": "Helmet of Insanity",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_helmet_of_insanity_2_2.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_helmet_of_insanity_2_2_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Helmet_of_Insanity"
+},
+{
+"id": "lumen_s_ways",
+"name": "Lumen's Ways",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_lumen_s_ways.jpg",
+"n": [
+"Gehört eigentlich zum Set „Lumen's Servants“, wurde aber erst mit „Ice & Blood“ ins Set aufgenommen – im Grundspiel erscheint es als einzelnes Unique."
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Lumen's_Ways"
+},
+{
+"id": "opus_keri",
+"name": "Opus Keri",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_opus_keri.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_opus_keri_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Opus_Keri"
+},
+{
+"id": "raladan_s_leggings",
+"name": "Raladan's Leggings",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_raladan_s_leggings.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_raladan_s_leggings_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Raladan's_Leggings"
+},
+{
+"id": "scribe_gauntlets_of_atherton_2",
+"name": "Scribe Gauntlets of Atherton",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_gauntlets_of_atherton_2.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_gauntlets_of_atherton_2_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Scribe_Gauntlets_of_Atherton"
+},
+{
+"id": "simon_s_hot_bladearms",
+"name": "Simon's Hot Bladearms",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_simon_s_hot_bladearms.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_simon_s_hot_bladearms_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Simon's_Hot_Bladearms"
+},
+{
+"id": "dura_s_cell",
+"name": "Dura's Cell",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_dura_s_cell.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Dura's_Cell"
+},
+{
+"id": "glowing_core_of_energy",
+"name": "Glowing Core of Energy",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_glowing_core_of_energy_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_glowing_core_of_energy_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Glowing_Core_of_Energy"
+},
+{
+"id": "raladan_s_lightning",
+"name": "Raladan's Lightning",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_raladan_s_lightning.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Raladan's_Lightning"
+},
+{
+"id": "solar_cell_kt_189",
+"name": "Solar Cell KT 189",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_solar_cell_kt_189_0.jpeg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_solar_cell_kt_189_0.jpeg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Solar_Cell_KT_189"
+},
+{
+"id": "testa_s_band",
+"name": "Testa's Band",
+"g": "tempelwaechter_alle",
+"k": "Tempelwächter",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_testa_s_band_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_testa_s_band_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Temple_Guardian_Uniques#Testa's_Band"
+},
+{
+"id": "akarim_s_legacy",
+"name": "Akarim's Legacy",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_akarim_s_legacy.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_akarim_s_legacy_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Akarim's_Legacy"
+},
+{
+"id": "baelthow_s_pride",
+"name": "Baelthow's Pride",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_baelthow_s_pride.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_baelthow_s_pride_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Baelthow's_Pride"
+},
+{
+"id": "baelthow_s_promise",
+"name": "Baelthow's Promise",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_baelthow_s_promise.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_baelthow_s_promise_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Baelthow's_Promise"
+},
+{
+"id": "baeltow_s_strength",
+"name": "Baeltow's Strength",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_baeltow_s_strength.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_baeltow_s_strength_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Baeltow's_Strength"
+},
+{
+"id": "dargun_s_brogues",
+"name": "Dargun's Brogues",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_dargun_s_brogues.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dargun_s_brogues_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Dargun's_Brogues"
+},
+{
+"id": "draligan_s_gloves",
+"name": "Draligan's Gloves",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_draligan_s_gloves.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_draligan_s_gloves_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Draligan's_Gloves"
+},
+{
+"id": "helmet_of_insanity_2_2_2",
+"name": "Helmet of Insanity",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_helmet_of_insanity_2_2_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_helmet_of_insanity_2_2_2_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Helmet_of_Insanity"
+},
+{
+"id": "kullgard_s_swedish_student_s_drinking_su",
+"name": "Kullgard's Swedish Student's Drinking Suit",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_kullgard_s_swedish_student_s_drinking_su.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_kullgard_s_swedish_student_s_drinking_su_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Kullgard's_Swedish_Student's_Drinking_Suit"
+},
+{
+"id": "scribe_gauntlets_of_atherton_2_2",
+"name": "Scribe Gauntlets of Atherton",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_gauntlets_of_atherton_2_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_gauntlets_of_atherton_2_2_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Scribe_Gauntlets_of_Atherton"
+},
+{
+"id": "xerolkin_s_steadfastness",
+"name": "Xerolkin's Steadfastness",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_xerolkin_s_steadfastness.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_xerolkin_s_steadfastness_0.jpg"
+],
+"cm": 1,
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Xerolkin's_Steadfastness"
+},
+{
+"id": "dragonslayer",
+"name": "Dragonslayer",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_dragonslayer.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Dragonslayer"
+},
+{
+"id": "executioner_s_axe",
+"name": "Executioner's Axe",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_executioner_s_axe.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_executioner_s_axe_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Executioner's_Axe"
+},
+{
+"id": "extremely_mighty_bat_of_devastation",
+"name": "Extremely Mighty Bat of Devastation",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_extremely_mighty_bat_of_devastation_0.jpg",
+"/inhalt/sacred2/kodex/bilder/s_extremely_mighty_bat_of_devastation_1.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_extremely_mighty_bat_of_devastation_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Extremely_Mighty_Bat_of_Devastation"
+},
+{
+"id": "orc_slayer",
+"name": "Orc Slayer",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_orc_slayer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_orc_slayer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Orc_Slayer"
+},
+{
+"id": "lar_s_hammer",
+"name": "Lar's Hammer",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_lar_s_hammer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_lar_s_hammer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Lar's_Hammer"
+},
+{
+"id": "regnif_dlog_s_goldbringer",
+"name": "Regnif Dlog's Goldbringer",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_regnif_dlog_s_goldbringer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_regnif_dlog_s_goldbringer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Regnif_Dlog's_Goldbringer"
+},
+{
+"id": "shugrok_s_illusion",
+"name": "Shugrok's Illusion",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_shugrok_s_illusion.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Shugrok's_Illusion"
+},
+{
+"id": "skullsplitter",
+"name": "Skullsplitter",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 9 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_skullsplitter.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_skullsplitter_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Skullsplitter"
+},
+{
+"id": "tervon_s_might",
+"name": "Tervon's Might",
+"g": "schattenkrieger_alle",
+"k": "Schattenkrieger",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 25 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_tervon_s_might.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_tervon_s_might_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Shadow_Warrior_Uniques#Tervon's_Might"
+},
+{
+"id": "aelfren_s_corsage",
+"name": "Aelfren's Corsage",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+],
+[
+"Hinweis",
+"Diese Fertigkeit wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_aelfren_s_corsage.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_aelfren_s_corsage_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Aelfren's_Corsage"
+},
+{
+"id": "aelfren_s_girdle",
+"name": "Aelfren's Girdle",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_aelfren_s_girdle.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_aelfren_s_girdle_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Aelfren's_Girdle"
+},
+{
+"id": "angel_s_wings",
+"name": "Angel's Wings",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde / Warding Energy Lore"
+],
+[
+"Hinweis",
+"Eine dieser Fertigkeiten wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_angel_s_wings.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_angel_s_wings_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Angel's_Wings"
+},
+{
+"id": "blade_breaker",
+"name": "Blade Breaker",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+],
+[
+"Hinweis",
+"Diese Fertigkeit wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_blade_breaker.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_blade_breaker_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Blade_Breaker"
+},
+{
+"id": "bodhie_s_promise",
+"name": "Bodhie's Promise",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_bodhie_s_promise.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_bodhie_s_promise_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Bodhie's_Promise"
+},
+{
+"id": "bodhie_s_resistance",
+"name": "Bodhie's Resistance",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 17 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+],
+[
+"Hinweis",
+"Diese Fertigkeit wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_bodhie_s_resistance.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_bodhie_s_resistance_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Bodhie's_Resistance"
+},
+{
+"id": "bodhie_s_vestment",
+"name": "Bodhie's Vestment",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 11 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_bodhie_s_vestment.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_bodhie_s_vestment_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Bodhie's_Vestment"
+},
+{
+"id": "the_bulwark",
+"name": "The Bulwark",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+],
+[
+"Hinweis",
+"Diese Fertigkeit wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_the_bulwark.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_the_bulwark_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#The_Bulwark"
+},
+{
+"id": "divine_armor",
+"name": "Divine Armor",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+],
+[
+"Hinweis",
+"Diese Fertigkeit wird gebraucht, um alle Boni freizuschalten"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_divine_armor.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_divine_armor_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Divine_Armor"
+},
+{
+"id": "helmet_of_insanity_2_2_2_2",
+"name": "Helmet of Insanity",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 20 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_helmet_of_insanity_2_2_2_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_helmet_of_insanity_2_2_2_2_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Helmet_of_Insanity"
+},
+{
+"id": "muadib_s_visions",
+"name": "Muadib's Visions",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_muadib_s_visions.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_muadib_s_visions_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Muadib's_Visions"
+},
+{
+"id": "scribe_bracers_of_atherton_2_2",
+"name": "Scribe Bracers of Atherton",
+"g": "seraphim_ruestung",
+"k": "Seraphim · Rüstung",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_bracers_of_atherton_2_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_bracers_of_atherton_2_2_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Scribe_Bracers_of_Atherton"
+},
+{
+"id": "huntress_of_light",
+"name": "Huntress of Light",
+"g": "seraphim_schwerter",
+"k": "Seraphim · Schwerter",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_huntress_of_light.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_huntress_of_light_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Huntress_of_Light"
+},
+{
+"id": "endijian_s_javelin",
+"name": "Endijian's Javelin",
+"g": "seraphim_stangenwaffen",
+"k": "Seraphim · Stangenwaffen",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_endijian_s_javelin.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_endijian_s_javelin_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Endijian's_Javelin"
+},
+{
+"id": "amulet_of_the_sereish",
+"name": "Amulet of the Sereish",
+"g": "seraphim_schmuck",
+"k": "Seraphim · Schmuck",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_amulet_of_the_sereish_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_amulet_of_the_sereish_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Amulet_of_the_Sereish"
+},
+{
+"id": "testa_s_band_2",
+"name": "Testa's Band",
+"g": "seraphim_schmuck",
+"k": "Seraphim · Schmuck",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_testa_s_band_2_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_testa_s_band_2_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Seraphim_Uniques#Testa's_Band"
+},
+{
+"id": "brogues_of_haste",
+"name": "Brogues of Haste",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_brogues_of_haste.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_brogues_of_haste_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Brogues_of_Haste"
+},
+{
+"id": "feather_trappings",
+"name": "Feather Trappings",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_feather_trappings.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Feather_Trappings"
+},
+{
+"id": "gruni_s_stole",
+"name": "Gruni's Stole",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_gruni_s_stole.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_gruni_s_stole_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Gruni's_Stole"
+},
+{
+"id": "helmet_of_insanity_2_2_2_2_2",
+"name": "Helmet of Insanity",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_helmet_of_insanity_2_2_2_2_2.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Helmet_of_Insanity"
+},
+{
+"id": "scribe_gauntlets_of_atherton_2_2_2",
+"name": "Scribe Gauntlets of Atherton",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_gauntlets_of_atherton_2_2_2.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_gauntlets_of_atherton_2_2_2_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Scribe_Gauntlets_of_Atherton"
+},
+{
+"id": "vashta_s_breeches",
+"name": "Vashta's Breeches",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_vashta_s_breeches.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Vashta's_Breeches"
+},
+{
+"id": "vashta_s_vestment",
+"name": "Vashta's Vestment",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_vashta_s_vestment.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_vashta_s_vestment_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Vashta's_Vestment"
+},
+{
+"id": "witches_sabbath",
+"name": "Witches' Sabbath",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_witches_sabbath.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Witches'_Sabbath"
+},
+{
+"id": "wood_gnome",
+"name": "Wood Gnome",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_wood_gnome.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_wood_gnome_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Wood_Gnome"
+},
+{
+"id": "aura_of_death",
+"name": "Aura of Death",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_aura_of_death.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_aura_of_death_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Aura_of_Death"
+},
+{
+"id": "death_pipe",
+"name": "Death Pipe",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_death_pipe.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Death_Pipe"
+},
+{
+"id": "impeccable_blowgun",
+"name": "Impeccable Blowgun",
+"g": "dryade_alle",
+"k": "Dryade",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_impeccable_blowgun.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dryad_Uniques#Impeccable_Blowgun"
+},
+{
+"id": "baker_belt",
+"name": "Baker Belt",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_baker_belt.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_baker_belt_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Baker_Belt"
+},
+{
+"id": "dragonleather_shoes",
+"name": "Dragonleather Shoes",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_dragonleather_shoes.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dragonleather_shoes_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Dragonleather_Shoes"
+},
+{
+"id": "draligan_s_eyes",
+"name": "Draligan's Eyes",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_draligan_s_eyes.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_draligan_s_eyes_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Draligan's_Eyes"
+},
+{
+"id": "draligan_s_tunic",
+"name": "Draligan's Tunic",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_draligan_s_tunic.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_draligan_s_tunic_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Draligan's_Tunic"
+},
+{
+"id": "habakuk_s_legacy",
+"name": "Habakuk's Legacy",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_habakuk_s_legacy.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_habakuk_s_legacy_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Habakuk's_Legacy"
+},
+{
+"id": "hardened_dragonplate",
+"name": "Hardened Dragonplate",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_hardened_dragonplate.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_hardened_dragonplate_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Hardened_Dragonplate"
+},
+{
+"id": "helmet_of_insanity_2_2_2_2_2_2",
+"name": "Helmet of Insanity",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_helmet_of_insanity_2_2_2_2_2_2.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Helmet_of_Insanity"
+},
+{
+"id": "king_of_swallows",
+"name": "King of Swallows",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_king_of_swallows.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#King_of_Swallows"
+},
+{
+"id": "kulgrim_s_protection",
+"name": "Kulgrim's Protection",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_kulgrim_s_protection.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_kulgrim_s_protection_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Kulgrim's_Protection"
+},
+{
+"id": "lucky_strike",
+"name": "Lucky Strike",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_lucky_strike.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_lucky_strike_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Lucky_Strike"
+},
+{
+"id": "markus_cap",
+"name": "Markus' Cap",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_markus_cap.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_markus_cap_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Markus'_Cap"
+},
+{
+"id": "urdum_s_tooth",
+"name": "Urdum's Tooth",
+"g": "drachenmagier_alle",
+"k": "Drachenmagier",
+"w": [],
+"b": "/inhalt/sacred2/kodex/bilder/p_urdum_s_tooth.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_urdum_s_tooth_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:Dragon_Mage_Uniques#Urdum's_Tooth"
+}
+]
+}

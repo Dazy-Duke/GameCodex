@@ -1,0 +1,382 @@
+{
+"titel": "Quest-Uniques",
+"gruppen": {
+"quest": "Quest-Uniques"
+},
+"quelle": "Daten und Bilder: SacredWiki (sacredwiki.org, „Uniques Database“, CC BY-NC-SA). Werte-Tooltips englisch, Stand Sacred 2 (Original/Community Patch) – im Remaster können Werte abweichen.",
+"eintraege": [
+{
+"id": "blessed_relic_of_fire",
+"name": "Blessed Relic of Fire",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"The Du'Rach Camp (letzte Phase der Quest-Kette „Soldiers from the Past“)"
+]
+],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_blessed_relic_of_fire_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_blessed_relic_of_fire_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Blessed_Relic_of_Fire"
+},
+{
+"id": "bunny_ears_of_might",
+"name": "Bunny Ears of Might",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"Easter Eggs"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_bunny_ears_of_might.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_bunny_ears_of_might_0.jpg",
+"/inhalt/sacred2/kodex/bilder/s_bunny_ears_of_might_1.jpg",
+"/inhalt/sacred2/kodex/bilder/s_bunny_ears_of_might_2.jpg",
+"/inhalt/sacred2/kodex/bilder/s_bunny_ears_of_might_3.jpg",
+"/inhalt/sacred2/kodex/bilder/s_bunny_ears_of_might_4.jpg",
+"/inhalt/sacred2/kodex/bilder/s_bunny_ears_of_might_5.jpg",
+"/inhalt/sacred2/kodex/bilder/s_bunny_ears_of_might_6.jpg"
+],
+"cm": 1,
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Bunny_Ears_of_Might"
+},
+{
+"id": "dragon_scale_amulet_2",
+"name": "Dragon Scale Amulet",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"Fire, Brimstone and Dragon Scales"
+]
+],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dragon_scale_amulet_2_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_dragon_scale_amulet_2_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Dragon_Scale_Amulet"
+},
+{
+"id": "hunting_amulet_2",
+"name": "Hunting Amulet",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"Master of the Hunt"
+]
+],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_hunting_amulet_2_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_hunting_amulet_2_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Hunting_Amulet"
+},
+{
+"id": "blind_guardian_2",
+"name": "Blind Guardian",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"Blind Guardian Quest"
+],
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_blind_guardian_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_blind_guardian_2_0.png"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Blind_Guardian"
+},
+{
+"id": "drumstick_2",
+"name": "Drumstick",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"Blind Guardian Quest"
+],
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_drumstick_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_drumstick_2_0.png"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Drumstick"
+},
+{
+"id": "heavy_metal_2",
+"name": "Heavy Metal",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"Blind Guardian Quest"
+],
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_heavy_metal_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_heavy_metal_2_0.png"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Heavy_Metal"
+},
+{
+"id": "shield_of_mirrors_2",
+"name": "Shield of Mirrors",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"Blind Guardian Quest"
+],
+[
+"Stufen-Intervall",
+"erscheint alle 9 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schildkunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_shield_of_mirrors_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_shield_of_mirrors_2_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Shield_of_Mirrors"
+},
+{
+"id": "staff_of_metal_mastery_2",
+"name": "Staff of Metal Mastery",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"Blind Guardian Quest"
+],
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Magische Stäbe"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_staff_of_metal_mastery_2.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_staff_of_metal_mastery_2_0.png"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Staff_of_Metal_Mastery"
+},
+{
+"id": "scribe_bracers_of_atherton",
+"name": "Scribe Bracers of Atherton",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Zugehörige Quest",
+"The Spirit of Atherton"
+]
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Scribe_Bracers_of_Atherton"
+},
+{
+"id": "scribe_gauntlets_of_atherton_dryad",
+"name": "Scribe Gauntlets of Atherton (Dryad)",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_gauntlets_of_atherton_dryad.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_gauntlets_of_atherton_dryad_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Scribe_Gauntlets_of_Atherton_(Dryad)"
+},
+{
+"id": "scribe_gauntlets_of_atherton_high_elf",
+"name": "Scribe Gauntlets of Atherton (High Elf)",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_gauntlets_of_atherton_high_elf.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_gauntlets_of_atherton_high_elf_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Scribe_Gauntlets_of_Atherton_(High_Elf)"
+},
+{
+"id": "scribe_gauntlets_of_atherton_inquisitor",
+"name": "Scribe Gauntlets of Atherton (Inquisitor)",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_gauntlets_of_atherton_inquisitor.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_gauntlets_of_atherton_inquisitor_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Scribe_Gauntlets_of_Atherton_(Inquisitor)"
+},
+{
+"id": "scribe_bracers_of_atherton_seraphim",
+"name": "Scribe Bracers of Atherton (Seraphim)",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_bracers_of_atherton_seraphim.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_bracers_of_atherton_seraphim_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Scribe_Bracers_of_Atherton_(Seraphim)"
+},
+{
+"id": "scribe_gauntlets_of_atherton_shadow_warr",
+"name": "Scribe Gauntlets of Atherton (Shadow Warrior)",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_gauntlets_of_atherton_shadow_warr.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_gauntlets_of_atherton_shadow_warr_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Scribe_Gauntlets_of_Atherton_(Shadow_Warrior)"
+},
+{
+"id": "scribe_gauntlets_of_atherton_temple_guar",
+"name": "Scribe Gauntlets of Atherton (Temple Guardian)",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_gauntlets_of_atherton_temple_guar.jpeg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_gauntlets_of_atherton_temple_guar_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Scribe_Gauntlets_of_Atherton_(Temple_Guardian)"
+},
+{
+"id": "scribe_bracers_of_atherton_dragon_mage",
+"name": "Scribe Bracers of Atherton (Dragon Mage)",
+"g": "quest",
+"k": "Quest-Uniques",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_scribe_bracers_of_atherton_dragon_mage.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_scribe_bracers_of_atherton_dragon_mage_0.jpg"
+],
+"cm": 1,
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Quest_Items#Scribe_Bracers_of_Atherton_(Dragon_Mage)"
+}
+]
+}

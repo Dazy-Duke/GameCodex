@@ -1,0 +1,19 @@
+{
+"kategorien": [
+{
+"id": "alle",
+"titel": "Alle Klassen",
+"anzahl": 169
+},
+{
+"id": "klassen",
+"titel": "Klassen-Uniques",
+"anzahl": 95
+},
+{
+"id": "quest",
+"titel": "Quest-Uniques",
+"anzahl": 17
+}
+]
+}

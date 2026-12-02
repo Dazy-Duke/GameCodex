@@ -155,6 +155,7 @@ SPIEL = {
                   {'id': 'pc', 'name': 'PC (Steam/GOG)', 'info': '48 Erfolge (abweichend)', 'art': 'erfolge'}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Deutscher Leitfaden mit Roadmap und allen 47 Trophäen inkl. Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
+        {'id': 'kodex', 'titel': 'Unique-Kodex', 'kicker': 'Kodex', 'text': 'Alle Uniques aus der SacredWiki: für alle Klassen, Klassen-Uniques und Quest-Uniques – mit Bild, Werte-Tooltip, Fundinfos, Suche, Filter und „gesammelt“-Markierung.', 'url': 'kodex.html'},
         {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': 'Durchgänge, sieben Klassen, Storygebiete, Zähler (Städte, Tempel, Bücher, Gräber, Dungeons, Drachen …) und einmalige Ziele.', 'url': 'sammeln.html'},
     ],
     'links': [['Trophäenliste PS5 (trophieshunter.com)', QUELLE], ['Unique-Datenbank (SacredWiki)', 'https://www.sacredwiki.org/index.php/Sacred_2:Uniques_Database'],

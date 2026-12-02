@@ -83,6 +83,7 @@ if __name__ == '__main__':
     (wa / 'sammeln.html').write_text(sammeln('wanted', 'wanted.css', 'Wanted: Weapons of Fate').replace('Sammelobjekte', 'Platin-Checkliste'), 'utf-8')
     s2 = B / 'sacred2'; s2.mkdir(exist_ok=True)
     (s2 / 'trophaeen.html').write_text(leitfaden('sacred2', 'sacred2.css', 'Sacred 2 Remaster').replace('Trophäenleitfaden', 'Platin-Leitfaden'), 'utf-8')
+    (s2 / 'kodex.html').write_text(page('sacred2', 'sacred2.css', 'Unique-Kodex', 'Sacred 2 Remaster', '<main id="kx"><div class="mx-panel mx-muted">Lade Kodex …</div></main>', '<script src="kodex.js"></script>', '<link rel="stylesheet" href="kodex.css">\n'), 'utf-8')
     (s2 / 'sammeln.html').write_text(sammeln('sacred2', 'sacred2.css', 'Sacred 2 Remaster').replace('Sammelobjekte', 'Platin-Checkliste'), 'utf-8')
     (f3 / 'karte.html').write_text(bildkarte('fallout3', 'fallout3.css', 'Fallout 3'), 'utf-8')
     (f3 / 'kodex.html').write_text(page('fallout3', 'fallout3.css', 'Waffen &amp; Rüstungen', 'Fallout 3', '<main id="kx"><div class="mx-panel mx-muted">Lade Kodex …</div></main>', '<script src="kodex.js"></script>', '<link rel="stylesheet" href="kodex.css">\n'), 'utf-8')

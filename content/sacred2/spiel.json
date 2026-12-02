@@ -72,6 +72,13 @@
    "url": "trophaeen.html"
   },
   {
+   "id": "kodex",
+   "titel": "Unique-Kodex",
+   "kicker": "Kodex",
+   "text": "Alle Uniques aus der SacredWiki: für alle Klassen, Klassen-Uniques und Quest-Uniques – mit Bild, Werte-Tooltip, Fundinfos, Suche, Filter und „gesammelt“-Markierung.",
+   "url": "kodex.html"
+  },
+  {
    "id": "sammeln",
    "titel": "Platin-Checkliste",
    "kicker": "Checkliste",

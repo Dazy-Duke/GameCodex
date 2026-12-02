@@ -1,0 +1,3316 @@
+{
+"titel": "Uniques für alle Klassen",
+"gruppen": {
+"stäbe": "Stäbe & Zauberstäbe",
+"fern": "Fernkampf",
+"schwert1": "Schwerter (einhändig)",
+"stumpf1": "Stumpfe Waffen (einhändig)",
+"schwert2": "Schwerter (zweihändig)",
+"stange": "Stangenwaffen",
+"dolche": "Dolche & Klingen",
+"schilde": "Schilde",
+"ringe": "Ringe",
+"amulette": "Amulette"
+},
+"quelle": "Daten und Bilder: SacredWiki (sacredwiki.org, „Uniques Database“, CC BY-NC-SA). Werte-Tooltips englisch, Stand Sacred 2 (Original/Community Patch) – im Remaster können Werte abweichen.",
+"eintraege": [
+{
+"id": "ignis_magica",
+"name": "Ignis Magica",
+"g": "stäbe",
+"k": "Stäbe & Zauberstäbe",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 5 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Magische Stäbe"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_ignis_magica.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ignis_magica_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Staffs_and_Wands#Ignis_Magica"
+},
+{
+"id": "keeper_of_knowledge",
+"name": "Keeper of Knowledge",
+"g": "stäbe",
+"k": "Stäbe & Zauberstäbe",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Magische Stäbe"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_keeper_of_knowledge.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_keeper_of_knowledge_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Staffs_and_Wands#Keeper_of_Knowledge"
+},
+{
+"id": "nlovae_s_mystery",
+"name": "Nlovae's Mystery",
+"g": "stäbe",
+"k": "Stäbe & Zauberstäbe",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Magische Stäbe"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_nlovae_s_mystery.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_nlovae_s_mystery_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Staffs_and_Wands#Nlovae's_Mystery"
+},
+{
+"id": "pirita_s_bone_staff",
+"name": "Pirita's Bone Staff",
+"g": "stäbe",
+"k": "Stäbe & Zauberstäbe",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 20 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Magische Stäbe"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_pirita_s_bone_staff.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_pirita_s_bone_staff_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Staffs_and_Wands#Pirita's_Bone_Staff"
+},
+{
+"id": "rancuil_s_dark_flame",
+"name": "Rancuil's Dark Flame",
+"g": "stäbe",
+"k": "Stäbe & Zauberstäbe",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Magische Stäbe"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_rancuil_s_dark_flame.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_rancuil_s_dark_flame_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Staffs_and_Wands#Rancuil's_Dark_Flame"
+},
+{
+"id": "shadow_weaver",
+"name": "Shadow Weaver",
+"g": "stäbe",
+"k": "Stäbe & Zauberstäbe",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Magische Stäbe"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_shadow_weaver.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_shadow_weaver_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Staffs_and_Wands#Shadow_Weaver"
+},
+{
+"id": "staff_of_metal_mastery",
+"name": "Staff of Metal Mastery",
+"g": "stäbe",
+"k": "Stäbe & Zauberstäbe",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Magische Stäbe"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_staff_of_metal_mastery.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_staff_of_metal_mastery_0.png"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Staffs_and_Wands#Staff_of_Metal_Mastery"
+},
+{
+"id": "tensanuil_s_legacy",
+"name": "Tensanuil's Legacy",
+"g": "stäbe",
+"k": "Stäbe & Zauberstäbe",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Magische Stäbe"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_tensanuil_s_legacy.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_tensanuil_s_legacy_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Staffs_and_Wands#Tensanuil's_Legacy"
+},
+{
+"id": "afirdnasy_s_shuriken",
+"name": "Afirdnasy's Shuriken",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 11 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_afirdnasy_s_shuriken.gif",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_afirdnasy_s_shuriken_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Afirdnasy's_Shuriken"
+},
+{
+"id": "bull_s_eye",
+"name": "Bull's Eye",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 20 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_bull_s_eye.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_bull_s_eye_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Bull's_Eye"
+},
+{
+"id": "death_s_chirr",
+"name": "Death's Chirr",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_death_s_chirr.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_death_s_chirr_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Death's_Chirr"
+},
+{
+"id": "djalek_s_annihilator",
+"name": "Djalek's Annihilator",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 9 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_djalek_s_annihilator.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_djalek_s_annihilator_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Djalek's_Annihilator"
+},
+{
+"id": "dragon_s_nemesis",
+"name": "Dragon's Nemesis",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_dragon_s_nemesis.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dragon_s_nemesis_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Dragon's_Nemesis"
+},
+{
+"id": "dragonbone_swiftbow",
+"name": "Dragonbone Swiftbow",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_dragonbone_swiftbow.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dragonbone_swiftbow_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Dragonbone_Swiftbow"
+},
+{
+"id": "dyashea_s_hunter",
+"name": "Dyashea's Hunter",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 7 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_dyashea_s_hunter.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dyashea_s_hunter_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Dyashea's_Hunter"
+},
+{
+"id": "enui_s_swift_string",
+"name": "Enui's Swift String",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_enui_s_swift_string.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_enui_s_swift_string_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Enui's_Swift_String"
+},
+{
+"id": "jhavoler_s_energizer",
+"name": "Jhavoler's Energizer",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 5 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_jhavoler_s_energizer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_jhavoler_s_energizer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Jhavoler's_Energizer"
+},
+{
+"id": "poison_star",
+"name": "Poison Star",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_poison_star.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_poison_star_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Poison_Star"
+},
+{
+"id": "pulsar",
+"name": "Pulsar",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_pulsar.gif",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Pulsar"
+},
+{
+"id": "testa_s_annihilator",
+"name": "Testa's Annihilator",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_testa_s_annihilator.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_testa_s_annihilator_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Testa's_Annihilator"
+},
+{
+"id": "thunder_staff",
+"name": "Thunder Staff",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_thunder_staff.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_thunder_staff_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Thunder_Staff"
+},
+{
+"id": "unireth_s_lightning",
+"name": "Unireth's Lightning",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_unireth_s_lightning.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_unireth_s_lightning_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Unireth's_Lightning"
+},
+{
+"id": "xyryna_s_parable",
+"name": "Xyryna's Parable",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_xyryna_s_parable.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_xyryna_s_parable_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Xyryna's_Parable"
+},
+{
+"id": "zardonn_s_pulverizer",
+"name": "Zardonn's Pulverizer",
+"g": "fern",
+"k": "Fernkampf",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Fernkampfwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_zardonn_s_pulverizer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_zardonn_s_pulverizer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Ranged#Zardonn's_Pulverizer"
+},
+{
+"id": "ancrid_s_blade",
+"name": "Ancrid's Blade",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_ancrid_s_blade.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ancrid_s_blade_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Ancrid's_Blade"
+},
+{
+"id": "bareneret_s_judgement",
+"name": "Bareneret's Judgement",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 9 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_bareneret_s_judgement.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_bareneret_s_judgement_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Bareneret's_Judgement"
+},
+{
+"id": "blade_of_mutiny",
+"name": "Blade of Mutiny",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_blade_of_mutiny.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_blade_of_mutiny_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Blade_of_Mutiny"
+},
+{
+"id": "dark_guardian",
+"name": "Dark Guardian",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 5 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_dark_guardian.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dark_guardian_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Dark_Guardian"
+},
+{
+"id": "desert_saber",
+"name": "Desert Saber",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_desert_saber.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_desert_saber_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Desert_Saber"
+},
+{
+"id": "excalibran",
+"name": "Excalibran",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_excalibran.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_excalibran_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Excalibran"
+},
+{
+"id": "flame_smiter",
+"name": "Flame Smiter",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_flame_smiter.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_flame_smiter_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Flame_Smiter"
+},
+{
+"id": "ice_flash",
+"name": "Ice Flash",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_ice_flash.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ice_flash_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Ice_Flash"
+},
+{
+"id": "kernforce_s_cutlass",
+"name": "Kernforce's Cutlass",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_kernforce_s_cutlass.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_kernforce_s_cutlass_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Kernforce's_Cutlass"
+},
+{
+"id": "khandar_s_slicer",
+"name": "Khandar's Slicer",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_khandar_s_slicer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_khandar_s_slicer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Khandar's_Slicer"
+},
+{
+"id": "kuan_s_pride",
+"name": "Kuan's Pride",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_kuan_s_pride.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_kuan_s_pride_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Kuan's_Pride"
+},
+{
+"id": "lord_wayne_s_player_killer",
+"name": "Lord Wayne's Player Killer",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 25 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_lord_wayne_s_player_killer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_lord_wayne_s_player_killer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Lord_Wayne's_Player_Killer"
+},
+{
+"id": "officer_s_saber",
+"name": "Officer's Saber",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_officer_s_saber.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_officer_s_saber_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Officer's_Saber"
+},
+{
+"id": "quetzal_s_first_strike",
+"name": "Quetzal's First Strike",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_quetzal_s_first_strike.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_quetzal_s_first_strike_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Quetzal's_First_Strike"
+},
+{
+"id": "romuil_s_tears",
+"name": "Romuil's Tears",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_romuil_s_tears.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_romuil_s_tears_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Romuil's_Tears"
+},
+{
+"id": "serpent_s_tongue",
+"name": "Serpent's Tongue",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_serpent_s_tongue.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_serpent_s_tongue_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Serpent's_Tongue"
+},
+{
+"id": "sword_of_the_blood_dryads",
+"name": "Sword of the Blood Dryads",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_sword_of_the_blood_dryads.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_sword_of_the_blood_dryads_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Sword_of_the_Blood_Dryads"
+},
+{
+"id": "ysandrifa_s_law",
+"name": "Ysandrifa's Law",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 7 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_ysandrifa_s_law.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ysandrifa_s_law_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Ysandrifa's_Law"
+},
+{
+"id": "zepetl_s_short_sword",
+"name": "Zepetl's Short Sword",
+"g": "schwert1",
+"k": "Schwerter (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Handhabung",
+"einhändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_zepetl_s_short_sword.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_zepetl_s_short_sword_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(One-Handed)#Zepetl's_Short_Sword"
+},
+{
+"id": "braggis_law",
+"name": "Braggis' Law",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_braggis_law.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_braggis_law_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Braggis'_Law"
+},
+{
+"id": "cleaver",
+"name": "Cleaver",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_cleaver.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_cleaver_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Cleaver"
+},
+{
+"id": "grimwald_s_guardian",
+"name": "Grimwald's Guardian",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_grimwald_s_guardian.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_grimwald_s_guardian_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Grimwald's_Guardian"
+},
+{
+"id": "hammer_of_heroes",
+"name": "Hammer of Heroes",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 30 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_hammer_of_heroes.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_hammer_of_heroes_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Hammer_of_Heroes"
+},
+{
+"id": "hammer_of_the_north",
+"name": "Hammer of the North",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen / Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_hammer_of_the_north.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_hammer_of_the_north_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Hammer_of_the_North"
+},
+{
+"id": "kaldur_s_legacy",
+"name": "Kaldur's Legacy",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 20 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_kaldur_s_legacy.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_kaldur_s_legacy_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Kaldur's_Legacy"
+},
+{
+"id": "ker_s_scepter",
+"name": "Ker's Scepter",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 9 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_ker_s_scepter.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ker_s_scepter_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Ker's_Scepter"
+},
+{
+"id": "kullgard_s_taskwatch",
+"name": "Kullgard's Taskwatch",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_kullgard_s_taskwatch.png",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Kullgard's_Taskwatch"
+},
+{
+"id": "memetar_s_protector",
+"name": "Memetar's Protector",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_memetar_s_protector.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_memetar_s_protector_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Memetar's_Protector"
+},
+{
+"id": "methedrin_s_scepter",
+"name": "Methedrin's Scepter",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_methedrin_s_scepter.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_methedrin_s_scepter_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Methedrin's_Scepter"
+},
+{
+"id": "nadjii_s_splitter",
+"name": "Nadjii's Splitter",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_nadjii_s_splitter.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_nadjii_s_splitter_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Nadjii's_Splitter"
+},
+{
+"id": "orc_shock",
+"name": "Orc Shock",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 23 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_orc_shock.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_orc_shock_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Orc_Shock"
+},
+{
+"id": "pyx_s_cudgel_of_admonishment",
+"name": "Pyx's Cudgel of Admonishment",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_pyx_s_cudgel_of_admonishment.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_pyx_s_cudgel_of_admonishment_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Pyx's_Cudgel_of_Admonishment"
+},
+{
+"id": "raging_ire",
+"name": "Raging Ire",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 24 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_raging_ire.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_raging_ire_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Raging_Ire"
+},
+{
+"id": "ragno_s_slayer",
+"name": "Ragno's Slayer",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_ragno_s_slayer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ragno_s_slayer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Ragno's_Slayer"
+},
+{
+"id": "skullsmasher",
+"name": "Skullsmasher",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_skullsmasher.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_skullsmasher_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Skullsmasher"
+},
+{
+"id": "thain_s_axe",
+"name": "Thain's Axe",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 24 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_thain_s_axe.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_thain_s_axe_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Thain's_Axe"
+},
+{
+"id": "thorien_s_blind_rage",
+"name": "Thorien's Blind Rage",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_thorien_s_blind_rage.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_thorien_s_blind_rage_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Thorien's_Blind_Rage"
+},
+{
+"id": "tinwora_s_curse",
+"name": "Tinwora's Curse",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 7 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen / Rüstungskunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_tinwora_s_curse.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_tinwora_s_curse_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Tinwora's_Curse"
+},
+{
+"id": "vlandhar_s_revenge",
+"name": "Vlandhar's Revenge",
+"g": "stumpf1",
+"k": "Stumpfe Waffen (einhändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 6 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stumpfe Waffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_vlandhar_s_revenge.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_vlandhar_s_revenge_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Hafted_(One-Handed)#Vlandhar's_Revenge"
+},
+{
+"id": "blind_guardian",
+"name": "Blind Guardian",
+"g": "schwert2",
+"k": "Schwerter (zweihändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_blind_guardian.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_blind_guardian_0.png"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(Two-Handed)#Blind_Guardian"
+},
+{
+"id": "dwendorik_s_vanquisher",
+"name": "Dwendorik's Vanquisher",
+"g": "schwert2",
+"k": "Schwerter (zweihändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_dwendorik_s_vanquisher.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dwendorik_s_vanquisher_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(Two-Handed)#Dwendorik's_Vanquisher"
+},
+{
+"id": "heavy_metal",
+"name": "Heavy Metal",
+"g": "schwert2",
+"k": "Schwerter (zweihändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 1 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_heavy_metal.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_heavy_metal_0.png"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(Two-Handed)#Heavy_Metal"
+},
+{
+"id": "lorga_s_sword",
+"name": "Lorga's Sword",
+"g": "schwert2",
+"k": "Schwerter (zweihändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 5 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_lorga_s_sword.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_lorga_s_sword_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(Two-Handed)#Lorga's_Sword"
+},
+{
+"id": "seyr_s_klinge",
+"name": "Seyr's Klinge",
+"g": "schwert2",
+"k": "Schwerter (zweihändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_seyr_s_klinge.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_seyr_s_klinge_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(Two-Handed)#Seyr's_Klinge"
+},
+{
+"id": "uruk_s_destiny",
+"name": "Uruk's Destiny",
+"g": "schwert2",
+"k": "Schwerter (zweihändig)",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 19 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_uruk_s_destiny.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_uruk_s_destiny_0.gif"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Swords_(Two-Handed)#Uruk's_Destiny"
+},
+{
+"id": "cordell_s_javelin_of_war",
+"name": "Cordell's Javelin of War",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_cordell_s_javelin_of_war.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_cordell_s_javelin_of_war_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Cordell's_Javelin_of_War"
+},
+{
+"id": "gronkor_s_downfall",
+"name": "Gronkor's Downfall",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_gronkor_s_downfall.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_gronkor_s_downfall_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Gronkor's_Downfall"
+},
+{
+"id": "halberd_of_the_commander",
+"name": "Halberd of the Commander",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_halberd_of_the_commander.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_halberd_of_the_commander_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Halberd_of_the_Commander"
+},
+{
+"id": "impaler_of_heroes",
+"name": "Impaler of Heroes",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_impaler_of_heroes.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_impaler_of_heroes_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Impaler_of_Heroes"
+},
+{
+"id": "iridescent_wand",
+"name": "Iridescent Wand",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_iridescent_wand.png",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Iridescent_Wand"
+},
+{
+"id": "lance_of_perdition",
+"name": "Lance of Perdition",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 8 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_lance_of_perdition.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_lance_of_perdition_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Lance_of_Perdition"
+},
+{
+"id": "nengruil_s_doombringer",
+"name": "Nengruil's Doombringer",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_nengruil_s_doombringer.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_nengruil_s_doombringer_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Nengruil's_Doombringer"
+},
+{
+"id": "optimus_minimus",
+"name": "Optimus Minimus",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 25 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_optimus_minimus.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_optimus_minimus_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Optimus_Minimus"
+},
+{
+"id": "ronthron_s_legacy",
+"name": "Ronthron's Legacy",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 13 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_ronthron_s_legacy.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ronthron_s_legacy_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Ronthron's_Legacy"
+},
+{
+"id": "slicing_scythe",
+"name": "Slicing Scythe",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 7 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_slicing_scythe.png",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Slicing_Scythe"
+},
+{
+"id": "spear_of_the_cult_veteran",
+"name": "Spear of the Cult Veteran",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 19 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_spear_of_the_cult_veteran.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_spear_of_the_cult_veteran_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Spear_of_the_Cult_Veteran"
+},
+{
+"id": "sudden_death",
+"name": "Sudden Death",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 20 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_sudden_death.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_sudden_death_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Sudden_Death"
+},
+{
+"id": "torik_s_wrath",
+"name": "Torik's Wrath",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 9 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Stärke"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_torik_s_wrath.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_torik_s_wrath_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Torik's_Wrath"
+},
+{
+"id": "trychelion_s_pole",
+"name": "Trychelion's Pole",
+"g": "stange",
+"k": "Stangenwaffen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Handhabung",
+"zweihändig"
+],
+[
+"Grundschaden skaliert mit",
+"Geschick"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Stangenwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_trychelion_s_pole.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_trychelion_s_pole_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Polearms#Trychelion's_Pole"
+},
+{
+"id": "cheops_eye",
+"name": "Cheops' Eye",
+"g": "dolche",
+"k": "Dolche & Klingen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 5 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_cheops_eye.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_cheops_eye_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Blades#Cheops'_Eye"
+},
+{
+"id": "drumstick",
+"name": "Drumstick",
+"g": "dolche",
+"k": "Dolche & Klingen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 10 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_drumstick.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_drumstick_0.png"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Blades#Drumstick"
+},
+{
+"id": "ileias_dirk",
+"name": "Ileias' Dirk",
+"g": "dolche",
+"k": "Dolche & Klingen",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 5 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schwertwaffen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_ileias_dirk.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ileias_dirk_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Blades#Ileias'_Dirk"
+},
+{
+"id": "glacial_defender",
+"name": "Glacial Defender",
+"g": "schilde",
+"k": "Schilde",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schildkunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_glacial_defender.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_glacial_defender_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Shields#Glacial_Defender"
+},
+{
+"id": "eternal_block",
+"name": "Eternal Block",
+"g": "schilde",
+"k": "Schilde",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 5 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schildkunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_eternal_block.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_eternal_block_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Shields#Eternal_Block"
+},
+{
+"id": "shield_of_mirrors",
+"name": "Shield of Mirrors",
+"g": "schilde",
+"k": "Schilde",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 9 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schildkunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_shield_of_mirrors.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_shield_of_mirrors_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Shields#Shield_of_Mirrors"
+},
+{
+"id": "stalworth_safeguard",
+"name": "Stalworth Safeguard",
+"g": "schilde",
+"k": "Schilde",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 20 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schildkunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_stalworth_safeguard.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_stalworth_safeguard_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Shields#Stalworth_Safeguard"
+},
+{
+"id": "unyielding_wall",
+"name": "Unyielding Wall",
+"g": "schilde",
+"k": "Schilde",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 20 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schildkunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_unyielding_wall.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_unyielding_wall_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Shields#Unyielding_Wall"
+},
+{
+"id": "wall_of_flames",
+"name": "Wall of Flames",
+"g": "schilde",
+"k": "Schilde",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 15 Stufen"
+],
+[
+"Beeinflusst durch Fertigkeit",
+"Schildkunde"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_wall_of_flames.jpg",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_wall_of_flames_0.jpg"
+],
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Shields#Wall_of_Flames"
+},
+{
+"id": "ancrid_s_dream",
+"name": "Ancrid's Dream",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ancrid_s_dream_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_ancrid_s_dream_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Ancrid's_Dream"
+},
+{
+"id": "anducar_s_dark_thoughts",
+"name": "Anducar's Dark Thoughts",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_anducar_s_dark_thoughts_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_anducar_s_dark_thoughts_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Anducar's_Dark_Thoughts"
+},
+{
+"id": "arni_s_ring",
+"name": "Arni's Ring",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_arni_s_ring_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_arni_s_ring_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Arni's_Ring"
+},
+{
+"id": "band_of_dominion",
+"name": "Band of Dominion",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_band_of_dominion_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_band_of_dominion_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Band_of_Dominion"
+},
+{
+"id": "band_of_the_forests",
+"name": "Band of the Forests",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_band_of_the_forests_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_band_of_the_forests_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Band_of_the_Forests"
+},
+{
+"id": "bar_tender_s_ring",
+"name": "Bar'Tender's Ring",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_bar_tender_s_ring_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_bar_tender_s_ring_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Bar'Tender's_Ring"
+},
+{
+"id": "circle_of_life",
+"name": "Circle Of Life",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_circle_of_life_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_circle_of_life_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Circle_Of_Life"
+},
+{
+"id": "elli_s_band",
+"name": "Elli's Band",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_elli_s_band_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_elli_s_band_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Elli's_Band"
+},
+{
+"id": "engruil_s_ring",
+"name": "Engruil's Ring",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_engruil_s_ring_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_engruil_s_ring_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Engruil's_Ring"
+},
+{
+"id": "eramil_s_finger_hoop",
+"name": "Eramil's Finger Hoop",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_eramil_s_finger_hoop_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_eramil_s_finger_hoop_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Eramil's_Finger_Hoop"
+},
+{
+"id": "forens_wisdom",
+"name": "Forens' Wisdom",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_forens_wisdom_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_forens_wisdom_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Forens'_Wisdom"
+},
+{
+"id": "glimborin_s_hoop",
+"name": "Glimborin's Hoop",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_glimborin_s_hoop_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_glimborin_s_hoop_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Glimborin's_Hoop"
+},
+{
+"id": "gruma_s_signet",
+"name": "Gruma's Signet",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_gruma_s_signet_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_gruma_s_signet_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Gruma's_Signet"
+},
+{
+"id": "grunwald_s_token_of_madness",
+"name": "Grunwald's Token Of Madness",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_grunwald_s_token_of_madness_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_grunwald_s_token_of_madness_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Grunwald's_Token_Of_Madness"
+},
+{
+"id": "haldorian_s_signet",
+"name": "Haldorian's Signet",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_haldorian_s_signet_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_haldorian_s_signet_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Haldorian's_Signet"
+},
+{
+"id": "herakion_s_ring",
+"name": "Herakion's Ring",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_herakion_s_ring_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_herakion_s_ring_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Herakion's_Ring"
+},
+{
+"id": "inquisition_token",
+"name": "Inquisition Token",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_inquisition_token_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_inquisition_token_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Inquisition_Token"
+},
+{
+"id": "ker_s_chaos",
+"name": "Ker's Chaos",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ker_s_chaos_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_ker_s_chaos_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Ker's_Chaos"
+},
+{
+"id": "kuan_s_curse",
+"name": "Kuan's Curse",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_kuan_s_curse_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_kuan_s_curse_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Kuan's_Curse"
+},
+{
+"id": "kybele_s_tear",
+"name": "Kybele's Tear",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_kybele_s_tear_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_kybele_s_tear_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Kybele's_Tear"
+},
+{
+"id": "lumen_s_light",
+"name": "Lumen's Light",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_lumen_s_light_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_lumen_s_light_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Lumen's_Light"
+},
+{
+"id": "mormegil_s_finger_hoop",
+"name": "Mormegil's Finger Hoop",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_mormegil_s_finger_hoop_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_mormegil_s_finger_hoop_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Mormegil's_Finger_Hoop"
+},
+{
+"id": "mormorin_s_band",
+"name": "Mormorin's Band",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_mormorin_s_band_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_mormorin_s_band_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Mormorin's_Band"
+},
+{
+"id": "mysterious_ring",
+"name": "Mysterious Ring",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_mysterious_ring_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_mysterious_ring_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Mysterious_Ring"
+},
+{
+"id": "nyarlathotep_s_creeping_madness",
+"name": "Nyarlathotep's Creeping Madness",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_nyarlathotep_s_creeping_madness_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_nyarlathotep_s_creeping_madness_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Nyarlathotep's_Creeping_Madness"
+},
+{
+"id": "ring_of_compassion",
+"name": "Ring of Compassion",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ring_of_compassion_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_ring_of_compassion_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Ring_of_Compassion"
+},
+{
+"id": "ring_of_harpys",
+"name": "Ring of Harpys",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ring_of_harpys_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_ring_of_harpys_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Ring_of_Harpys"
+},
+{
+"id": "ring_of_temptation",
+"name": "Ring of Temptation",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ring_of_temptation_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_ring_of_temptation_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Ring_of_Temptation"
+},
+{
+"id": "ring_of_the_winds",
+"name": "Ring of the Winds",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ring_of_the_winds_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_ring_of_the_winds_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Ring_of_the_Winds"
+},
+{
+"id": "ring_of_twines",
+"name": "Ring of Twines",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ring_of_twines_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_ring_of_twines_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Ring_of_Twines"
+},
+{
+"id": "signet_of_the_apocalypse",
+"name": "Signet of the Apocalypse",
+"g": "ringe",
+"k": "Ringe",
+"w": [
+[
+"Stufen-Intervall",
+"erscheint alle 12 Stufen"
+]
+],
+"b": "/inhalt/sacred2/kodex/bilder/p_signet_of_the_apocalypse.gif",
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_signet_of_the_apocalypse_0.gif"
+],
+"cm": 1,
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Signet_of_the_Apocalypse"
+},
+{
+"id": "signet_of_the_high_priest",
+"name": "Signet of the High Priest",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_signet_of_the_high_priest_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_signet_of_the_high_priest_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Signet_of_the_High_Priest"
+},
+{
+"id": "sweetie_s_ring",
+"name": "Sweetie's Ring",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_sweetie_s_ring_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_sweetie_s_ring_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Sweetie's_Ring"
+},
+{
+"id": "thorwyn_s_finger_hoop",
+"name": "Thorwyn's Finger Hoop",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_thorwyn_s_finger_hoop_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_thorwyn_s_finger_hoop_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Thorwyn's_Finger_Hoop"
+},
+{
+"id": "tyho_s_band",
+"name": "Tyho's Band",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_tyho_s_band_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_tyho_s_band_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Tyho's_Band"
+},
+{
+"id": "urtak_s_sparkle",
+"name": "Urtak's Sparkle",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_urtak_s_sparkle_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_urtak_s_sparkle_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Urtak's_Sparkle"
+},
+{
+"id": "ysekia_s_ring",
+"name": "Ysekia's Ring",
+"g": "ringe",
+"k": "Ringe",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_ysekia_s_ring_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_ysekia_s_ring_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Rings#Ysekia's_Ring"
+},
+{
+"id": "alisamma_s_temptation",
+"name": "Alisamma's Temptation",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_alisamma_s_temptation_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_alisamma_s_temptation_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Alisamma's_Temptation"
+},
+{
+"id": "amulet_of_forens",
+"name": "Amulet of Forens",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_amulet_of_forens_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_amulet_of_forens_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Amulet_of_Forens"
+},
+{
+"id": "amulet_of_the_jade_scarab",
+"name": "Amulet of the Jade Scarab",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_amulet_of_the_jade_scarab_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_amulet_of_the_jade_scarab_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Amulet_of_the_Jade_Scarab"
+},
+{
+"id": "arta_s_effulgence",
+"name": "Arta's Effulgence",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_arta_s_effulgence_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_arta_s_effulgence_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Arta's_Effulgence"
+},
+{
+"id": "artamark_s_star",
+"name": "Artamark's Star",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_artamark_s_star_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_artamark_s_star_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Artamark's_Star"
+},
+{
+"id": "begulor_s_sparkles",
+"name": "Begulor's Sparkles",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_begulor_s_sparkles_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_begulor_s_sparkles_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Begulor's_Sparkles"
+},
+{
+"id": "brandner_s_radiance",
+"name": "Brandner's Radiance",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_brandner_s_radiance_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_brandner_s_radiance_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Brandner's_Radiance"
+},
+{
+"id": "clepidide_s_talisman",
+"name": "Clepidide's Talisman",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_clepidide_s_talisman_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_clepidide_s_talisman_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Clepidide's_Talisman"
+},
+{
+"id": "darwargon_s_circlet",
+"name": "Darwargon's Circlet",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_darwargon_s_circlet_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_darwargon_s_circlet_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Darwargon's_Circlet"
+},
+{
+"id": "denvera_s_talisman",
+"name": "Denvera's Talisman",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_denvera_s_talisman_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_denvera_s_talisman_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Denvera's_Talisman"
+},
+{
+"id": "draco_s_amulet",
+"name": "Draco's Amulet",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_draco_s_amulet_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_draco_s_amulet_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Draco's_Amulet"
+},
+{
+"id": "dragon_amulet",
+"name": "Dragon Amulet",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dragon_amulet_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_dragon_amulet_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Dragon_Amulet"
+},
+{
+"id": "dragon_scale_amulet",
+"name": "Dragon Scale Amulet",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_dragon_scale_amulet_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_dragon_scale_amulet_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Dragon_Scale_Amulet"
+},
+{
+"id": "drentor_s_fang",
+"name": "Drentor's Fang",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_drentor_s_fang_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_drentor_s_fang_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Drentor's_Fang"
+},
+{
+"id": "elven_star",
+"name": "Elven Star",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_elven_star_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_elven_star_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Elven_Star"
+},
+{
+"id": "etherora_s_collar",
+"name": "Etherora's Collar",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_etherora_s_collar_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_etherora_s_collar_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Etherora's_Collar"
+},
+{
+"id": "fips_necklace",
+"name": "Fips' Necklace",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_fips_necklace_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_fips_necklace_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Fips'_Necklace"
+},
+{
+"id": "gem_of_life",
+"name": "Gem of Life",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_gem_of_life_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_gem_of_life_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Gem_of_Life"
+},
+{
+"id": "gem_of_magic",
+"name": "Gem of Magic",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_gem_of_magic_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_gem_of_magic_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Gem_of_Magic"
+},
+{
+"id": "gronkor_s_medal",
+"name": "Gronkor's Medal",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_gronkor_s_medal_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_gronkor_s_medal_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Gronkor's_Medal"
+},
+{
+"id": "hunting_amulet",
+"name": "Hunting Amulet",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_hunting_amulet_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_hunting_amulet_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Hunting_Amulet"
+},
+{
+"id": "isgrana_s_pride",
+"name": "Isgrana's Pride",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_isgrana_s_pride_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_isgrana_s_pride_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Isgrana's_Pride"
+},
+{
+"id": "jodah_s_ornament",
+"name": "Jodah's Ornament",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_jodah_s_ornament_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_jodah_s_ornament_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Jodah's_Ornament"
+},
+{
+"id": "jugala_s_necklace",
+"name": "Jugala's Necklace",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_jugala_s_necklace_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_jugala_s_necklace_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Jugala's_Necklace"
+},
+{
+"id": "kari_s_adornment",
+"name": "Kari's Adornment",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_kari_s_adornment_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_kari_s_adornment_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Kari's_Adornment"
+},
+{
+"id": "larilgar_s_protector",
+"name": "Larilgar's Protector",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_larilgar_s_protector_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_larilgar_s_protector_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Larilgar's_Protector"
+},
+{
+"id": "legoril_s_amulet",
+"name": "Legoril's Amulet",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_legoril_s_amulet_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_legoril_s_amulet_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Legoril's_Amulet"
+},
+{
+"id": "lord_waynes_wild_rage",
+"name": "Lord Waynes Wild Rage",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_lord_waynes_wild_rage_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_lord_waynes_wild_rage_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Lord_Waynes_Wild_Rage"
+},
+{
+"id": "maldrion_s_necklace",
+"name": "Maldrion's Necklace",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_maldrion_s_necklace_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_maldrion_s_necklace_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Maldrion's_Necklace"
+},
+{
+"id": "manadth_s_fetish",
+"name": "Manadth's Fetish",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_manadth_s_fetish_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_manadth_s_fetish_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Manadth's_Fetish"
+},
+{
+"id": "miarem_s_totem",
+"name": "Miarem's Totem",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_miarem_s_totem_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_miarem_s_totem_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Miarem's_Totem"
+},
+{
+"id": "nadji_s_taming",
+"name": "Nadji's Taming",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_nadji_s_taming_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_nadji_s_taming_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Nadji's_Taming"
+},
+{
+"id": "necklace_of_greed",
+"name": "Necklace of Greed",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_necklace_of_greed_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_necklace_of_greed_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Necklace_of_Greed"
+},
+{
+"id": "olgfried_s_choker",
+"name": "Olgfried's Choker",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_olgfried_s_choker_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_olgfried_s_choker_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Olgfried's_Choker"
+},
+{
+"id": "peptar_s_precious",
+"name": "Peptar's Precious",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_peptar_s_precious_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_peptar_s_precious_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Peptar's_Precious"
+},
+{
+"id": "samaur_s_chains",
+"name": "Samaur's Chains",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_samaur_s_chains_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_samaur_s_chains_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Samaur's_Chains"
+},
+{
+"id": "tanit_s_collar",
+"name": "Tanit's Collar",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_tanit_s_collar_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_tanit_s_collar_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Tanit's_Collar"
+},
+{
+"id": "vedan_s_nemesis",
+"name": "Vedan's Nemesis",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_vedan_s_nemesis_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_vedan_s_nemesis_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Vedan's_Nemesis"
+},
+{
+"id": "wings_of_death",
+"name": "Wings of Death",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_wings_of_death_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_wings_of_death_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Wings_of_Death"
+},
+{
+"id": "worard_s_pearl",
+"name": "Worard's Pearl",
+"g": "amulette",
+"k": "Amulette",
+"w": [],
+"s": [
+"/inhalt/sacred2/kodex/bilder/s_worard_s_pearl_0.jpg"
+],
+"b": "/inhalt/sacred2/kodex/bilder/s_worard_s_pearl_0.jpg",
+"wiki": "https://www.sacredwiki.org/index.php/Sacred_2:All_Class_Unique_Amulets#Worard's_Pearl"
+}
+]
+}

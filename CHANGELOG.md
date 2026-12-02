@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.16.0 – 02.12.2026
+- Sacred 2 Remaster: neuer Unique-Kodex mit 281 Uniques aus der SacredWiki – 169 für alle Klassen (Stäbe, Fernkampf, Schwerter, Stumpfe Waffen, Stangenwaffen, Dolche, Schilde, Ringe, Amulette), 95 Klassen-Uniques der sieben Helden und 17 Quest-Uniques.
+- Jeder Eintrag mit Spielbild, Werte-Tooltip als Bild, Stufen-Intervall, Handhabung, Attribut, Fertigkeit, zugehöriger Quest (deutsch) und Link zur SacredWiki; Suche, Filter, Sortierung und „gesammelt“-Markierung.
+
 ## 1.15.0 – 02.12.2026
 - Neues Spiel: Sacred 2 Remaster (PS5, Xbox Series X|S, PC) – Infoseite im Ancaria-Design (Dunkelbraun, Gold und Rot, Schrift Cinzel), Cover automatisch von Steam.
 - Platin-Leitfaden auf Deutsch: Roadmap in fünf Schritten, Hinweise und alle 47 Trophäen (deutsche PS5-Namen, 12 geheime markiert) mit Beschreibung, Voraussetzungen und Tipps; durchgangsgebundene Trophäen als verpassbar markiert.
