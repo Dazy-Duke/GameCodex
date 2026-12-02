@@ -88,9 +88,9 @@
   },
   {
    "id": "karte",
-   "titel": "Fundortkarte",
-   "kicker": "Koordinaten",
-   "text": "Alle Fundorte mit Spielkoordinaten (X/Y) je Region – nach Akt, Gebiet und Seltenheit filterbar, direkt mit dem Kodex verknüpft.",
+   "titel": "Interaktive Karte",
+   "kicker": "Karten",
+   "text": "Sechs hochauflösende Karten (Nautiloid bis Baldurs Tor) mit rund 3.800 Markern – Truhen, Wegpunkte, Händler, Geheimnisse, Seelenmünzen, Inspiration – auf Deutsch, filterbar und abhakbar, dazu die Fundorte aus dem Kodex.",
    "url": "karte.html"
   },
   {
@@ -106,6 +106,32 @@
    "kicker": "Werkzeug",
    "text": "Klasse, Unterklasse, Volk, Hintergrund, Point-Buy (27 Punkte), +2/+1, Multiklasse bis Stufe 12 und Talente – mit TP, Übungsbonus und Rettungswürfen.",
    "url": "planer.html"
+  }
+ ],
+ "bildkarten": [
+  {
+   "id": "nautiloid",
+   "name": "Nautiloid"
+  },
+  {
+   "id": "wildnis",
+   "name": "Wildnis, Unterreich & Grymschmiede"
+  },
+  {
+   "id": "rosenmorg",
+   "name": "Gebirgspass & Kloster Rosenmorg"
+  },
+  {
+   "id": "schattenlande",
+   "name": "Schattenverfluchte Lande"
+  },
+  {
+   "id": "rivington",
+   "name": "Rivington & Wyrmfurt"
+  },
+  {
+   "id": "stadt",
+   "name": "Baldurs Tor"
   }
  ],
  "links": [

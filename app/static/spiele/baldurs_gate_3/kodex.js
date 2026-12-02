@@ -70,7 +70,7 @@
     if (e.p && e.p.length) {
       h += '<h4>Fundpunkte (' + e.p.length + ')</h4><ul class="kx-orte">' + e.p.slice(0, 40).map(function (p, n) {
         return '<li><a href="karte.html#' + esc(e.id) + '/' + n + '">' + esc(p[3]) + ' · X ' + p[1] + ' / Y ' + p[2] + '</a>' + (p[4] && p[4] !== e.t ? '<small>' + esc(p[4]) + '</small>' : '') + '</li>';
-      }).join('') + '</ul><p><a class="btn b3kbtn" href="karte.html#' + esc(e.id) + '">Auf der Fundortkarte zeigen</a></p>';
+      }).join('') + '</ul><p><a class="btn b3kbtn" href="karte.html#' + esc(e.id) + '">Auf der Karte zeigen</a></p>';
     }
     if (e.wiki) h += '<p class="kx-k"><a href="' + esc(e.wiki) + '" target="_blank" rel="noopener">Ausführlich auf bg3.wiki (englisch) ↗</a></p>';
     d.innerHTML = h;

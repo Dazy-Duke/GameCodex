@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.8.0 – 02.12.2026
+- Baldur's Gate 3: neue interaktive Karte mit sechs hochauflösenden Karten (Nautiloid, Wildnis/Unterreich/Grymschmiede, Gebirgspass & Kloster Rosenmorg, Schattenverfluchte Lande, Rivington & Wyrmfurt, Baldurs Tor – bis 20.224 Pixel breit).
+- Rund 3.800 Marker auf Deutsch in 39 Kategorien (Truhen, Wegpunkte, Übergänge, Händler, Geheimnisse, Seelenmünzen, Kaulquappen, einzigartige Ausrüstung, Inspiration, Quests …) mit Beschreibung, Verweisen zwischen Markern, Filtern, Suche und „erledigt“-Markierung.
+- Die Fundpunkte aus dem Kodex liegen jetzt kalibriert direkt auf den Karten; „Auf der Karte zeigen“ im Kodex und in der Checkliste springt an die genaue Stelle. Gebiete ohne Kartenbild (z. B. Wyrmfels, Oberstadt) bleiben als Koordinatenansicht erhalten.
+- Die Kartenbilder liegen im Repository und werden beim ersten Öffnen einmalig gekachelt.
+
 ## 1.7.0 – 02.12.2026
 - Neues Spiel: Baldur's Gate 3 – Infoseite (PS5, Xbox Series X|S, PC) im eigenen Design (Gold, Schwarz, Illithiden-Violett) mit nützlichen Links (Walkthrough-Planer, wand.com-Karte, Build-Planer von eip.gg und gamestegy, trophies.de).
 - Trophäenleitfaden mit allen 54 Trophäen (deutsche Namen und Beschreibungen, 36 verpassbar, Tipps auf Deutsch) und Roadmap für Taktiker, Enden und den Dunklen Drang.

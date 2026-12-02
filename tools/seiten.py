@@ -61,6 +61,6 @@ if __name__ == '__main__':
     (b3 / 'sammeln.html').write_text(sammeln('baldurs_gate_3', 'baldur3.css', "Baldur's Gate 3").replace('Sammelobjekte', 'Gegenstands-Checkliste'), 'utf-8')
     (b3 / 'kodex.html').write_text(page('baldurs_gate_3', 'baldur3.css', 'Kodex', "Baldur's Gate 3", '<main class="mx-main" id="kx"><div class="mx-panel mx-muted">Lade Kodex …</div></main>', '<script src="kodex.js"></script>', k3), 'utf-8')
     (b3 / 'planer.html').write_text(page('baldurs_gate_3', 'baldur3.css', 'Build-Planer', "Baldur's Gate 3", '<main class="mx-main" id="pl"><div class="mx-panel mx-muted">Lade Build-Planer …</div></main>', '<script src="planer.js"></script>', k3), 'utf-8')
-    (b3 / 'karte.html').write_text(page('baldurs_gate_3', 'baldur3.css', 'Fundortkarte', "Baldur's Gate 3", '<div class="bk"><aside class="bk-side" id="bkSide"></aside><div id="bkMap" style="position:relative"></div></div>',
+    (b3 / 'karte.html').write_text(page('baldurs_gate_3', 'baldur3.css', 'Interaktive Karte', "Baldur's Gate 3", '<div class="bk"><aside class="bk-side" id="bkSide"></aside><div id="bkMap" style="position:relative"></div></div>',
         '<script src="/shared/lib/leaflet.js"></script>\n<script src="karte.js"></script>', '<link rel="stylesheet" href="/shared/lib/leaflet.css">\n' + k3).replace('<footer class="w-foot"><span>Copyright (c) 2026 by: Sascha Pick</span><span>GameCodex</span></footer>\n', ''), 'utf-8')
     print('Seiten erzeugt')

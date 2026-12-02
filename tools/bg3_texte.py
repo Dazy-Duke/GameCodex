@@ -28,9 +28,14 @@ SPIEL = {
     'module': [
         {'id': 'trophaeen', 'titel': 'Trophäenleitfaden', 'kicker': 'Leitfaden', 'text': 'Alle 54 Trophäen mit Roadmap, verpassbaren Momenten und Tipps – Fortschritt automatisch aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'kodex', 'titel': 'Kodex', 'kicker': 'Datenbank', 'text': 'Waffen, Rüstungen, Ringe, Amulette, Tränke, Begleiter, Mietlinge, Zauber, Kreaturen, Bosse, Händler, Orte und permanente Boni – mit Bild, Werten und Fundort.', 'url': 'kodex.html'},
-        {'id': 'karte', 'titel': 'Fundortkarte', 'kicker': 'Koordinaten', 'text': 'Alle Fundorte mit Spielkoordinaten (X/Y) je Region – nach Akt, Gebiet und Seltenheit filterbar, direkt mit dem Kodex verknüpft.', 'url': 'karte.html'},
+        {'id': 'karte', 'titel': 'Interaktive Karte', 'kicker': 'Karten', 'text': 'Sechs hochauflösende Karten (Nautiloid bis Baldurs Tor) mit rund 3.800 Markern – Truhen, Wegpunkte, Händler, Geheimnisse, Seelenmünzen, Inspiration – auf Deutsch, filterbar und abhakbar, dazu die Fundorte aus dem Kodex.', 'url': 'karte.html'},
         {'id': 'sammeln', 'titel': 'Gegenstands-Checkliste', 'kicker': 'Checkliste', 'text': 'Über 700 empfehlenswerte Gegenstände nach Akt und Gebiet zum Abhaken – dazu Begleiter, Mietlinge und permanente Boni.', 'url': 'sammeln.html'},
         {'id': 'planer', 'titel': 'Build-Planer', 'kicker': 'Werkzeug', 'text': 'Klasse, Unterklasse, Volk, Hintergrund, Point-Buy (27 Punkte), +2/+1, Multiklasse bis Stufe 12 und Talente – mit TP, Übungsbonus und Rettungswürfen.', 'url': 'planer.html'},
+    ],
+    'bildkarten': [
+        {'id': 'nautiloid', 'name': 'Nautiloid'}, {'id': 'wildnis', 'name': 'Wildnis, Unterreich & Grymschmiede'},
+        {'id': 'rosenmorg', 'name': 'Gebirgspass & Kloster Rosenmorg'}, {'id': 'schattenlande', 'name': 'Schattenverfluchte Lande'},
+        {'id': 'rivington', 'name': 'Rivington & Wyrmfurt'}, {'id': 'stadt', 'name': 'Baldurs Tor'},
     ],
     'links': [
         ['Walkthrough-Planer (Lehoczky)', 'https://github.com/Lehoczky/baldurs-gate-3-walkthrough-planner'],
