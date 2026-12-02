@@ -1,0 +1,268 @@
+{
+"spiel": "wanted",
+"kategorien": [
+{
+"id": "durchgaenge",
+"name": "Durchgänge & Modi",
+"kurz": "D",
+"farbe": "#d6202a",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Die zwei Durchgänge und die drei Modus-Tricks.",
+"eintraege": [
+{
+"id": "d_att",
+"name": "Durchgang „Attentäter“",
+"ort": "Fertig ausgebildeter Attentäter (+ Leicht)",
+"hinweis": ""
+},
+{
+"id": "d_kil",
+"name": "Durchgang „The Killer“",
+"ort": "The Killer",
+"hinweis": ""
+},
+{
+"id": "d_nah",
+"name": "Nahkampfmodus (Trick)",
+"ort": "Butcher wäre stolz",
+"hinweis": ""
+},
+{
+"id": "d_kopf",
+"name": "Kopfschussmodus (Trick)",
+"ort": "Dr. Lobotomie",
+"hinweis": ""
+},
+{
+"id": "d_uhr",
+"name": "Gegen die Uhr – Platz 1",
+"ort": "Fang mich doch!",
+"hinweis": ""
+}
+]
+},
+{
+"id": "praemien",
+"name": "Prämiengegenstände je Akt",
+"kurz": "P",
+"farbe": "#e8b04a",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Abhaken, sobald alle Prämiengegenstände eines Akts gefunden sind (Video-Guides im trophies.de-Leitfaden).",
+"eintraege": [
+{
+"id": "pr_1",
+"name": "Akt 1: alle Prämiengegenstände",
+"ort": "Akt 1",
+"hinweis": ""
+},
+{
+"id": "pr_2",
+"name": "Akt 2: alle Prämiengegenstände",
+"ort": "Akt 2",
+"hinweis": ""
+},
+{
+"id": "pr_3",
+"name": "Akt 3: alle Prämiengegenstände",
+"ort": "Akt 3",
+"hinweis": ""
+},
+{
+"id": "pr_4",
+"name": "Akt 4: alle Prämiengegenstände",
+"ort": "Akt 4",
+"hinweis": ""
+},
+{
+"id": "pr_5",
+"name": "Akt 5: alle Prämiengegenstände",
+"ort": "Akt 5",
+"hinweis": "In Akt 5 zwei kurz hintereinander"
+},
+{
+"id": "pr_6",
+"name": "Akt 6: alle Prämiengegenstände",
+"ort": "Akt 6",
+"hinweis": ""
+},
+{
+"id": "pr_7",
+"name": "Akt 7: alle Prämiengegenstände",
+"ort": "Akt 7",
+"hinweis": ""
+},
+{
+"id": "pr_8",
+"name": "Akt 8: alle Prämiengegenstände",
+"ort": "Akt 8",
+"hinweis": ""
+},
+{
+"id": "pr_9",
+"name": "Akt 9: alle Prämiengegenstände",
+"ort": "Akt 9",
+"hinweis": ""
+}
+]
+},
+{
+"id": "ratten",
+"name": "Explosive Ratten je Akt",
+"kurz": "R",
+"farbe": "#ff4a3a",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Abhaken, sobald alle rot blinkenden Ratten eines Akts erledigt sind.",
+"eintraege": [
+{
+"id": "ra_1",
+"name": "Akt 1: alle Ratten",
+"ort": "Akt 1",
+"hinweis": ""
+},
+{
+"id": "ra_2",
+"name": "Akt 2: alle Ratten",
+"ort": "Akt 2",
+"hinweis": ""
+},
+{
+"id": "ra_3",
+"name": "Akt 3: alle Ratten",
+"ort": "Akt 3",
+"hinweis": ""
+},
+{
+"id": "ra_4",
+"name": "Akt 4: alle Ratten",
+"ort": "Akt 4",
+"hinweis": ""
+},
+{
+"id": "ra_5",
+"name": "Akt 5: alle Ratten",
+"ort": "Akt 5",
+"hinweis": ""
+},
+{
+"id": "ra_6",
+"name": "Akt 6: alle Ratten",
+"ort": "Akt 6",
+"hinweis": ""
+},
+{
+"id": "ra_7",
+"name": "Akt 7: alle Ratten",
+"ort": "Akt 7",
+"hinweis": ""
+},
+{
+"id": "ra_8",
+"name": "Akt 8: alle Ratten",
+"ort": "Akt 8",
+"hinweis": "Eine Ratte rechts in einer Mauernische"
+},
+{
+"id": "ra_9",
+"name": "Akt 9: alle Ratten",
+"ort": "Akt 9",
+"hinweis": ""
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Kill-Zähler",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#bbbbbb",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Stand selbst eintragen.",
+"eintraege": [
+{
+"id": "z_kurve",
+"name": "Kills mit Kurvenkugeln",
+"ziel": 100,
+"ort": "Kurvenkugelexperte",
+"hinweis": ""
+},
+{
+"id": "z_schrap",
+"name": "Kills mit explosiven Kugeln",
+"ziel": 80,
+"ort": "Schrapnellsturmexperte",
+"hinweis": ""
+},
+{
+"id": "z_nah",
+"name": "Nahkampf-Kills",
+"ziel": 15,
+"ort": "Ganz nah und persönlich",
+"hinweis": ""
+}
+]
+},
+{
+"id": "einzel",
+"name": "Einzelaufgaben",
+"kurz": "•",
+"farbe": "#f2e6d6",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Einmalige Ziele.",
+"eintraege": [
+{
+"id": "e_kathy",
+"name": "Kathy getötet (Akt 1)",
+"ort": "Mit Barry nicht zu vergleichen",
+"hinweis": ""
+},
+{
+"id": "e_janice",
+"name": "Janice getötet (Akt 5)",
+"ort": "Töte einen, rette tausend Donuts",
+"hinweis": ""
+},
+{
+"id": "e_zwei",
+"name": "2 Gegner mit einer Kurvenkugel",
+"ort": "Zwei sind immer besser als einer",
+"hinweis": ""
+},
+{
+"id": "e_drei",
+"name": "3 Gegner mit einer explosiven Kugel",
+"ort": "Gut, dass ich nicht da stand",
+"hinweis": ""
+},
+{
+"id": "e_eqm",
+"name": "3 Gegner in einer eQM-Zeitlupe",
+"ort": "Reflexe sind alles",
+"hinweis": ""
+},
+{
+"id": "e_russe",
+"name": "Russe mit Pekwarsky im Nahkampf (Akt 3, The Killer)",
+"ort": "Untergebene bestrafen",
+"hinweis": ""
+},
+{
+"id": "e_cross",
+"name": "Unsterblicher mit Cross (Akt 9, The Killer)",
+"ort": "Unter alten Freunden",
+"hinweis": "Code 01010100"
+},
+{
+"id": "e_arana",
+"name": "Araña mit Wesley ohne Anzug (Akt 7, The Killer)",
+"ort": "Herzensbrecher",
+"hinweis": "Code 01000011 – nicht in der deutschen Version"
+}
+]
+}
+]
+}

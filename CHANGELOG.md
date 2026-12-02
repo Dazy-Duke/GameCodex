@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.14.0 – 02.12.2026
+- Neues Spiel: Wanted: Weapons of Fate (PS3 EU/international und deutsche Version, Xbox 360, PC) – Infoseite im eigenen Design (Schwarz/Blutrot, Kurvenkugel-Linie, Schrift Oswald, OFL).
+- Platin-Leitfaden auf Deutsch: Roadmap in fünf Schritten inkl. der Abkürzungen für Nahkampf-, Kopfschuss- und Gegen-die-Uhr-Modus, Hinweise zu Binärcodes und Doppel-Platin, alle 51 Trophäen mit deutschem Namen, Beschreibung, Voraussetzungen und Tipps.
+- Platin-Checkliste: Durchgänge und Modi, Prämiengegenstände und explosive Ratten je Akt, Kill-Zähler und Einzelaufgaben.
+
 ## 1.13.0 – 02.12.2026
 - Neues Spiel: WET (PS3, Xbox 360) – Infoseite im Grindhouse-Design (Filmkorn, Rot/Gelb, Schrift Anton, OFL).
 - Platin-Leitfaden auf Deutsch: Roadmap in sechs Schritten, Hinweise und alle 41 Trophäen (deutsche PS3-Namen soweit bekannt, sonst englisch) mit Beschreibung, Voraussetzungen und Tipps.

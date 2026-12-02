@@ -1,0 +1,95 @@
+{
+ "id": "wanted",
+ "titel": "Wanted: Weapons of Fate",
+ "kurztitel": "Wanted",
+ "theme": "wanted",
+ "genre": "Third-Person-Shooter (Deckung, Kurvenkugeln)",
+ "entwickler": "GRIN · Publisher Warner Bros. Interactive",
+ "release": "2009",
+ "plattformen": [
+  "PS3",
+  "Xbox 360",
+  "PC"
+ ],
+ "beschreibung": "Die Fortsetzung zum Kinofilm „Wanted“: Wesley Gibson jagt in neun Akten die Bruderschaft der Killer – mit gekrümmten Kugeln, explosiven Schüssen, Deckungssprüngen in Zeitlupe und Rückblenden mit seinem Vater Cross.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   51,
+   "1 Platin · 2 Gold · 9 Silber · 39 Bronze"
+  ],
+  [
+   "Akte",
+   9
+  ],
+  [
+   "Durchgänge",
+   2,
+   "Attentäter + The Killer"
+  ],
+  [
+   "Verpassbar",
+   0
+  ],
+  [
+   "Online",
+   0
+  ]
+ ],
+ "hinweis": "Binärcodes (Cheats) sperren „Kurvenkugelexperte“ und „Schrapnellsturmexperte“ – erst danach eingeben. Den Code für „Herzensbrecher“ (Wesley ohne Anzug) gibt es laut trophies.de nicht in der deutschen Version.",
+ "cover": {
+  "igdb_suche": "Wanted: Weapons of Fate"
+ },
+ "igdb_suche": "Wanted: Weapons of Fate",
+ "versionen": [
+  {
+   "id": "ps3_eu",
+   "name": "PS3 (EU/international)",
+   "info": "51 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "ps3_de",
+   "name": "PS3 (deutsche Version)",
+   "info": "Eigene Trophäenliste – Doppel-Platin möglich",
+   "art": "platin"
+  },
+  {
+   "id": "x360",
+   "name": "Xbox 360",
+   "info": "Erfolge · 1000 G",
+   "art": "erfolge",
+   "gamerscore": 1000
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Platin-Leitfaden",
+   "kicker": "Leitfaden",
+   "text": "Deutscher Leitfaden mit Roadmap, allen 51 Trophäen samt Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Platin-Checkliste",
+   "kicker": "Checkliste",
+   "text": "Durchgänge und Modus-Tricks, Prämiengegenstände und Ratten je Akt, Kill-Zähler und Einzelaufgaben.",
+   "url": "sammeln.html"
+  }
+ ],
+ "links": [
+  [
+   "Trophäen-Leitfaden EU-Version (trophies.de)",
+   "https://www.trophies.de/forum/thema/2652-troph%C3%A4en-leitfaden-wanted-weapons-of-fate-eu-version/"
+  ],
+  [
+   "Trophy Guide (playstationtrophies.org)",
+   "https://www.playstationtrophies.org/game/wanted-weapons-of-fate/guide/"
+  ],
+  [
+   "Trophy Guide deutsche Version (playstationtrophies.org)",
+   "https://www.playstationtrophies.org/game/wanted-weapons-of-fate-german/guide/"
+  ]
+ ]
+}
