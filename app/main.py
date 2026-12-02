@@ -87,6 +87,11 @@ def cover_file(spiel, slot):
         p = COVERS / spiel / f'{slot}.{ext}'
         if p.exists():
             return p
+    if slot == 'haupt':  # mitgeliefertes Standard-Cover aus dem Repo (content/<spiel>/cover.jpg)
+        for ext in ('jpg', 'png', 'webp'):
+            p = CONTENT / spiel / f'cover.{ext}'
+            if p.exists():
+                return p
     return None
 
 

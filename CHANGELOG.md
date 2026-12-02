@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.14.3 – 02.12.2026
+- Cover für Wanted: Weapons of Fate und WET mitgeliefert.
+- Spiele können jetzt ein Standard-Cover im Inhaltspaket mitbringen (content/<spiel>/cover.jpg). Ein selbst gesetztes Cover hat weiterhin Vorrang; „Cover löschen“ führt zurück zum mitgelieferten.
+
 ## 1.14.2 – 02.12.2026
 - Checklisten (alle Spiele): Jeder Eintrag hat jetzt wie im Trophäenleitfaden „⬆ Video hochladen“ (eigenes Video, gespeichert in appdata unter videos/) und „+ Video-Link“ (YouTube wird direkt eingebettet, auch mit Startzeit).
 
