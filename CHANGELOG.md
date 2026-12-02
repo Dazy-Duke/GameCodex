@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.19.1 – 02.12.2026
+- Cover für Knights Contract mitgeliefert.
+
 ## 1.19.0 – 02.12.2026
 - Neues Spiel: Knights Contract (PS3, Xbox 360) – Infoseite im Hexenjagd-Design (Violett/Blutrot/Knochenweiß, Frakturschrift Pirata One, OFL).
 - Platin-Leitfaden auf Deutsch (trophies.de + playstationtrophies.org): Roadmap über drei Durchgänge, S-Rang-Bewertung samt Retry-Trick, Zauber-Empfehlungen für Hexentöter und alle 51 Trophäen mit deutschem und englischem Namen, Voraussetzungen und Tipps.
