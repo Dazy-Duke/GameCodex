@@ -20,7 +20,7 @@
     (sam.kategorien || []).forEach(function (k) {
       var es = k.eintraege.filter(function (e) { return e.marker; }); if (!es.length) return;
       groups.push({ id: 's_' + k.id, name: k.name, farbe: k.farbe || '#d4af5a', kurz: k.kurz || k.name[0] });
-      es.forEach(function (e) { items.push({ id: e.id, name: e.name, text: [e.ort, e.hinweis].filter(Boolean).join('\n'), meta: [e.kapitel ? 'Kapitel ' + e.kapitel : '', e.region || ''].filter(Boolean).join(' · '), grp: 's_' + k.id, src: 'sammeln', karte: e.karte || null, pos0: e.pos || null }); });
+      es.forEach(function (e) { items.push({ id: e.id, name: e.name, text: [e.ort, e.hinweis].filter(Boolean).join('\n'), meta: [e.kapitel ? 'Kapitel ' + e.kapitel : '', e.region || ''].filter(Boolean).join(' · '), grp: 's_' + k.id, src: 'sammeln', karte: e.karte || null, pos0: e.pos || null, link: e.link || null }); });
     });
     groups.push({ id: 'eigene', name: 'Eigene Marker', farbe: '#7cc4ff', kurz: '★' });
     var o = own.all(); Object.keys(o).forEach(function (id) { items.push({ id: id, name: o[id].name, text: o[id].text || '', meta: '', grp: 'eigene', src: 'karte', eigen: true }); });
@@ -87,7 +87,8 @@
     var div = document.createElement('div');
     div.innerHTML = '<h3>' + esc(it.name) + '</h3>' + (it.meta ? '<div class="mx-muted" style="font-size:13px">' + esc(it.meta) + '</div>' : '') +
       (it.text ? '<p style="margin:8px 0;white-space:pre-line">' + esc(it.text) + '</p>' : '') +
-      (!pos.get(it.id) && it.pos0 ? '<p class="mx-muted" style="font-size:12px;margin:4px 0">Ungefähre Position aus Leitfaden-Karten – bei Bedarf verschieben.</p>' : '') +
+      ((it.link || []).map(function (l) { return /^Foto/.test(l[0]) ? '<a href="' + esc(l[1]) + '" target="_blank" rel="noopener"><img src="' + esc(l[1]) + '" alt="" loading="lazy" style="width:100%;max-width:320px;border-radius:6px;margin:4px 0;display:block" onerror="this.remove()"></a>' : '<p style="margin:4px 0"><a href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + ' ↗</a></p>'; }).join('')) +
+      (!pos.get(it.id) && it.pos0 && !it.pos0.genau ? '<p class="mx-muted" style="font-size:12px;margin:4px 0">Ungefähre Position aus Leitfaden-Karten – bei Bedarf verschieben.</p>' : '') +
       '<div class="mx-row" style="margin-top:8px"><button class="btn gold" data-a="d">' + (d ? 'Als offen markieren' : (it.src === 'sammeln' ? 'Gefunden' : 'Besucht')) + '</button><button class="btn" data-a="m">Verschieben</button><button class="btn" data-a="x">' + (it.eigen ? 'Löschen' : 'Position entfernen') + '</button></div>';
     div.querySelector('[data-a=d]').onclick = function () { toggleDone(it); map.closePopup(); };
     div.querySelector('[data-a=m]').onclick = function () { map.closePopup(); startPlace(it); };

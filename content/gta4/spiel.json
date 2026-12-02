@@ -1,0 +1,140 @@
+{
+ "id": "gta4",
+ "titel": "Grand Theft Auto IV",
+ "kurztitel": "GTA IV",
+ "theme": "gta4",
+ "genre": "Action-Adventure (Open World)",
+ "entwickler": "Rockstar North · Rockstar Games",
+ "release": "29.04.2008 (PS3/Xbox 360) · PC 02.12.2008 · Episodes from Liberty City 2009/2010",
+ "plattformen": [
+  "PS3",
+  "Xbox 360",
+  "PC",
+  "Xbox One/Series (Abwärtskompatibilität)"
+ ],
+ "dlc": [
+  "The Lost and Damned",
+  "The Ballad of Gay Tony"
+ ],
+ "beschreibung": "Niko Bellic kommt aus Osteuropa nach Liberty City, um bei seinem Cousin Roman den amerikanischen Traum zu leben – und um einen alten Verrat zu rächen. Statt Villen und Sportwagen warten Schulden, Kredithaie, russische Mafia und irische Gangster. Zwischen Broker, Algonquin und Alderney entscheidet Niko am Ende zwischen Geld und Rache.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   51,
+   "1 Platin · 3 Gold · 5 Silber · 42 Bronze"
+  ],
+  [
+   "Online",
+   10,
+   "Mehrspieler-Trophäen"
+  ],
+  [
+   "Verpassbar",
+   2,
+   "Zeitraffer, Mr. Bellics Chauffeur"
+  ],
+  [
+   "Tauben",
+   200,
+   "plus 50 Stunt-Sprünge"
+  ],
+  [
+   "Missionen",
+   88,
+   "zwei Enden"
+  ]
+ ],
+ "hinweis": "Zwei Trophäen sind verpassbar: „Liberty City-Zeitraffer“ (Story unter 30 Stunden) und „Mr. Bellics Chauffeur“ (Romans Taxi vor dem Finale freischalten). Cheats sperren einige Trophäen für die laufende Sitzung – siehe Cheat-Liste. Für die zehn Online-Trophäen hilft ein Boosting-Partner in privaten Spielen.",
+ "cover": {
+  "steam_appid": 12210,
+  "igdb_suche": "Grand Theft Auto IV"
+ },
+ "igdb_suche": "Grand Theft Auto IV",
+ "versionen": [
+  {
+   "id": "ps3",
+   "name": "PS3",
+   "info": "Eigene Trophäenliste · 51 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "x360",
+   "name": "Xbox 360 / Xbox One / Series",
+   "info": "Erfolge · 1000 G (abwärtskompatibel)",
+   "art": "erfolge",
+   "gamerscore": 1000
+  },
+  {
+   "id": "pc",
+   "name": "PC (Complete Edition)",
+   "info": "Steam-Erfolge",
+   "art": "erfolge"
+  }
+ ],
+ "bildkarten": [
+  {
+   "id": "liberty_city",
+   "name": "Liberty City",
+   "anleitung": "Spielkarte von Liberty City mit allen Tauben, Stunt-Sprüngen, Brücken, Autodiebstählen, Zufallsbegegnungen und Möwen."
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Trophäenleitfaden",
+   "kicker": "Leitfaden",
+   "text": "Alle 51 Trophäen mit Roadmap und Tipps auf Deutsch – Fortschritt automatisch aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "karte",
+   "titel": "Interaktive Karte",
+   "kicker": "Karte",
+   "text": "Liberty City mit 200 Tauben (mit Fotos), 50 Stunt-Sprüngen, 14 Brücken, 30 Autodiebstählen, 22 Zufallsbegegnungen, Gondeln und 100 Möwen der Episoden – abhakbar.",
+   "url": "karte.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Sammelobjekte & 100 %",
+   "kicker": "Checkliste",
+   "text": "Alle Sammelobjekte zum Abhaken plus Zähler für Most Wanted, Bürgerwehr, Exporte, Attentate, Rennen und Minispiele.",
+   "url": "sammeln.html"
+  },
+  {
+   "id": "loesung",
+   "titel": "Story-Missionen",
+   "kicker": "Lösungsweg",
+   "text": "Alle 88 Missionen in Reihenfolge zum Abhaken – mit Hinweisen zu verpassbaren Momenten und beiden Enden.",
+   "url": "loesung.html"
+  },
+  {
+   "id": "cheats",
+   "titel": "Cheats",
+   "kicker": "Handy-Nummern",
+   "text": "Alle Handy-Cheats für GTA IV, The Lost and Damned und The Ballad of Gay Tony – mit den Trophäen, die sie sperren.",
+   "url": "cheats.html"
+  }
+ ],
+ "links": [
+  [
+   "Interaktive Karte (jeanropke)",
+   "https://jeanropke.github.io/GTAIVMap/"
+  ],
+  [
+   "Trophäen-Leitfaden (trophies.de)",
+   "https://www.trophies.de/forum/thema/1206-troph%C3%A4en-leitfaden-grand-theft-auto-iv/"
+  ],
+  [
+   "100 %-Checkliste (gtabase)",
+   "https://gtabase.com/grand-theft-auto-iv/gta-4-100-completion-guide-checklist"
+  ],
+  [
+   "Missionen (gtabase)",
+   "https://www.gtabase.com/grand-theft-auto-iv/story-missions-iv"
+  ],
+  [
+   "GTA Wiki",
+   "https://gta.wiki/w/100%25_Completion_in_GTA_IV"
+  ]
+ ]
+}

@@ -144,6 +144,7 @@
       var tags = [];
       tags.push(xb ? '<span class="tier gs">' + GC.gicon(16) + (t.gs ? t.gs + ' G' : 'Erfolg') + '</span>' : '<span class="tier ' + t.stufe + '">' + GC.ticon(t.stufe, 16) + STUFEN[t.stufe] + '</span>');
       if (t.verpassbar) tags.push('<span class="tag warn">Verpassbar</span>');
+      if (t.online) tags.push('<span class="tag">Online</span>');
       if (t.geheim) tags.push('<span class="tag">Geheim</span>');
       if (t.kategorie) tags.push('<span class="tag">' + esc(t.kategorie) + '</span>');
       if ((G.gruppen || []).length > 1) tags.push('<span class="tag">' + esc(gname[t.gruppe || 'haupt'] || '') + '</span>');

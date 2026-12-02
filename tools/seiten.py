@@ -63,4 +63,10 @@ if __name__ == '__main__':
     (b3 / 'planer.html').write_text(page('baldurs_gate_3', 'baldur3.css', 'Build-Planer', "Baldur's Gate 3", '<main class="mx-main" id="pl"><div class="mx-panel mx-muted">Lade Build-Planer …</div></main>', '<script src="planer.js"></script>', k3), 'utf-8')
     (b3 / 'karte.html').write_text(page('baldurs_gate_3', 'baldur3.css', 'Interaktive Karte', "Baldur's Gate 3", '<div class="bk"><aside class="bk-side" id="bkSide"></aside><div id="bkMap" style="position:relative"></div></div>',
         '<script src="/shared/lib/leaflet.js"></script>\n<script src="karte.js"></script>', '<link rel="stylesheet" href="/shared/lib/leaflet.css">\n' + k3).replace('<footer class="w-foot"><span>Copyright (c) 2026 by: Sascha Pick</span><span>GameCodex</span></footer>\n', ''), 'utf-8')
+    g4 = B / 'gta4'; g4.mkdir(exist_ok=True)
+    (g4 / 'trophaeen.html').write_text(leitfaden('gta4', 'gta4.css', 'GTA IV'), 'utf-8')
+    (g4 / 'sammeln.html').write_text(sammeln('gta4', 'gta4.css', 'GTA IV').replace('Sammelobjekte', 'Sammelobjekte &amp; 100 %'), 'utf-8')
+    (g4 / 'loesung.html').write_text(sammeln('gta4', 'gta4.css', 'GTA IV').replace('Sammelobjekte', 'Story-Missionen').replace('<script src="/shared/sammeln.js">', '<script>window.GC_SAMMEL_DATEI = "loesung";</script>\n<script src="/shared/sammeln.js">'), 'utf-8')
+    (g4 / 'karte.html').write_text(bildkarte('gta4', 'gta4.css', 'GTA IV'), 'utf-8')
+    (g4 / 'cheats.html').write_text(page('gta4', 'gta4.css', 'Cheats', 'GTA IV', '<main class="mx-main" id="ch"><div class="mx-panel mx-muted">Lade Cheats …</div></main>', '<script src="cheats.js"></script>'), 'utf-8')
     print('Seiten erzeugt')

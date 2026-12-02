@@ -1,0 +1,56 @@
+@font-face{font-family:BarlowC;font-weight:600;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:BarlowC;font-weight:800;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Barlow;font-weight:400;src:url(fonts/barlow-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Barlow;font-weight:500;src:url(fonts/barlow-latin-500-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(fonts/barlow-latin-600-normal.woff2) format('woff2');font-display:swap}
+:root{--head:BarlowC,Barlow,sans-serif;--bg:#0c0d0f;--panel:#141619;--card:#191c20;--card2:#22262b;--line:#2f343a;--line2:#23272c;--text:#e9eaec;--muted:#9aa1a9;--gold:#f2b632;--gold2:#ffd36a;--gold3:#8f6a1a;--gold-ink:#141007;--warn:#f0a030;--blau:#6fb7e9}
+*{box-sizing:border-box}
+html,body{font-variant-numeric:lining-nums;margin:0;background:var(--bg);color:var(--text);font-family:Barlow,sans-serif;font-size:16px}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--gold);text-decoration:none}
+.w-top{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 32px;border-bottom:1px solid var(--line);background:var(--panel)}
+.w-top h1{margin:0;font-family:var(--head);font-weight:600;font-size:22px}
+.back{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 14px;border-radius:10px;border:1px solid var(--line);color:var(--text)}
+.back:hover{border-color:#4a4f56}
+.crumb{color:var(--muted)}
+.sp{flex:1}
+.btn{height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--gold-ink);font-weight:600}
+.btn:disabled{opacity:.5;cursor:default}
+.chip{height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{background:var(--gold);color:var(--gold-ink);border-color:var(--gold);font-weight:600}
+.chip small{opacity:.8}
+.w-foot{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding:16px 32px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+dialog{background:var(--panel);color:var(--text);border:1px solid #3a3f45;border-radius:14px;max-width:min(920px,94vw);width:100%}
+dialog::backdrop{background:#000b}
+dialog h2{font-family:var(--head);font-weight:600;margin:0 0 8px}
+.gc-toast{position:fixed;right:24px;bottom:24px;z-index:99999;background:#23262a;border:1px solid var(--line);padding:12px 16px;border-radius:10px;box-shadow:0 10px 30px #0008;transition:opacity .5s}
+.gc-toast.err{border-color:#a3424a}.gc-toast.out{opacity:0}
+.bar{height:9px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+
+
+
+/* ============ GTA IV – Liberty City: Asphalt, Taxi-Gelb, Skyline ============ */
+body{background:radial-gradient(1000px 500px at 80% -10%,#2a3442aa,transparent 60%),radial-gradient(900px 500px at 0% 100%,#3a2a0f55,transparent 60%),var(--bg);background-attachment:fixed}
+::selection{background:#f2b63288;color:#000}
+.w-top{position:relative;min-height:80px;border-bottom:0;background:linear-gradient(180deg,#0a0b0d,#15181c);box-shadow:0 6px 20px #000a}
+.w-top::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;background:repeating-linear-gradient(90deg,var(--gold) 0 26px,#111 26px 34px)}
+.w-top .crumb{font-family:var(--head);font-weight:800;font-size:26px;letter-spacing:1px;text-transform:uppercase;color:#fff}
+.back,.btn,.chip{font-family:var(--head);font-weight:600;letter-spacing:.6px;text-transform:uppercase;border-radius:3px}
+.back{border:1px solid #3a4048;background:#16191d;color:#fff}.back:hover{border-color:var(--gold);color:var(--gold)}
+.chip[aria-pressed=true],.btn.gold{background:var(--gold);color:#111;border-color:var(--gold)}
+.mx-h,h1,h2,h3,.s,.t,dialog h2{font-family:var(--head)!important;font-weight:800!important;text-transform:uppercase;letter-spacing:.8px;color:#fff}
+.mx-h{font-size:28px}
+.mx-panel,.co-it,.mod,.ver,.bk-side,dialog{border-radius:4px!important;border-color:#2c3137!important;background:linear-gradient(180deg,#191c20,#141619)!important}
+.mod{border-left:4px solid var(--gold)!important}.mod:hover{border-color:var(--gold)!important;transform:translateY(-2px)}
+.mod .k{color:var(--blau)!important;letter-spacing:2px}
+.mx-stat b{font-family:var(--head);font-weight:800;color:var(--gold)}
+.w-foot{font-family:var(--head);letter-spacing:.5px;text-transform:uppercase;color:var(--muted)}
+.mx-bar i,.bar i{background:linear-gradient(90deg,var(--blau),var(--gold))}
+.leaflet-container{background:#0c0d0f!important}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#1b1e22!important;color:var(--text)!important;border-radius:4px!important;border:1px solid #2f343a}
+.leaflet-popup-content-wrapper a{color:var(--gold)}
+/* Cheats */
+.ch-t{width:100%;border-collapse:collapse;font-size:15px}.ch-t th{text-align:left;color:var(--muted);font-weight:500;padding:6px 10px;border-bottom:1px solid var(--line)}
+.ch-t td{padding:8px 10px;border-bottom:1px solid var(--line2)}.ch-n{font-family:var(--head);font-weight:800;font-size:20px;color:var(--gold);letter-spacing:1px;white-space:nowrap}
+.ch-b{color:#ff8a7a;font-size:13px}

@@ -1,0 +1,181 @@
+{
+ "hinweis": "Cheats gibst du über Nicos Handy ein (nach der zweiten Mission): Handy öffnen, Nummernfeld aufrufen, Nummer wählen. Einige Cheats sperren Trophäen für die laufende Sitzung – ohne Speichern neu laden, dann sind sie wieder möglich.",
+ "gruppen": [
+  {
+   "name": "GTA IV – Gesundheit, Waffen, Fahndung",
+   "cheats": [
+    [
+     "362-555-0100",
+     "Volle Gesundheit und Panzerung",
+     "Säubere die Straßen, Finish Him, Einmannarmee, Freie Bahn"
+    ],
+    [
+     "482-555-0100",
+     "Gesundheit, Panzerung und Munition",
+     "sperrt Trophäen"
+    ],
+    [
+     "486-555-0150",
+     "Waffenset 1 (einfach)",
+     "Säubere die Straßen"
+    ],
+    [
+     "486-555-0100",
+     "Waffenset 2 (fortgeschritten)",
+     "Säubere die Straßen"
+    ],
+    [
+     "267-555-0100",
+     "Fahndungslevel entfernen",
+     "Einmannarmee, Freie Bahn"
+    ],
+    [
+     "267-555-0150",
+     "Fahndungslevel erhöhen",
+     ""
+    ],
+    [
+     "468-555-0100",
+     "Wetter wechseln",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "GTA IV – Fahrzeuge",
+   "cheats": [
+    [
+     "227-555-0142",
+     "Cognoscenti",
+     ""
+    ],
+    [
+     "227-555-0175",
+     "Comet",
+     ""
+    ],
+    [
+     "227-555-0100",
+     "FIB Buffalo",
+     ""
+    ],
+    [
+     "227-555-0168",
+     "Super GT",
+     ""
+    ],
+    [
+     "227-555-0147",
+     "Turismo",
+     ""
+    ],
+    [
+     "625-555-0100",
+     "NRG-900 (Motorrad)",
+     ""
+    ],
+    [
+     "625-555-0150",
+     "Sanchez (Motorrad)",
+     ""
+    ],
+    [
+     "359-555-0100",
+     "Annihilator (Hubschrauber)",
+     "Einmannarmee, Freie Bahn"
+    ],
+    [
+     "938-555-0100",
+     "Jetmax (Boot)",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "The Lost and Damned",
+   "cheats": [
+    [
+     "245-555-0125",
+     "Double T Custom",
+     ""
+    ],
+    [
+     "245-555-0199",
+     "Hakuchou Custom",
+     ""
+    ],
+    [
+     "245-555-0150",
+     "Hexer",
+     ""
+    ],
+    [
+     "245-555-0100",
+     "Innovation",
+     ""
+    ],
+    [
+     "826-555-0150",
+     "Gang Burrito",
+     ""
+    ],
+    [
+     "826-555-0100",
+     "Slamvan",
+     ""
+    ]
+   ]
+  },
+  {
+   "name": "The Ballad of Gay Tony",
+   "cheats": [
+    [
+     "486-555-2526",
+     "Explosive Scharfschützenmunition",
+     ""
+    ],
+    [
+     "276-555-2666",
+     "Superschlag",
+     ""
+    ],
+    [
+     "359-555-7272",
+     "Fallschirm",
+     ""
+    ],
+    [
+     "272-555-8265",
+     "APC (Panzer)",
+     ""
+    ],
+    [
+     "227-555-9666",
+     "Bullet GT",
+     ""
+    ],
+    [
+     "625-555-0200",
+     "Akuma (Motorrad)",
+     ""
+    ],
+    [
+     "625-555-3273",
+     "Vader (Motorrad)",
+     ""
+    ],
+    [
+     "359-555-2899",
+     "Buzzard (Hubschrauber)",
+     "Einmannarmee, Freie Bahn"
+    ],
+    [
+     "938-555-0150",
+     "Floater (Boot)",
+     ""
+    ]
+   ]
+  }
+ ],
+ "quelle": "gtabase.com, giga.de, mein-mmo.de"
+}

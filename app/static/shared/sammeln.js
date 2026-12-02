@@ -49,7 +49,7 @@
       a.innerHTML = (e.sprite && GC.sprite ? GC.sprite(e.sprite, e.sprite.px || 48, e.sprite.rund) : e.bild ? '<img class="co-bild' + (e.rund ? ' rund' : '') + '" src="' + esc(e.bild) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">' : '<span class="tbadge" style="background:var(--card2);color:var(--gold);width:38px;height:38px;font-size:14px">' + (e.nr || i + 1) + '</span>') +
         '<div><div class="t">' + esc(e.name) + '</div>' + (meta ? '<div class="mx-muted" style="font-size:13px;margin-top:2px">' + esc(meta) + '</div>' : '') +
         (e.ort ? '<div class="o">' + esc(e.ort) + '</div>' : '') + (e.hinweis ? '<div class="h">' + esc(e.hinweis) + '</div>' : '') +
-        (mapLink ? '<div style="margin-top:8px">' + mapLink + '</div>' : '') + '</div>' + right;
+        ((mapLink || (e.link && e.link.length)) ? '<div class="co-links" style="margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;align-items:center">' + mapLink + (e.link || []).map(function (l) { return '<a class="lk" href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + ' ↗</a>'; }).join('') + '</div>' : '') + '</div>' + right;
       if (k.typ === 'zaehler') {
         var bs = a.querySelectorAll('.cnt button');
         bs[0].onclick = function () { have.set(e.id, Math.max(0, (have.get(e.id) || 0) - 1) || null); render(); };

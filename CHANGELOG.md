@@ -1,5 +1,13 @@
 # Änderungen
 
+## 1.9.0 – 02.12.2026
+- Neues Spiel: Grand Theft Auto IV – Infoseite (PS3, Xbox 360/One/Series, PC) im eigenen Liberty-City-Design (Asphalt, Taxi-Gelb, Schrift Barlow Condensed, OFL) mit nützlichen Links.
+- Trophäenleitfaden mit allen 51 Trophäen (deutsche Namen nach trophies.de, Tipps auf Deutsch, Online- und verpassbare Trophäen markiert) und Roadmap.
+- Interaktive Karte von Liberty City mit 200 Tauben (mit Foto der Fundstelle), 50 Stunt-Sprüngen, 14 Brücken, 30 Autodiebstählen für Stevie, 22 Zufallsbegegnungen, Fensterputzer-Gondeln sowie je 50 Möwen aus The Lost and Damned und The Ballad of Gay Tony – alles abhakbar.
+- Checklisten „Sammelobjekte & 100 %“ mit Zählern für Most Wanted, Bürgerwehr, Drogenlieferungen, Rennen, Exporte, Attentate, Kurier und Minispiele sowie „Story-Missionen“ (alle 88 Missionen, beide Enden).
+- Neue Seite „Cheats“: alle Handy-Nummern für GTA IV und beide Episoden mit den Trophäen, die sie sperren.
+- Allgemein: Checklisten-Einträge können Links (z. B. Fotos, Videos) tragen; Kartenpopups zeigen Fotos direkt an; Trophäen können als „Online“ markiert werden.
+
 ## 1.8.0 – 02.12.2026
 - Baldur's Gate 3: neue interaktive Karte mit sechs hochauflösenden Karten (Nautiloid, Wildnis/Unterreich/Grymschmiede, Gebirgspass & Kloster Rosenmorg, Schattenverfluchte Lande, Rivington & Wyrmfurt, Baldurs Tor – bis 20.224 Pixel breit).
 - Rund 3.800 Marker auf Deutsch in 39 Kategorien (Truhen, Wegpunkte, Übergänge, Händler, Geheimnisse, Seelenmünzen, Kaulquappen, einzigartige Ausrüstung, Inspiration, Quests …) mit Beschreibung, Verweisen zwischen Markern, Filtern, Suche und „erledigt“-Markierung.

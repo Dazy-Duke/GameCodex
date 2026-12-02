@@ -653,7 +653,7 @@ def psn_icon(stufe: str, groesse: int = 128):
 
 
 BILDCACHE = DATA / 'bildcache'
-BILD_HOSTS = {'bg3.wiki'}
+BILD_HOSTS = {'bg3.wiki', 'media.gtanet.com'}
 _BILD_TYPEN = {b'\x89PNG': 'image/png', b'RIFF': 'image/webp', b'\xff\xd8\xff': 'image/jpeg', b'GIF8': 'image/gif'}
 
 
@@ -661,7 +661,7 @@ _BILD_TYPEN = {b'\x89PNG': 'image/png', b'RIFF': 'image/webp', b'\xff\xd8\xff': 
 def bildcache(u: str):
     """Bilder aus erlaubten Wikis (z. B. bg3.wiki) – einmal geladen, dann dauerhaft aus appdata."""
     p = urllib.parse.urlparse(u)
-    if p.scheme != 'https' or p.hostname not in BILD_HOSTS or '/w/images/' not in p.path:
+    if p.scheme != 'https' or p.hostname not in BILD_HOSTS or not ('/w/images/' in p.path or p.hostname == 'media.gtanet.com'):
         raise HTTPException(400, 'Quelle nicht erlaubt')
     import hashlib
     f = BILDCACHE / (hashlib.sha1(u.encode()).hexdigest() + '.bin')
