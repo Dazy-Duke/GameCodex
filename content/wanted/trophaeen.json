@@ -38,7 +38,7 @@
   "Schwierigkeitsgrade: Leicht, Attentäter, The Killer. „The Killer“ wird durch das Beenden auf „Attentäter“ freigeschaltet.",
   "Achtung: Binärcodes (Cheats) sperren laut trophies.de „Kurvenkugelexperte“ und „Schrapnellsturmexperte“ – Codes erst eingeben, wenn beide Trophäen da sind.",
   "Doppel-Platin ist möglich: Es gibt eine deutsche und eine internationale (EU-)Trophäenliste. In der deutschen Version funktioniert der Code für Wesley ohne Anzug (Herzensbrecher) laut trophies.de nicht.",
-  "Akte lassen sich nach Abschluss einzeln wählen – Sammelobjekte und Ratten können nachgeholt werden."
+  "Akte lassen sich nach Abschluss einzeln wählen; Sammelobjekte bleiben gespeichert und können per Kapitelwahl nachgeholt werden."
  ],
  "trophaeen": [
   {
@@ -495,7 +495,7 @@
    "gs": null,
    "beschreibung": "Finde alle Prämiengegenstände.",
    "voraussetzung": "Keine – Akte sind nach Abschluss einzeln wählbar.",
-   "tipp": "Die Gegenstände liegen in allen Akten. Am besten im ersten Durchgang mit Video-Guide pro Akt sammeln (Links im trophies.de-Leitfaden, deutscher Text-Guide auf easyguide.de). In Akt 5 liegen zwei Gegenstände kurz hintereinander. Fortschritt pro Akt in der Checkliste abhaken.",
+   "tipp": "Es gibt 62 Prämiengegenstände (40 Konzeptzeichnungen, 11 Bilder, 4 Poster, 4 Team-Zitate, 3 Videos), verteilt auf alle neun Akte (Akt 4 hat nur einen). Sie schweben als leuchtende Zettel und werden sofort gespeichert – auch über Durchgänge und Kapitelwahl hinweg. Alle Fundorte mit Videozeit stehen in der Platin-Checkliste. Achtung bei Akt 3 Nr. 2 und Akt 6 Nr. 1–2: Dort gibt es keinen Rückweg, wenn du zu früh weitergehst bzw. den letzten Gegner tötest.",
    "kategorie": "Sammelobjekte",
    "gruppe": "haupt",
    "verpassbar": false,
@@ -537,7 +537,7 @@
    "gs": null,
    "beschreibung": "Töte eine explosive Ratte.",
    "voraussetzung": "Keine.",
-   "tipp": "Kommt mit der ersten Ratte. Eine leichte: In Akt 8 rechts in einer Mauernische, sie blinkt rot.",
+   "tipp": "Kommt mit der ersten Ratte – die erste gibt es schon in Akt 1 direkt nach der Zeitlupen-Sequenz links in der Ecke.",
    "kategorie": "Sammelobjekte",
    "gruppe": "haupt",
    "verpassbar": false,
@@ -551,7 +551,7 @@
    "gs": null,
    "beschreibung": "Töte alle explosiven Ratten.",
    "voraussetzung": "Keine – Akte einzeln wählbar.",
-   "tipp": "Die rot blinkenden Ratten verstecken sich in allen Akten. Mit Video-Guide pro Akt abarbeiten (Links im trophies.de-Leitfaden) und in der Checkliste abhaken.",
+   "tipp": "Sechs rot blinkende Ratten in den Akten 1, 3, 5, 7, 8 und 9 – alle Fundorte mit Videozeit in der Platin-Checkliste.",
    "kategorie": "Sammelobjekte",
    "gruppe": "haupt",
    "verpassbar": false,

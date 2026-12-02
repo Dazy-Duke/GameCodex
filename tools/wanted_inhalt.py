@@ -4,7 +4,9 @@ Eigener deutscher Platin-Leitfaden. Trophäennamen deutsch (trophies.de, EU-Vers
 Grundlagen (eigene Worte): trophies.de-Leitfaden Thema 2652 (EU-Version), englische Trophäenliste (StrategyWiki).
 Die playstationtrophies.org-Guides waren beim Erstellen nicht abrufbar. Alles ohne Gewähr. Copyright (c) 2026 by: Sascha Pick
 """
-import json, pathlib
+import json, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import wanted_sammeln as WS
 
 HIER = pathlib.Path(__file__).resolve().parent
 OUT = HIER.parent / 'content' / 'wanted'
@@ -37,16 +39,17 @@ for d, de_d, en_d in [('leicht', 'Leicht', 'Easy'), ('attentaeter', 'Attentäter
 T += [
     ('Sammelwütig', 'Collector Nerd', 'bronze', 'Finde 10 Prämiengegenstände.', 'Keine.', 'Kommt beim Sammeln für „Alles gehortet“ nebenbei.', 'Sammelobjekte'),
     ('Alles gehortet', 'Compulsive Hoarder', 'bronze', 'Finde alle Prämiengegenstände.', 'Keine – Akte sind nach Abschluss einzeln wählbar.',
-     'Die Gegenstände liegen in allen Akten. Am besten im ersten Durchgang mit Video-Guide pro Akt sammeln (Links im trophies.de-Leitfaden, deutscher Text-Guide auf easyguide.de). '
-     'In Akt 5 liegen zwei Gegenstände kurz hintereinander. Fortschritt pro Akt in der Checkliste abhaken.', 'Sammelobjekte'),
+     'Es gibt 62 Prämiengegenstände (40 Konzeptzeichnungen, 11 Bilder, 4 Poster, 4 Team-Zitate, 3 Videos), verteilt auf alle neun Akte (Akt 4 hat nur einen). '
+     'Sie schweben als leuchtende Zettel und werden sofort gespeichert – auch über Durchgänge und Kapitelwahl hinweg. Alle Fundorte mit Videozeit stehen in der Platin-Checkliste. '
+     'Achtung bei Akt 3 Nr. 2 und Akt 6 Nr. 1–2: Dort gibt es keinen Rückweg, wenn du zu früh weitergehst bzw. den letzten Gegner tötest.', 'Sammelobjekte'),
     ('Mit Barry nicht zu vergleichen', 'Half the man Barry is', 'bronze', 'Töte Kathy, deine Ex-Freundin.', 'Akt 1.',
      'Im ersten Level vor dem Kampf gegen den SWAT-Anführer: Kathy steht im rechten von zwei Fenstern – auf sie schießen.', 'Sonstiges'),
     ('Töte einen, rette tausend Donuts', 'Kill One, Save a Thousand Donuts', 'bronze', 'Töte Janice, deine Ex-Chefin.', 'Akt 5.',
      'In Akt 5 die Treppe mit dem Glasgeländer hochgehen, zur gegenüberliegenden Seite zielen und auf die markierte Stelle am rechten Schreibtisch schießen.', 'Sonstiges'),
     ('Bumm!', 'Boom!', 'bronze', 'Töte eine explosive Ratte.', 'Keine.',
-     'Kommt mit der ersten Ratte. Eine leichte: In Akt 8 rechts in einer Mauernische, sie blinkt rot.', 'Sammelobjekte'),
+     'Kommt mit der ersten Ratte – die erste gibt es schon in Akt 1 direkt nach der Zeitlupen-Sequenz links in der Ecke.', 'Sammelobjekte'),
     ('Schädlingseliminator', 'Pest Exterminator', 'silber', 'Töte alle explosiven Ratten.', 'Keine – Akte einzeln wählbar.',
-     'Die rot blinkenden Ratten verstecken sich in allen Akten. Mit Video-Guide pro Akt abarbeiten (Links im trophies.de-Leitfaden) und in der Checkliste abhaken.', 'Sammelobjekte'),
+     'Sechs rot blinkende Ratten in den Akten 1, 3, 5, 7, 8 und 9 – alle Fundorte mit Videozeit in der Platin-Checkliste.', 'Sammelobjekte'),
     ('Kurvenkugellehrling', 'Bullet Curving Trainee', 'bronze', 'Töte 10 Gegner mit Kurvenkugeln.', 'Kurvenkugel freigeschaltet (Story).', 'Kommt nebenbei. ' + CODE, 'Kampf'),
     ('Kurvenkugelexperte', 'Bullet Curving Expert', 'silber', 'Töte 100 Gegner mit Kurvenkugeln.', 'Kurvenkugel; keine Binärcodes aktiv.',
      'Kurvenkugeln konsequent nutzen, sobald die Adrenalinleiste es erlaubt – sie zählen über alle Durchgänge. ' + CODE, 'Kampf'),
@@ -102,12 +105,25 @@ HINWEISE = [
     'Schwierigkeitsgrade: Leicht, Attentäter, The Killer. „The Killer“ wird durch das Beenden auf „Attentäter“ freigeschaltet.',
     CODE,
     'Doppel-Platin ist möglich: Es gibt eine deutsche und eine internationale (EU-)Trophäenliste. In der deutschen Version funktioniert der Code für Wesley ohne Anzug (Herzensbrecher) laut trophies.de nicht.',
-    'Akte lassen sich nach Abschluss einzeln wählen – Sammelobjekte und Ratten können nachgeholt werden.',
+    'Akte lassen sich nach Abschluss einzeln wählen; Sammelobjekte bleiben gespeichert und können per Kapitelwahl nachgeholt werden.',
 ]
 json.dump({'spiel': 'wanted', 'psn_suche': 'Wanted: Weapons of Fate', 'forum_url': FORUM, 'standard_version': 'ps3_eu',
            'zusammenfassung': f"{len(TR)} Trophäen · 1 Platin · {z['gold']} Gold · {z['silber']} Silber · {z['bronze']} Bronze · offline · 2 Durchgänge",
            'gruppen': [{'id': 'haupt', 'name': 'Hauptspiel', 'psn': 'default'}], 'roadmap': ROADMAP, 'hinweise': HINWEISE, 'trophaeen': TR},
           open(OUT / 'trophaeen.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+AKT = {a: (t, y) for a, t, y in WS.AKTE}
+NR = {}
+
+
+def obj(i, o):
+    akt, typ, zeit, ort, warn = o
+    NR[akt] = NR.get(akt, 0) + 1
+    m, sek = zeit.split(':')
+    return {'id': f'so_{akt}_{NR[akt]:02d}', 'nr': NR[akt], 'name': f'Akt {akt} · Nr. {NR[akt]} – {typ}', 'region': f'Akt {akt}: {AKT[akt][0]}', 'ort': ort,
+            'hinweis': ('⚠ ' + warn) if warn else '',
+            'link': [[f'Video Akt {akt} ({zeit})', f'https://www.youtube.com/watch?v={AKT[akt][1]}&t={int(m) * 60 + int(sek)}s']]}
+
 
 KAT = [
     {'id': 'durchgaenge', 'name': 'Durchgänge & Modi', 'kurz': 'D', 'farbe': '#d6202a', 'trophaee': None, 'quelle': 'eigener Leitfaden',
@@ -117,12 +133,13 @@ KAT = [
                    {'id': 'd_nah', 'name': 'Nahkampfmodus (Trick)', 'ort': 'Butcher wäre stolz', 'hinweis': ''},
                    {'id': 'd_kopf', 'name': 'Kopfschussmodus (Trick)', 'ort': 'Dr. Lobotomie', 'hinweis': ''},
                    {'id': 'd_uhr', 'name': 'Gegen die Uhr – Platz 1', 'ort': 'Fang mich doch!', 'hinweis': ''}]},
-    {'id': 'praemien', 'name': 'Prämiengegenstände je Akt', 'kurz': 'P', 'farbe': '#e8b04a', 'trophaee': None, 'quelle': 'eigener Leitfaden',
-     'beschreibung': 'Abhaken, sobald alle Prämiengegenstände eines Akts gefunden sind (Video-Guides im trophies.de-Leitfaden).',
-     'eintraege': [{'id': f'pr_{a}', 'name': f'Akt {a}: alle Prämiengegenstände', 'ort': f'Akt {a}', 'hinweis': 'In Akt 5 zwei kurz hintereinander' if a == 5 else ''} for a in range(1, 10)]},
-    {'id': 'ratten', 'name': 'Explosive Ratten je Akt', 'kurz': 'R', 'farbe': '#ff4a3a', 'trophaee': None, 'quelle': 'eigener Leitfaden',
-     'beschreibung': 'Abhaken, sobald alle rot blinkenden Ratten eines Akts erledigt sind.',
-     'eintraege': [{'id': f'ra_{a}', 'name': f'Akt {a}: alle Ratten', 'ort': f'Akt {a}', 'hinweis': 'Eine Ratte rechts in einer Mauernische' if a == 8 else ''} for a in range(1, 10)]},
+    {'id': 'praemien', 'name': 'Prämiengegenstände', 'kurz': 'P', 'farbe': '#e8b04a', 'trophaee': None, 'quelle': 'Collectible & Rat Guide von solstice (playstationtrophies.org), übersetzt',
+     'beschreibung': '62 Prämiengegenstände (schwebende, leuchtende Zettel): 40 Konzeptzeichnungen, 11 Bilder, 4 Poster, 4 Team-Zitate, 3 Videos. Jeder Fund wird sofort gespeichert – '
+                     'auch über Durchgänge und Kapitelwahl hinweg. Videozeit = Stelle im verlinkten Video des Akts.',
+     'eintraege': [obj(i, o) for i, o in enumerate(WS.OBJ) if o[1] != WS.R]},
+    {'id': 'ratten', 'name': 'Explosive Ratten', 'kurz': 'R', 'farbe': '#ff4a3a', 'trophaee': None, 'quelle': 'Collectible & Rat Guide von solstice (playstationtrophies.org), übersetzt',
+     'beschreibung': '6 rot blinkende Ratten mit Sprengsatz – einfach abschießen.',
+     'eintraege': [obj(i, o) for i, o in enumerate(WS.OBJ) if o[1] == WS.R]},
     {'id': 'zaehler', 'name': 'Kill-Zähler', 'kurz': '#', 'typ': 'zaehler', 'farbe': '#bbbbbb', 'trophaee': None, 'quelle': 'eigener Leitfaden',
      'beschreibung': 'Stand selbst eintragen.',
      'eintraege': [{'id': 'z_kurve', 'name': 'Kills mit Kurvenkugeln', 'ziel': 100, 'ort': 'Kurvenkugelexperte', 'hinweis': ''},
@@ -154,7 +171,7 @@ SPIEL = {
                   {'id': 'x360', 'name': 'Xbox 360', 'info': 'Erfolge · 1000 G', 'art': 'erfolge', 'gamerscore': 1000}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Deutscher Leitfaden mit Roadmap, allen 51 Trophäen samt Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
-        {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': 'Durchgänge und Modus-Tricks, Prämiengegenstände und Ratten je Akt, Kill-Zähler und Einzelaufgaben.', 'url': 'sammeln.html'},
+        {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': 'Durchgänge und Modus-Tricks, alle 62 Prämiengegenstände und 6 Ratten mit deutscher Fundortbeschreibung und Video, Kill-Zähler und Einzelaufgaben.', 'url': 'sammeln.html'},
     ],
     'links': [['Trophäen-Leitfaden EU-Version (trophies.de)', FORUM], ['Trophy Guide (playstationtrophies.org)', 'https://www.playstationtrophies.org/game/wanted-weapons-of-fate/guide/'],
               ['Trophy Guide deutsche Version (playstationtrophies.org)', 'https://www.playstationtrophies.org/game/wanted-weapons-of-fate-german/guide/']],

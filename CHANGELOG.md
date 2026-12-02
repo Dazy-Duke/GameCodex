@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.14.1 – 02.12.2026
+- Wanted: Weapons of Fate: Die Platin-Checkliste enthält jetzt alle 62 Prämiengegenstände und alle 6 explosiven Ratten einzeln – mit Typ, deutscher Fundortbeschreibung, Warnungen bei Stellen ohne Rückweg und Direktlink auf die passende Stelle im Video des Akts (Quelle: Collectible & Rat Guide von solstice, playstationtrophies.org).
+
 ## 1.14.0 – 02.12.2026
 - Neues Spiel: Wanted: Weapons of Fate (PS3 EU/international und deutsche Version, Xbox 360, PC) – Infoseite im eigenen Design (Schwarz/Blutrot, Kurvenkugel-Linie, Schrift Oswald, OFL).
 - Platin-Leitfaden auf Deutsch: Roadmap in fünf Schritten inkl. der Abkürzungen für Nahkampf-, Kopfschuss- und Gegen-die-Uhr-Modus, Hinweise zu Binärcodes und Doppel-Platin, alle 51 Trophäen mit deutschem Namen, Beschreibung, Voraussetzungen und Tipps.
