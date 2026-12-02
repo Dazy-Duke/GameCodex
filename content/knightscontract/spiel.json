@@ -1,0 +1,84 @@
+{
+ "id": "knightscontract",
+ "titel": "Knights Contract",
+ "kurztitel": "Knights Contract",
+ "theme": "knightscontract",
+ "genre": "Action (Hack & Slay, Dark Fantasy)",
+ "entwickler": "Game Republic · Publisher Namco Bandai",
+ "release": "2011",
+ "plattformen": [
+  "PS3",
+  "Xbox 360"
+ ],
+ "beschreibung": "Mittelalterliche Hexenjagd: Der unsterbliche Henker Heinrich und die wiedererweckte Hexe Gretchen kämpfen gemeinsam gegen Doktor Faust und seine Hexen – mit Sense, Hexenkünsten und blutigen Todesstößen. Heinrich kann nicht sterben, Gretchen schon.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   51,
+   "1 Platin · 2 Gold · 8 Silber · 40 Bronze"
+  ],
+  [
+   "Episoden",
+   20
+  ],
+  [
+   "Verlorene Seiten",
+   50
+  ],
+  [
+   "Durchgänge",
+   3,
+   "Knappe · Hexenritter · Hexentöter"
+  ],
+  [
+   "Verpassbar",
+   "nichts",
+   "Episodenauswahl"
+  ]
+ ],
+ "hinweis": "Für die Seelenkanone (Gold) brauchst du in allen 20 Episoden S-Rang auf derselben Schwierigkeit – am besten schon im ersten Durchgang darauf achten.",
+ "cover": {
+  "igdb_suche": "Knights Contract"
+ },
+ "igdb_suche": "Knights Contract",
+ "versionen": [
+  {
+   "id": "ps3",
+   "name": "PS3",
+   "info": "51 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "x360",
+   "name": "Xbox 360",
+   "info": "Erfolge",
+   "art": "erfolge"
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Platin-Leitfaden",
+   "kicker": "Leitfaden",
+   "text": "Deutscher Leitfaden mit Roadmap über drei Durchgänge, S-Rang-Tipps und allen 51 Trophäen samt Voraussetzungen – Fortschritt aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Platin-Checkliste",
+   "kicker": "Checkliste",
+   "text": "50 Verlorene Seiten, 9 Ausrüstungen und 12 Hexenkünste mit Fundort je Episode, S-Rang je Episode, Schwierigkeitsgrade und alle Zähler.",
+   "url": "sammeln.html"
+  }
+ ],
+ "links": [
+  [
+   "Trophäen-Leitfaden (trophies.de)",
+   "https://www.trophies.de/forum/thema/55032-troph%C3%A4en-leitfaden-knights-contract/"
+  ],
+  [
+   "Trophy-Guide & Roadmap (playstationtrophies.org)",
+   "https://www.playstationtrophies.org/game/knights-contract/guide/"
+  ]
+ ]
+}

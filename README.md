@@ -21,6 +21,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 | **Sacred 2 Remaster** | Infoseite (PS5, Xbox Series, PC) · Platin-Leitfaden (47 Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste · Unique-Kodex (281 Uniques mit Bild und Werten) |
 | **Naughty Bear** | Infoseite (PS3, Xbox 360) · Platin-Leitfaden (51 + 16 DLC-Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste |
 | **Dragon Age: Origins** | Infoseite (PS3, Xbox 360, PC) · Platin-Leitfaden (51 + 26 DLC-Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste (u. a. 76 Geschenke) · Ausrüstungs-Kodex (92 Einträge) |
+| **Knights Contract** | Infoseite (PS3, Xbox 360) · Platin-Leitfaden (51 Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste (50 Seiten, 9 Ausrüstungen, 12 Hexenkünste, S-Ränge, Zähler) |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.

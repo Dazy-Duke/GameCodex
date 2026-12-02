@@ -1,0 +1,798 @@
+{
+"spiel": "knightscontract",
+"kategorien": [
+{
+"id": "seiten",
+"name": "Verlorene Seiten",
+"kurz": "S",
+"farbe": "#c9b37e",
+"trophaee": "Informationen-Junkie",
+"quelle": "trophies.de-Leitfaden (Stand 2011), übersetzt/zusammengefasst",
+"beschreibung": "50 Verlorene Seiten in 20 Episoden. Nummerierung innerhalb jeder Episode in Spielreihenfolge.",
+"eintraege": [
+{
+"id": "lp_01_1",
+"name": "Episode 1 – Seite 1",
+"region": "Episode 1",
+"ort": "Nach der ersten Zombiewelle die Treppe hinunter: links neben dem Haus, aus dem ein Zombie bricht, einen Erdhaufen zerstören.",
+"hinweis": ""
+},
+{
+"id": "lp_01_2",
+"name": "Episode 1 – Seite 2",
+"region": "Episode 1",
+"ort": "Am Speicherpunkt nach rechts – in einer braunen Kiste.",
+"hinweis": ""
+},
+{
+"id": "lp_01_3",
+"name": "Episode 1 – Seite 3",
+"region": "Episode 1",
+"ort": "Nach der Treppe neben dem Speicherpunkt: Kisten und Fässer gleich rechts auf dem nächsten Bildschirm.",
+"hinweis": ""
+},
+{
+"id": "lp_01_4",
+"name": "Episode 1 – Seite 4",
+"region": "Episode 1",
+"ort": "Nachdem Sträggele flieht, zum Speicherpunkt zurück: Bei Minukelsus sind Ranken gewachsen – oben in einem Fass.",
+"hinweis": ""
+},
+{
+"id": "lp_02_1",
+"name": "Episode 2 – Seite 1",
+"region": "Episode 2",
+"ort": "Erste Verfolgungsjagd, kurz vor dem Ende links.",
+"hinweis": ""
+},
+{
+"id": "lp_02_2",
+"name": "Episode 2 – Seite 2",
+"region": "Episode 2",
+"ort": "Im Kampf gegen Sträggele in der zerstörbaren Umgebung.",
+"hinweis": ""
+},
+{
+"id": "lp_02_3",
+"name": "Episode 2 – Seite 3",
+"region": "Episode 2",
+"ort": "Im Kampf gegen Sträggele in der zerstörbaren Umgebung (zweite Seite).",
+"hinweis": ""
+},
+{
+"id": "lp_03_1",
+"name": "Episode 3 – Seite 1",
+"region": "Episode 3",
+"ort": "Den Eiszapfen über dem Weg nach der ersten Gruppe kleiner Baumgegner zerstören.",
+"hinweis": ""
+},
+{
+"id": "lp_03_2",
+"name": "Episode 3 – Seite 2",
+"region": "Episode 3",
+"ort": "Nach dem ersten Wolfsangriff: aufrechter Baumstamm am Bach.",
+"hinweis": ""
+},
+{
+"id": "lp_03_3",
+"name": "Episode 3 – Seite 3",
+"region": "Episode 3",
+"ort": "Über der kaputten Brücke nach der Rettung von Minukelsus, direkt auf dem Weg.",
+"hinweis": ""
+},
+{
+"id": "lp_03_4",
+"name": "Episode 3 – Seite 4",
+"region": "Episode 3",
+"ort": "Nach zwei Wights an den Ranken: Baumstämme am Boden.",
+"hinweis": ""
+},
+{
+"id": "lp_04_1",
+"name": "Episode 4 – Seite 1",
+"region": "Episode 4",
+"ort": "Höhle mit drei Ausgängen und Wolfsangriff: Ausgang mit dem leuchtenden Stein links, neben flachem Wasser.",
+"hinweis": ""
+},
+{
+"id": "lp_04_2",
+"name": "Episode 4 – Seite 2",
+"region": "Episode 4",
+"ort": "Nach Gretchens Rettung rechts neben dem Baumstamm hinunterspringen – steckt im Eis.",
+"hinweis": ""
+},
+{
+"id": "lp_04_3",
+"name": "Episode 4 – Seite 3",
+"region": "Episode 4",
+"ort": "Am Speicherpunkt geradeaus, der Boden bricht ein – umdrehen zur Klippe.",
+"hinweis": ""
+},
+{
+"id": "lp_05_1",
+"name": "Episode 5 – Seite 1",
+"region": "Episode 5",
+"ort": "Nach dem ersten Schlangenkampf rechts bei Baumstämmen.",
+"hinweis": ""
+},
+{
+"id": "lp_05_2",
+"name": "Episode 5 – Seite 2",
+"region": "Episode 5",
+"ort": "Nach dem zweiten Kampf hinter dir bei Baumstämmen.",
+"hinweis": ""
+},
+{
+"id": "lp_05_3",
+"name": "Episode 5 – Seite 3",
+"region": "Episode 5",
+"ort": "Nach dem dritten Kampf direkt vor dir.",
+"hinweis": ""
+},
+{
+"id": "lp_05_4",
+"name": "Episode 5 – Seite 4",
+"region": "Episode 5",
+"ort": "Im Kampf gegen Trude am Plattformrand vor der Schlange rechts.",
+"hinweis": ""
+},
+{
+"id": "lp_06_1",
+"name": "Episode 6 – Seite 1",
+"region": "Episode 6",
+"ort": "Nach dem ersten Trockenlegen: Rampe hinunter, aber in die Gegenrichtung des Kanals – vor dem Schleusentor.",
+"hinweis": ""
+},
+{
+"id": "lp_06_2",
+"name": "Episode 6 – Seite 2",
+"region": "Episode 6",
+"ort": "Nach dem zweiten Schleusentor beim Lavagolem den Gully öffnen – direkt voraus.",
+"hinweis": ""
+},
+{
+"id": "lp_06_3",
+"name": "Episode 6 – Seite 3",
+"region": "Episode 6",
+"ort": "Nach dem dritten Schleusentor den Kanaleingang neben der Rampe: erste Rechtsabzweigung ignorieren, geradeaus über eine Kante, linke Abzweigung ignorieren.",
+"hinweis": ""
+},
+{
+"id": "lp_07_1",
+"name": "Episode 7 – Seite 1",
+"region": "Episode 7",
+"ort": "Schon in der zweiten Zwischensequenz sichtbar – direkt hinter dem Lavagolem.",
+"hinweis": ""
+},
+{
+"id": "lp_07_2",
+"name": "Episode 7 – Seite 2",
+"region": "Episode 7",
+"ort": "Erster Teil des Holda-Kampfes: oben auf dem Turm links neben den Hinterrädern.",
+"hinweis": ""
+},
+{
+"id": "lp_08_1",
+"name": "Episode 8 – Seite 1",
+"region": "Episode 8",
+"ort": "Links vom ersten Gegner-Spawner direkt am Start.",
+"hinweis": ""
+},
+{
+"id": "lp_09_1",
+"name": "Episode 9 – Seite 1",
+"region": "Episode 9",
+"ort": "Unterirdischer, überfluteter Bereich: Nische links vom Eingang, nachdem der Raum geleert ist.",
+"hinweis": ""
+},
+{
+"id": "lp_09_2",
+"name": "Episode 9 – Seite 2",
+"region": "Episode 9",
+"ort": "Nächster Raum: rechter Ausgang, dann Raum links – das rechte der drei großen Fässer zerschlagen.",
+"hinweis": ""
+},
+{
+"id": "lp_09_3",
+"name": "Episode 9 – Seite 3",
+"region": "Episode 9",
+"ort": "Draußen nach den Wights: durch die große Tür mit Brett, Ranken hinauf, links.",
+"hinweis": ""
+},
+{
+"id": "lp_09_4",
+"name": "Episode 9 – Seite 4",
+"region": "Episode 9",
+"ort": "Nach Minukelsus’ Rettung die größere Tür unten an der Treppe – nächster Bildschirm links unten an der Steintreppe einen Wagen zerstören.",
+"hinweis": ""
+},
+{
+"id": "lp_10_1",
+"name": "Episode 10 – Seite 1",
+"region": "Episode 10",
+"ort": "Nach Trendula im ersten Bereich: Steinkante neben der Tür, auf der ein Baum steht.",
+"hinweis": ""
+},
+{
+"id": "lp_10_2",
+"name": "Episode 10 – Seite 2",
+"region": "Episode 10",
+"ort": "Raum mit Speicherpunkt nach dem Loch in der Wand – neben dem Loch.",
+"hinweis": ""
+},
+{
+"id": "lp_10_3",
+"name": "Episode 10 – Seite 3",
+"region": "Episode 10",
+"ort": "Raum mit den Wight-Statuen: die Statue ganz hinten rechts.",
+"hinweis": ""
+},
+{
+"id": "lp_11_1",
+"name": "Episode 11 – Seite 1",
+"region": "Episode 11",
+"ort": "Dritter Stock des Turms: Gold-Wight besiegen – die Seite erscheint in der Raummitte.",
+"hinweis": ""
+},
+{
+"id": "lp_11_2",
+"name": "Episode 11 – Seite 2",
+"region": "Episode 11",
+"ort": "In der Raummitte während des Rapunzel-Kampfes.",
+"hinweis": ""
+},
+{
+"id": "lp_12_1",
+"name": "Episode 12 – Seite 1",
+"region": "Episode 12",
+"ort": "Nach den drei Homunkuli die Treppe ganz nach oben (nicht durch die erste Tür).",
+"hinweis": ""
+},
+{
+"id": "lp_12_2",
+"name": "Episode 12 – Seite 2",
+"region": "Episode 12",
+"ort": "Überfluteter Keller: am Portal vorbei in den Raum – in der Mitte.",
+"hinweis": ""
+},
+{
+"id": "lp_12_3",
+"name": "Episode 12 – Seite 3",
+"region": "Episode 12",
+"ort": "Am Ende in der Verfolgung: am Boden in der ersten Kurve.",
+"hinweis": ""
+},
+{
+"id": "lp_13_1",
+"name": "Episode 13 – Seite 1",
+"region": "Episode 13",
+"ort": "Zu Beginn den Abstieg wählen – in der Plattformmitte, bevor sich der Kreis schließt.",
+"hinweis": ""
+},
+{
+"id": "lp_14_1",
+"name": "Episode 14 – Seite 1",
+"region": "Episode 14",
+"ort": "Erster Portalbereich mit Gold-Wight: Ecke mit der Säule, die nicht durch Schutt verbunden ist.",
+"hinweis": ""
+},
+{
+"id": "lp_14_2",
+"name": "Episode 14 – Seite 2",
+"region": "Episode 14",
+"ort": "Bekommst du von Minukelsus nach seiner Rettung.",
+"hinweis": ""
+},
+{
+"id": "lp_14_3",
+"name": "Episode 14 – Seite 3",
+"region": "Episode 14",
+"ort": "Im Bosskampf in einer Ecke neben dem Eingang.",
+"hinweis": ""
+},
+{
+"id": "lp_15_1",
+"name": "Episode 15 – Seite 1",
+"region": "Episode 15",
+"ort": "Zu Beginn des Bosskampfes in der gegenüberliegenden Ecke.",
+"hinweis": ""
+},
+{
+"id": "lp_16_1",
+"name": "Episode 16 – Seite 1",
+"region": "Episode 16",
+"ort": "Hinter und rechts vom Boss – schon bei Kontrollübernahme sichtbar.",
+"hinweis": ""
+},
+{
+"id": "lp_17_1",
+"name": "Episode 17 – Seite 1",
+"region": "Episode 17",
+"ort": "Nach dem Bodeneinsturz neben dem Speicherpunkt den Raum leeren. Wandstelle ohne leuchtende Seile nahe dem Ausgang: Ranken hinauf, Felsbrocken zerstören, links weiter hoch – am Ende des Vorsprungs bei einem kleinen Baum.",
+"hinweis": ""
+},
+{
+"id": "lp_18_1",
+"name": "Episode 18 – Seite 1",
+"region": "Episode 18",
+"ort": "Nach dem ersten Kristall zurück, im Raum mit drei Ausgängen den gegenüberliegenden – am Korridorende im Podest hinten in der Mitte.",
+"hinweis": ""
+},
+{
+"id": "lp_18_2",
+"name": "Episode 18 – Seite 2",
+"region": "Episode 18",
+"ort": "Raum mit dem Gold-Wight (nicht der im Sand): in einer der Statuen.",
+"hinweis": ""
+},
+{
+"id": "lp_18_3",
+"name": "Episode 18 – Seite 3",
+"region": "Episode 18",
+"ort": "Nach der Flucht vor dem Steinriesen die Ranken wieder hinauf – vor dem Felsbrocken.",
+"hinweis": ""
+},
+{
+"id": "lp_18_4",
+"name": "Episode 18 – Seite 4",
+"region": "Episode 18",
+"ort": "Raum mit sechs Wight-Statuen: in einer davon.",
+"hinweis": ""
+},
+{
+"id": "lp_19_1",
+"name": "Episode 19 – Seite 1",
+"region": "Episode 19",
+"ort": "Sofort nach Kontrollübernahme umdrehen – in der Raummitte.",
+"hinweis": ""
+},
+{
+"id": "lp_19_2",
+"name": "Episode 19 – Seite 2",
+"region": "Episode 19",
+"ort": "In der Raummitte während des Kampfes gegen die monströse Form mit der Lanze.",
+"hinweis": ""
+},
+{
+"id": "lp_20_1",
+"name": "Episode 20 – Seite 1",
+"region": "Episode 20",
+"ort": "Nach der Reaktionstasten-Sequenz am Ende der ersten Form – in der zweiten Form direkt vor dir.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "ausruestung",
+"name": "Ausrüstung",
+"kurz": "A",
+"farbe": "#5dade2",
+"trophaee": "Die feinen Dinge",
+"quelle": "trophies.de / playstationtrophies.org",
+"beschreibung": "9 Ausrüstungen in bläulichen Sphären.",
+"eintraege": [
+{
+"id": "au_1",
+"name": "Siegel der Vitalität",
+"region": "Episode 3",
+"ort": "Episode 3: Oben an den Ranken neben dem Baum, nach dem großen Baumgegner.",
+"hinweis": ""
+},
+{
+"id": "au_2",
+"name": "Siegel der Verbundenheit",
+"region": "Episode 4",
+"ort": "Episode 4: Im Korridor mit dem Schlangenskelett: im Raum mit drei Ausgängen den gegenüberliegenden nehmen.",
+"hinweis": ""
+},
+{
+"id": "au_3",
+"name": "Siegel der Magie",
+"region": "Episode 6",
+"ort": "Episode 6: Zur ausgelassenen Rechtsabzweigung (Seite 3) zurück, dann den Korridor mit zwei Linksabzweigungen – die erste nehmen; der Gang endet bei drei Gitterfenstern.",
+"hinweis": ""
+},
+{
+"id": "au_4",
+"name": "Siegel des Lebens",
+"region": "Episode 7",
+"ort": "Episode 7: Auf einer Plattform, die an Ketten in der Luft hängt.",
+"hinweis": ""
+},
+{
+"id": "au_5",
+"name": "Siegel des Jägers",
+"region": "Episode 10",
+"ort": "Episode 10: Direkt links vom Ausgang oben am Turm, vor dem letzten Trendula-Kampf.",
+"hinweis": ""
+},
+{
+"id": "au_6",
+"name": "Siegel der Weisheit",
+"region": "Episode 13",
+"ort": "Episode 13: In der Lavastadt nicht die Rampe links, sondern geradeaus in den Kanal; rechte Abzweigung ignorieren.",
+"hinweis": ""
+},
+{
+"id": "au_7",
+"name": "Siegel des Zorns",
+"region": "Episode 13",
+"ort": "Episode 13: Im Kanal-Korridor mit zwei Rechtsabzweigungen die erste nehmen.",
+"hinweis": ""
+},
+{
+"id": "au_8",
+"name": "Buch der Einheit",
+"region": "Episode 14",
+"ort": "Episode 14: Bekommst du nach Abschluss der Episode.",
+"hinweis": ""
+},
+{
+"id": "au_9",
+"name": "Siegel der Seelen",
+"region": "Episode 15",
+"ort": "Episode 15: Nach der Zwischensequenz an der ersten Barriere entsteht hinter dir ein Portal – nach den Gegnern geradeaus.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "hexen",
+"name": "Hexenkünste",
+"kurz": "H",
+"farbe": "#a569bd",
+"trophaee": "Hexenkunstsammler",
+"quelle": "trophies.de / playstationtrophies.org",
+"beschreibung": "6 Grundzauber auf Stufe III und 6 Extra-Hexenkünste.",
+"eintraege": [
+{
+"id": "hk_1",
+"name": "Mag Mells Rose",
+"ort": "Von Beginn an.",
+"hinweis": "Grundzauber – auf Stufe III ausbauen."
+},
+{
+"id": "hk_2",
+"name": "Vlads Pfahl",
+"ort": "Von Beginn an.",
+"hinweis": "Grundzauber – auf Stufe III ausbauen."
+},
+{
+"id": "hk_3",
+"name": "Colchis Falle",
+"ort": "Ende von Episode 2.",
+"hinweis": "Grundzauber – auf Stufe III ausbauen."
+},
+{
+"id": "hk_4",
+"name": "Enochs Hammer",
+"ort": "Episode 3, von Minukelsus.",
+"hinweis": "Grundzauber – auf Stufe III ausbauen."
+},
+{
+"id": "hk_5",
+"name": "Schnitter-Klinge",
+"ort": "Ende von Episode 5.",
+"hinweis": "Grundzauber – auf Stufe III ausbauen."
+},
+{
+"id": "hk_6",
+"name": "Maars Lanze",
+"ort": "Episode 6, von Minukelsus.",
+"hinweis": "Grundzauber – auf Stufe III ausbauen."
+},
+{
+"id": "hk_7",
+"name": "Tannhausers Illusion",
+"ort": "Episode 6: zweite Linksabzweigung (siehe Siegel der Magie), die lange Leiter hoch, umdrehen.",
+"hinweis": "Versteckt."
+},
+{
+"id": "hk_8",
+"name": "Hildebrands Schwert",
+"ort": "Episode 9: im Raum, in dem Minukelsus von Spinnen gefangen ist, die kleinere der zwei Türen unten an der Treppe – hinauf, links, neben dem Kerzenleuchter.",
+"hinweis": "Versteckt."
+},
+{
+"id": "hk_9",
+"name": "Elizabeths Fänge",
+"ort": "Episode 13: im Schneebereich nach der ersten Flugwelle die Ranken an der Klippe geradeaus hinauf, neben dem Baum.",
+"hinweis": "Versteckt."
+},
+{
+"id": "hk_10",
+"name": "Fafrotskies Rain",
+"ort": "Episode 15: wenn die aufsteigende Plattform stoppt, das Loch vor dir hinunter, links, die Treppe hinauf.",
+"hinweis": "Versteckt."
+},
+{
+"id": "hk_11",
+"name": "Kaspars Gewehr",
+"ort": "Episode 20: Endboss auf „Ritter“ oder höher besiegen.",
+"hinweis": "Belohnung."
+},
+{
+"id": "hk_12",
+"name": "Seelenkanone",
+"ort": "Episode 20: in allen Episoden S-Rang auf einer Schwierigkeit, dann Endboss.",
+"hinweis": "Belohnung – Trophäe „Die ultimative Waffe der Hexe“."
+}
+]
+},
+{
+"id": "srang",
+"name": "S-Rang je Episode",
+"kurz": "R",
+"farbe": "#e74c3c",
+"trophaee": "Die ultimative Waffe der Hexe",
+"quelle": "eigener Leitfaden",
+"beschreibung": "Alle 20 Episoden mit mindestens S-Rang auf derselben Schwierigkeit (Knappe oder höher), danach den Endboss besiegen.",
+"eintraege": [
+{
+"id": "sr_01",
+"name": "Episode 1 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_02",
+"name": "Episode 2 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_03",
+"name": "Episode 3 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_04",
+"name": "Episode 4 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_05",
+"name": "Episode 5 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_06",
+"name": "Episode 6 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_07",
+"name": "Episode 7 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_08",
+"name": "Episode 8 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_09",
+"name": "Episode 9 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_10",
+"name": "Episode 10 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_11",
+"name": "Episode 11 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_12",
+"name": "Episode 12 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_13",
+"name": "Episode 13 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_14",
+"name": "Episode 14 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_15",
+"name": "Episode 15 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_16",
+"name": "Episode 16 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_17",
+"name": "Episode 17 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_18",
+"name": "Episode 18 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_19",
+"name": "Episode 19 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+},
+{
+"id": "sr_20",
+"name": "Episode 20 – S-Rang",
+"ort": "Auf derselben Schwierigkeit.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "schwierigkeit",
+"name": "Schwierigkeitsgrade",
+"kurz": "D",
+"farbe": "#d4ac0d",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Höhere Stufen schalten die niedrigeren Trophäen mit frei.",
+"eintraege": [
+{
+"id": "sg_1",
+"name": "Page",
+"ort": "Henker-Lehrling",
+"hinweis": ""
+},
+{
+"id": "sg_2",
+"name": "Knappe",
+"ort": "Durchschnittlicher Henker",
+"hinweis": ""
+},
+{
+"id": "sg_3",
+"name": "Ritter",
+"ort": "Begabter Henker",
+"hinweis": ""
+},
+{
+"id": "sg_4",
+"name": "Hexenritter",
+"ort": "Meister-Henker",
+"hinweis": "Nach dem ersten Durchspielen"
+},
+{
+"id": "sg_5",
+"name": "Hexentöter",
+"ort": "Legendärer Henker",
+"hinweis": "Nach Hexenritter"
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Zähler",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#95a5a6",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Laufen über alle Durchgänge weiter.",
+"eintraege": [
+{
+"id": "z_seelen",
+"name": "Seelen",
+"ziel": 100000,
+"ort": "Seelenfänger · Seelenernter",
+"hinweis": ""
+},
+{
+"id": "z_gegner",
+"name": "Besiegte Gegner",
+"ziel": 1000,
+"ort": "Blutbad · Blutiges Massaker",
+"hinweis": ""
+},
+{
+"id": "z_tod",
+"name": "Todesstöße",
+"ziel": 1000,
+"ort": "Geschickt · Kennerhaft hingerichtet",
+"hinweis": ""
+},
+{
+"id": "z_perfekt",
+"name": "Perfekte Todesstöße",
+"ziel": 100,
+"ort": "Elegant hingerichtet",
+"hinweis": ""
+},
+{
+"id": "z_berserker",
+"name": "Kills im Berserker-Modus",
+"ziel": 200,
+"ort": "Vereinte Seelen",
+"hinweis": ""
+},
+{
+"id": "z_umarmung",
+"name": "Kills mit Hexenumarmung",
+"ziel": 200,
+"ort": "Ihre wahre Stärke",
+"hinweis": ""
+},
+{
+"id": "z_minu",
+"name": "Kills mit Minukelsus",
+"ziel": 50,
+"ort": "Ein würdiger Lehrling",
+"hinweis": ""
+},
+{
+"id": "z_erhol",
+"name": "Erholungsitems",
+"ziel": 100,
+"ort": "Gesund bleiben",
+"hinweis": ""
+},
+{
+"id": "z_revive",
+"name": "Wiederbelebungen",
+"ziel": 50,
+"ort": "Ist nur eine Fleischwunde",
+"hinweis": ""
+},
+{
+"id": "z_gretchen",
+"name": "Gretchen gerettet",
+"ziel": 50,
+"ort": "Wächterritter",
+"hinweis": ""
+},
+{
+"id": "z_konter",
+"name": "Konter beim Gepacktwerden",
+"ziel": 10,
+"ort": "Im Namen der Mannschaft",
+"hinweis": ""
+},
+{
+"id": "z_abwehr",
+"name": "Abgewehrte Angriffe",
+"ziel": 10,
+"ort": "Netter Versuch!",
+"hinweis": ""
+},
+{
+"id": "z_selbst",
+"name": "Selbst + Gegner mit Hexenkunst verletzt",
+"ziel": 10,
+"ort": "Vorsicht damit!",
+"hinweis": ""
+}
+]
+}
+]
+}

@@ -1,0 +1,58 @@
+@font-face{font-family:Pirata;font-weight:400;src:url(/spiel/knightscontract/fonts/pirata-one-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:BarlowC;font-weight:600;src:url(/spiel/gta4/fonts/barlow-condensed-latin-600-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:BarlowC;font-weight:800;src:url(/spiel/gta4/fonts/barlow-condensed-latin-800-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Barlow;font-weight:400;src:url(/spiel/gta4/fonts/barlow-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Barlow;font-weight:500;src:url(/spiel/gta4/fonts/barlow-latin-500-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(/spiel/gta4/fonts/barlow-latin-600-normal.woff2) format('woff2');font-display:swap}
+:root{--head:Pirata,Georgia,serif;--bg:#08070b;--panel:#120f17;--card:#16121c;--card2:#211a2a;--line:#3d2f4a;--line2:#261d30;--text:#e9e4dc;--muted:#a79caf;--gold:#d9cba3;--gold2:#f1e8cc;--gold3:#6b5a7a;--gold-ink:#120c16;--warn:#d9cba3;--blau:#7d1f2a;--rot:#a3162a}
+*{box-sizing:border-box}
+html,body{font-variant-numeric:lining-nums;margin:0;background:var(--bg);color:var(--text);font-family:Barlow,sans-serif;font-size:16px}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--gold);text-decoration:none}
+.w-top{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 32px;border-bottom:1px solid var(--line);background:var(--panel)}
+.w-top h1{margin:0;font-family:var(--head);font-weight:600;font-size:22px}
+.back{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 14px;border-radius:10px;border:1px solid var(--line);color:var(--text)}
+.back:hover{border-color:#4a4f56}
+.crumb{color:var(--muted)}
+.sp{flex:1}
+.btn{height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--gold-ink);font-weight:600}
+.btn:disabled{opacity:.5;cursor:default}
+.chip{height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=true]{background:var(--gold);color:var(--gold-ink);border-color:var(--gold);font-weight:600}
+.chip small{opacity:.8}
+.w-foot{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding:16px 32px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+dialog{background:var(--panel);color:var(--text);border:1px solid #3a3f45;border-radius:14px;max-width:min(920px,94vw);width:100%}
+dialog::backdrop{background:#000b}
+dialog h2{font-family:var(--head);font-weight:600;margin:0 0 8px}
+.gc-toast{position:fixed;right:24px;bottom:24px;z-index:99999;background:#23262a;border:1px solid var(--line);padding:12px 16px;border-radius:10px;box-shadow:0 10px 30px #0008;transition:opacity .5s}
+.gc-toast.err{border-color:#a3424a}.gc-toast.out{opacity:0}
+.bar{height:9px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+
+
+
+
+/* ============ Knights Contract – Hexenjagd ============ */
+body{background:radial-gradient(1000px 520px at 50% -12%,#a3162a33,transparent 65%),radial-gradient(800px 420px at 0% 110%,#b98ad614,transparent 60%),var(--bg);background-attachment:fixed}
+::selection{background:#a3162a;color:#fff}
+.w-top{min-height:78px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#0f0c14,#1c1526);box-shadow:0 2px 26px #00000088}
+.w-top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,transparent,#b98ad6 50%,transparent)}
+.w-top{position:relative}
+.w-top .crumb{font-family:var(--head);font-weight:400;font-size:28px;letter-spacing:2px;color:var(--gold);text-shadow:0 2px 0 #000,0 0 14px #b98ad644}
+.back,.btn,.chip{border-radius:4px;border:1px solid var(--line);background:#17111e;color:var(--text)}
+.back:hover,.btn:hover,.chip:hover{border-color:var(--gold)}
+.chip[aria-pressed=true],.btn.gold{background:linear-gradient(180deg,#e2d3ab,#a5926a);color:#120c16;border-color:#b98ad6}
+.mx-h,h1,h2,h3,.s,.t,dialog h2{font-family:var(--head)!important;font-weight:400!important;letter-spacing:1px;color:var(--gold)!important;text-shadow:0 2px 0 #000}
+.mx-panel,.co-it,.mod,.ver,.bk-side,dialog{border-radius:6px!important;border:1px solid var(--line)!important;background:linear-gradient(180deg,#18121f,#100c15)!important;box-shadow:inset 0 0 0 1px #00000055,inset 0 0 40px #b98ad608}
+.mod:hover{border-color:var(--gold)!important;box-shadow:0 0 18px #b98ad622}
+.mod .k{color:#c0392b!important;font-family:var(--head);letter-spacing:2px}
+.mx-stat b,.kz b{font-family:var(--head);color:var(--gold)}
+.mx-input,.mx-sel,input,select{border-radius:4px!important;background:#0d0a11!important;border:1px solid var(--line)!important;color:var(--text)}
+.w-foot{font-family:var(--head);letter-spacing:1px;color:var(--muted);border-top:1px solid var(--line)}
+.mx-bar i,.bar i{background:linear-gradient(90deg,#a3162a,var(--gold))}
+.warn{background:#1d1222!important;border-color:#6b3f7a!important;color:#efe6f2!important}
+.tags span{background:#2a2033!important;color:#e4d8ea!important}
+.w-top::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,#ffffff03 0 2px,transparent 2px 7px);pointer-events:none}
+.mod .k::before{content:"† ";color:#a3162a}
+.sm-ico img,.it img{image-rendering:auto}
+.w-links a,#lnk a{font-family:Barlow,sans-serif!important;text-transform:none!important;letter-spacing:.3px!important}

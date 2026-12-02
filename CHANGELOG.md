@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.19.0 – 02.12.2026
+- Neues Spiel: Knights Contract (PS3, Xbox 360) – Infoseite im Hexenjagd-Design (Violett/Blutrot/Knochenweiß, Frakturschrift Pirata One, OFL).
+- Platin-Leitfaden auf Deutsch (trophies.de + playstationtrophies.org): Roadmap über drei Durchgänge, S-Rang-Bewertung samt Retry-Trick, Zauber-Empfehlungen für Hexentöter und alle 51 Trophäen mit deutschem und englischem Namen, Voraussetzungen und Tipps.
+- Platin-Checkliste: 50 Verlorene Seiten, 9 Ausrüstungen und 12 Hexenkünste mit Fundort je Episode, S-Rang für alle 20 Episoden, Schwierigkeitsgrade und 13 Zähler.
+
 ## 1.18.0 – 02.12.2026
 - Neues Spiel: Dragon Age: Origins (PS3, Xbox 360, PC) – Infoseite im Ferelden-Design (Dunkelrot/Gold, Schrift IM Fell English SC, OFL).
 - Platin-Leitfaden auf Deutsch nach trophies.de: Roadmap über drei Durchgänge plus Herkünfte, Hinweise zu verbuggten Zählern und alle 51 Hauptspiel-Trophäen plus 26 DLC-Trophäen (Wächter-Festung, In Stein gefangen, Rückkehr nach Ostagar, Awakening, Chroniken der Dunklen Brut, Lelianas Lied, Golems von Amgarrak, Hexenjagd) mit Voraussetzungen und Tipps.
