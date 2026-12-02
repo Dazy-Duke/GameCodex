@@ -1,0 +1,100 @@
+{
+ "id": "sacred2",
+ "titel": "Sacred 2 Remaster",
+ "kurztitel": "Sacred 2",
+ "theme": "sacred2",
+ "genre": "Action-Rollenspiel (Hack & Slay, Open World)",
+ "entwickler": "SparklingBit · Publisher THQ Nordic (Original: Ascaron, 2008)",
+ "release": "PS5: 11.11.2025",
+ "plattformen": [
+  "PS5",
+  "Xbox Series X|S",
+  "PC"
+ ],
+ "beschreibung": "Die Neuauflage des Ascaron-Klassikers: Sieben Helden – vom Tempelwächter bis zum Drachenmagier – ziehen auf Licht- oder Schattenpfad durch das riesige Ancaria, jagen Drachen, sammeln Sets und Runen und steigen bis zum Schwierigkeitsgrad Niob auf.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   47,
+   "1 Platin · 2 Gold · 12 Silber · 32 Bronze"
+  ],
+  [
+   "Helden",
+   7
+  ],
+  [
+   "Städte",
+   42
+  ],
+  [
+   "Tempel",
+   20
+  ],
+  [
+   "Durchgangsgebunden",
+   3,
+   "ohne Tod · ohne Kauf · max. 20 % Karte"
+  ]
+ ],
+ "hinweis": "„Überlebenskünstler“, „Zielstrebig“ und „Geizkragen“ gelten nur für einen Durchgang – Bedingungen vor dem Start lesen. Für Gold, Platin und Niob immer denselben Hauptcharakter weiterspielen.",
+ "cover": {
+  "steam_appid": 3906660,
+  "igdb_suche": "Sacred 2 Remaster"
+ },
+ "igdb_suche": "Sacred 2 Remaster",
+ "versionen": [
+  {
+   "id": "ps5",
+   "name": "PS5",
+   "info": "47 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "xsx",
+   "name": "Xbox Series X|S",
+   "info": "Erfolge · 1000 G",
+   "art": "erfolge",
+   "gamerscore": 1000
+  },
+  {
+   "id": "pc",
+   "name": "PC (Steam/GOG)",
+   "info": "48 Erfolge (abweichend)",
+   "art": "erfolge"
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Platin-Leitfaden",
+   "kicker": "Leitfaden",
+   "text": "Deutscher Leitfaden mit Roadmap und allen 47 Trophäen inkl. Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Platin-Checkliste",
+   "kicker": "Checkliste",
+   "text": "Durchgänge, sieben Klassen, Storygebiete, Zähler (Städte, Tempel, Bücher, Gräber, Dungeons, Drachen …) und einmalige Ziele.",
+   "url": "sammeln.html"
+  }
+ ],
+ "links": [
+  [
+   "Trophäenliste PS5 (trophieshunter.com)",
+   "https://trophieshunter.com/de/games/sacred-2-remaster-ps5"
+  ],
+  [
+   "Unique-Datenbank (SacredWiki)",
+   "https://www.sacredwiki.org/index.php/Sacred_2:Uniques_Database"
+  ],
+  [
+   "Steam-Seite",
+   "https://store.steampowered.com/app/3906660/"
+  ],
+  [
+   "Orte von Ancaria (SacredWiki)",
+   "https://sacredwiki.org/index.php/Sacred_2:Places_of_Ancaria"
+  ]
+ ]
+}

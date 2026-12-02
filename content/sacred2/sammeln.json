@@ -1,0 +1,320 @@
+{
+"spiel": "sacred2",
+"kategorien": [
+{
+"id": "durchgaenge",
+"name": "Durchgänge",
+"kurz": "D",
+"farbe": "#e9b65a",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Die geplanten Durchgänge laut Roadmap.",
+"eintraege": [
+{
+"id": "d_licht",
+"name": "Lichtkampagne auf Silber (Hauptcharakter)",
+"ort": "Strahlender Retter Ancarias",
+"hinweis": "Schaltet Gold frei"
+},
+{
+"id": "d_schatten",
+"name": "Schattenkampagne auf Bronze, max. 20 % Karte",
+"ort": "Zielstrebig · Dunkler Herrscher Ancarias",
+"hinweis": ""
+},
+{
+"id": "d_gold",
+"name": "Gold: ohne Tod und ohne Kauf",
+"ort": "Überlebenskünstler · Geizkragen",
+"hinweis": "Schaltet Platin frei"
+},
+{
+"id": "d_platin",
+"name": "Platin durchgespielt",
+"ort": "Heldenhafte Zähigkeit",
+"hinweis": "Schaltet Niob frei"
+},
+{
+"id": "d_niob",
+"name": "Niob gestartet",
+"ort": "Sagenhafte Zähigkeit",
+"hinweis": ""
+}
+]
+},
+{
+"id": "klassen",
+"name": "Klassen auf Stufe 15",
+"kurz": "K",
+"farbe": "#d0573f",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Alle sieben Helden einmal auf Stufe 15.",
+"eintraege": [
+{
+"id": "k_tempel",
+"name": "Tempelwächter",
+"ort": "Das lebende Monument",
+"hinweis": ""
+},
+{
+"id": "k_inqui",
+"name": "Inquisitor",
+"ort": "Der Gefürchtete",
+"hinweis": "Nur Schattenpfad"
+},
+{
+"id": "k_elfe",
+"name": "Hochelfe",
+"ort": "Held von Tyr Lysia",
+"hinweis": ""
+},
+{
+"id": "k_dryade",
+"name": "Dryade",
+"ort": "Eins mit der Natur",
+"hinweis": ""
+},
+{
+"id": "k_schatten",
+"name": "Schattenkrieger",
+"ort": "Der jagende Geist",
+"hinweis": ""
+},
+{
+"id": "k_seraph",
+"name": "Seraphim",
+"ort": "Gesegnet",
+"hinweis": "Nur Lichtpfad"
+},
+{
+"id": "k_drache",
+"name": "Drachenmagier",
+"ort": "Herr der Flammen",
+"hinweis": ""
+}
+]
+},
+{
+"id": "regionen",
+"name": "Storygebiete",
+"kurz": "R",
+"farbe": "#c9a46a",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "In jedem Gebiet eine Storyquest erfüllen.",
+"eintraege": [
+{
+"id": "r_0",
+"name": "Nor Plat (Land der Orks)",
+"ort": "Spaziergänger",
+"hinweis": ""
+},
+{
+"id": "r_1",
+"name": "Drachenreich",
+"ort": "Wanderer",
+"hinweis": ""
+},
+{
+"id": "r_2",
+"name": "Sümpfe von Hissil'Ta",
+"ort": "Handlungsreisender",
+"hinweis": ""
+},
+{
+"id": "r_3",
+"name": "Wüsten von Bengaresh",
+"ort": "Abenteurer",
+"hinweis": ""
+},
+{
+"id": "r_4",
+"name": "Dschungelregion",
+"ort": "Weltenbummler",
+"hinweis": ""
+},
+{
+"id": "r_5",
+"name": "Dyr-Lain (Dryaden-Insel)",
+"ort": "Entdecker",
+"hinweis": ""
+},
+{
+"id": "r_6",
+"name": "Ödland",
+"ort": "Expeditionsleiter",
+"hinweis": ""
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Zähler",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#9fb0c0",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Stand eintragen – die meisten Werte zeigt das Spiel in den Statistiken.",
+"eintraege": [
+{
+"id": "z_staedte",
+"name": "Städte besucht",
+"ziel": 42,
+"ort": "Stadtführer",
+"hinweis": ""
+},
+{
+"id": "z_tempel",
+"name": "Tempel besucht",
+"ziel": 20,
+"ort": "Polytheist",
+"hinweis": ""
+},
+{
+"id": "z_buecher",
+"name": "Bücher gelesen",
+"ziel": 33,
+"ort": "Bücherwurm",
+"hinweis": ""
+},
+{
+"id": "z_graeber",
+"name": "Grabinschriften gelesen",
+"ziel": 100,
+"ort": "Grabräuber",
+"hinweis": ""
+},
+{
+"id": "z_dungeons",
+"name": "Dungeons betreten",
+"ziel": 100,
+"ort": "Kerkermeister",
+"hinweis": ""
+},
+{
+"id": "z_drachen",
+"name": "Drachen erlegt",
+"ziel": 5,
+"ort": "Drachentöter",
+"hinweis": ""
+},
+{
+"id": "z_bosse",
+"name": "Boss-Monster",
+"ziel": 25,
+"ort": "Kampfmaschine",
+"hinweis": ""
+},
+{
+"id": "z_karte",
+"name": "Karte erforscht (%)",
+"ziel": 50,
+"ort": "Meister-Kartograph",
+"hinweis": ""
+},
+{
+"id": "z_neben",
+"name": "Nebenquests erfüllt (%)",
+"ziel": 50,
+"ort": "Pflichtbewusst",
+"hinweis": ""
+},
+{
+"id": "z_reit",
+"name": "Reitstrecke (km)",
+"ziel": 300,
+"ort": "Lonesome Rider",
+"hinweis": ""
+},
+{
+"id": "z_elite",
+"name": "Elite-Monster (in Hundert)",
+"ziel": 14,
+"ort": "Schlachtfest – 1.337",
+"hinweis": ""
+},
+{
+"id": "z_monster",
+"name": "Monster (in Tausend)",
+"ziel": 10,
+"ort": "Schlachthaus – 10.000",
+"hinweis": ""
+},
+{
+"id": "z_traenke",
+"name": "Heiltränke (in Hundert)",
+"ziel": 10,
+"ort": "Medizinmann – 1.000",
+"hinweis": ""
+}
+]
+},
+{
+"id": "einmalig",
+"name": "Einmalige Ziele",
+"kurz": "•",
+"farbe": "#efe4d0",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Kleinigkeiten zum Abhaken.",
+"eintraege": [
+{
+"id": "e_ascaron",
+"name": "Geheime Hallen von Ascaron gefunden",
+"ort": "Ascaron Fan",
+"hinweis": ""
+},
+{
+"id": "e_set",
+"name": "Komplettes Rüstungsset getragen",
+"ort": "Markentreue",
+"hinweis": ""
+},
+{
+"id": "e_schmied",
+"name": "Etwas eingeschmiedet",
+"ort": "Veredler",
+"hinweis": ""
+},
+{
+"id": "e_kombo",
+"name": "Erste Kombo ausgeführt",
+"ort": "Kombinatorik",
+"hinweis": ""
+},
+{
+"id": "e_ka",
+"name": "Kampfkunst-Modifikation maximiert",
+"ort": "Kampfkunst-Experte",
+"hinweis": ""
+},
+{
+"id": "e_mio",
+"name": "1.000.000 Gold besessen",
+"ort": "Millionär",
+"hinweis": ""
+},
+{
+"id": "e_reittier",
+"name": "Reittier benutzt",
+"ort": "Easy Rider",
+"hinweis": ""
+},
+{
+"id": "e_tele",
+"name": "Teleporter benutzt",
+"ort": "Beam mich hoch!",
+"hinweis": ""
+},
+{
+"id": "e_stufe35",
+"name": "Stufe 35 erreicht",
+"ort": "Legendär",
+"hinweis": ""
+}
+]
+}
+]
+}

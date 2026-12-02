@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.15.0 – 02.12.2026
+- Neues Spiel: Sacred 2 Remaster (PS5, Xbox Series X|S, PC) – Infoseite im Ancaria-Design (Dunkelbraun, Gold und Rot, Schrift Cinzel), Cover automatisch von Steam.
+- Platin-Leitfaden auf Deutsch: Roadmap in fünf Schritten, Hinweise und alle 47 Trophäen (deutsche PS5-Namen, 12 geheime markiert) mit Beschreibung, Voraussetzungen und Tipps; durchgangsgebundene Trophäen als verpassbar markiert.
+- Platin-Checkliste: Durchgänge, sieben Klassen auf Stufe 15, sieben Storygebiete, 13 Zähler (Städte, Tempel, Bücher, Gräber, Dungeons, Drachen, Bosse, Karte, Nebenquests, Reitstrecke, Elite, Monster, Heiltränke) und einmalige Ziele.
+
 ## 1.14.3 – 02.12.2026
 - Cover für Wanted: Weapons of Fate und WET mitgeliefert.
 - Spiele können jetzt ein Standard-Cover im Inhaltspaket mitbringen (content/<spiel>/cover.jpg). Ein selbst gesetztes Cover hat weiterhin Vorrang; „Cover löschen“ führt zurück zum mitgelieferten.

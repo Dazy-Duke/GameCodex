@@ -18,6 +18,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 | **Lichdom: Battlemage** | Infoseite (PS4, Xbox One, PC) · Eigener Platin-Leitfaden (40 Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste |
 | **WET** | Infoseite (PS3, Xbox 360) · Platin-Leitfaden (41 Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste |
 | **Wanted: Weapons of Fate** | Infoseite (PS3 EU/DE, Xbox 360, PC) · Platin-Leitfaden (51 Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste |
+| **Sacred 2 Remaster** | Infoseite (PS5, Xbox Series, PC) · Platin-Leitfaden (47 Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.
