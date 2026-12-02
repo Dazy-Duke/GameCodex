@@ -149,7 +149,7 @@ SPIEL = {
     'kennzahlen_liste': [['Trophäen', len(TR), f"1 Platin · {z['gold']} Gold · {z['silber']} Silber · {z['bronze']} Bronze"], ['Helden', 7], ['Städte', 42], ['Tempel', 20],
                          ['Durchgangsgebunden', 3, 'ohne Tod · ohne Kauf · max. 20 % Karte']],
     'hinweis': '„Überlebenskünstler“, „Zielstrebig“ und „Geizkragen“ gelten nur für einen Durchgang – Bedingungen vor dem Start lesen. Für Gold, Platin und Niob immer denselben Hauptcharakter weiterspielen.',
-    'cover': {'steam_appid': 3906660, 'igdb_suche': 'Sacred 2 Remaster'}, 'igdb_suche': 'Sacred 2 Remaster',
+    'cover': {'igdb_suche': 'Sacred 2 Remaster'}, 'igdb_suche': 'Sacred 2 Remaster',
     'versionen': [{'id': 'ps5', 'name': 'PS5', 'info': f'{len(TR)} Trophäen inkl. Platin', 'art': 'platin'},
                   {'id': 'xsx', 'name': 'Xbox Series X|S', 'info': 'Erfolge · 1000 G', 'art': 'erfolge', 'gamerscore': 1000},
                   {'id': 'pc', 'name': 'PC (Steam/GOG)', 'info': '48 Erfolge (abweichend)', 'art': 'erfolge'}],

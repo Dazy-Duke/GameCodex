@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.17.1 – 02.12.2026
+- Cover für Sacred 2 Remaster und Naughty Bear mitgeliefert (Sacred 2 lädt kein Steam-Cover mehr).
+
 ## 1.17.0 – 02.12.2026
 - Neues Spiel: Naughty Bear (PS3, Xbox 360) – Infoseite im Plüsch-und-Blut-Design (Pink/Rot/Gelb, Schrift Bangers, OFL).
 - Platin-Leitfaden auf Deutsch: Roadmap in sechs Schritten, Hinweise und alle 51 Hauptspiel-Trophäen plus 16 DLC-Trophäen (Episode 9 „Der Schatz von Bärbart“, Episode 10 „Das Vamphorn“) mit Beschreibung, Voraussetzungen und Tipps; Online-Trophäen und DLC-Fehler markiert.
