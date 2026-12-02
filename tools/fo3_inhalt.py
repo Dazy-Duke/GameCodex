@@ -3,9 +3,12 @@
 Quellen (Stand Dez. 2026):
   - Trophäen: trophies.de-Leitfaden (51 Hauptspiel + 22 DLC, deutsche Namen), Tipps in eigenen Worten
   - Sammelobjekte/Quests: koalanis/fallout3-checklist (GitHub, CSV) – Orte, Mengen, Questgeber
+  - Kartenpositionen: lostgamer.io (fo3_karte.py), Fundorttexte: Fallout-Wiki (deutsch)
 Alles ohne Gewähr. Copyright (c) 2026 by: Sascha Pick
 """
-import csv, json, os, re, pathlib
+import csv, json, os, re, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import fo3_karte as KA
 
 HIER = pathlib.Path(__file__).resolve().parent
 SRC = pathlib.Path(os.environ.get('FO3SRC', '/home/claude/fo3src/koalanis_fallout3-checklist/src/data'))
@@ -121,20 +124,34 @@ json.dump({'spiel': 'fallout3', 'psn_suche': 'Fallout 3', 'forum_url': FORUM, 's
            'trophaeen': TR}, open(OUT / 'trophaeen.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 # ------------------------------------------------------------ Sammeln
-FERT = {'Strength': 'Stärke', 'Perception': 'Wahrnehmung', 'Endurance': 'Ausdauer', 'Charisma': 'Charisma', 'Intelligence': 'Intelligenz', 'Agility': 'Beweglichkeit',
+FERT = KA.FERT
+_ALT = {'Strength': 'Stärke', 'Perception': 'Wahrnehmung', 'Endurance': 'Ausdauer', 'Charisma': 'Charisma', 'Intelligence': 'Intelligenz', 'Agility': 'Beweglichkeit',
         'Luck': 'Glück', 'Barter': 'Feilschen', 'Big Guns': 'Große Waffen', 'Energy Weapons': 'Energiewaffen', 'Explosives': 'Sprengstoff', 'Lockpick': 'Schlossknacken',
         'Medicine': 'Medizin', 'Melee Weapons': 'Nahkampfwaffen', 'Melee': 'Nahkampfwaffen', 'Repair': 'Reparieren', 'Science': 'Wissenschaft', 'Small Guns': 'Handfeuerwaffen',
         'Sneak': 'Schleichen', 'Speech': 'Sprache', 'Unarmed': 'Waffenlos'}
 BOB_HINW = {'Medicine': 'Im Büro von Dad in Vault 101 – vor der Flucht mitnehmen, später nur noch über „Ärger an der Heimfront“ erreichbar.', 'Charisma': 'Vault 108 (Klone).',
             'Strength': 'In Megaton.', 'Intelligence': 'Rivet City.'}
 SPECIAL = {'Strength', 'Perception', 'Endurance', 'Charisma', 'Intelligence', 'Agility', 'Luck'}
+WIKI_W = {r[0].split(' - ')[1].replace('*', '').strip(): KA.sauber(r[1]) for r in json.load(open(HIER / 'fo3_wackel_de.json', encoding='utf-8'))}
+WIKI_W['Sprengstoff'] = WIKI_W.get('Sprengstoffe', ''); WIKI_W['Waffenlos'] = WIKI_W.get('Unbewaffnet', '')
+
+
+def wackel(e):
+    de = FERT.get(e['name'], e['name'])
+    p, o = KA.pos_wackelkopf(e['name'])
+    x = {'id': 'w_' + slug(e['name']), 'name': f"Wackelkopf: {de}", 'region': KA.ort(e['location']),
+         'ort': WIKI_W.get(de) or (e['location'] + ('. ' + BOB_HINW[e['name']] if e['name'] in BOB_HINW else '')),
+         'hinweis': ('+1 ' if e['name'] in SPECIAL else '+10 ') + de + ('. ' + BOB_HINW['Medicine'] if e['name'] == 'Medicine' else '')}
+    if p:
+        x.update(marker=True, pos=p, karte=KA.KARTE)
+    return x
+
+
 KAT = []
 bob = [e for e in COL if e['type'] == 'bobblehead']
 KAT.append({'id': 'wackelkoepfe', 'name': 'Vault-Tec-Wackelköpfe', 'kurz': 'W', 'farbe': '#7cff9a', 'trophaee': 'Vault-Tec-Generaldirektor',
             'quelle': 'koalanis/fallout3-checklist', 'beschreibung': '20 Wackelköpfe: 7 S.P.E.C.I.A.L. (+1 Attribut) und 13 Fertigkeiten (+10). 10 für „Ja, ich spiele mit Puppen“, alle 20 für Gold. Den Medizin-Wackelkopf in Vault 101 vor der Flucht mitnehmen.',
-            'eintraege': [{'id': 'w_' + slug(e['name']), 'name': f"Wackelkopf: {FERT.get(e['name'], e['name'])}", 'region': e['location'],
-                           'ort': e['location'] + ('. ' + BOB_HINW[e['name']] if e['name'] in BOB_HINW else ''),
-                           'hinweis': ('+1 ' if e['name'] in SPECIAL else '+10 ') + FERT.get(e['name'], e['name'])} for e in bob]})
+            'eintraege': [wackel(e) for e in bob]})
 sb = [e for e in COL if e['type'] == 'skill_book']
 KAT.append({'id': 'buecher', 'name': 'Fertigkeitsbücher', 'kurz': 'B', 'farbe': '#e8d68a', 'typ': 'zaehler', 'trophaee': None, 'quelle': 'koalanis/fallout3-checklist',
             'beschreibung': 'Jedes Buch gibt +1 auf seine Fertigkeit (+2 mit dem Extra „Kluger Kopf“). Zähler für die Anzahl im Spiel.',
@@ -144,11 +161,19 @@ KAT.append({'id': 'quantum', 'name': 'Nuka-Cola Quantum', 'kurz': 'Q', 'farbe': 
             'quelle': 'koalanis/fallout3-checklist', 'beschreibung': f"{sum(int(e['amount']) for e in qu)} Flaschen an {len(qu)} Orten – 30 für Sierra in Girdershade. Nie verkaufen!",
             'eintraege': [{'id': 'q_' + slug(e['location']), 'name': e['location'].strip(), 'region': DLC.get(e['game_section'], ''),
                            'ort': f"{e['amount']}× Nuka-Cola Quantum" + ('' if e['game_section'] == 'main' else f" ({DLC.get(e['game_section'])})"), 'hinweis': ''} for e in qu]})
-SCHALT = [('Kronkorkenmine', 'Bottlecap Mine'), ('Pfeilpistole', 'Dart Gun'), ('Todesklauen-Handschuh', 'Deathclaw Gauntlet'), ('Nuka-Granate', 'Nuka-Grenade'),
-          ('Eisenbahngewehr', 'Railway Rifle'), ('Rock-It-Launcher', 'Rock-It Launcher'), ('Shishkebab', 'Shishkebab')]
+SCHALT = [(de, en) for en, de in KA.SCHALT.items()]
+
+
+def schalt(de, en):
+    p, o = KA.pos_schaltplan(en)
+    x = {'id': 'sp_' + slug(en), 'name': de, 'ort': (KA.fundtext(o) + ' · ' if o else '') + f'Englisch: {en}', 'hinweis': 'Schaltplan finden und an einer Werkbank bauen'}
+    if p:
+        x.update(marker=True, pos=p, karte=KA.KARTE)
+    return x
+
 KAT.append({'id': 'schaltplaene', 'name': 'Spezialwaffen (Schaltpläne)', 'kurz': 'S', 'farbe': '#ffb347', 'trophaee': 'Waffenschmied',
             'quelle': 'trophies.de', 'beschreibung': 'Je einen Schaltplan finden und die Waffe an einer Werkbank bauen. Weitere Pläne derselben Waffe erhöhen die Haltbarkeit.',
-            'eintraege': [{'id': 'sp_' + slug(en), 'name': de, 'ort': f'Englisch: {en}', 'hinweis': 'Schaltplan finden und an einer Werkbank bauen'} for de, en in SCHALT]})
+            'eintraege': [schalt(de, en) for de, en in SCHALT]})
 KAT.append({'id': 'zaehler', 'name': 'Zähler für Trophäen', 'kurz': '#', 'farbe': '#9fe0ff', 'typ': 'zaehler', 'trophaee': None, 'quelle': 'trophies.de',
             'beschreibung': 'Fortschritt für die Zähl-Trophäen – im Spiel unter „Statistik“ im Pip-Boy nachsehen.',
             'eintraege': [
@@ -221,10 +246,15 @@ SPIEL = {
     'module': [
         {'id': 'trophaeen', 'titel': 'Trophäenleitfaden', 'kicker': 'Leitfaden', 'text': f'Alle {len(TR)} Trophäen (Hauptspiel und fünf DLC) mit Roadmap und Tipps – Fortschritt automatisch aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Sammelobjekte', 'kicker': 'Checkliste', 'text': 'Wackelköpfe, Nuka-Cola Quantum, Fertigkeitsbücher, Spezialwaffen, seltene Gegenstände, Aufnahmen der Entführten und Zähler für die Trophäen.', 'url': 'sammeln.html'},
+        {'id': 'karte', 'titel': 'Interaktive Karte', 'kicker': 'Karte', 'text': 'Das Ödland der Hauptstadt in 16.384 px mit Siedlungen, 148 Orten, Wackelköpfen, 303 Fertigkeitsbüchern, 96 Quantum-Flaschen, Schaltplänen, Unikaten und Werkbänken – abhakbar.', 'url': 'karte.html'},
+        {'id': 'kodex', 'titel': 'Waffen & Rüstungen', 'kicker': 'Kodex', 'text': 'Alle Waffen und alle Rüstungen und Kleidungsstücke mit Bild, Werten, Beschreibung und Fundort.', 'url': 'kodex.html'},
         {'id': 'loesung', 'titel': 'Quests', 'kicker': 'Questliste', 'text': 'Alle Haupt-, Neben- und unmarkierten Quests samt DLC zum Abhaken – mit Ort und Questgeber.', 'url': 'loesung.html'},
     ],
+    'bildkarten': [{'id': KA.KARTE, 'name': 'Ödland der Hauptstadt', 'anleitung': 'Satellitenkarte des Ödlands der Hauptstadt mit Orten, Wackelköpfen, Fertigkeitsbüchern, Nuka-Cola Quantum, Schaltplänen, Unikaten und Werkbänken.'}],
     'links': [['Interaktive Karte (lostgamer.io)', 'https://lostgamer.io/maps/fallout-3'], ['Trophäen-Leitfaden (trophies.de)', FORUM],
               ['Waffen (Fallout-Wiki, deutsch)', 'https://fallout.fandom.com/de/wiki/Waffen_(Fallout_3)']],
 }
+KO, _z = KA.karte_orte()
+json.dump(KO, open(OUT / 'karte_orte.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 json.dump(SPIEL, open(OUT / 'spiel.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('Trophäen', len(TR), z, '· Sammeln', {k['id']: len(k['eintraege']) for k in KAT}, '· Quests', sum(len(k['eintraege']) for k in LOES))

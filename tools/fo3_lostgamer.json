@@ -1,0 +1,6217 @@
+{
+"quelle": "lostgamer.io/maps/fallout-3 (HAR, 02.12.2026)",
+"welt": 32768,
+"beschriftungen": [
+{
+"text": "The Capital Wasteland",
+"kind": "region",
+"x": 12848.51,
+"y": 15865.69
+},
+{
+"text": "Washington, D.C.",
+"kind": "region",
+"x": 25311.47,
+"y": 23722.77
+},
+{
+"text": "Potomac River",
+"kind": "water",
+"x": 9534.08,
+"y": 13698.21
+},
+{
+"text": "Potomac River",
+"kind": "water",
+"x": 17716.29,
+"y": 18511.81
+},
+{
+"text": "Chevy Chase",
+"kind": "district",
+"x": 23993.89,
+"y": 21616.81
+},
+{
+"text": "Arlington National Cemetery",
+"kind": "district",
+"x": 21188.13,
+"y": 25457.03
+},
+{
+"text": "Falls Church",
+"kind": "district",
+"x": 19921.03,
+"y": 25813.98
+},
+{
+"text": "Mason District",
+"kind": "district",
+"x": 21146.83,
+"y": 23593.29
+},
+{
+"text": "Georgetown",
+"kind": "district",
+"x": 23788.72,
+"y": 22510.63
+},
+{
+"text": "Seward Square",
+"kind": "district",
+"x": 30802.58,
+"y": 24968.62
+},
+{
+"text": "L'Enfant Plaza",
+"kind": "district",
+"x": 26258.06,
+"y": 25337.29
+},
+{
+"text": "The Mall",
+"kind": "district",
+"x": 25798.19,
+"y": 23969.7
+},
+{
+"text": "Pennsylvania Avenue",
+"kind": "district",
+"x": 26470.38,
+"y": 22872.77
+},
+{
+"text": "Vernon Square",
+"kind": "district",
+"x": 26757.62,
+"y": 21720.77
+},
+{
+"text": "Takoma Park",
+"kind": "district",
+"x": 28909.56,
+"y": 19830.59
+},
+{
+"text": "Dupont Circle",
+"kind": "district",
+"x": 24716.47,
+"y": 21974.82
+},
+{
+"text": "Temple of the Union",
+"kind": "town",
+"x": 24022.0,
+"y": 10817.14
+},
+{
+"text": "Andale",
+"kind": "town",
+"x": 14791.28,
+"y": 27799.9
+},
+{
+"text": "Arefu",
+"kind": "town",
+"x": 11358.86,
+"y": 15062.04
+},
+{
+"text": "Canterbury Commons",
+"kind": "town",
+"x": 26203.9,
+"y": 13231.68
+},
+{
+"text": "Big Town",
+"kind": "town",
+"x": 14989.58,
+"y": 16959.19
+},
+{
+"text": "Girdershade",
+"kind": "town",
+"x": 3415.84,
+"y": 24571.12
+},
+{
+"text": "Grayditch",
+"kind": "town",
+"x": 19967.44,
+"y": 23856.58
+},
+{
+"text": "Old Olney",
+"kind": "town",
+"x": 22426.76,
+"y": 4586.42
+},
+{
+"text": "Republic of Dave",
+"kind": "town",
+"x": 27216.46,
+"y": 4490.43
+},
+{
+"text": "Tenpenny Tower",
+"kind": "town",
+"x": 8711.3,
+"y": 27754.39
+},
+{
+"text": "Megaton",
+"kind": "town",
+"x": 16618.95,
+"y": 22228.55
+},
+{
+"text": "Rivet City",
+"kind": "town",
+"x": 26751.42,
+"y": 28531.53
+},
+{
+"text": "Germantown Police Headquarters",
+"kind": "town",
+"x": 16101.95,
+"y": 11881.4
+},
+{
+"text": "Paradise Falls",
+"kind": "town",
+"x": 12721.82,
+"y": 10709.65
+},
+{
+"text": "Evergreen Mills",
+"kind": "town",
+"x": 7470.88,
+"y": 22453.95
+},
+{
+"text": "Oasis",
+"kind": "town",
+"x": 15510.15,
+"y": 3821.15
+},
+{
+"text": "Dukov's Place",
+"kind": "town",
+"x": 23205.16,
+"y": 23035.33
+},
+{
+"text": "Agatha's House",
+"kind": "town",
+"x": 17812.99,
+"y": 14473.07
+},
+{
+"text": "Little Lamplight",
+"kind": "town",
+"x": 3431.26,
+"y": 17617.44
+},
+{
+"text": "The Capital Wasteland",
+"kind": "region",
+"x": 12848.51,
+"y": 15865.69
+},
+{
+"text": "Washington, D.C.",
+"kind": "region",
+"x": 25311.47,
+"y": 23722.77
+},
+{
+"text": "Potomac River",
+"kind": "water",
+"x": 9534.08,
+"y": 13698.21
+},
+{
+"text": "Potomac River",
+"kind": "water",
+"x": 17716.29,
+"y": 18511.81
+},
+{
+"text": "Chevy Chase",
+"kind": "district",
+"x": 23993.89,
+"y": 21616.81
+},
+{
+"text": "Arlington National Cemetery",
+"kind": "district",
+"x": 21188.13,
+"y": 25457.03
+},
+{
+"text": "Falls Church",
+"kind": "district",
+"x": 19921.03,
+"y": 25813.98
+},
+{
+"text": "Mason District",
+"kind": "district",
+"x": 21146.83,
+"y": 23593.29
+},
+{
+"text": "Georgetown",
+"kind": "district",
+"x": 23788.72,
+"y": 22510.63
+},
+{
+"text": "Seward Square",
+"kind": "district",
+"x": 30802.58,
+"y": 24968.62
+},
+{
+"text": "L'Enfant Plaza",
+"kind": "district",
+"x": 26258.06,
+"y": 25337.29
+},
+{
+"text": "The Mall",
+"kind": "district",
+"x": 25798.19,
+"y": 23969.7
+},
+{
+"text": "Pennsylvania Avenue",
+"kind": "district",
+"x": 26470.38,
+"y": 22872.77
+},
+{
+"text": "Vernon Square",
+"kind": "district",
+"x": 26757.62,
+"y": 21720.77
+},
+{
+"text": "Takoma Park",
+"kind": "district",
+"x": 28909.56,
+"y": 19830.59
+},
+{
+"text": "Dupont Circle",
+"kind": "district",
+"x": 24716.47,
+"y": 21974.82
+},
+{
+"text": "Temple of the Union",
+"kind": "town",
+"x": 24022.0,
+"y": 10817.14
+},
+{
+"text": "Andale",
+"kind": "town",
+"x": 14791.28,
+"y": 27799.9
+},
+{
+"text": "Arefu",
+"kind": "town",
+"x": 11358.86,
+"y": 15062.04
+},
+{
+"text": "Canterbury Commons",
+"kind": "town",
+"x": 26203.9,
+"y": 13231.68
+},
+{
+"text": "Big Town",
+"kind": "town",
+"x": 14989.58,
+"y": 16959.19
+},
+{
+"text": "Girdershade",
+"kind": "town",
+"x": 3415.84,
+"y": 24571.12
+},
+{
+"text": "Grayditch",
+"kind": "town",
+"x": 19967.44,
+"y": 23856.58
+},
+{
+"text": "Old Olney",
+"kind": "town",
+"x": 22426.76,
+"y": 4586.42
+},
+{
+"text": "Republic of Dave",
+"kind": "town",
+"x": 27216.46,
+"y": 4490.43
+},
+{
+"text": "Tenpenny Tower",
+"kind": "town",
+"x": 8711.3,
+"y": 27754.39
+},
+{
+"text": "Megaton",
+"kind": "town",
+"x": 16618.95,
+"y": 22228.55
+},
+{
+"text": "Rivet City",
+"kind": "town",
+"x": 26751.42,
+"y": 28531.53
+},
+{
+"text": "Germantown Police Headquarters",
+"kind": "town",
+"x": 16101.95,
+"y": 11881.4
+},
+{
+"text": "Paradise Falls",
+"kind": "town",
+"x": 12721.82,
+"y": 10709.65
+},
+{
+"text": "Evergreen Mills",
+"kind": "town",
+"x": 7470.88,
+"y": 22453.95
+},
+{
+"text": "Oasis",
+"kind": "town",
+"x": 15510.15,
+"y": 3821.15
+},
+{
+"text": "Dukov's Place",
+"kind": "town",
+"x": 23205.16,
+"y": 23035.33
+},
+{
+"text": "Agatha's House",
+"kind": "town",
+"x": 17812.99,
+"y": 14473.07
+},
+{
+"text": "Little Lamplight",
+"kind": "town",
+"x": 3431.26,
+"y": 17617.44
+}
+],
+"orte": [
+{
+"name": "Abandoned Car Fort",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 4614.2,
+"y": 11460.8,
+"text": "A fort built from wrecked cars."
+},
+{
+"name": "Agility Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 19893.2,
+"y": 7547.9,
+"bonus": "+1 Agility",
+"foundIn": "Office"
+},
+{
+"name": "Alexandria Arms",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 20597.7,
+"y": 27868.9,
+"text": "An apartment building.",
+"inside": [
+"Alexandria Arms"
+]
+},
+{
+"name": "Alien Homing Beacon",
+"gruppe": "Locations",
+"kat": "Natural Landmarks",
+"x": 18891.3,
+"y": 7013.1,
+"text": "A crashed alien craft whose beacon leads to Mothership Zeta.",
+"inside": [
+"Biological Research",
+"Cargo Hold",
+"Cryo Lab",
+"Cryo Storage",
+"Death Ray Control",
+"Death Ray Hub",
+"Decompression Chamber",
+"Engine Room",
+"Engineering Core",
+"Experimentation Lab",
+"Hangar",
+"Holding Cells",
+"Living Quarters",
+"Maintenance Level",
+"Observation Deck",
+"Research Lab",
+"Robot Assembly",
+"Space Walk",
+"Steamworks",
+"The Bridge",
+"Waste Disposal",
+"Weapons Lab"
+]
+},
+{
+"name": "Anacostia Crossing",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 26947.5,
+"y": 27370.4,
+"text": "A metro station by the Anacostia River.",
+"inside": [
+"Anacostia Crossing Station"
+]
+},
+{
+"name": "Anchorage Memorial",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 22276.0,
+"y": 22589.5,
+"text": "A memorial to the Battle of Anchorage, with a facility beneath it.",
+"inside": [
+"Anchorage Memorial Facility",
+"Anchorage Memorial Facility Bay",
+"Memorial Facility Offices"
+]
+},
+{
+"name": "AntAgonizer's Lair",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 26091.4,
+"y": 12538.5,
+"text": "The lair of the AntAgonizer, beneath Canterbury Commons.",
+"inside": [
+"AntAgonizer's Lair",
+"Canterbury Tunnels"
+]
+},
+{
+"name": "Arlington Cemetery North",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 21421.3,
+"y": 23825.7,
+"text": "A way into Arlington National Cemetery, in the ruins of Washington, D.C.",
+"inside": [
+"Arlington Utility",
+"County Sewer Mainline"
+]
+},
+{
+"name": "Arlington Cemetery South",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 20922.8,
+"y": 26852.1,
+"text": "A way into Arlington National Cemetery, in the ruins of Washington, D.C.",
+"inside": [
+"Arlington/Falls Church Metro"
+]
+},
+{
+"name": "Arlington Library",
+"gruppe": "Locations",
+"kat": "Buildings",
+"x": 21128.7,
+"y": 28549.7,
+"text": "A public library with an archive of pre-war books.",
+"inside": [
+"Arlington Library Children's Wing",
+"Arlington Library Media Archive",
+"Arlington Public Library Lobby"
+]
+},
+{
+"name": "Atomic Pulverizer",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 18866.6,
+"y": 7040.9,
+"foundIn": "Weapons Lab"
+},
+{
+"name": "Barter Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 7264,
+"y": 22478.5,
+"bonus": "+10 Barter",
+"foundIn": "Evergreen Mills Bazaar"
+},
+{
+"name": "Bethesda Ruins",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 20017.5,
+"y": 17399.7,
+"text": "The ruins of Bethesda, its offices held by raiders.",
+"inside": [
+"Bethesda Offices East",
+"Bethesda Offices West",
+"Bethesda Underworks"
+]
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21407.3,
+"y": 19234.0,
+"skill": "Science",
+"foundIn": "Chryslus Building Basement"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 14796.8,
+"y": 13965.8,
+"skill": "Science"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25569.9,
+"y": 16852.6,
+"skill": "Science"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25628.1,
+"y": 25080.6,
+"skill": "Science"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25468.5,
+"y": 16467.3,
+"skill": "Science",
+"foundIn": "Corvega Factory - Entrance"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20116.6,
+"y": 24489.3,
+"skill": "Science",
+"foundIn": "Queen Ant's Hatchery"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7139.1,
+"y": 18877.9,
+"skill": "Science",
+"foundIn": "Fort Bannister Main"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 11383.2,
+"y": 21039.0,
+"skill": "Science",
+"foundIn": "Drainage Chamber"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21791.1,
+"y": 24424.8,
+"skill": "Science",
+"foundIn": "County Sewer Mainline"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20213.0,
+"y": 17554.1,
+"skill": "Science",
+"foundIn": "Bethesda Offices West"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16695.9,
+"y": 28417.4,
+"skill": "Science",
+"foundIn": "Offices"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21237.7,
+"y": 28552.3,
+"skill": "Science",
+"foundIn": "Arlington Public Library Lobby"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8707.3,
+"y": 27565.8,
+"skill": "Science",
+"foundIn": "Tenpenny Tower - Empty Suite"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24018.5,
+"y": 20987.1,
+"skill": "Science",
+"foundIn": "GNR Studios"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26146.9,
+"y": 28820.2,
+"skill": "Science",
+"foundIn": "Broken Bow"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7872.2,
+"y": 4794.8,
+"skill": "Science",
+"foundIn": "Launch Control Bunker"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9736.9,
+"y": 26672.2,
+"skill": "Science",
+"foundIn": "RobCo Factory Floor"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 15107.4,
+"y": 6035.1,
+"skill": "Science",
+"foundIn": "Sealed Cistern"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20695.7,
+"y": 25326.7,
+"skill": "Science",
+"foundIn": "Arlington House"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27668.6,
+"y": 20917.7,
+"skill": "Science",
+"foundIn": "Vault-Tec Corporate Offices"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7864.7,
+"y": 28911.3,
+"skill": "Science",
+"foundIn": "Warrington Station"
+},
+{
+"name": "Big Book of Science",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20296.9,
+"y": 7935.9,
+"skill": "Science"
+},
+{
+"name": "Big Guns Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 7872.2,
+"y": 4794.8,
+"bonus": "+10 Big Guns",
+"foundIn": "CO Quarters"
+},
+{
+"name": "Board of Education",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 17298.7,
+"y": 4948.6,
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Bottlecap Mine Schematics",
+"gruppe": "Collectibles",
+"kat": "Schematics",
+"x": 5649.7,
+"y": 25017.4,
+"foundIn": "Jocko's Pop Stop"
+},
+{
+"name": "Broadcast Tower KB5",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 5167.5,
+"y": 8145.7,
+"text": "A radio broadcast tower.",
+"inside": [
+"Drainage Chamber"
+]
+},
+{
+"name": "Broadcast Tower KT8",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 3497.9,
+"y": 13967.6,
+"text": "A radio broadcast tower.",
+"inside": [
+"Drainage Chamber"
+]
+},
+{
+"name": "Broadcast Tower LP8",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 14813.5,
+"y": 6087.0,
+"text": "A radio broadcast tower.",
+"inside": [
+"Sealed Cistern"
+]
+},
+{
+"name": "Burnmaster",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 19625.3,
+"y": 25798.2,
+"foundIn": "Franklin Metro Utility"
+},
+{
+"name": "Charisma Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 26847.8,
+"y": 15551.1,
+"bonus": "+1 Charisma",
+"foundIn": "Vault 108 - Cloning Lab"
+},
+{
+"name": "Charnel House",
+"gruppe": "Locations",
+"kat": "Encampments",
+"x": 5894.9,
+"y": 20884.3,
+"text": "A ruined house.",
+"inside": [
+"Drainage Chamber"
+]
+},
+{
+"name": "Chaste Acres Dairy Farm",
+"gruppe": "Locations",
+"kat": "Encampments",
+"x": 25263.7,
+"y": 6046.7,
+"text": "A ruined dairy farm.",
+"inside": [
+"Grain Silo"
+]
+},
+{
+"name": "Chevy Chase East",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 24776.3,
+"y": 21371.9,
+"text": "A way into Chevy Chase, in the ruins of Washington, D.C.",
+"inside": [
+"Collapsed Car Tunnel",
+"Metro Junction",
+"Sunken Sewer"
+]
+},
+{
+"name": "Chevy Chase North",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 24061.1,
+"y": 20944.1,
+"text": "A way into Chevy Chase, in the ruins of Washington, D.C.",
+"inside": [
+"GNR Studios"
+]
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25748.6,
+"y": 23351.7,
+"skill": "Sneak",
+"foundIn": "Museum Station"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21024.8,
+"y": 25728.3,
+"skill": "Sneak",
+"foundIn": "L.O.B. Enterprises Archives"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25748.1,
+"y": 23260.4,
+"skill": "Sneak",
+"foundIn": "Museum of History Offices"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20431.2,
+"y": 17469.3,
+"skill": "Sneak",
+"foundIn": "Bethesda Offices East"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24187.9,
+"y": 25484.4,
+"skill": "Sneak",
+"foundIn": "Irradiated Metro"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24031.0,
+"y": 24431.5,
+"skill": "Sneak",
+"foundIn": "Mirelurk Nesting Hole"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 23801.5,
+"y": 23500.9,
+"skill": "Sneak",
+"foundIn": "Georgetown/The Mall Metro"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 3552.2,
+"y": 13818.8,
+"skill": "Sneak",
+"foundIn": "Drainage Chamber"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19855.1,
+"y": 27353.9,
+"skill": "Sneak"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 18123.5,
+"y": 20778.0,
+"skill": "Sneak"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 18383.6,
+"y": 25487.9,
+"skill": "Sneak"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 18825.1,
+"y": 28342.0,
+"skill": "Sneak"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 22886.2,
+"y": 13411.2,
+"skill": "Sneak"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21897.1,
+"y": 25402.0,
+"skill": "Sneak",
+"foundIn": "Taft Tunnels"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 12615.6,
+"y": 27589.7,
+"skill": "Sneak",
+"foundIn": "Raider Outpost"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25170.6,
+"y": 22932.6,
+"skill": "Sneak",
+"foundIn": "Hotel"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 14897.5,
+"y": 25211.9,
+"skill": "Sneak",
+"foundIn": "Fairfax Metro Station"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5654.7,
+"y": 5478.2,
+"skill": "Sneak",
+"foundIn": "Satellite Facility"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26903.0,
+"y": 22334.0,
+"skill": "Sneak",
+"foundIn": "Statesman Hotel Mid Level"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16807.5,
+"y": 19480.0,
+"skill": "Sneak",
+"foundIn": "Springvale School Lower Level"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 29038.5,
+"y": 24068.1,
+"skill": "Sneak",
+"foundIn": "Hall of Columns"
+},
+{
+"name": "Chinese Army: Spec. Ops. Training Manual",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7872.2,
+"y": 4794.8,
+"skill": "Sneak",
+"foundIn": "CO Quarters"
+},
+{
+"name": "Chryslus Building",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 21407.0,
+"y": 19282.6,
+"text": "The offices of Chryslus Motors, with a shelter beneath.",
+"inside": [
+"Chryslus Building Basement",
+"Chryslus Building Lower Offices",
+"Chryslus Building Reception Area",
+"Shelter"
+]
+},
+{
+"name": "Cliffside Cavern",
+"gruppe": "Locations",
+"kat": "Caves",
+"x": 11934.3,
+"y": 27789.0,
+"text": "Caves used as a raider outpost.",
+"inside": [
+"Raider Outpost",
+"Yao Guai Cave"
+]
+},
+{
+"name": "Clifftop Shacks",
+"gruppe": "Locations",
+"kat": "Encampments",
+"x": 17237.0,
+"y": 5019.3,
+"text": "Shacks on a clifftop, with caves below.",
+"inside": [
+"Abandoned Shack",
+"Damp Cave",
+"Sunken Chambers"
+]
+},
+{
+"name": "Corvega Factory",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 25496.8,
+"y": 16388.1,
+"text": "A Corvega car factory held by raiders.",
+"inside": [
+"Corvega Factory",
+"Corvega Factory - Entrance",
+"Drainage Chamber"
+]
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 14744.8,
+"y": 17176.0,
+"skill": "Medicine",
+"foundIn": "Big Town, Red's Clinic"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9764.6,
+"y": 7970.1,
+"skill": "Medicine",
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20539.7,
+"y": 7170.4,
+"skill": "Medicine",
+"foundIn": "Makeshift Shack"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27006.6,
+"y": 21601.8,
+"skill": "Medicine",
+"foundIn": "Sewer"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19625.3,
+"y": 25798.2,
+"skill": "Medicine",
+"foundIn": "Falls Church/Mason Dst Metro"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7365.7,
+"y": 17365.5,
+"skill": "Medicine",
+"foundIn": "Office"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 15990.8,
+"y": 11702.2,
+"skill": "Medicine",
+"foundIn": "Police HQ - Top Floor"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 14872.7,
+"y": 13875.9,
+"skill": "Medicine"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 12301.2,
+"y": 3045.3,
+"skill": "Medicine"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19317.9,
+"y": 11742.4,
+"skill": "Medicine",
+"foundIn": "Benson House"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 4557.6,
+"y": 12287.4,
+"skill": "Medicine"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8950.2,
+"y": 4548.8,
+"skill": "Medicine",
+"foundIn": "Bomb Storage"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8110.5,
+"y": 11553.0,
+"skill": "Medicine",
+"foundIn": "Roosevelt Academy"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 17998.5,
+"y": 26688.0,
+"skill": "Medicine",
+"foundIn": "Factory Floor"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 22011.0,
+"y": 22526.2,
+"skill": "Medicine",
+"foundIn": "Anchorage Memorial Facility"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25639.4,
+"y": 8713.2,
+"skill": "Medicine",
+"foundIn": "Drainage Chamber"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 29038.5,
+"y": 24068.1,
+"skill": "Medicine",
+"foundIn": "Hall of Columns"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26612.9,
+"y": 22475.1,
+"skill": "Medicine",
+"foundIn": "Our Lady of Hope Hospital 2nd Lvl"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21337.4,
+"y": 4558.8,
+"skill": "Medicine",
+"foundIn": "Living Quarters"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26496.1,
+"y": 22398.7,
+"skill": "Medicine",
+"foundIn": "Our Lady of Hope Hospital"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16486.9,
+"y": 4400.2,
+"skill": "Medicine",
+"foundIn": "Sunken Chambers"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 22762.3,
+"y": 22266.5,
+"skill": "Medicine",
+"foundIn": "DCTA Tunnel 014-B Potomac"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9736.9,
+"y": 26672.2,
+"skill": "Medicine",
+"foundIn": "Offices and Cafeteria"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26146.9,
+"y": 28820.2,
+"skill": "Medicine",
+"foundIn": "Broken Bow"
+},
+{
+"name": "D.C. Journal of Internal Medicine",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25748.1,
+"y": 23260.4,
+"skill": "Medicine",
+"foundIn": "Museum of History Lower Halls"
+},
+{
+"name": "Dart Gun Schematics",
+"gruppe": "Collectibles",
+"kat": "Schematics",
+"x": 2834.8,
+"y": 5775.7
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26304.9,
+"y": 9874.3,
+"skill": "Repair"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25384.8,
+"y": 22214.3,
+"skill": "Repair",
+"foundIn": "Dry Sewer"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 2834.4,
+"y": 5771.7,
+"skill": "Repair"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 15602.6,
+"y": 27732.6,
+"skill": "Repair"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20875.5,
+"y": 22815.4,
+"skill": "Repair"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7864.7,
+"y": 28911.3,
+"skill": "Repair",
+"foundIn": "Warrington Station"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 32087.5,
+"y": 24762.7,
+"skill": "Repair",
+"foundIn": "Reilly's Rangers Compound"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 17998.5,
+"y": 26688.0,
+"skill": "Repair",
+"foundIn": "Factory Floor"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26760.3,
+"y": 21200.5,
+"skill": "Repair",
+"foundIn": "Sewer Entrance"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20213.0,
+"y": 17554.1,
+"skill": "Repair",
+"foundIn": "Bethesda Offices West"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20737.9,
+"y": 22078.9,
+"skill": "Repair",
+"foundIn": "Hubris Comics Utility Tunnels"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26635.0,
+"y": 12859.5,
+"skill": "Repair",
+"foundIn": "Dominic and Machete's House"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20430.8,
+"y": 4476.9,
+"skill": "Repair"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25468.5,
+"y": 16467.3,
+"skill": "Repair",
+"foundIn": "Corvega Factory"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9834.7,
+"y": 17475.3,
+"skill": "Repair",
+"foundIn": "Power Substation"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 3406.8,
+"y": 28148.3,
+"skill": "Repair",
+"foundIn": "Forsaken Dunwich Ruins"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5234.1,
+"y": 25959.2,
+"skill": "Repair",
+"foundIn": "Power Substation"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5074.8,
+"y": 14560.7,
+"skill": "Repair",
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26146.9,
+"y": 28820.2,
+"skill": "Repair",
+"foundIn": "Broken Bow"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27142.2,
+"y": 22639.5,
+"skill": "Repair",
+"foundIn": "Metro Central"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 22944.2,
+"y": 22808.5,
+"skill": "Repair",
+"foundIn": "Tepid Sewer"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16695.9,
+"y": 28417.4,
+"skill": "Repair",
+"foundIn": "Factory Floor"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 11700.0,
+"y": 20252.3,
+"skill": "Repair",
+"foundIn": "Jury St. Station"
+},
+{
+"name": "Dean's Electronics",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21473.8,
+"y": 27110.5,
+"skill": "Repair",
+"foundIn": "Mama Dolce's Processed Foods"
+},
+{
+"name": "Deathclaw Gauntlet Schematics",
+"gruppe": "Collectibles",
+"kat": "Schematics",
+"x": 2815.5,
+"y": 26928.4
+},
+{
+"name": "Deathclaw Sanctuary",
+"gruppe": "Locations",
+"kat": "Caves",
+"x": 5794.3,
+"y": 8261.0,
+"text": "A cave crawling with deathclaws.",
+"inside": [
+"Deathclaw Sanctuary"
+]
+},
+{
+"name": "Destabilizer",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 18866.6,
+"y": 7040.9,
+"foundIn": "Weapons Lab"
+},
+{
+"name": "Dickerson Tabernacle Chapel",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 7055.5,
+"y": 8699.9,
+"text": "A ruined chapel."
+},
+{
+"name": "Drowned Devil's Crossing",
+"gruppe": "Locations",
+"kat": "Natural Landmarks",
+"x": 9735.7,
+"y": 9186.1,
+"text": "A river crossing."
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8190.1,
+"y": 27941.5,
+"skill": "Explosives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16809.9,
+"y": 19541.2,
+"skill": "Explosives",
+"foundIn": "Springvale Elementary School"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7264,
+"y": 22478.5,
+"skill": "Explosives",
+"foundIn": "Evergreen Mills Foundry"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 22957.4,
+"y": 4654.5,
+"skill": "Explosives",
+"foundIn": "Olney Sewers"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19625.3,
+"y": 25798.2,
+"skill": "Explosives",
+"foundIn": "Falls Church/Mason Dst Metro"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20445.0,
+"y": 27782.7,
+"skill": "Explosives",
+"foundIn": "Alexandria Arms"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 13458.5,
+"y": 15052.2,
+"skill": "Explosives",
+"foundIn": "Hamilton's Hideaway"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7662.5,
+"y": 15539.2,
+"skill": "Explosives",
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5922.0,
+"y": 20859.6,
+"skill": "Explosives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 2874.0,
+"y": 26760.6,
+"skill": "Explosives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 14588.3,
+"y": 12452.4,
+"skill": "Explosives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 3310.8,
+"y": 7176.5,
+"skill": "Explosives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 6704.5,
+"y": 25775.7,
+"skill": "Explosives",
+"foundIn": "Drainage Chamber"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26671.5,
+"y": 20511.0,
+"skill": "Explosives",
+"foundIn": "Depot Offices"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27313.0,
+"y": 22565.2,
+"skill": "Explosives",
+"foundIn": "Archives Sub-Basement"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7872.2,
+"y": 4794.8,
+"skill": "Explosives",
+"foundIn": "Launch Control Bunker"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27313.0,
+"y": 22565.2,
+"skill": "Explosives",
+"foundIn": "The National Archives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27026.4,
+"y": 23927.6,
+"skill": "Explosives",
+"foundIn": "Bunker"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 17103.7,
+"y": 11220.0,
+"skill": "Explosives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 18383.4,
+"y": 25485.8,
+"skill": "Explosives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19597.4,
+"y": 20396.3,
+"skill": "Explosives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 23405.7,
+"y": 24021.9,
+"skill": "Explosives"
+},
+{
+"name": "Duck and Cover!",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21337.4,
+"y": 4558.8,
+"skill": "Explosives",
+"foundIn": "Vault 92 Overseer's Office"
+},
+{
+"name": "Dunwich Building",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 3395.9,
+"y": 28009.0,
+"text": "A ghoul-infested office building with an eerie secret.",
+"inside": [
+"Dunwich Building",
+"Forsaken Dunwich Ruins",
+"Virulent Underchambers"
+]
+},
+{
+"name": "Dupont East",
+"gruppe": "Locations",
+"kat": "Buildings",
+"x": 25407.3,
+"y": 22429.2,
+"text": "A way into Dupont Circle, in the ruins of Washington, D.C.",
+"inside": [
+"Dry Sewer"
+]
+},
+{
+"name": "Dupont Northeast",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 25215.1,
+"y": 21653.2,
+"text": "A way into Dupont Circle, in the ruins of Washington, D.C."
+},
+{
+"name": "Dupont Station",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 24530.6,
+"y": 22713.8,
+"text": "A way into Dupont Circle, in the ruins of Washington, D.C.",
+"inside": [
+"Dupont Circle Station"
+]
+},
+{
+"name": "Dupont West",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 23945.1,
+"y": 22092.5,
+"text": "A way into Dupont Circle, in the ruins of Washington, D.C."
+},
+{
+"name": "Electro-Suppressor",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 18866.6,
+"y": 7040.9,
+"foundIn": "Engine Room"
+},
+{
+"name": "Endurance Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 5825.8,
+"y": 8045.7,
+"bonus": "+1 Endurance",
+"foundIn": "Deathclaw Sanctuary"
+},
+{
+"name": "Energy Weapons Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 2162.3,
+"y": 3847.7,
+"bonus": "+10 Energy Weapons",
+"foundIn": "Raven Rock - Level 2"
+},
+{
+"name": "Everglow National Campground",
+"gruppe": "Locations",
+"kat": "Natural Landmarks",
+"x": 5382.7,
+"y": 16181.0,
+"text": "A campground."
+},
+{
+"name": "Experimental MIRV",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 26671.5,
+"y": 20511.0,
+"foundIn": "National Guard Armory"
+},
+{
+"name": "Explosives Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 8153.2,
+"y": 9466.7,
+"bonus": "+10 Explosives",
+"foundIn": "Sealed Cistern"
+},
+{
+"name": "F.Scott Key Trail & Campground",
+"gruppe": "Locations",
+"kat": "Natural Landmarks",
+"x": 2863.4,
+"y": 26979.5,
+"text": "A trail and campground."
+},
+{
+"name": "Faded Pomp Estates",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 8313.4,
+"y": 10769.5,
+"text": "A ruined housing estate."
+},
+{
+"name": "Fairfax Ruins",
+"gruppe": "Locations",
+"kat": "Encampments",
+"x": 14977.4,
+"y": 25322.7,
+"text": "A ruined town with a metro station.",
+"inside": [
+"Fairfax Metro Station"
+]
+},
+{
+"name": "Falls Church East",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 20970.8,
+"y": 25738.8,
+"text": "A way into Falls Church, in the ruins of Washington, D.C.",
+"inside": [
+"L.O.B. Enterprises",
+"L.O.B. Enterprises Archives",
+"L.O.B. Enterprises East Wing"
+]
+},
+{
+"name": "Falls Church Metro",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 19341.1,
+"y": 25711.5,
+"text": "A way into Falls Church, in the ruins of Washington, D.C.",
+"inside": [
+"Falls Church/Mason Dst Metro",
+"Franklin Metro Utility",
+"Sewer"
+]
+},
+{
+"name": "Falls Church North",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 20521.3,
+"y": 25443.1,
+"text": "A way into Falls Church, in the ruins of Washington, D.C.",
+"inside": [
+"Arlington House",
+"Office Building"
+]
+},
+{
+"name": "Farragut West Metro Station",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 20653.8,
+"y": 20879.3,
+"text": "A metro station on the way into downtown D.C.",
+"inside": [
+"Farragut West Station"
+]
+},
+{
+"name": "Fisto!",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 18873.8,
+"y": 9810.6,
+"foundIn": "Derelict Power Plant"
+},
+{
+"name": "Five Axles Rest Stop",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 6350.0,
+"y": 13319.6,
+"text": "A roadside rest stop."
+},
+{
+"name": "Flooded Metro",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 21136.3,
+"y": 23094.5,
+"text": "A flooded metro station.",
+"inside": [
+"Arlington/Wasteland Metro"
+]
+},
+{
+"name": "Flooded Metro",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 19088.8,
+"y": 28451.5,
+"text": "A flooded metro station.",
+"inside": [
+"Flooded Metro"
+]
+},
+{
+"name": "Fordham Flash Memorial Field",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 13068.3,
+"y": 16540.0,
+"text": "A ruined sports field."
+},
+{
+"name": "Fort Bannister",
+"gruppe": "Locations",
+"kat": "Military",
+"x": 7683.1,
+"y": 19567.5,
+"text": "Talon Company's headquarters.",
+"inside": [
+"Commanding Officer's Quarters",
+"Fort Bannister Bunker",
+"Fort Bannister Main"
+]
+},
+{
+"name": "Fort Constantine",
+"gruppe": "Locations",
+"kat": "Military",
+"x": 8114.2,
+"y": 4840.5,
+"text": "A military base with an experimental weapons bunker.",
+"inside": [
+"Bomb Storage",
+"CO Quarters",
+"Launch Control Bunker",
+"Personnel Offices"
+]
+},
+{
+"name": "Fort Independence",
+"gruppe": "Locations",
+"kat": "Military",
+"x": 13751.0,
+"y": 25368.2,
+"text": "A fort held by the Brotherhood Outcasts.",
+"inside": [
+"Fort Independence",
+"Fort Independence Lower Level",
+"Utility Tunnels"
+]
+},
+{
+"name": "Friendship Heights",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 24608,
+"y": 20261.2,
+"text": "A ruined neighbourhood with a metro station.",
+"inside": [
+"Tenleytown/Friendship Station"
+]
+},
+{
+"name": "GNR Building Plaza",
+"gruppe": "Locations",
+"kat": "Buildings",
+"x": 24008.6,
+"y": 22441.2,
+"text": "Galaxy News Radio's studio, guarded by the Brotherhood."
+},
+{
+"name": "Georgetown East",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 24530.6,
+"y": 23214.5,
+"text": "A way into Georgetown, in the ruins of Washington, D.C.",
+"inside": [
+"Penn. Ave/Georgetown Metro"
+]
+},
+{
+"name": "Georgetown North",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 23862.1,
+"y": 22317.2,
+"text": "A way into Georgetown, in the ruins of Washington, D.C.",
+"inside": [
+"Foggy Bottom Station"
+]
+},
+{
+"name": "Georgetown South",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 23866.8,
+"y": 23553.8,
+"text": "A way into Georgetown, in the ruins of Washington, D.C.",
+"inside": [
+"Georgetown/The Mall Metro"
+]
+},
+{
+"name": "Georgetown West",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 23067.2,
+"y": 22126.4,
+"text": "A way into Georgetown, in the ruins of Washington, D.C.",
+"inside": [
+"DCTA Tunnel 014-B Potomac",
+"Grocer",
+"Radiation King"
+]
+},
+{
+"name": "Germantown Police HQ",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 16090.9,
+"y": 11893.2,
+"text": "A police station held by super mutants.",
+"inside": [
+"Police HQ - Basement",
+"Police HQ - Ground Floor",
+"Police HQ - Top Floor"
+]
+},
+{
+"name": "Greener Pastures Disposal Site",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 20737.9,
+"y": 7660.9,
+"text": "A radioactive waste dump.",
+"inside": [
+"Makeshift Shack",
+"Office"
+]
+},
+{
+"name": "Grisly Diner",
+"gruppe": "Locations",
+"kat": "Encampments",
+"x": 24353.1,
+"y": 8527.1,
+"text": "A ruined diner."
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8225.0,
+"y": 4935.2,
+"skill": "Melee Weapons",
+"foundIn": "Personnel Offices"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 14637.4,
+"y": 28003.1,
+"skill": "Melee Weapons",
+"foundIn": "The Smith's House Basement"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27668.6,
+"y": 20917.7,
+"skill": "Melee Weapons",
+"foundIn": "Vault-Tec Administration"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27003.9,
+"y": 21892.1,
+"skill": "Melee Weapons",
+"foundIn": "Statesman Hotel Restaurant"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24607.0,
+"y": 20502.7,
+"skill": "Melee Weapons",
+"foundIn": "Tenleytown/Friendship Station"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16776.5,
+"y": 22292.5,
+"skill": "Melee Weapons",
+"foundIn": "Jericho's House"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19864.8,
+"y": 18033.5,
+"skill": "Melee Weapons",
+"foundIn": "Bethesda Underworks"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 22921.2,
+"y": 22127.0,
+"skill": "Melee Weapons"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8940.5,
+"y": 9689.4,
+"skill": "Melee Weapons"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 4606.2,
+"y": 8649.6,
+"skill": "Melee Weapons"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 2332.6,
+"y": 20928.7,
+"skill": "Melee Weapons",
+"foundIn": "Yao Guai Tunnels"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 18383.2,
+"y": 25482.8,
+"skill": "Melee Weapons"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 17901.7,
+"y": 27003.5,
+"skill": "Melee Weapons"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25748.6,
+"y": 23351.7,
+"skill": "Melee Weapons",
+"foundIn": "Museum Station"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20623.2,
+"y": 22874.1,
+"skill": "Melee Weapons",
+"foundIn": "Hubris Comics Printing"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 17298.7,
+"y": 4948.6,
+"skill": "Melee Weapons",
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 12615.6,
+"y": 27589.7,
+"skill": "Melee Weapons",
+"foundIn": "Raider Outpost"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25211.1,
+"y": 15177.2,
+"skill": "Melee Weapons",
+"foundIn": "Drainage Chamber"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24817.5,
+"y": 21373.9,
+"skill": "Melee Weapons",
+"foundIn": "Metro Junction"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 18707.9,
+"y": 11720.1,
+"skill": "Melee Weapons",
+"foundIn": "Gillian House"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 23216.8,
+"y": 11189.1,
+"skill": "Melee Weapons"
+},
+{
+"name": "Grognak the Barbarian",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25583.8,
+"y": 6275.5,
+"skill": "Melee Weapons"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7791.5,
+"y": 19528.3,
+"skill": "Small Guns",
+"foundIn": "Fort Bannister Bunker"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19625.3,
+"y": 25798.2,
+"skill": "Small Guns",
+"foundIn": "Franklin Metro Utility"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19255.7,
+"y": 28440.3,
+"skill": "Small Guns",
+"foundIn": "Flooded Metro"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21866.9,
+"y": 13237.7,
+"skill": "Small Guns",
+"foundIn": "Regulator Headquarters"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21407.3,
+"y": 19234.0,
+"skill": "Small Guns",
+"foundIn": "Chryslus Building Reception Area"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20445.0,
+"y": 27782.7,
+"skill": "Small Guns",
+"foundIn": "Alexandria Arms"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 13458.5,
+"y": 15052.2,
+"skill": "Small Guns",
+"foundIn": "Hamilton's Hideaway"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19498.6,
+"y": 27361.5,
+"skill": "Small Guns"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20930.2,
+"y": 23622.6,
+"skill": "Small Guns"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7064.1,
+"y": 8665.1,
+"skill": "Small Guns"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5010.3,
+"y": 15993.8,
+"skill": "Small Guns"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21356.8,
+"y": 28375.7,
+"skill": "Small Guns"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21473.8,
+"y": 27110.5,
+"skill": "Small Guns",
+"foundIn": "Mama Dolce's Processed Foods"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21237.7,
+"y": 28552.3,
+"skill": "Small Guns",
+"foundIn": "Arlington Library Children's Wing"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20006.6,
+"y": 23646.0,
+"skill": "Small Guns",
+"foundIn": "Abandoned Home"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5074.8,
+"y": 14560.7,
+"skill": "Small Guns",
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27121.4,
+"y": 24581.2,
+"skill": "Small Guns",
+"foundIn": "Museum of Technology West Wing"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8448.1,
+"y": 13224.5,
+"skill": "Small Guns",
+"foundIn": "Power Station"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8950.2,
+"y": 4548.8,
+"skill": "Small Guns",
+"foundIn": "Bomb Storage"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26021.8,
+"y": 9923.8,
+"skill": "Small Guns"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 18832.0,
+"y": 26987.3,
+"skill": "Small Guns"
+},
+{
+"name": "Guns and Bullets",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7872.2,
+"y": 4794.8,
+"skill": "Small Guns",
+"foundIn": "CO Quarters"
+},
+{
+"name": "Hallowed Moors Cemetery",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 15046.2,
+"y": 14203.9,
+"text": "A pre-war cemetery."
+},
+{
+"name": "Hamilton's Hideaway",
+"gruppe": "Locations",
+"kat": "Caves",
+"x": 13413.3,
+"y": 15103.9,
+"text": "A network of caves.",
+"inside": [
+"Hamilton's Hideaway"
+]
+},
+{
+"name": "Highwayman's Friend",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 26635.0,
+"y": 12859.5,
+"foundIn": "Dominic and Machete's House"
+},
+{
+"name": "Hubris Comics",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 20806.1,
+"y": 22787.8,
+"text": "The offices of Hubris Comics.",
+"inside": [
+"Hubris Comics Printing",
+"Hubris Comics Publishing"
+]
+},
+{
+"name": "Intelligence Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 27203.7,
+"y": 28353.7,
+"bonus": "+1 Intelligence",
+"foundIn": "Science Lab"
+},
+{
+"name": "Irradiated Metro",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 24207.1,
+"y": 25510.0,
+"text": "A metro station flooded with radiation.",
+"inside": [
+"Access Hall",
+"Boats And Bait",
+"Irradiated Metro"
+]
+},
+{
+"name": "Jalbert Brothers Waste Disposal",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 7437.8,
+"y": 16981.6,
+"text": "A waste disposal site.",
+"inside": [
+"Abandoned Shack",
+"Office"
+]
+},
+{
+"name": "Jefferson Memorial",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 24237.1,
+"y": 27843.3,
+"text": "The home of Project Purity, the water purifier.",
+"inside": [
+"Jefferson Memorial Rotunda",
+"Jefferson Museum and Gift Shop",
+"Memorial Sub-Basement",
+"Pump Control",
+"Sift Pump"
+]
+},
+{
+"name": "Jocko's Pop & Gas Stop",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 5526.4,
+"y": 25069.6,
+"text": "A ruined gas station.",
+"inside": [
+"Drainage Chamber",
+"Jocko's Pop Stop"
+]
+},
+{
+"name": "Jury Street Metro Station",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 11700.0,
+"y": 20289.5,
+"text": "A metro station.",
+"inside": [
+"Drainage Chamber",
+"Gold Ribbon Grocers",
+"Jury St. Station",
+"Jury St. Tunnels"
+]
+},
+{
+"name": "Kaelyn's Bed & Breakfast",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 12396.2,
+"y": 17628.7,
+"text": "A ruined roadside bed and breakfast."
+},
+{
+"name": "L'Enfant Plaza",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 25254.9,
+"y": 24689.4,
+"text": "A way into L'Enfant Plaza, in the ruins of Washington, D.C.",
+"inside": [
+"Hazmat Disposal Site L5"
+]
+},
+{
+"name": "L'Enfant South",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 27135.0,
+"y": 26552.3,
+"text": "A way into L'Enfant Plaza, in the ruins of Washington, D.C."
+},
+{
+"name": "Lincoln Memorial",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 22972.7,
+"y": 24051.5,
+"text": "The memorial to Abraham Lincoln, held by slavers.",
+"inside": [
+"Caleb's Tent",
+"Memorial Maintenance Room",
+"Refugee Tent",
+"Simone's Tent"
+]
+},
+{
+"name": "Lockpick Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 20431.2,
+"y": 17469.3,
+"bonus": "+10 Lockpick",
+"foundIn": "Bethesda Offices East"
+},
+{
+"name": "Luck Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 20695.7,
+"y": 25326.7,
+"bonus": "+1 Luck",
+"foundIn": "Arlington House"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16681.7,
+"y": 22196.0,
+"skill": "Speech",
+"foundIn": "Empty House"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25468.5,
+"y": 16467.3,
+"skill": "Speech",
+"foundIn": "Corvega Factory - Entrance"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25764.2,
+"y": 27056.6,
+"skill": "Speech"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9870.1,
+"y": 22016.2,
+"skill": "Speech"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 28911.0,
+"y": 24699.8,
+"skill": "Speech"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27427.9,
+"y": 21174.7,
+"skill": "Speech",
+"foundIn": "Vernon East/Takoma Park"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8751.5,
+"y": 27643.9,
+"skill": "Speech",
+"foundIn": "Penthouse Suites"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16311.7,
+"y": 15052.4,
+"skill": "Speech",
+"foundIn": "Meresti Metro Station"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 29038.5,
+"y": 24068.1,
+"skill": "Speech",
+"foundIn": "Conference Hall"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26158.5,
+"y": 14008.8,
+"skill": "Speech",
+"foundIn": "Mechanist's Forge"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24492.9,
+"y": 22576.9,
+"skill": "Speech",
+"foundIn": "Dupont Circle Station"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 15952.5,
+"y": 11735.6,
+"skill": "Speech",
+"foundIn": "Police HQ - Ground Floor"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 28956.9,
+"y": 19325.9,
+"skill": "Speech",
+"foundIn": "Factory"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8707.3,
+"y": 27565.8,
+"skill": "Speech",
+"foundIn": "Tenpenny Tower - Empty Suite"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 23967.0,
+"y": 22701.9,
+"skill": "Speech",
+"foundIn": "Townhome"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9736.9,
+"y": 26672.2,
+"skill": "Speech",
+"foundIn": "RobCo Factory Floor"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21237.7,
+"y": 28552.3,
+"skill": "Speech",
+"foundIn": "Arlington Library Children's Wing"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27313.0,
+"y": 22565.2,
+"skill": "Speech",
+"foundIn": "Archival Secure Wing East"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 11700.0,
+"y": 20252.3,
+"skill": "Speech",
+"foundIn": "Jury St. Tunnels"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16695.9,
+"y": 28417.4,
+"skill": "Speech",
+"foundIn": "Offices"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19893.5,
+"y": 14670.8,
+"skill": "Speech",
+"foundIn": "Scrapyard Office"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26847.8,
+"y": 15551.1,
+"skill": "Speech",
+"foundIn": "Vault 108 - Cloning Lab"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24607.0,
+"y": 20502.7,
+"skill": "Speech",
+"foundIn": "Tenleytown/Friendship Station"
+},
+{
+"name": "Lying, Congressional Style",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8752.0,
+"y": 27643.8,
+"skill": "Speech",
+"foundIn": "Penthouse Suites"
+},
+{
+"name": "MDPL Mass Relay Station",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 8390.2,
+"y": 13177.7,
+"text": "A relay station on the MDPL power grid.",
+"inside": [
+"Power Station"
+]
+},
+{
+"name": "MDPL-05 Power Station",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 2928.2,
+"y": 5664.0,
+"text": "A power station on the MDPL grid."
+},
+{
+"name": "MDPL-13 Power Station",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 18555.1,
+"y": 9858.1,
+"text": "A power station on the MDPL grid.",
+"inside": [
+"Derelict Power Plant",
+"Power Substation"
+]
+},
+{
+"name": "MDPL-16 Power Station",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 26528.5,
+"y": 6038.3,
+"text": "A power station on the MDPL grid.",
+"inside": [
+"Power Substation"
+]
+},
+{
+"name": "MDPL-21 Power Station",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 11855.1,
+"y": 5202.9,
+"text": "A power station on the MDPL grid.",
+"inside": [
+"Power Substation"
+]
+},
+{
+"name": "Mall Northwest",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 23786.7,
+"y": 23631.0,
+"text": "A way into the National Mall, in the ruins of Washington, D.C."
+},
+{
+"name": "Mall Southwest",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 23445.9,
+"y": 24600.1,
+"text": "A way into the National Mall, in the ruins of Washington, D.C."
+},
+{
+"name": "Mama Dolce's",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 21643.9,
+"y": 26923.4,
+"text": "A food processing plant that was a front for Chinese spies.",
+"inside": [
+"Mama Dolce's Food Distribution",
+"Mama Dolce's Processed Foods"
+]
+},
+{
+"name": "Marigold Station",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 20117.4,
+"y": 24436.6,
+"text": "A metro station where Grayditch's fire ants nest.",
+"inside": [
+"Marigold Station",
+"Outpost",
+"Queen Ant's Hatchery"
+]
+},
+{
+"name": "Mason District South",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 20976.6,
+"y": 24911.0,
+"text": "A way into the Mason District, in the ruins of Washington, D.C."
+},
+{
+"name": "Mason Dixon Salvage",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 9970.7,
+"y": 7955.0,
+"text": "A salvage yard.",
+"inside": [
+"Abandoned Shack",
+"Musty Cavern"
+]
+},
+{
+"name": "Medicine Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 14971.3,
+"y": 20825.4,
+"bonus": "+10 Medicine",
+"foundIn": "Vault 101 Lower Level"
+},
+{
+"name": "Melee Weapons Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 3406.8,
+"y": 28148.3,
+"bonus": "+10 Melee Weapons",
+"foundIn": "Virulent Underchambers"
+},
+{
+"name": "Meresti Trainyard",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 16453.3,
+"y": 15021.8,
+"text": "A trainyard home to the Family, a band of cannibals.",
+"inside": [
+"Meresti Metro Station",
+"Meresti Service Tunnel"
+]
+},
+{
+"name": "Metro Central",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 27142.2,
+"y": 22887.2,
+"text": "The hub of D.C.'s metro.",
+"inside": [
+"Metro Central"
+]
+},
+{
+"name": "Minefield",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 19276.6,
+"y": 11681.2,
+"text": "A ruined town sown with mines and watched by a sniper.",
+"inside": [
+"Benson House",
+"Gibson House",
+"Gillian House",
+"Zane House"
+]
+},
+{
+"name": "Miss Launcher",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 13667.1,
+"y": 25273.8,
+"foundIn": "Fort Independence Lower Level"
+},
+{
+"name": "Montgomery County Reservoir",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 13818.9,
+"y": 7162.3,
+"text": "A reservoir and its pumping station."
+},
+{
+"name": "Moonbeam Outdoor Cinema",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 13767.5,
+"y": 15917.9,
+"text": "A pre-war drive-in cinema."
+},
+{
+"name": "Mount Mabel Campground",
+"gruppe": "Locations",
+"kat": "Natural Landmarks",
+"x": 6177.0,
+"y": 9538.1,
+"text": "A campground."
+},
+{
+"name": "Museum of History",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 25750.2,
+"y": 23383.4,
+"text": "A museum that houses Underworld, a city of ghouls.",
+"inside": [
+"Carol's Place",
+"Museum Station",
+"Museum of History Entrance",
+"Museum of History Lower Halls",
+"Museum of History Offices",
+"The Chop Shop",
+"The Ninth Circle",
+"Underworld Concourse"
+]
+},
+{
+"name": "Museum of Technology",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 27129.8,
+"y": 24584.3,
+"text": "A museum of pre-war technology.",
+"inside": [
+"Museum of Technology Atrium",
+"Museum of Technology West Wing"
+]
+},
+{
+"name": "National Guard Depot",
+"gruppe": "Locations",
+"kat": "Military",
+"x": 26669.4,
+"y": 20418.6,
+"text": "A National Guard depot with a sealed armory.",
+"inside": [
+"Depot Offices",
+"Depot Training Wing",
+"National Guard Armory",
+"National Guard Depot"
+]
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9764.6,
+"y": 7970.1,
+"skill": "Energy Weapons",
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5649.7,
+"y": 25017.4,
+"skill": "Energy Weapons",
+"foundIn": "Jocko's Pop Stop"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26671.5,
+"y": 20511.0,
+"skill": "Energy Weapons",
+"foundIn": "National Guard Depot"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 29038.5,
+"y": 24068.1,
+"skill": "Energy Weapons",
+"foundIn": "Capitol Building West Entrance"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 10749.5,
+"y": 6586.4,
+"skill": "Energy Weapons",
+"foundIn": "Abandoned Tent"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21897.1,
+"y": 25402.0,
+"skill": "Energy Weapons",
+"foundIn": "Taft Tunnel"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 23922.6,
+"y": 22276.1,
+"skill": "Energy Weapons",
+"foundIn": "Foggy Bottom Station"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21337.4,
+"y": 4558.8,
+"skill": "Energy Weapons",
+"foundIn": "Sound Testing"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9818.3,
+"y": 22629.9,
+"skill": "Energy Weapons"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 4343.4,
+"y": 5624.1,
+"skill": "Energy Weapons"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21724.5,
+"y": 29471.2,
+"skill": "Energy Weapons"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16681.7,
+"y": 22196.0,
+"skill": "Energy Weapons",
+"foundIn": "Empty House"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 3288.2,
+"y": 17527.2,
+"skill": "Energy Weapons",
+"foundIn": "Reactor Chamber"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7486.2,
+"y": 18817.5,
+"skill": "Energy Weapons",
+"foundIn": "Commanding Officer's Quarters"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25748.1,
+"y": 23260.4,
+"skill": "Energy Weapons",
+"foundIn": "Museum of History Entrance"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7264,
+"y": 22478.5,
+"skill": "Energy Weapons",
+"foundIn": "Evergreen Mills Bazaar"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9736.9,
+"y": 26672.2,
+"skill": "Energy Weapons",
+"foundIn": "Offices and Cafeteria"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5825.8,
+"y": 8045.7,
+"skill": "Energy Weapons",
+"foundIn": "Deathclaw Sanctuary"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 11168.8,
+"y": 20024.2,
+"skill": "Energy Weapons",
+"foundIn": "Gold Ribbon Grocers"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26158.5,
+"y": 14008.8,
+"skill": "Energy Weapons",
+"foundIn": "Robot Repair Center"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 12345.1,
+"y": 18263.0,
+"skill": "Energy Weapons",
+"foundIn": "Vault 106 Living Quarters"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 11890.6,
+"y": 5067.9,
+"skill": "Energy Weapons",
+"foundIn": "Power Substation"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27121.4,
+"y": 24581.2,
+"skill": "Energy Weapons",
+"foundIn": "Museum of Technology Atrium"
+},
+{
+"name": "Nikola Tesla and You",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 17998.5,
+"y": 26688.0,
+"skill": "Energy Weapons",
+"foundIn": "CEO Offices"
+},
+{
+"name": "Northwest Seneca Station",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 11940.1,
+"y": 14033.5,
+"text": "A metro station.",
+"inside": [
+"Grocer",
+"Northwest Seneca Station"
+]
+},
+{
+"name": "Nuka-Cola Plant",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 16375.7,
+"y": 28492.4,
+"text": "The Nuka-Cola bottling plant, overrun by mirelurks.",
+"inside": [
+"Factory Floor",
+"Offices",
+"Storage And Mixing Vats"
+]
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19893.2,
+"y": 7547.9,
+"foundIn": "Office"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 21237.7,
+"y": 28552.3,
+"foundIn": "Arlington Library Media Archive"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 9834.7,
+"y": 17475.3,
+"foundIn": "Power Substation"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 28956.9,
+"y": 19325.9,
+"foundIn": "Factory"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 13608.7,
+"y": 24960.1,
+"foundIn": "Fort Independence"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 10749.5,
+"y": 6586.4,
+"foundIn": "Abandoned Tent"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19281.4,
+"y": 24727.5,
+"foundIn": "Outpost"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 26847.8,
+"y": 15551.1,
+"foundIn": "Vault 108 - Entrance"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 22644.6,
+"y": 22861.9,
+"foundIn": "Memorial Service Entrance"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 27121.4,
+"y": 24581.2,
+"foundIn": "Museum of Technology West Wing"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 7264,
+"y": 22478.5,
+"foundIn": "Evergreen Mills Bazaar"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 12615.6,
+"y": 27589.7,
+"foundIn": "Raider Outpost"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 16695.9,
+"y": 28417.4,
+"foundIn": "Factory Floor"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 16695.9,
+"y": 28417.4,
+"foundIn": "Factory Floor"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 16695.9,
+"y": 28417.4,
+"foundIn": "Factory Floor"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 13127.1,
+"y": 10887.2,
+"foundIn": "Eulogy's Pad"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 21897.1,
+"y": 25402.0,
+"foundIn": "Taft Tunnel"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 13127.1,
+"y": 10887.2,
+"foundIn": "Eulogy's Pad"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 13127.1,
+"y": 10887.2,
+"foundIn": "Eulogy's Pad"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 13127.1,
+"y": 10887.2,
+"foundIn": "Eulogy's Pad"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 13127.1,
+"y": 10887.2,
+"foundIn": "Eulogy's Pad"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 26671.5,
+"y": 20511.0,
+"foundIn": "National Guard Armory"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 7478.1,
+"y": 29491.8,
+"foundIn": "Lucky's"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 24236.5,
+"y": 5868.9
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 5893.7,
+"y": 14583.6
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 18866.6,
+"y": 7040.9,
+"foundIn": "Engineering Core"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 18866.6,
+"y": 7040.9,
+"foundIn": "Engineering Core"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 18866.6,
+"y": 7040.9,
+"foundIn": "Engineering Core"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 22698.1,
+"y": 21591.1
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 14491.7,
+"y": 26611.0
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 16335.7,
+"y": 28746.5
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 5597.5,
+"y": 19880.3
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 2332.6,
+"y": 20928.7,
+"foundIn": "Yao Guai Tunnels"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 9851.6,
+"y": 5523.8
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 12062.0,
+"y": 15759.8
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 10357.3,
+"y": 17785.5
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 18381.7,
+"y": 13072.0
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 6752.0,
+"y": 16552.2
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 18799.6,
+"y": 19687.1
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19477.8,
+"y": 28980.3
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 24257.1,
+"y": 5887.5
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 24247.0,
+"y": 5865.5
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 7864.7,
+"y": 28911.3,
+"foundIn": "Warrington Station"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 24232.6,
+"y": 5843.3
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 24244.0,
+"y": 5808.1
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 24917.5,
+"y": 6779.5
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 23354.8,
+"y": 17606.9
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 18376.3,
+"y": 13306.6
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 3406.8,
+"y": 28148.3,
+"foundIn": "Dunwich Building"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 7486.2,
+"y": 18817.5,
+"foundIn": "Commanding Officer's Quarters"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 8650.3,
+"y": 11821.4,
+"foundIn": "Roosevelt Library"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 27233.9,
+"y": 4409.8,
+"foundIn": "Republic of Dave Capitol Building"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 21866.9,
+"y": 13237.7,
+"foundIn": "Regulator Headquarters"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 22957.4,
+"y": 4654.5,
+"foundIn": "Olney Sewers"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 21407.3,
+"y": 19234.0,
+"foundIn": "Chryslus Building Reception Area"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 15952.5,
+"y": 11735.6,
+"foundIn": "Police HQ - Basement"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19409.4,
+"y": 21453.9,
+"foundIn": "Super-Duper Mart"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19409.4,
+"y": 21453.9,
+"foundIn": "Super-Duper Mart"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19409.4,
+"y": 21453.9,
+"foundIn": "Super-Duper Mart"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 5649.7,
+"y": 25017.4,
+"foundIn": "Jocko's Pop Stop"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 23271.2,
+"y": 23027.6,
+"foundIn": "Dukov's Place"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 25618.1,
+"y": 19753.2,
+"foundIn": "Rock Creek Caverns"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 26547.6,
+"y": 5985.0,
+"foundIn": "Power Substation"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 7365.7,
+"y": 17365.5,
+"foundIn": "Office"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 28996.6,
+"y": 24068.2,
+"foundIn": "Capitol Building East Entrance"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 27427.9,
+"y": 21174.7,
+"foundIn": "Vernon East/Takoma Park"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 20445.0,
+"y": 27782.7,
+"foundIn": "Alexandria Arms"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 13458.5,
+"y": 15052.2,
+"foundIn": "Hamilton's Hideaway"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19864.8,
+"y": 18033.5,
+"foundIn": "Bethesda Underworks"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 24031.0,
+"y": 24431.5,
+"foundIn": "Mirelurk Nesting Hole"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 20116.6,
+"y": 24489.3,
+"foundIn": "Queen Ant's Hatchery"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 17998.5,
+"y": 26688.0,
+"foundIn": "CEO Offices"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19350.7,
+"y": 22776.4,
+"foundIn": "Sewer Waystation"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 5825.8,
+"y": 8045.7,
+"foundIn": "Deathclaw Sanctuary"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 16486.9,
+"y": 4400.2,
+"foundIn": "Damp Cave"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 7872.2,
+"y": 4794.8,
+"foundIn": "CO Quarters"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 20623.2,
+"y": 22874.1,
+"foundIn": "Hubris Comics Printing"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 11700.0,
+"y": 20252.3,
+"foundIn": "Jury St. Tunnels"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 27668.6,
+"y": 20917.7,
+"foundIn": "Vault-Tec Corporate Offices"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 3288.2,
+"y": 17527.2,
+"foundIn": "Murder Pass"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19625.3,
+"y": 25798.2,
+"foundIn": "Franklin Metro Utility"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 5144.5,
+"y": 22664.0,
+"foundIn": "Smith Casey's Garage"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 3288.2,
+"y": 17527.2,
+"foundIn": "Living Quarters"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 16809.9,
+"y": 19541.2,
+"foundIn": "Springvale Elementary School"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 25878.8,
+"y": 12494.6,
+"foundIn": "AntAgonizer's Lair"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 23922.6,
+"y": 22276.1,
+"foundIn": "Foggy Bottom Station"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 22706.0,
+"y": 24197.1,
+"foundIn": "Memorial Maintenance Room"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 21839.8,
+"y": 27041.8,
+"foundIn": "Mama Dolce's Food Distribution"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 21337.4,
+"y": 4558.8,
+"foundIn": "Living Quarters"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 24607.0,
+"y": 20502.7,
+"foundIn": "Tenleytown/Friendship Station"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 24231.2,
+"y": 23397.8,
+"foundIn": "La Maison Beauregard Lobby"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 19255.7,
+"y": 28440.3,
+"foundIn": "Flooded Metro"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 21024.8,
+"y": 25728.3,
+"foundIn": "L.O.B. Enterprises"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 18250.3,
+"y": 9839.5,
+"foundIn": "Power Substation"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 25748.1,
+"y": 23260.4,
+"foundIn": "Museum of History Lower Halls"
+},
+{
+"name": "Nuka-Cola Quantum",
+"gruppe": "Collectibles",
+"kat": "Nuka-Cola Quantum",
+"x": 27003.9,
+"y": 21892.1,
+"foundIn": "Statesman Hotel Restaurant"
+},
+{
+"name": "Nuka-Grenade Schematics",
+"gruppe": "Collectibles",
+"kat": "Schematics",
+"x": 12615.6,
+"y": 27589.7,
+"foundIn": "Yao Guai Cave"
+},
+{
+"name": "Old Olney",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 22608.8,
+"y": 4980.9,
+"text": "A ruined town overrun by deathclaws.",
+"inside": [
+"Olney Sewers"
+]
+},
+{
+"name": "Our Lady of Hope Hospital",
+"gruppe": "Locations",
+"kat": "Buildings",
+"x": 26556.9,
+"y": 22574.5,
+"text": "A hospital held by super mutants.",
+"inside": [
+"Our Lady of Hope Hospital 2nd Lvl"
+]
+},
+{
+"name": "Paradise Falls",
+"gruppe": "Locations",
+"kat": "Encampments",
+"x": 12309.3,
+"y": 10581.3,
+"text": "A slaver stronghold in a ruined shopping mall.",
+"inside": [
+"Child Slave House",
+"Cutter's Clinic",
+"Eulogy's Pad",
+"Lock And Load",
+"Slave House",
+"Slaver Barracks",
+"Toilets"
+]
+},
+{
+"name": "Penn. Ave East",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 27637.7,
+"y": 23607.2,
+"text": "A way into Pennsylvania Avenue, in the ruins of Washington, D.C."
+},
+{
+"name": "Penn. Ave North",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 25999.7,
+"y": 22207.6,
+"text": "A way into Pennsylvania Avenue, in the ruins of Washington, D.C.",
+"inside": [
+"Freedom Street Station"
+]
+},
+{
+"name": "Penn. Ave Northwest",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 25046.7,
+"y": 22953.3,
+"text": "A way into Pennsylvania Avenue, in the ruins of Washington, D.C.",
+"inside": [
+"Hotel"
+]
+},
+{
+"name": "Penn. Ave South",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 26161.8,
+"y": 23408.3,
+"text": "A way into Pennsylvania Avenue, in the ruins of Washington, D.C."
+},
+{
+"name": "Perception Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 27126.5,
+"y": 4529.7,
+"bonus": "+1 Perception",
+"foundIn": "Museum of Dave"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 3288.2,
+"y": 17527.2,
+"skill": "Unarmed",
+"foundIn": "Living Quarters"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 2854.5,
+"y": 8383.7,
+"skill": "Unarmed"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 22105.7,
+"y": 21906.1,
+"skill": "Unarmed"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8424.3,
+"y": 10818.6,
+"skill": "Unarmed"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 13607.2,
+"y": 15956.2,
+"skill": "Unarmed"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9757.3,
+"y": 21928.2,
+"skill": "Unarmed"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 11607.2,
+"y": 16228.9,
+"skill": "Unarmed",
+"foundIn": "Abandoned Residence"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21407.3,
+"y": 19234.0,
+"skill": "Unarmed",
+"foundIn": "Chryslus Building Lower Offices"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26847.8,
+"y": 15551.1,
+"skill": "Unarmed",
+"foundIn": "Vault 108 - Living Quarters"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21024.8,
+"y": 25728.3,
+"skill": "Unarmed",
+"foundIn": "L.O.B. Enterprises"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 23271.2,
+"y": 23027.6,
+"skill": "Unarmed",
+"foundIn": "Dukov's Place"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7478.1,
+"y": 29491.8,
+"skill": "Unarmed",
+"foundIn": "Lucky's"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 10371.8,
+"y": 4996.9,
+"skill": "Unarmed",
+"foundIn": "SatCom Array NN-03d-C"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 4605.9,
+"y": 20457.7,
+"skill": "Unarmed",
+"foundIn": "Drainage Chamber"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7864.7,
+"y": 28911.3,
+"skill": "Unarmed",
+"foundIn": "Warrington Station"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8565.7,
+"y": 11544.8,
+"skill": "Unarmed",
+"foundIn": "Maintenence and Evacuation Tunnel"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19685.7,
+"y": 11487.7,
+"skill": "Unarmed",
+"foundIn": "Zane House"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25315.1,
+"y": 5908.6,
+"skill": "Unarmed",
+"foundIn": "Grain Silo"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27142.2,
+"y": 22639.5,
+"skill": "Unarmed",
+"foundIn": "Metro Central"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8110.5,
+"y": 11553.0,
+"skill": "Unarmed",
+"foundIn": "Roosevelt Academy"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25065.1,
+"y": 22555.1,
+"skill": "Unarmed",
+"foundIn": "Utility"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26952.3,
+"y": 27201.2,
+"skill": "Unarmed",
+"foundIn": "Anacostia Crossing Station"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 17200.5,
+"y": 5250.6,
+"skill": "Unarmed",
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Pugilism Illustrated",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19474.9,
+"y": 28970.1,
+"skill": "Unarmed"
+},
+{
+"name": "Railway Rifle Schematics",
+"gruppe": "Collectibles",
+"kat": "Schematics",
+"x": 18250.3,
+"y": 9839.5,
+"foundIn": "Power Substation"
+},
+{
+"name": "Ranger Compound",
+"gruppe": "Locations",
+"kat": "Military",
+"x": 32088.8,
+"y": 24914.6,
+"text": "The base of Reilly's Rangers, a band of mercenaries.",
+"inside": [
+"Reilly's Rangers Compound"
+]
+},
+{
+"name": "Raven Rock",
+"gruppe": "Locations",
+"kat": "Military",
+"x": 2330.7,
+"y": 3971.7,
+"text": "The Enclave's base inside a mountain.",
+"inside": [
+"Raven Rock - Control Room",
+"Raven Rock - Level 1",
+"Raven Rock - Level 2",
+"Raven Rock - Level 3"
+]
+},
+{
+"name": "Reclining Groves Resort Homes",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 15936.6,
+"y": 8460.4,
+"text": "A ruined housing estate.",
+"inside": [
+"Warren"
+]
+},
+{
+"name": "Red Racer Factory",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 18016.9,
+"y": 26688.0,
+"text": "A factory that made Red Racer tricycles.",
+"inside": [
+"CEO Offices",
+"Factory Floor"
+]
+},
+{
+"name": "Regulator HQ",
+"gruppe": "Locations",
+"kat": "Encampments",
+"x": 21865.3,
+"y": 13266.6,
+"text": "The headquarters of the Regulators, a band of bounty hunters.",
+"inside": [
+"Regulator Headquarters"
+]
+},
+{
+"name": "Relay Tower KX-B8-11",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 25223.8,
+"y": 8139.8,
+"text": "A radio relay tower.",
+"inside": [
+"Drainage Chamber"
+]
+},
+{
+"name": "Repair Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 11341.7,
+"y": 14958.9,
+"bonus": "+10 Repair",
+"foundIn": "Evan King's House"
+},
+{
+"name": "Riverboat Landing",
+"gruppe": "Locations",
+"kat": "Encampments",
+"x": 22807.2,
+"y": 29209.7,
+"text": "Where the Duchess Gambit sails for Point Lookout.",
+"inside": [
+"Sewer"
+]
+},
+{
+"name": "RobCo Facility",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 9757.6,
+"y": 26766.6,
+"text": "A RobCo robot factory.",
+"inside": [
+"Offices and Cafeteria",
+"RobCo Factory Floor"
+]
+},
+{
+"name": "Robot Repair Center",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 26155.8,
+"y": 13959.7,
+"text": "A robot repair shop, now the Mechanist's base.",
+"inside": [
+"Mechanist's Forge",
+"Robot Repair Center"
+]
+},
+{
+"name": "Rock Creek Caverns",
+"gruppe": "Locations",
+"kat": "Caves",
+"x": 25482.9,
+"y": 19654.7,
+"text": "A network of caves.",
+"inside": [
+"Rock Creek Caverns"
+]
+},
+{
+"name": "Rock-It Launcher Schematics",
+"gruppe": "Collectibles",
+"kat": "Schematics",
+"x": 27522.0,
+"y": 28150.7,
+"foundIn": "Bridge Tower"
+},
+{
+"name": "Rockbreaker's Last Gas",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 5965.3,
+"y": 14758.6,
+"text": "A ruined gas station.",
+"inside": [
+"Abandoned Shack"
+]
+},
+{
+"name": "Roosevelt Academy",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 8484.7,
+"y": 11722.0,
+"text": "A ruined school.",
+"inside": [
+"Maintenence and Evacuation Tunnel",
+"Roosevelt Academy",
+"Roosevelt Arts and Athletics Hall",
+"Roosevelt Library"
+]
+},
+{
+"name": "SatCom Array NN-03d",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 10390.7,
+"y": 5424.3,
+"text": "A satellite communications array.",
+"inside": [
+"Abandoned Tent",
+"SatCom Array NN-03d-A",
+"SatCom Array NN-03d-B",
+"SatCom Array NN-03d-C"
+]
+},
+{
+"name": "SatCom Array NW-05a",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 5686.7,
+"y": 5523.2,
+"text": "A satellite communications array.",
+"inside": [
+"Satellite Facility"
+]
+},
+{
+"name": "SatCom Array NW-07c",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 2212.4,
+"y": 8203.6,
+"text": "A satellite communications array.",
+"inside": [
+"Satellite Facility"
+]
+},
+{
+"name": "Science Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 12345.1,
+"y": 18263.0,
+"bonus": "+10 Science",
+"foundIn": "Vault 106 Living Quarters"
+},
+{
+"name": "Scrapyard",
+"gruppe": "Locations",
+"kat": "Encampments",
+"x": 19855.4,
+"y": 14120.3,
+"text": "A walled scrapyard.",
+"inside": [
+"Scrapyard Office"
+]
+},
+{
+"name": "Seward Sq. North Metro",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 29945.9,
+"y": 24592.1,
+"text": "A way into Seward Square, in the ruins of Washington, D.C.",
+"inside": [
+"Office Building",
+"Penn. Ave/Seward Sq. Metro",
+"Sewer"
+]
+},
+{
+"name": "Seward Sq. Northwest",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 29266.4,
+"y": 24064.7,
+"text": "A way into Seward Square, in the ruins of Washington, D.C."
+},
+{
+"name": "Seward Sq. Southeast",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 31507.6,
+"y": 25994.3,
+"text": "A way into Seward Square, in the ruins of Washington, D.C."
+},
+{
+"name": "Sewer Waystation",
+"gruppe": "Locations",
+"kat": "Sewers",
+"x": 19212.4,
+"y": 22768.5,
+"text": "A sewer junction where Talon Company camps.",
+"inside": [
+"Sewer Waystation",
+"Talon Company Camp"
+]
+},
+{
+"name": "Shalebridge",
+"gruppe": "Locations",
+"kat": "Caves",
+"x": 3669.9,
+"y": 12269.3,
+"text": "A hill riddled with tunnels.",
+"inside": [
+"Shalebridge Hill",
+"Shalebridge Tunnels"
+]
+},
+{
+"name": "Shishkebab Schematics",
+"gruppe": "Collectibles",
+"kat": "Schematics",
+"x": 9773.1,
+"y": 5489.1
+},
+{
+"name": "Small Guns Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 26671.5,
+"y": 20511.0,
+"bonus": "+10 Small Guns",
+"foundIn": "National Guard Armory"
+},
+{
+"name": "Smith Casey's Garage",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 5298.4,
+"y": 22665.2,
+"text": "A garage over the entrance to Vault 112.",
+"inside": [
+"Smith Casey's Garage",
+"Vault 112"
+]
+},
+{
+"name": "Sneak Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 2332.6,
+"y": 20928.7,
+"bonus": "+10 Sneak",
+"foundIn": "Yao Guai Den"
+},
+{
+"name": "Speech Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 13127.1,
+"y": 10887.2,
+"bonus": "+10 Speech",
+"foundIn": "Eulogy's Pad"
+},
+{
+"name": "Springvale",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 15981.2,
+"y": 20730.2,
+"text": "The ruined town outside Vault 101.",
+"inside": [
+"Small Ranch"
+]
+},
+{
+"name": "Springvale School",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 16696.8,
+"y": 19586.2,
+"text": "A school held by raiders.",
+"inside": [
+"Springvale Elementary School",
+"Springvale School Lower Level"
+]
+},
+{
+"name": "Strength Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 16373.0,
+"y": 22142.3,
+"bonus": "+1 Strength",
+"foundIn": "Lucas Simms' House"
+},
+{
+"name": "Super-Duper Mart",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 19509.3,
+"y": 21316.6,
+"text": "A supermarket held by raiders.",
+"inside": [
+"Super-Duper Mart"
+]
+},
+{
+"name": "Takoma Industrial",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 28975.8,
+"y": 19538.8,
+"text": "An industrial district in the ruins of Takoma.",
+"inside": [
+"Factory"
+]
+},
+{
+"name": "Takoma Park",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 27605.3,
+"y": 20830.9,
+"text": "A way into Takoma Park, in the ruins of Washington, D.C."
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21788.2,
+"y": 26829.1,
+"skill": "Barter"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20623.2,
+"y": 22874.1,
+"skill": "Barter",
+"foundIn": "Hubris Comics Publishing"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26671.5,
+"y": 20511.0,
+"skill": "Barter",
+"foundIn": "Depot Training Wing"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21827.3,
+"y": 17290.4,
+"skill": "Barter",
+"foundIn": "The Raid Shack"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19409.4,
+"y": 21453.9,
+"skill": "Barter",
+"foundIn": "Super-Duper Mart"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 28996.6,
+"y": 24068.2,
+"skill": "Barter",
+"foundIn": "Capitol Building East Entrance"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9638.6,
+"y": 28255.2,
+"skill": "Barter",
+"foundIn": "Willy's Grocer"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25144.0,
+"y": 22543.3,
+"skill": "Barter",
+"foundIn": "Lady Frumperton's Fashions"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 15589.2,
+"y": 26778.3,
+"skill": "Barter"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16541.5,
+"y": 8157.1,
+"skill": "Barter"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 4652.6,
+"y": 11397.5,
+"skill": "Barter"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24331.6,
+"y": 8516.4,
+"skill": "Barter"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8730.1,
+"y": 27915.8,
+"skill": "Barter",
+"foundIn": "Tenpenny Suites"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 3288.2,
+"y": 17527.2,
+"skill": "Barter",
+"foundIn": "Murder Pass"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26991.8,
+"y": 21956.4,
+"skill": "Barter",
+"foundIn": "The Statesman Hotel"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21337.4,
+"y": 4558.8,
+"skill": "Barter",
+"foundIn": "Vault 92"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21237.7,
+"y": 28552.3,
+"skill": "Barter",
+"foundIn": "Arlington Library Media Archive"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27313.0,
+"y": 22565.2,
+"skill": "Barter",
+"foundIn": "Archival Strongroom"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7493.1,
+"y": 15133.9,
+"skill": "Barter",
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8707.2,
+"y": 27796.8,
+"skill": "Barter",
+"foundIn": "Tenpenny Suites"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 23175.5,
+"y": 11291.2,
+"skill": "Barter"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19864.8,
+"y": 18033.5,
+"skill": "Barter",
+"foundIn": "Bethesda Underworks"
+},
+{
+"name": "Tales of a Junktown Jerky Vendor",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 27668.6,
+"y": 20917.7,
+"skill": "Barter",
+"foundIn": "Vault-Tec Guest Relations"
+},
+{
+"name": "Tepid Sewers",
+"gruppe": "Locations",
+"kat": "Sewers",
+"x": 22943.1,
+"y": 22775.7,
+"text": "Sewer tunnels beneath the city.",
+"inside": [
+"Memorial Service Entrance",
+"Tepid Sewer"
+]
+},
+{
+"name": "The Break",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 13049.3,
+"y": 10764.7
+},
+{
+"name": "The Capitol Building",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 28888.8,
+"y": 24059.9,
+"text": "The Capitol, fought over by super mutants and Talon Company.",
+"inside": [
+"Capitol Building East Entrance",
+"Capitol Building West Entrance",
+"Conference Hall",
+"Hall of Columns"
+]
+},
+{
+"name": "The Citadel",
+"gruppe": "Locations",
+"kat": "Military",
+"x": 21694.9,
+"y": 25873.2,
+"text": "The Brotherhood of Steel's base, in the ruins of the Pentagon.",
+"inside": [
+"Taft Tunnel",
+"Taft Tunnels"
+]
+},
+{
+"name": "The Mall Northeast",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 27612.4,
+"y": 22444.9,
+"text": "A way into the National Mall, in the ruins of Washington, D.C.",
+"inside": [
+"Archival Secure Wing East",
+"Archival Strongroom",
+"Archives Sub-Basement",
+"Penn. Ave/The Mall Metro",
+"The National Archives"
+]
+},
+{
+"name": "The National Archives",
+"gruppe": "Locations",
+"kat": "Buildings",
+"x": 27311.5,
+"y": 23090.6,
+"text": "The home of the Declaration of Independence."
+},
+{
+"name": "The Overlook Drive-In",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 12958.8,
+"y": 28303.6,
+"text": "A pre-war drive-in cinema."
+},
+{
+"name": "The Shocker",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 19255.7,
+"y": 28440.3,
+"foundIn": "Flooded Metro"
+},
+{
+"name": "The Silver Lining Drive-In",
+"gruppe": "Locations",
+"kat": "Ruins",
+"x": 9067.9,
+"y": 9896.3,
+"text": "A pre-war drive-in cinema."
+},
+{
+"name": "The Statesman Hotel",
+"gruppe": "Locations",
+"kat": "Buildings",
+"x": 27085.7,
+"y": 22145.9,
+"text": "A hotel where Reilly's Rangers are trapped.",
+"inside": [
+"Statesman Hotel Mid Level",
+"Statesman Hotel Restaurant",
+"The Statesman Hotel"
+]
+},
+{
+"name": "The Tenderizer",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 22644.6,
+"y": 22861.9,
+"foundIn": "Memorial Service Entrance"
+},
+{
+"name": "The Washington Monument",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 25421.4,
+"y": 24046.6,
+"text": "The monument the Brotherhood uses to relay Galaxy News Radio."
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25948.9,
+"y": 22201.8,
+"skill": "Lockpick",
+"foundIn": "Freedom Street Station"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5144.5,
+"y": 22664.0,
+"skill": "Lockpick",
+"foundIn": "Smith Casey's Garage"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 11168.8,
+"y": 20024.2,
+"skill": "Lockpick",
+"foundIn": "Gold Ribbon Grocers"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16311.7,
+"y": 15052.4,
+"skill": "Lockpick",
+"foundIn": "Meresti Service Tunnel"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19020.2,
+"y": 12018.5,
+"skill": "Lockpick",
+"foundIn": "Gibson House"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21839.8,
+"y": 27041.8,
+"skill": "Lockpick",
+"foundIn": "Mama Dolce's Food Distribution"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 30247.6,
+"y": 24330.7,
+"skill": "Lockpick",
+"foundIn": "Sewer"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 15952.5,
+"y": 11735.6,
+"skill": "Lockpick",
+"foundIn": "Police HQ - Basement"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9761.0,
+"y": 28685.2,
+"skill": "Lockpick"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9353.9,
+"y": 8963.8,
+"skill": "Lockpick"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7446.8,
+"y": 15509.8,
+"skill": "Lockpick"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 4029.9,
+"y": 7766.7,
+"skill": "Lockpick"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19126.1,
+"y": 29027.1,
+"skill": "Lockpick"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9945.5,
+"y": 8080.5,
+"skill": "Lockpick",
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19625.3,
+"y": 25798.2,
+"skill": "Lockpick",
+"foundIn": "Franklin Metro Utility"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 8565.7,
+"y": 11544.8,
+"skill": "Lockpick",
+"foundIn": "Roosevelt Arts and Athletics Hall"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19724.4,
+"y": 26836.5,
+"skill": "Lockpick",
+"foundIn": "Office Building"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21237.7,
+"y": 28552.3,
+"skill": "Lockpick",
+"foundIn": "Arlington Library Media Archive"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16695.9,
+"y": 28417.4,
+"skill": "Lockpick",
+"foundIn": "Factory Floor"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 18185.0,
+"y": 23335.8,
+"skill": "Lockpick",
+"foundIn": "Talon Company Camp"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 12345.1,
+"y": 18263.0,
+"skill": "Lockpick",
+"foundIn": "Vault 106 Science Labs"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 5431.7,
+"y": 8262.1,
+"skill": "Lockpick",
+"foundIn": "Drainage Chamber"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26847.8,
+"y": 15551.1,
+"skill": "Lockpick",
+"foundIn": "Vault 108 - Entrance"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 17048.1,
+"y": 16011.5,
+"skill": "Lockpick"
+},
+{
+"name": "Tumblers Today",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21024.8,
+"y": 25728.3,
+"skill": "Lockpick",
+"foundIn": "L.O.B. Enterprises East Wing"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 9810.0,
+"y": 17435.1,
+"skill": "Big Guns"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 10711.3,
+"y": 22444.8,
+"skill": "Big Guns"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16425.7,
+"y": 27071.6,
+"skill": "Big Guns"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26255.5,
+"y": 24676.8,
+"skill": "Big Guns"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20623.0,
+"y": 20839.0,
+"skill": "Big Guns",
+"foundIn": "Farragut West Station"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24231.2,
+"y": 23397.8,
+"skill": "Big Guns",
+"foundIn": "La Maison Beauregard Lobby"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 29038.5,
+"y": 24068.1,
+"skill": "Big Guns",
+"foundIn": "Capitol Building West Entrance"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 19625.3,
+"y": 25798.2,
+"skill": "Big Guns",
+"foundIn": "Franklin Metro Utility"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 3288.2,
+"y": 17527.2,
+"skill": "Big Guns",
+"foundIn": "Murder Pass"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 20817.0,
+"y": 26867.6,
+"skill": "Big Guns",
+"foundIn": "Arlington/Falls Church Metro"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 21316.1,
+"y": 24032.0,
+"skill": "Big Guns",
+"foundIn": "Arlington Utility"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 6277.1,
+"y": 13417.4,
+"skill": "Big Guns"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 18842.6,
+"y": 27072.3,
+"skill": "Big Guns"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25694.7,
+"y": 17529.5,
+"skill": "Big Guns"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 24172.8,
+"y": 7702.9,
+"skill": "Big Guns"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 17621.6,
+"y": 7578.3,
+"skill": "Big Guns"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 25028.1,
+"y": 21164.9,
+"skill": "Big Guns",
+"foundIn": "Sunken Sewer"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 22644.6,
+"y": 22861.9,
+"skill": "Big Guns",
+"foundIn": "Memorial Service Entrance"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 28218.8,
+"y": 20024.2,
+"skill": "Big Guns",
+"foundIn": "Auto Shop"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 26671.5,
+"y": 20511.0,
+"skill": "Big Guns",
+"foundIn": "National Guard Armory"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 22006.1,
+"y": 14719.3,
+"skill": "Big Guns",
+"foundIn": "Wheaton Armory"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 16818.3,
+"y": 24947.6,
+"skill": "Big Guns",
+"foundIn": "Car Dealership"
+},
+{
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"gruppe": "Collectibles",
+"kat": "Skill Books",
+"x": 7351.8,
+"y": 22894.5,
+"skill": "Big Guns",
+"foundIn": "Southern Shack"
+},
+{
+"name": "Unarmed Bobblehead",
+"gruppe": "Collectibles",
+"kat": "Bobbleheads",
+"x": 3316.2,
+"y": 22563.9,
+"bonus": "+10 Unarmed",
+"foundIn": "Rockopolis"
+},
+{
+"name": "VAPL-58 Power Station",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 9861.7,
+"y": 17360.3,
+"text": "A power station on the VAPL grid.",
+"inside": [
+"Power Substation"
+]
+},
+{
+"name": "VAPL-66 Power Station",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 5155.5,
+"y": 25951.4,
+"text": "A power station on the VAPL grid.",
+"inside": [
+"Power Substation"
+]
+},
+{
+"name": "VAPL-84 Power Station",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 9271.5,
+"y": 24984.8,
+"text": "A power station on the VAPL grid."
+},
+{
+"name": "Vault 101",
+"gruppe": "Locations",
+"kat": "Vaults",
+"x": 15121.8,
+"y": 20830.4,
+"text": "The Vault the Lone Wanderer grew up in.",
+"inside": [
+"Vault 101",
+"Vault 101 Atrium",
+"Vault 101 Atrium/Upper Level",
+"Vault 101 Entrance",
+"Vault 101 Lower Level",
+"Vault 101 Sub-Level"
+]
+},
+{
+"name": "Vault 106",
+"gruppe": "Locations",
+"kat": "Vaults",
+"x": 12430.2,
+"y": 18270.9,
+"text": "A Vault whose residents were dosed with psychoactive gas.",
+"inside": [
+"Vault 106 Entrance",
+"Vault 106 Living Quarters",
+"Vault 106 Science Labs"
+]
+},
+{
+"name": "Vault 108",
+"gruppe": "Locations",
+"kat": "Vaults",
+"x": 26817.5,
+"y": 15599.3,
+"text": "A Vault run as a cloning experiment.",
+"inside": [
+"Vault 108 - Cloning Lab",
+"Vault 108 - Entrance",
+"Vault 108 - Living Quarters"
+]
+},
+{
+"name": "Vault 87",
+"gruppe": "Locations",
+"kat": "Vaults",
+"x": 2541.6,
+"y": 15617.0,
+"text": "The Vault where super mutants are made with FEV."
+},
+{
+"name": "Vault 92",
+"gruppe": "Locations",
+"kat": "Vaults",
+"x": 21370.4,
+"y": 4562.5,
+"text": "A Vault whose residents were subjected to white noise experiments.",
+"inside": [
+"Living Quarters",
+"Reactor Room",
+"Sound Testing",
+"Vault 92",
+"Vault 92 Overseer's Office"
+]
+},
+{
+"name": "Vault-Tec Headquarters",
+"gruppe": "Locations",
+"kat": "Buildings",
+"x": 27578.3,
+"y": 20928.5,
+"text": "Vault-Tec's head offices.",
+"inside": [
+"Vault-Tec Administration",
+"Vault-Tec Corporate Offices",
+"Vault-Tec Guest Relations"
+]
+},
+{
+"name": "Vengeance",
+"gruppe": "Collectibles",
+"kat": "Unique Weapons",
+"x": 5825.8,
+"y": 8045.7,
+"foundIn": "Deathclaw Sanctuary"
+},
+{
+"name": "Vernon Square East",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 27226.0,
+"y": 21375.0,
+"text": "A way into Vernon Square, in the ruins of Washington, D.C."
+},
+{
+"name": "Vernon Square North",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 27256.3,
+"y": 20710.9,
+"text": "A way into Vernon Square, in the ruins of Washington, D.C."
+},
+{
+"name": "Vernon Square Station",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 26424.3,
+"y": 21958.7,
+"text": "A way into Vernon Square, in the ruins of Washington, D.C."
+},
+{
+"name": "WKML Broadcast Station",
+"gruppe": "Locations",
+"kat": "Industry",
+"x": 8196.4,
+"y": 9120.6,
+"text": "A radio broadcast station.",
+"inside": [
+"Radio Tower Complex",
+"Sealed Cistern"
+]
+},
+{
+"name": "Warrington Station",
+"gruppe": "Locations",
+"kat": "Metro Stations",
+"x": 7868.5,
+"y": 28911.0,
+"text": "A metro station.",
+"inside": [
+"Lucky's",
+"Warrington Station"
+]
+},
+{
+"name": "Warrington Trainyard",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 6855.4,
+"y": 27940.6,
+"text": "A trainyard with tunnels beneath it.",
+"inside": [
+"Warrington Tunnels"
+]
+},
+{
+"name": "Wheaton Armory",
+"gruppe": "Locations",
+"kat": "Military",
+"x": 22253.6,
+"y": 14767.3,
+"text": "A National Guard armory.",
+"inside": [
+"Wheaton Armory"
+]
+},
+{
+"name": "White House",
+"gruppe": "Locations",
+"kat": "Monuments",
+"x": 24570.1,
+"y": 22395.3,
+"text": "The ruins of the White House."
+},
+{
+"name": "Wilhelm's Wharf",
+"gruppe": "Locations",
+"kat": "Sewers",
+"x": 20969.3,
+"y": 22341.2,
+"text": "A riverside wharf with tunnels beneath it.",
+"inside": [
+"Grandma Sparkles' Shack",
+"Hubris Comics Utility Tunnels"
+]
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 13667.1,
+"y": 25273.8,
+"foundIn": "Fort Independence Lower Level"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 26146.9,
+"y": 28820.2,
+"foundIn": "Broken Bow"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 22011.0,
+"y": 22526.2,
+"foundIn": "Anchorage Memorial Facility"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 5074.8,
+"y": 14560.7,
+"foundIn": "Abandoned Shack"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 7264,
+"y": 22478.5,
+"foundIn": "Evergreen Mills Bazaar"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 3288.2,
+"y": 17527.2,
+"foundIn": "The Great Chamber"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 25065.1,
+"y": 22555.1,
+"foundIn": "Utility"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 8707.3,
+"y": 27565.8,
+"foundIn": "Tenpenny Tower - Empty Suite"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 9834.7,
+"y": 17475.3,
+"foundIn": "Power Substation"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 26671.5,
+"y": 20511.0,
+"foundIn": "National Guard Depot"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 19893.2,
+"y": 7547.9,
+"foundIn": "Office"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 21897.1,
+"y": 25402.0,
+"foundIn": "Taft Tunnels"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 16681.7,
+"y": 22196.0,
+"foundIn": "Empty House"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 20416.4,
+"y": 28433.2
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 21542.6,
+"y": 29438.2
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 26158.5,
+"y": 14008.8,
+"foundIn": "Mechanist's Forge"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 9796.7,
+"y": 5477.7
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 18866.6,
+"y": 7040.9,
+"foundIn": "The Bridge"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 18866.6,
+"y": 7040.9,
+"foundIn": "Engineering Core"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 26671.5,
+"y": 20511.0,
+"foundIn": "National Guard Armory"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 25748.1,
+"y": 23260.4,
+"foundIn": "Underworld Concourse"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 17998.5,
+"y": 26688.0,
+"foundIn": "Factory Floor"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 13458.5,
+"y": 15052.2,
+"foundIn": "Hamilton's Hideaway"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 7365.7,
+"y": 17365.5,
+"foundIn": "Office"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 27203.7,
+"y": 28353.7,
+"foundIn": "Midship Deck"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 6704.5,
+"y": 25775.7,
+"foundIn": "Drainage Chamber"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 26547.6,
+"y": 5985.0,
+"foundIn": "Power Substation"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 5649.7,
+"y": 25017.4,
+"foundIn": "Jocko's Pop Stop"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 20431.2,
+"y": 17469.3,
+"foundIn": "Bethesda Offices East"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 16311.7,
+"y": 15052.4,
+"foundIn": "Meresti Metro Station"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 7468.7,
+"y": 22098.0,
+"foundIn": "Northern Shack"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 13138.6,
+"y": 10578.6,
+"foundIn": "Lock And Load"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 22957.4,
+"y": 4654.5,
+"foundIn": "Olney Sewers"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 11890.6,
+"y": 5067.9,
+"foundIn": "Power Substation"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 7264,
+"y": 22478.5,
+"foundIn": "Evergreen Mills Foundry"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 16359.4,
+"y": 22451.8,
+"foundIn": "Craterside Supply"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 18250.3,
+"y": 9839.5,
+"foundIn": "Power Substation"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 27203.0,
+"y": 28397.0,
+"foundIn": "Rivet City Market"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 19625.3,
+"y": 25798.2,
+"foundIn": "Franklin Metro Utility"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 19625.3,
+"y": 25798.2,
+"foundIn": "Franklin Metro Utility"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 5654.7,
+"y": 5478.2,
+"foundIn": "Satellite Facility"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 26635.0,
+"y": 12859.5,
+"foundIn": "Dominic and Machete's House"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 26671.5,
+"y": 20511.0,
+"foundIn": "National Guard Depot"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 20695.7,
+"y": 25326.7,
+"foundIn": "Arlington House"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 11700.0,
+"y": 20252.3,
+"foundIn": "Jury St. Station"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 22944.2,
+"y": 22808.5,
+"foundIn": "Tepid Sewer"
+},
+{
+"name": "Workbench",
+"gruppe": "Services",
+"kat": "Workbenches",
+"x": 9736.9,
+"y": 26672.2,
+"foundIn": "RobCo Factory Floor"
+},
+{
+"name": "Yao Guai Tunnels",
+"gruppe": "Locations",
+"kat": "Caves",
+"x": 2402.0,
+"y": 20859.3,
+"text": "Tunnels home to yao guai.",
+"inside": [
+"Yao Guai Den",
+"Yao Guai Tunnels"
+]
+}
+]
+}

@@ -1,0 +1,7733 @@
+{
+"titel": "Rüstung & Kleidung",
+"gruppen": {
+"vaultbekleidung": "Vaultbekleidung",
+"kampfruestungen": "Kampfrüstungen",
+"powerruestungen": "Powerrüstungen",
+"raider-ruestungen": "Raider-Rüstungen",
+"andere-ruestungen": "Andere Rüstungen",
+"ganzkoerperbekleidung": "Ganzkörperbekleidung",
+"kleidung": "Kleidung",
+"powerhelme": "Powerhelme",
+"kopfbedeckungen": "Kopfbedeckungen",
+"huete": "Hüte",
+"brillen": "Brillen"
+},
+"quelle": "Daten und Bilder: Fallout-Wiki (fallout.fandom.com/de, CC BY-SA). Bilder © Bethesda Softworks.",
+"eintraege": [
+{
+"id": "gepanzerter-vault-101-overall",
+"name": "Gepanzerter Vault-101-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Energiewaffen, +5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_gepanzerter-vault-101-overall.webp"
+},
+{
+"id": "vault-101-kinderoverall",
+"name": "Vault-101-Kinderoverall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"5"
+]
+]
+},
+{
+"id": "papas-oedlandoutfit",
+"name": "Papas Ödlandoutfit",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Dietrich, +5 Reparieren"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_papas-oedlandoutfit.webp"
+},
+{
+"id": "modifizierter-servicearbeiter-overall",
+"name": "Modifizierter Servicearbeiter-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Glück, +10 Strahlungsresistenz, +5 Reparieren"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_modifizierter-servicearbeiter-overall.webp"
+},
+{
+"id": "tunnelschlangen-outfit",
+"name": "Tunnelschlangen-Outfit",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"4"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Nahkampfwaffen"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"6"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_tunnelschlangen-outfit.webp"
+},
+{
+"id": "vault-77-overall",
+"name": "Vault-77-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Waffenlos, +5 Nahkampfwaffen"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-77-overall.webp"
+},
+{
+"id": "vault-87-overall",
+"name": "Vault-87-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"8"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-87-overall.webp"
+},
+{
+"id": "vault-92-overall",
+"name": "Vault-92-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"8"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-92-overall.webp"
+},
+{
+"id": "vault-101-overall",
+"name": "Vault-101-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"49+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-101-overall.webp"
+},
+{
+"id": "vault-101-servicearbeiter-overall",
+"name": "Vault-101-Servicearbeiter-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Dietrich, +5 Reparieren"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"Anzahl im Spiel",
+"3"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-101-servicearbeiter-overall.webp"
+},
+{
+"id": "vault-101-sicherheitsruestung",
+"name": "Vault-101-Sicherheitsrüstung",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"Anzahl im Spiel",
+"11+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-101-sicherheitsruestung.webp"
+},
+{
+"id": "vault-106-overall",
+"name": "Vault-106-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"19"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-106-overall.webp"
+},
+{
+"id": "vault-108-overall",
+"name": "Vault-108-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"13"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-108-overall.webp"
+},
+{
+"id": "vault-112-overall",
+"name": "Vault-112-Overall",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"3+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-112-overall.webp"
+},
+{
+"id": "vault-laboruniform",
+"name": "Vault-Laboruniform",
+"g": "vaultbekleidung",
+"k": "Vaultbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Wissenschaft"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vault-laboruniform.webp"
+},
+{
+"id": "kampfruestung",
+"name": "Kampfrüstung",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"32"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Zustand",
+"400"
+],
+[
+"Wert (Kronkorken)",
+"390"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_kampfruestung.webp"
+},
+{
+"id": "lag-bolts-kampfruestung",
+"name": "Lag-Bolts Kampfrüstung",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"38"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Zustand",
+"500"
+],
+[
+"Effekte",
+"+10 AP, +10 Große Waffen"
+],
+[
+"Wert (Kronkorken)",
+"400"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_lag-bolts-kampfruestung.webp",
+"dlc": 1
+},
+{
+"id": "ranger-kampfruestung",
+"name": "Ranger-Kampfrüstung",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"39"
+],
+[
+"Gewicht",
+"27"
+],
+[
+"Zustand",
+"1100"
+],
+[
+"Effekte",
+"+5 AP, +1 GLU, +10 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"430"
+],
+[
+"Anzahl im Spiel",
+"5"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_ranger-kampfruestung.webp"
+},
+{
+"id": "uniform-des-rivet-city-sicherheitsdiensts",
+"name": "Uniform des Rivet City-Sicherheitsdiensts",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"24"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"330"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_uniform-des-rivet-city-sicherheitsdiensts.webp"
+},
+{
+"id": "sim-regen-armor",
+"name": "Sim Regen Armor",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"32"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Zustand",
+"400"
+],
+[
+"Effekte",
+"Gesundheitsregeneration, Heilung von Gliedmaßen"
+],
+[
+"Wert (Kronkorken)",
+"390"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_sim-regen-armor.webp",
+"dlc": 1
+},
+{
+"id": "talon-kampfruestung",
+"name": "Talon-Kampfrüstung",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"28"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Zustand",
+"300"
+],
+[
+"Wert (Kronkorken)",
+"390"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_talon-kampfruestung.webp"
+},
+{
+"id": "uniform-des-tenpenny-sicherheitsdiensts",
+"name": "Uniform des Tenpenny-Sicherheitsdiensts",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"24"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"Anzahl im Spiel",
+"4+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_uniform-des-tenpenny-sicherheitsdiensts.webp"
+},
+{
+"id": "verstaerkte-kampfruestung",
+"name": "Verstärkte Kampfrüstung",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"32"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Zustand",
+"400"
+],
+[
+"Wert (Kronkorken)",
+"390"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_verstaerkte-kampfruestung.webp"
+},
+{
+"id": "wintertaugliche-kampfruestung",
+"name": "Wintertaugliche Kampfrüstung",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"32"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Zustand",
+"999,400"
+],
+[
+"Wert (Kronkorken)",
+"390"
+],
+[
+"Anzahl im Spiel",
+"3"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wintertaugliche-kampfruestung.webp",
+"dlc": 1
+},
+{
+"id": "wintertaugliche-arztruestung",
+"name": "Wintertaugliche Arztrüstung",
+"g": "kampfruestungen",
+"k": "Kampfrüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"32"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Zustand",
+"400"
+],
+[
+"Effekte",
+"+10 Medizin"
+],
+[
+"Wert (Kronkorken)",
+"390"
+],
+[
+"Anzahl im Spiel",
+"3"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wintertaugliche-arztruestung.webp",
+"dlc": 1
+},
+{
+"id": "robo-thor-ruestung",
+"name": "\"Robo-Thor\" Rüstung",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Zustand",
+"3000"
+],
+[
+"Effekte",
+"+1 STA, -1 BEW, +15 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"819"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_robo-thor-ruestung.webp"
+},
+{
+"id": "armee-powerruestung",
+"name": "Armee-Powerrüstung",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45 (25)"
+],
+[
+"Zustand",
+"1000"
+],
+[
+"Effekte",
+"+2 STR, -2 BEW, +10 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"739"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_armee-powerruestung.webp"
+},
+{
+"id": "ashurs-powerruestung",
+"name": "Ashurs Powerrüstung",
+"g": "powerruestungen",
+"k": "Powerrüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45 (35)"
+],
+[
+"Zustand",
+"1000"
+],
+[
+"Effekte",
+"+1 STR, +1 CHA, +1 GlÜ, -1 BEW, +10 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"739"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_ashurs-powerruestung.webp",
+"dlc": 1
+},
+{
+"id": "powerruestung-der-bruderschaft",
+"name": "Powerrüstung der Bruderschaft",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45 (25)"
+],
+[
+"Zustand",
+"1000"
+],
+[
+"Effekte",
+"+2 STR, -2 AGL, +10 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"739"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerruestung-der-bruderschaft.webp"
+},
+{
+"id": "hoellenfeuerruestung-der-enklave",
+"name": "Höllenfeuerrüstung der Enklave",
+"g": "powerruestungen",
+"k": "Powerrüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"50"
+],
+[
+"Gewicht",
+"40 (30)"
+],
+[
+"Zustand",
+"2000"
+],
+[
+"Effekte",
+"+1 STR, +30 Feuerresistenz, +15 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"999"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_hoellenfeuerruestung-der-enklave.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Powerr%C3%BCstung"
+},
+{
+"id": "powerruestung-der-enklave",
+"name": "Powerrüstung der Enklave",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45 (35)"
+],
+[
+"Zustand",
+"1200"
+],
+[
+"Effekte",
+"+1 STR, -1 BEW, +15 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"779"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerruestung-der-enklave.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Powerr%C3%BCstung"
+},
+{
+"id": "shocktrooper-ruestung-der-enklave",
+"name": "Shocktrooper-Rüstung der Enklave",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Zustand",
+"1500"
+],
+[
+"Effekte",
+"+1 STR, -1 BEW, +15 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"899"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_shocktrooper-ruestung-der-enklave.webp"
+},
+{
+"id": "lindens-powerruestung-des-ausgestossenen",
+"name": "Lindens Powerrüstung des Ausgestoßenen",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45 (35)"
+],
+[
+"Zustand",
+"1000"
+],
+[
+"Effekte",
+"+1 STR, -1 BEW, +10 Strahlungsresistenz, +5 Große Waffen"
+],
+[
+"Wert (Kronkorken)",
+"739"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_lindens-powerruestung-des-ausgestossenen.webp"
+},
+{
+"id": "powerruestung-der-lyons-pride",
+"name": "Powerrüstung der Lyons Pride",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45 (25)"
+],
+[
+"Zustand",
+"1000"
+],
+[
+"Effekte",
+"+2 STR, -2 BEW, +10 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"739"
+],
+[
+"Anzahl im Spiel",
+"6"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerruestung-der-lyons-pride.webp"
+},
+{
+"id": "powerruestung-der-ausgestossenen",
+"name": "Powerrüstung der Ausgestoßenen",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45 (25)"
+],
+[
+"Zustand",
+"1000"
+],
+[
+"Effekte",
+"+2 STR, -2 BEW, +10 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"739"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerruestung-der-ausgestossenen.webp"
+},
+{
+"id": "powerruestung",
+"name": "Powerrüstung",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45 (25)"
+],
+[
+"Zustand",
+"1000"
+],
+[
+"Effekte",
+"+2 STR, -2 BEW, +10 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"739"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerruestung.webp"
+},
+{
+"id": "prototyp-einer-arzt-powerruestung",
+"name": "Prototyp einer Arzt-Powerrüstung",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"40"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Zustand",
+"1000"
+],
+[
+"Effekte",
+"-1 BEW, +25 Strahlungsresistenz ; vocally alerts to enemies; administers Med-X"
+],
+[
+"Wert (Kronkorken)",
+"999"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_prototyp-einer-arzt-powerruestung.webp"
+},
+{
+"id": "powerruestung-t-51b",
+"name": "Powerrüstung T-51b",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"50"
+],
+[
+"Gewicht",
+"40"
+],
+[
+"Zustand",
+"2000"
+],
+[
+"Effekte",
+"+25 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"999"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerruestung-t-51b.webp"
+},
+{
+"id": "teslaruestung",
+"name": "Teslarüstung",
+"g": "powerruestungen",
+"k": "Powerrüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"43"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Zustand",
+"1500"
+],
+[
+"Effekte",
+"+20 Strahlungsresistenz, +10 Energiewaffen"
+],
+[
+"Wert (Kronkorken)",
+"819"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_teslaruestung.webp"
+},
+{
+"id": "stammespowerruestung",
+"name": "Stammespowerrüstung",
+"g": "powerruestungen",
+"k": "Powerrüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"35"
+],
+[
+"Gewicht",
+"40 (30)"
+],
+[
+"Zustand",
+"1000"
+],
+[
+"Effekte",
+"+1 STR, +1 GLÜ, -1 BEW, +15 AP, +5 Nahkampfwaffen"
+],
+[
+"Wert (Kronkorken)",
+"739"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_stammespowerruestung.webp",
+"dlc": 1
+},
+{
+"id": "wintertaugliche-t-51b-powerruestung",
+"name": "Wintertaugliche T-51b-Powerrüstung",
+"g": "powerruestungen",
+"k": "Powerrüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"45"
+],
+[
+"Gewicht",
+"40"
+],
+[
+"Zustand",
+"9,992,000 / 1000"
+],
+[
+"Effekte",
+"+25 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"999"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wintertaugliche-t-51b-powerruestung.webp",
+"dlc": 1
+},
+{
+"id": "abgetragene-raiderruestung",
+"name": "Abgetragene Raiderrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"15"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"180"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_abgetragene-raiderruestung.webp"
+},
+{
+"id": "highway-narbenruestung",
+"name": "Highway-Narbenrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"15"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"180"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_highway-narbenruestung.webp"
+},
+{
+"id": "raider-steppenruestung",
+"name": "Raider-Steppenrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"16"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-steppenruestung.webp"
+},
+{
+"id": "raider-blastmeisterruestung",
+"name": "Raider-Blastmeisterrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"16"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-blastmeisterruestung.webp"
+},
+{
+"id": "raider-kommandoruestung",
+"name": "Raider-Kommandorüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"18"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+3 Kleine Waffen, +3 Waffenlos"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-kommandoruestung.webp",
+"dlc": 1
+},
+{
+"id": "raider-zerstoerungsruestung",
+"name": "Raider-Zerstörungsrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"18"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+5 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-zerstoerungsruestung.webp",
+"dlc": 1
+},
+{
+"id": "raider-erlassruestung",
+"name": "Raider-Erlassrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"18"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+4 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-erlassruestung.webp",
+"dlc": 1
+},
+{
+"id": "raider-sadistenruestung",
+"name": "Raider-Sadistenrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"18"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+4 Waffenlos"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-sadistenruestung.webp",
+"dlc": 1
+},
+{
+"id": "raider-peinstachelruestung",
+"name": "Raider-Peinstachelrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"16"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-peinstachelruestung.webp"
+},
+{
+"id": "raider-sadistenruestung-2",
+"name": "Raider-Sadistenrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"16"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-sadistenruestung-2.webp"
+},
+{
+"id": "raider-umwerfruestung",
+"name": "Raider-Umwerfrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"18"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+3 Nahkampfwaffen, +3 Waffenlos"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-umwerfruestung.webp",
+"dlc": 1
+},
+{
+"id": "scharfe-raiderruestung",
+"name": "Scharfe Raiderrüstung",
+"g": "raider-ruestungen",
+"k": "Raider-Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"15"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"180"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_scharfe-raiderruestung.webp"
+},
+{
+"id": "gladiatorenruestung-der-apokalypse",
+"name": "Gladiatorenrüstung der Apokalypse",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"36"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Zustand",
+"1200"
+],
+[
+"Effekte",
+"-1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"460"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_gladiatorenruestung-der-apokalypse.webp"
+},
+{
+"id": "bombenruestung",
+"name": "Bombenrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"24"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+10 Große Waffen, +10 Sprengstoff"
+],
+[
+"Wert (Kronkorken)",
+"160"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_bombenruestung.webp",
+"dlc": 1
+},
+{
+"id": "chinesische-tarnruestung",
+"name": "Chinesische Tarnrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"28"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Zustand",
+"400"
+],
+[
+"Effekte",
+"+15 Schleichen, +5 Stealth-Feld beim Schleichen"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_chinesische-tarnruestung.webp",
+"dlc": 1
+},
+{
+"id": "kommandoruestung",
+"name": "Kommandorüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"24"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Wert (Kronkorken)",
+"160"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_kommandoruestung.webp"
+},
+{
+"id": "verbundmetall-aufklaerungsruestung",
+"name": "Verbundmetall-Aufklärungsrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"28"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Zustand",
+"400"
+],
+[
+"Effekte",
+"+5 Schleichen"
+],
+[
+"Wert (Kronkorken)",
+"180"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_verbundmetall-aufklaerungsruestung.webp"
+},
+{
+"id": "defenderruestung",
+"name": "Defenderrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"24"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Wert (Kronkorken)",
+"160"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_defenderruestung.webp"
+},
+{
+"id": "gammaabschirmruestung",
+"name": "Gammaabschirmrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"36"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Zustand",
+"750"
+],
+[
+"Effekte",
+"-1 Beweglichkeit, +15 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"520"
+],
+[
+"Anzahl im Spiel",
+"4"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_gammaabschirmruestung.webp",
+"dlc": 1
+},
+{
+"id": "lederruestung",
+"name": "Lederrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"24"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Wert (Kronkorken)",
+"160"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_lederruestung.webp"
+},
+{
+"id": "lederrebell",
+"name": "Lederrebell",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"30"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+1 Charisma"
+],
+[
+"Wert (Kronkorken)",
+"160"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_lederrebell.webp",
+"dlc": 1
+},
+{
+"id": "metallruestung",
+"name": "Metallrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"36"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Zustand",
+"500"
+],
+[
+"Effekte",
+"-1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"460"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_metallruestung.webp"
+},
+{
+"id": "metallmeisterruestung",
+"name": "Metallmeisterrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"36"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+10 Energiewaffen, +10 Waffenlos, -1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"160"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_metallmeisterruestung.webp",
+"dlc": 1
+},
+{
+"id": "aufklaerungsruestung-der-ausgestossenen",
+"name": "Aufklärungsrüstung der Ausgestoßenen",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"28"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Zustand",
+"400"
+],
+[
+"Effekte",
+"+5 Schleichen"
+],
+[
+"Wert (Kronkorken)",
+"180"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_aufklaerungsruestung-der-ausgestossenen.webp"
+},
+{
+"id": "aufklaerungsruestung",
+"name": "Aufklärungsrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"28"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Zustand",
+"400"
+],
+[
+"Effekte",
+"+5 Schleichen"
+],
+[
+"Wert (Kronkorken)",
+"105"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_aufklaerungsruestung.webp"
+},
+{
+"id": "strassengauner-lederruestung",
+"name": "Straßengauner-Lederrüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"24"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Wert (Kronkorken)",
+"160"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_strassengauner-lederruestung.webp"
+},
+{
+"id": "samurai-ruestung",
+"name": "Samurai-Rüstung",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"30"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Zustand",
+"500"
+],
+[
+"Effekte",
+"Nahkampfschaden +10, Nahkampfwaffen +10"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_samurai-ruestung.webp",
+"dlc": 1
+},
+{
+"id": "lederruestung-des-umherziehenden",
+"name": "Lederrüstung des Umherziehenden",
+"g": "andere-ruestungen",
+"k": "Andere Rüstungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"24"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+10 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"160"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_lederruestung-des-umherziehenden.webp"
+},
+{
+"id": "hochleistungsstrahlenanzug",
+"name": "Hochleistungsstrahlenanzug",
+"g": "ganzkoerperbekleidung",
+"k": "Ganzkörperbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"8"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"25"
+],
+[
+"Effekte",
+"+40 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_hochleistungsstrahlenanzug.webp"
+},
+{
+"id": "allround-forscheranzug",
+"name": "Allround-Forscheranzug",
+"g": "ganzkoerperbekleidung",
+"k": "Ganzkörperbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Wissenschaft"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_allround-forscheranzug.webp"
+},
+{
+"id": "outfit-des-enklavenwissenschaftlers",
+"name": "Outfit des Enklavenwissenschaftlers",
+"g": "ganzkoerperbekleidung",
+"k": "Ganzkörperbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Wissenschaft"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_outfit-des-enklavenwissenschaftlers.webp"
+},
+{
+"id": "umgebungsanzug",
+"name": "Umgebungsanzug",
+"g": "ganzkoerperbekleidung",
+"k": "Ganzkörperbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Zustand",
+"25"
+],
+[
+"Effekte",
+"+5 Medizin, + 30 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_umgebungsanzug.webp"
+},
+{
+"id": "labortechnikeroutfit",
+"name": "Labortechnikeroutfit",
+"g": "ganzkoerperbekleidung",
+"k": "Ganzkörperbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Wissenschaft"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"4"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_labortechnikeroutfit.webp"
+},
+{
+"id": "strahlenschutzanzug",
+"name": "Strahlenschutzanzug",
+"g": "ganzkoerperbekleidung",
+"k": "Ganzkörperbekleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+30 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_strahlenschutzanzug.webp"
+},
+{
+"id": "raumanzug",
+"name": "Raumanzug",
+"g": "ganzkoerperbekleidung",
+"k": "Ganzkörperbekleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"10,000,000"
+],
+[
+"Effekte",
+"erlaubt einen Weltraumspaziergang"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raumanzug.webp",
+"dlc": 1
+},
+{
+"id": "kleidung-fuer-die-ganze-nacht",
+"name": "Kleidung für die ganze Nacht",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Charisma, +1 Ausdauer"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_kleidung-fuer-die-ganze-nacht.webp",
+"dlc": 1
+},
+{
+"id": "armeeoverall-fuer-mechaniker",
+"name": "Armeeoverall für Mechaniker",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Reparieren"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_armeeoverall-fuer-mechaniker.webp",
+"dlc": 1
+},
+{
+"id": "oedland-athletenoutfit",
+"name": "Ödland-Athletenoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"7"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_oedland-athletenoutfit.webp"
+},
+{
+"id": "geburtsrock",
+"name": "Geburtsrock",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"0"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_geburtsrock.webp"
+},
+{
+"id": "blast-off-pyjama",
+"name": "Blast Off-Pyjama",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_blast-off-pyjama.webp"
+},
+{
+"id": "brahmin-haut-outfit",
+"name": "Brahmin-Haut-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit, +1 Ausdauer"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_brahmin-haut-outfit.webp"
+},
+{
+"id": "gelehrtenrobe-der-bruderschaft",
+"name": "Gelehrtenrobe der Bruderschaft",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_gelehrtenrobe-der-bruderschaft.webp"
+},
+{
+"id": "chinesischer-overall",
+"name": "Chinesischer Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_chinesischer-overall.webp"
+},
+{
+"id": "colonel-autumns-uniform",
+"name": "Colonel Autumns Uniform",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"10"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Energiewaffen, +5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"12"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_colonel-autumns-uniform.webp"
+},
+{
+"id": "schmutziger-chinesischer-overall",
+"name": "Schmutziger chinesischer Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Effekte",
+"+5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"22+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schmutziger-chinesischer-overall.webp"
+},
+{
+"id": "schmutzige-vorkriegs-businesskleidung",
+"name": "Schmutzige Vorkriegs-Businesskleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schmutzige-vorkriegs-businesskleidung.webp"
+},
+{
+"id": "schmutzige-vorkriegs-freizeitkleidung",
+"name": "Schmutzige Vorkriegs-Freizeitkleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schmutzige-vorkriegs-freizeitkleidung.webp"
+},
+{
+"id": "schmutziges-vorkriegs-kinderoutfit",
+"name": "Schmutziges Vorkriegs-Kinderoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schmutziges-vorkriegs-kinderoutfit.webp"
+},
+{
+"id": "schmutziges-vorkriegs-spaziergaengeroutfit",
+"name": "Schmutziges Vorkriegs-Spaziergängeroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"5"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schmutziges-vorkriegs-spaziergaengeroutfit.webp"
+},
+{
+"id": "schmutzige-ungezwungene-vorkriegskleidung",
+"name": "Schmutzige ungezwungene Vorkriegskleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schmutzige-ungezwungene-vorkriegskleidung.webp"
+},
+{
+"id": "schmutziges-vorkriegs-fruehlingsoutfit",
+"name": "Schmutziges Vorkriegs-Frühlingsoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schmutziges-vorkriegs-fruehlingsoutfit.webp"
+},
+{
+"id": "doktor-lis-outfit",
+"name": "Doktor Lis Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"5"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_doktor-lis-outfit.webp"
+},
+{
+"id": "robe-des-aeltesten-lyons",
+"name": "Robe des Ältesten Lyons",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"5"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_robe-des-aeltesten-lyons.webp"
+},
+{
+"id": "offiziersuniform-der-enklave",
+"name": "Offiziersuniform der Enklave",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Energiewaffen"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_offiziersuniform-der-enklave.webp"
+},
+{
+"id": "eulogy-jones-anzug",
+"name": "Eulogy Jones' Anzug",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+ 1 Charisma, + 2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_eulogy-jones-anzug.webp"
+},
+{
+"id": "entdeckerausruestung",
+"name": "Entdeckerausrüstung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"8"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_entdeckerausruestung.webp"
+},
+{
+"id": "mantel-von-general-chase",
+"name": "Mantel von General Chase",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"20"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"250"
+],
+[
+"Effekte",
+"+1 Charisma, +10 Kleine Waffen, +5 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"150"
+]
+],
+"dlc": 1
+},
+{
+"id": "mantel-von-general-chase-2",
+"name": "Mantel von General Chase",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"20"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Zustand",
+"250"
+],
+[
+"Effekte",
+"+1 Charisma, +10 Kleine Waffen, +5 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"dlc": 1
+},
+{
+"id": "general-jingweis-uniform",
+"name": "General Jingweis Uniform",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"25"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"999,100"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_general-jingweis-uniform.webp",
+"dlc": 1
+},
+{
+"id": "gauneroutfit",
+"name": "Gauneroutfit",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Charisma, +5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_gauneroutfit.webp",
+"dlc": 1
+},
+{
+"id": "schmutzige-vorkriegs-businesskleidung-2",
+"name": "Schmutzige Vorkriegs-Businesskleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schmutzige-vorkriegs-businesskleidung-2.webp"
+},
+{
+"id": "handwerker-overall",
+"name": "Handwerker-Overall",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Reparieren"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_handwerker-overall.webp",
+"dlc": 1
+},
+{
+"id": "offiziersanwaerteroutfit",
+"name": "Offiziersanwärteroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"4"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_offiziersanwaerteroutfit.webp"
+},
+{
+"id": "hoehlenratte-kinderkostuem",
+"name": "Höhlenratte-Kinderkostüm",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_hoehlenratte-kinderkostuem.webp"
+},
+{
+"id": "laborkittel",
+"name": "Laborkittel",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Wissenschaft"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_laborkittel.webp",
+"dlc": 1
+},
+{
+"id": "arbeiteroutfit",
+"name": "Arbeiteroutfit",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit, +1 Ausdauer, +1 Stärke"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_arbeiteroutfit.webp",
+"dlc": 1
+},
+{
+"id": "leskos-laborkittel",
+"name": "Leskos Laborkittel",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"4"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"200"
+],
+[
+"Effekte",
+"+10 Wissenschaft, +20 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_leskos-laborkittel.webp"
+},
+{
+"id": "maples-klamotten",
+"name": "Maples Klamotten",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"15"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+1 Wahrnehmung, +1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_maples-klamotten.webp"
+},
+{
+"id": "buergermeister-maccreadys-outfit",
+"name": "Bürgermeister MacCreadys Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_buergermeister-maccreadys-outfit.webp"
+},
+{
+"id": "soeldner-abenteureroutfit",
+"name": "Söldner-Abenteureroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_soeldner-abenteureroutfit.webp"
+},
+{
+"id": "soeldner-charmeuroutfit",
+"name": "Söldner-Charmeuroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_soeldner-charmeuroutfit.webp"
+},
+{
+"id": "soeldner-einsatzoutfit",
+"name": "Söldner-Einsatzoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_soeldner-einsatzoutfit.webp"
+},
+{
+"id": "soeldner-feldoutfit",
+"name": "Söldner-Feldoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_soeldner-feldoutfit.webp"
+},
+{
+"id": "soeldner-unruhestifteroutfit",
+"name": "Söldner-Unruhestifteroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_soeldner-unruhestifteroutfit.webp"
+},
+{
+"id": "soeldner-veteranenoutfit",
+"name": "Söldner-Veteranenoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_soeldner-veteranenoutfit.webp"
+},
+{
+"id": "outfit-des-mysterioesen-fremden",
+"name": "Outfit des mysteriösen Fremden",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"40"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_outfit-des-mysterioesen-fremden.webp"
+},
+{
+"id": "uebles-nachtzeug",
+"name": "Übles Nachtzeug",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Glück, +10 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_uebles-nachtzeug.webp"
+},
+{
+"id": "neuralschnittstellenanzug",
+"name": "Neuralschnittstellenanzug",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"erlaubt dir die Anchorage-Simulation zu betreten"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_neuralschnittstellenanzug.webp",
+"dlc": 1
+},
+{
+"id": "oasis-robe",
+"name": "Oasis-Robe",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"4"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_oasis-robe.webp"
+},
+{
+"id": "robe-eines-bewohners-von-oasis",
+"name": "Robe eines Bewohners von Oasis",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"4"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"4"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_robe-eines-bewohners-von-oasis.webp"
+},
+{
+"id": "gelehrtenrobe-der-ausgestossenen",
+"name": "Gelehrtenrobe der Ausgestoßenen",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_gelehrtenrobe-der-ausgestossenen.webp",
+"dlc": 1
+},
+{
+"id": "outfit-von-paulson",
+"name": "Outfit von Paulson",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"Charisma +1, Kleine Waffen +10, Sprache +5"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"dlc": 1
+},
+{
+"id": "vorkriegs-freizeitkleidung",
+"name": "Vorkriegs-Freizeitkleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vorkriegs-freizeitkleidung.webp"
+},
+{
+"id": "vorkriegs-spaziergaengeroutfit",
+"name": "Vorkriegs-Spaziergängeroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vorkriegs-spaziergaengeroutfit.webp"
+},
+{
+"id": "ungezwungene-vorkriegskleidung",
+"name": "Ungezwungene Vorkriegskleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_ungezwungene-vorkriegskleidung.webp"
+},
+{
+"id": "vorkriegs-fruehlingsoutfit",
+"name": "Vorkriegs-Frühlingsoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vorkriegs-fruehlingsoutfit.webp"
+},
+{
+"id": "vorkriegs-kinderoutfit",
+"name": "Vorkriegs-Kinderoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vorkriegs-kinderoutfit.webp"
+},
+{
+"id": "ragamuffin-outfit",
+"name": "Ragamuffin-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"5"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_ragamuffin-outfit.webp"
+},
+{
+"id": "red-racer-overall",
+"name": "Red Racer-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Reparieren"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"4+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_red-racer-overall.webp"
+},
+{
+"id": "reds-overall",
+"name": "Reds Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"12"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_reds-overall.webp"
+},
+{
+"id": "regulatoren-staubmantel",
+"name": "Regulatoren-Staubmantel",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"10"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+1 Charisma, +5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_regulatoren-staubmantel.webp"
+},
+{
+"id": "robco-overall",
+"name": "RobCo-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Reparieren"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"10+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_robco-overall.webp"
+},
+{
+"id": "wanderhaendleroutfit",
+"name": "Wanderhändleroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Feilschen"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wanderhaendleroutfit.webp"
+},
+{
+"id": "wissenschaftleroutfit",
+"name": "Wissenschaftleroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Wissenschaft"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"7"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wissenschaftleroutfit.webp"
+},
+{
+"id": "negligee",
+"name": "Negligee",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Charisma"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_negligee.webp"
+},
+{
+"id": "sheriff-staubmantel",
+"name": "Sheriff-Staubmantel",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+1 Charisma, +5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_sheriff-staubmantel.webp"
+},
+{
+"id": "negligee-2",
+"name": "Negligee",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Charisma"
+],
+[
+"Wert (Kronkorken)",
+"10"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_negligee-2.webp"
+},
+{
+"id": "zerfetztes-sklavenoutfit",
+"name": "Zerfetztes Sklavenoutfit",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit, +1 Ausdauer"
+],
+[
+"Wert (Kronkorken)",
+"6"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_zerfetztes-sklavenoutfit.webp",
+"dlc": 1
+},
+{
+"id": "tenpennys-anzug",
+"name": "Tenpennys Anzug",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Charisma, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_tenpennys-anzug.webp"
+},
+{
+"id": "das-kostuem-der-ameisterin",
+"name": "Das Kostüm der Ameisterin",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"20"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"-1 Charisma, +1 Beweglichkeit"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_das-kostuem-der-ameisterin.webp"
+},
+{
+"id": "das-kostuem-des-mechanisten",
+"name": "Das Kostüm des Mechanisten",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"20"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"-1 CHR, +1 Ausdauer"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_das-kostuem-des-mechanisten.webp"
+},
+{
+"id": "laborkittel-des-chirurgen",
+"name": "Laborkittel des Chirurgen",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+10 Medizin, +5 Wissenschaft"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_laborkittel-des-chirurgen.webp"
+},
+{
+"id": "stammeskleidung",
+"name": "Stammeskleidung",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"75"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_stammeskleidung.webp",
+"dlc": 1
+},
+{
+"id": "vances-manteloutfit",
+"name": "Vances Manteloutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"10"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Charisma, +1 Wahrnehmung, +10 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vances-manteloutfit.webp"
+},
+{
+"id": "oedlandarzt-arbeitsanzug",
+"name": "Ödlandarzt-Arbeitsanzug",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Medizin"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_oedlandarzt-arbeitsanzug.webp"
+},
+{
+"id": "oedlandlegenden-outfit",
+"name": "Ödlandlegenden-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_oedlandlegenden-outfit.webp"
+},
+{
+"id": "oedlandspaeheruniform",
+"name": "Ödlandspäheruniform",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"19"
+],
+[
+"Anzahl im Spiel",
+"6"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_oedlandspaeheruniform.webp"
+},
+{
+"id": "oedlandsiedleroutfit",
+"name": "Ödlandsiedleroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit, +1 Ausdauer"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_oedlandsiedleroutfit.webp"
+},
+{
+"id": "oedland-chirurgenoutfit",
+"name": "Ödland-Chirurgenoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+5 Medizin"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_oedland-chirurgenoutfit.webp"
+},
+{
+"id": "outfit-eines-umherziehenden-vom-oedland",
+"name": "Outfit eines Umherziehenden vom Ödland",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit, +1 Ausdauer"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_outfit-eines-umherziehenden-vom-oedland.webp"
+},
+{
+"id": "oedlaenderausruestung",
+"name": "Ödländerausrüstung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"Schadensresistenz (SR)",
+"12"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+2 Nahkampfwaffen, +2 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_oedlaenderausruestung.webp"
+},
+{
+"id": "wintertauglicher-chinesischer-overall",
+"name": "Wintertauglicher Chinesischer Overall",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"999,100"
+],
+[
+"Effekte",
+"+5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"10"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wintertauglicher-chinesischer-overall.webp",
+"dlc": 1
+},
+{
+"id": "arbeiteroverall",
+"name": "Arbeiteroverall",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+10 Reparieren"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_arbeiteroverall.webp",
+"dlc": 1
+},
+{
+"id": "abgetragenes-sklavenoutfit",
+"name": "Abgetragenes Sklavenoutfit",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 Beweglichkeit, +1 Ausdauer"
+],
+[
+"Wert (Kronkorken)",
+"6"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_abgetragenes-sklavenoutfit.webp",
+"dlc": 1
+},
+{
+"id": "robo-thor-helm",
+"name": "\"Robo-Thor\"-Helm",
+"g": "powerhelme",
+"k": "Powerhelme",
+"w": [
+[
+"Schadensresistenz (SR)",
+"8"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"125"
+],
+[
+"Effekte",
+"-1 CHR, +5 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"120"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_robo-thor-helm.webp"
+},
+{
+"id": "powerhelm-der-bruderschaft",
+"name": "Powerhelm der Bruderschaft",
+"g": "powerhelme",
+"k": "Powerhelme",
+"w": [
+[
+"Schadensresistenz (SR)",
+"8"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"75"
+],
+[
+"Effekte",
+"+3 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"110"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerhelm-der-bruderschaft.webp"
+},
+{
+"id": "hoellenfeuerhelm-der-enklave",
+"name": "Höllenfeuerhelm der Enklave",
+"g": "powerhelme",
+"k": "Powerhelme · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"10"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"-1 CHR, +5 Feuerresistenz, +5 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_hoellenfeuerhelm-der-enklave.webp",
+"dlc": 1
+},
+{
+"id": "powerhelm-der-enklave",
+"name": "Powerhelm der Enklave",
+"g": "powerhelme",
+"k": "Powerhelme",
+"w": [
+[
+"Schadensresistenz (SR)",
+"9"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"75"
+],
+[
+"Effekte",
+"-1 CHR, +5 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"110"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerhelm-der-enklave.webp"
+},
+{
+"id": "shocktrooper-helm-der-enklave",
+"name": "Shocktrooper-Helm der Enklave",
+"g": "powerhelme",
+"k": "Powerhelme",
+"w": [
+[
+"Schadensresistenz (SR)",
+"7"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"125"
+],
+[
+"Effekte",
+"-1 CHR, +5 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"150"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_shocktrooper-helm-der-enklave.webp"
+},
+{
+"id": "powerhelm-der-ausgestossenen",
+"name": "Powerhelm der Ausgestoßenen",
+"g": "powerhelme",
+"k": "Powerhelme",
+"w": [
+[
+"Schadensresistenz (SR)",
+"8"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"75"
+],
+[
+"Effekte",
+"+3 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"110"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerhelm-der-ausgestossenen.webp"
+},
+{
+"id": "powerhelm",
+"name": "Powerhelm",
+"g": "powerhelme",
+"k": "Powerhelme",
+"w": [
+[
+"Schadensresistenz (SR)",
+"8"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"75"
+],
+[
+"Effekte",
+"+3 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"110"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerhelm.webp"
+},
+{
+"id": "powerhelm-t-51b",
+"name": "Powerhelm T-51b",
+"g": "powerhelme",
+"k": "Powerhelme",
+"w": [
+[
+"Schadensresistenz (SR)",
+"10"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"+1 CHR, +8 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_powerhelm-t-51b.webp"
+},
+{
+"id": "teslahelm",
+"name": "Teslahelm",
+"g": "powerhelme",
+"k": "Powerhelme",
+"w": [
+[
+"Schadensresistenz (SR)",
+"9"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"-1 CHR, +5 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_teslahelm.webp"
+},
+{
+"id": "wintertauglicher-t-51b-powerhelm",
+"name": "Wintertauglicher T-51b-Powerhelm",
+"g": "powerhelme",
+"k": "Powerhelme · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"10"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Zustand",
+"999,100 /1000 (cut version)"
+],
+[
+"Effekte",
+"+1 CHR, +8 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wintertauglicher-t-51b-powerhelm.webp",
+"dlc": 1
+},
+{
+"id": "gladiatorenhelm-der-apokalypse",
+"name": "Gladiatorenhelm der Apokalypse",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"75"
+],
+[
+"Wert (Kronkorken)",
+"70"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_gladiatorenhelm-der-apokalypse.webp"
+},
+{
+"id": "boogeymans-kapuze",
+"name": "Boogeymans Kapuze",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"8"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"110"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_boogeymans-kapuze.webp"
+},
+{
+"id": "filtrierhelm",
+"name": "Filtrierhelm",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Effekte",
+"+10 Strahlungsresistenz"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_filtrierhelm.webp",
+"dlc": 1
+},
+{
+"id": "hockeymaske",
+"name": "Hockeymaske",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+5 Waffenlos"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_hockeymaske.webp"
+},
+{
+"id": "ledouxs-hockeymaske",
+"name": "Ledouxs Hockeymaske",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"4"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"25 ‡"
+],
+[
+"Effekte",
+"+25 AP"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_ledouxs-hockeymaske.webp"
+},
+{
+"id": "metallhelm",
+"name": "Metallhelm",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_metallhelm.webp"
+},
+{
+"id": "motorradhelm",
+"name": "Motorradhelm",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_motorradhelm.webp"
+},
+{
+"id": "raider-lichtbogenhelm",
+"name": "Raider-Lichtbogenhelm",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-lichtbogenhelm.webp"
+},
+{
+"id": "raider-psycho-tic-helm",
+"name": "Raider-Psycho-Tic-Helm",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-psycho-tic-helm.webp"
+},
+{
+"id": "raider-oedhundhelm",
+"name": "Raider-Ödhundhelm",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-oedhundhelm.webp"
+},
+{
+"id": "schichtfuehrerhelm",
+"name": "Schichtführerhelm",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Wert (Kronkorken)",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schichtfuehrerhelm.webp",
+"dlc": 1
+},
+{
+"id": "teufelszoepfe",
+"name": "Teufelszöpfe",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"20"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_teufelszoepfe.webp"
+},
+{
+"id": "schweissermaske",
+"name": "Schweißermaske",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+5 Große Waffen, +5 Sprengstoffe"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schweissermaske.webp"
+},
+{
+"id": "schweissermaske-2",
+"name": "Schweißermaske",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schweissermaske-2.webp",
+"dlc": 1
+},
+{
+"id": "helm-des-vault-101-sicherheitsdiensts",
+"name": "Helm des Vault-101-Sicherheitsdiensts",
+"g": "kopfbedeckungen",
+"k": "Kopfbedeckungen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"Anzahl im Spiel",
+"11+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_helm-des-vault-101-sicherheitsdiensts.webp"
+},
+{
+"id": "bandana",
+"name": "Bandana",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10‡"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"6"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_bandana.webp"
+},
+{
+"id": "buttons-peruecke",
+"name": "Buttons Perücke",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"-1 Wahrnehmung, +1 Intelligenz, +5 Feilschen, +10 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_buttons-peruecke.webp"
+},
+{
+"id": "chinesischer-kommandohut",
+"name": "Chinesischer Kommandohut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"5"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_chinesischer-kommandohut.webp"
+},
+{
+"id": "chinesischer-generalshut",
+"name": "Chinesischer Generalshut",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"99,915"
+],
+[
+"Wert (Kronkorken)",
+"6"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_chinesischer-generalshut.webp",
+"dlc": 1
+},
+{
+"id": "kampfhelm",
+"name": "Kampfhelm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_kampfhelm.webp"
+},
+{
+"id": "verbundaufklaerungshelm",
+"name": "Verbundaufklärungshelm",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"4"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"70"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_verbundaufklaerungshelm.webp",
+"dlc": 1
+},
+{
+"id": "konfoederiertenhut",
+"name": "Konföderiertenhut",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"8"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_konfoederiertenhut.webp",
+"dlc": 1
+},
+{
+"id": "crows-augenbot-helm",
+"name": "Crows Augenbot-Helm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Zustand",
+"25"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_crows-augenbot-helm.webp"
+},
+{
+"id": "kopftuch-dunkelgrau",
+"name": "Kopftuch (dunkelgrau)",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"10‡"
+],
+[
+"Wert (Kronkorken)",
+"0"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+]
+},
+{
+"id": "offiziersmuetze-der-enklave",
+"name": "Offiziersmütze der Enklave",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"25"
+],
+[
+"Effekte",
+"+5 Energiewaffen"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_offiziersmuetze-der-enklave.webp"
+},
+{
+"id": "eulogy-jones-hut",
+"name": "Eulogy Jones' Hut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+1 Charisma"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_eulogy-jones-hut.webp"
+},
+{
+"id": "augenbot-helm",
+"name": "Augenbot-Helm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_augenbot-helm.webp"
+},
+{
+"id": "kopftuch-grau",
+"name": "Kopftuch (grau)",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"10‡"
+],
+[
+"Wert (Kronkorken)",
+"0"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+]
+},
+{
+"id": "hut-des-volkes",
+"name": "Hut des Volkes",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"20"
+],
+[
+"Effekte",
+"+5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_hut-des-volkes.webp"
+},
+{
+"id": "kinderbaseballmuetze",
+"name": "Kinderbaseballmütze",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+5 Nahkampfwaffen"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Anzahl im Spiel",
+"3"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_kinderbaseballmuetze.webp"
+},
+{
+"id": "kinderpartyhut",
+"name": "Kinderpartyhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"5"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_kinderpartyhut.webp"
+},
+{
+"id": "lincolns-hut",
+"name": "Lincolns Hut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Effekte",
+"+1 Intelligenz, +5 Sprache"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+]
+},
+{
+"id": "maccreadys-helm",
+"name": "MacCreadys Helm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"60"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_maccreadys-helm.webp"
+},
+{
+"id": "provisorische-gasmaske",
+"name": "Provisorische Gasmaske",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"40"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_provisorische-gasmaske.webp"
+},
+{
+"id": "hut-des-mysterioesen-fremden",
+"name": "Hut des mysteriösen Fremden",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"30"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_hut-des-mysterioesen-fremden.webp"
+},
+{
+"id": "hut-des-oasis-druiden",
+"name": "Hut des Oasis-Druiden",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"7"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_hut-des-oasis-druiden.webp"
+},
+{
+"id": "aufklaerungshelm-der-ausgestossenen",
+"name": "Aufklärungshelm der Ausgestoßenen",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"4"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"40"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"40"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_aufklaerungshelm-der-ausgestossenen.webp"
+},
+{
+"id": "partyhut",
+"name": "Partyhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"5"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_partyhut.webp"
+},
+{
+"id": "polizeimuetze",
+"name": "Polizeimütze",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_polizeimuetze.webp",
+"dlc": 1
+},
+{
+"id": "poplars-kapuze",
+"name": "Poplars Kapuze",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Effekte",
+"+1 Beweglichkeit, +10 Schleichen,"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_poplars-kapuze.webp"
+},
+{
+"id": "maske-des-westentaschenschlitzers",
+"name": "Maske des Westentaschenschlitzers",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_maske-des-westentaschenschlitzers.webp"
+},
+{
+"id": "maske-des-westentaschenschlitzers-2",
+"name": "Maske des Westentaschenschlitzers",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"-1 Wahrnehmung, +5 Nahkampfwaffen"
+],
+[
+"Wert (Kronkorken)",
+"16"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_maske-des-westentaschenschlitzers-2.webp",
+"dlc": 1
+},
+{
+"id": "vorkriegs-muetze",
+"name": "Vorkriegs-Mütze",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vorkriegs-muetze.webp"
+},
+{
+"id": "vorkriegs-baseballmuetze",
+"name": "Vorkriegs-Baseballmütze",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vorkriegs-baseballmuetze.webp"
+},
+{
+"id": "vorkriegs-hut",
+"name": "Vorkriegs-Hut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_vorkriegs-hut.webp"
+},
+{
+"id": "raider-blastmeisterhelm",
+"name": "Raider-Blastmeisterhelm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+5 Große Waffen, +5 Sprengstoff"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_raider-blastmeisterhelm.webp"
+},
+{
+"id": "pyrohelm",
+"name": "Pyrohelm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"20"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_pyrohelm.webp"
+},
+{
+"id": "ranger-kampfhelm",
+"name": "Ranger Kampfhelm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_ranger-kampfhelm.webp"
+},
+{
+"id": "aufklaerungsruestungshelm",
+"name": "Aufklärungsrüstungshelm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"4"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"40"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_aufklaerungsruestungshelm.webp"
+},
+{
+"id": "reds-bandana",
+"name": "Reds Bandana",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_reds-bandana.webp"
+},
+{
+"id": "helm-des-rivet-city-sicherheitspersonals",
+"name": "Helm des Rivet City-Sicherheitspersonals",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_helm-des-rivet-city-sicherheitspersonals.webp"
+},
+{
+"id": "wanderhaendlerhut",
+"name": "Wanderhändlerhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10"
+],
+[
+"Effekte",
+"+5 Feilschen"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wanderhaendlerhut.webp"
+},
+{
+"id": "samurai-helm",
+"name": "Samurai-Helm",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_samurai-helm.webp",
+"dlc": 1
+},
+{
+"id": "breiter-hut",
+"name": "Breiter Hut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Effekte",
+"+1 Wahrnehmung, +5 Schleichen"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_breiter-hut.webp"
+},
+{
+"id": "verstaerkter-kampfhelm",
+"name": "Verstärkter Kampfhelm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Wert (Kronkorken)",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_verstaerkter-kampfhelm.webp"
+},
+{
+"id": "sheriffshut",
+"name": "Sheriffshut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"40"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_sheriffshut.webp"
+},
+{
+"id": "sheriffshut-2",
+"name": "Sheriffshut",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"40"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_sheriffshut-2.webp",
+"dlc": 1
+},
+{
+"id": "sturmjaegerhut",
+"name": "Sturmjägerhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_sturmjaegerhut.webp"
+},
+{
+"id": "little-league-spielermuetze-takoma-park",
+"name": "Little League-Spielermütze - Takoma Park",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"15"
+],
+[
+"Effekte",
+"+5 Sprengstoff +5 Nahkampfwaffen"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_little-league-spielermuetze-takoma-park.webp"
+},
+{
+"id": "talon-kampfhelm",
+"name": "Talon-Kampfhelm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"4 5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"40 50"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_talon-kampfhelm.webp"
+},
+{
+"id": "der-helm-der-ameisterin",
+"name": "Der Helm der Ameisterin",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_der-helm-der-ameisterin.webp"
+},
+{
+"id": "der-helm-des-mechanisten",
+"name": "Der Helm des Mechanisten",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_der-helm-des-mechanisten.webp"
+},
+{
+"id": "three-dogs-kopftuch",
+"name": "Three Dogs Kopftuch",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"2"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150‡"
+],
+[
+"Effekte",
+"+1 Glück,+1 Charisma"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+]
+},
+{
+"id": "kopftuch-weiss",
+"name": "Kopftuch (weiß)",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"10‡"
+],
+[
+"Wert (Kronkorken)",
+"0"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+]
+},
+{
+"id": "peruecke",
+"name": "Perücke",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Anzahl im Spiel",
+"9"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_peruecke.webp",
+"dlc": 1
+},
+{
+"id": "wintertauglicher-chinesischer-kommandohut",
+"name": "Wintertauglicher Chinesischer Kommandohut",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"99,915"
+],
+[
+"Effekte",
+"+1 Wahrnehmung"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wintertauglicher-chinesischer-kommandohut.webp",
+"dlc": 1
+},
+{
+"id": "wintertauglicher-kampfhelm",
+"name": "Wintertauglicher Kampfhelm",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"6"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"99,950"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wintertauglicher-kampfhelm.webp",
+"dlc": 1
+},
+{
+"id": "wintertauglicher-arzthelm",
+"name": "Wintertauglicher Arzthelm",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Zustand",
+"50"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_wintertauglicher-arzthelm.webp",
+"dlc": 1
+},
+{
+"id": "kopftuch-gelb",
+"name": "Kopftuch (gelb)",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"10‡"
+],
+[
+"Wert (Kronkorken)",
+"0"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+]
+},
+{
+"id": "motorradbrille",
+"name": "Motorradbrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10 ‡"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_motorradbrille.webp"
+},
+{
+"id": "kryptochromatische-brille",
+"name": "Kryptochromatische Brille",
+"g": "brillen",
+"k": "Brillen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_kryptochromatische-brille.webp",
+"dlc": 1
+},
+{
+"id": "desmonds-brille",
+"name": "Desmonds Brille",
+"g": "brillen",
+"k": "Brillen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+5 Sprengstoff, +5 Kleine Waffen"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_desmonds-brille.webp",
+"dlc": 1
+},
+{
+"id": "brille",
+"name": "Brille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150 ‡"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_brille.webp"
+},
+{
+"id": "ghul-maske",
+"name": "Ghul-Maske",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"3"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"100"
+],
+[
+"Effekte",
+"Wilde Ghule werden neutral"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_ghul-maske.webp"
+},
+{
+"id": "lag-bolts-sonnenbrille",
+"name": "Lag-Bolts Sonnenbrille",
+"g": "brillen",
+"k": "Brillen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+3 Schleichen, +3 Dietrich"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_lag-bolts-sonnenbrille.webp",
+"dlc": 1
+},
+{
+"id": "gluecks-sonnenbrille",
+"name": "Glücks-Sonnenbrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"150 ‡"
+],
+[
+"Effekte",
+"+1 Glück"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_gluecks-sonnenbrille.webp"
+},
+{
+"id": "laborschutzbrille",
+"name": "Laborschutzbrille",
+"g": "brillen",
+"k": "Brillen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"150"
+],
+[
+"Effekte",
+"+10 Energiewaffen"
+],
+[
+"Wert (Kronkorken)",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_laborschutzbrille.webp",
+"dlc": 1
+},
+{
+"id": "lesebrille",
+"name": "Lesebrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150 ‡"
+],
+[
+"Wert (Kronkorken)",
+"12"
+],
+[
+"Anzahl im Spiel",
+"6+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_lesebrille.webp"
+},
+{
+"id": "sonnenbrille",
+"name": "Sonnenbrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150 ‡"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"5+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_sonnenbrille.webp"
+},
+{
+"id": "the-peepers",
+"name": "The Peepers",
+"g": "brillen",
+"k": "Brillen · Add-On",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Zustand",
+"10 ‡"
+],
+[
+"Effekte",
+"Nachtsicht"
+],
+[
+"Wert (Kronkorken)",
+"6"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_the-peepers.webp",
+"dlc": 1
+},
+{
+"id": "three-dogs-brille",
+"name": "Three Dogs Brille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150 ‡"
+],
+[
+"Wert (Kronkorken)",
+"12"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_three-dogs-brille.webp"
+},
+{
+"id": "getoente-lesebrille",
+"name": "Getönte Lesebrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150 ‡"
+],
+[
+"Wert (Kronkorken)",
+"12"
+],
+[
+"Anzahl im Spiel",
+"4+"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_getoente-lesebrille.webp"
+},
+{
+"id": "schildpattbrille",
+"name": "Schildpattbrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"Schadensresistenz (SR)",
+"1"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Zustand",
+"150 ‡"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"Anzahl im Spiel",
+"∞"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/r_schildpattbrille.webp"
+}
+]
+}

@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.11.0 – 02.12.2026
+- Fallout 3: neue interaktive Karte des Ödlands der Hauptstadt (16.384 px, Kacheln von lostgamer.io) mit 16 Siedlungen, 148 Orten in elf Kategorien, 303 Fertigkeitsbüchern (mit deutscher Fundortbeschreibung aus dem Fallout-Wiki), 96 einzelnen Nuka-Cola-Quantum-Flaschen, 13 einzigartigen Waffen und 47 Werkbänken – alles auf Deutsch und abhakbar.
+- Wackelköpfe und Schaltpläne der Checkliste liegen jetzt genau auf der Karte; die Wackelköpfe haben deutsche Fundortbeschreibungen.
+- Neuer Kodex „Waffen & Rüstungen“: 145 Waffen und 248 Rüstungen und Kleidungsstücke mit Bild, allen Werten (Schaden, SR, Gewicht, Wert …), Beschreibung, Fundort und Link zum Fallout-Wiki; Suche, Filter, Sortierung und „gesammelt“-Markierung.
+- Infoseiten: PC-Versionen ohne Gamerscore zeigen „Alle Erfolge markieren“ statt „undefined G“.
+
 ## 1.10.0 – 02.12.2026
 - Neues Spiel: Fallout 3 – Infoseite (PS3, Xbox 360, PC) im eigenen Pip-Boy-Design (Phosphorgrün, Schrift Share Tech Mono, OFL) mit nützlichen Links (interaktive Karte von lostgamer.io, Trophäenleitfaden trophies.de, Fallout-Wiki).
 - Trophäenleitfaden mit allen 73 Trophäen (51 Hauptspiel, 22 aus den fünf DLCs Operation: Anchorage, The Pitt, Broken Steel, Point Lookout, Mothership Zeta), verpassbare Trophäen markiert, Tipps auf Deutsch und Roadmap.

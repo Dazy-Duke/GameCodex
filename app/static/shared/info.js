@@ -20,9 +20,9 @@
       var c=v.cover||s.cover; var fb=!v.cover;
       var el=document.createElement('div'); el.className='ver'+(d?' done':'');
       el.innerHTML='<div class="vi'+(fb?' fallback':'')+'">'+(c?'<img src="'+GC.esc(c)+'" alt="Cover '+GC.esc(v.name)+'" loading="lazy">':'')+
-        (d?'<span class="pt">'+(v.art==='erfolge'?GC.gicon(18)+(v.gamerscore||'')+' G':GC.ticon('platin',18)+'PLATIN')+'</span>':'')+(fb?'<span class="lbl">Noch kein eigenes Cover für diese Version</span>':'')+'</div>'+
+        (d?'<span class="pt">'+(v.art==='erfolge'?GC.gicon(18)+(v.gamerscore?v.gamerscore+' G':'100 %'):GC.ticon('platin',18)+'PLATIN')+'</span>':'')+(fb?'<span class="lbl">Noch kein eigenes Cover für diese Version</span>':'')+'</div>'+
         '<div class="vb"><b>'+GC.esc(v.name)+'</b><small>'+GC.esc(v.info)+'</small>'+
-        '<button class="tick" aria-pressed="'+d+'"><span class="box">'+(d?check():'')+'</span>'+(v.art==='erfolge'?(d?v.gamerscore+' / '+v.gamerscore+' G':'Als '+v.gamerscore+' G markieren'):(d?'Platiniert':'Als platiniert markieren'))+'</button>'+
+        '<button class="tick" aria-pressed="'+d+'"><span class="box">'+(d?check():'')+'</span>'+(v.art==='erfolge'?(v.gamerscore?(d?v.gamerscore+' / '+v.gamerscore+' G':'Als '+v.gamerscore+' G markieren'):(d?'Alle Erfolge':'Alle Erfolge markieren')):(d?'Platiniert':'Als platiniert markieren'))+'</button>'+
         '<button class="lnk">Cover festlegen</button></div>';
       el.querySelector('.tick').onclick=function(){plat.set(v.id,d?null:Date.now());render();};
       el.querySelector('.lnk').onclick=function(){openCov(v.id);};

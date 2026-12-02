@@ -72,5 +72,7 @@ if __name__ == '__main__':
     f3 = B / 'fallout3'; f3.mkdir(exist_ok=True)
     (f3 / 'trophaeen.html').write_text(leitfaden('fallout3', 'fallout3.css', 'Fallout 3'), 'utf-8')
     (f3 / 'sammeln.html').write_text(sammeln('fallout3', 'fallout3.css', 'Fallout 3'), 'utf-8')
+    (f3 / 'karte.html').write_text(bildkarte('fallout3', 'fallout3.css', 'Fallout 3'), 'utf-8')
+    (f3 / 'kodex.html').write_text(page('fallout3', 'fallout3.css', 'Waffen &amp; Rüstungen', 'Fallout 3', '<main id="kx"><div class="mx-panel mx-muted">Lade Kodex …</div></main>', '<script src="kodex.js"></script>', '<link rel="stylesheet" href="kodex.css">\n'), 'utf-8')
     (f3 / 'loesung.html').write_text(sammeln('fallout3', 'fallout3.css', 'Fallout 3').replace('Sammelobjekte', 'Quests').replace('<script src="/shared/sammeln.js">', '<script>window.GC_SAMMEL_DATEI = "loesung";</script>\n<script src="/shared/sammeln.js">'), 'utf-8')
     print('Seiten erzeugt')

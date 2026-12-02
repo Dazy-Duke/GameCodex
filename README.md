@@ -14,7 +14,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 | **Baldur's Gate II: Enhanced Edition** | Infoseite (PS4, Xbox One/Series) · Trophäenleitfaden (58 Trophäen) · Lösungsweg (10 Kapitel) · Begleiter, Quests, Drachen, Legenden, Festungen |
 | **Baldur's Gate 3** | Infoseite (PS5, Xbox Series X\|S, PC) · Trophäenleitfaden (54 Trophäen) · Kodex mit Bildern und Werten (Gegenstände, Zauber, Begleiter, Kreaturen, Händler, Orte, Boni, Talente) · Interaktive Karten (6 Karten, ~3.800 Marker) · Gegenstands-Checkliste · Build-Planer |
 | **Grand Theft Auto IV** | Infoseite (PS3, Xbox 360/One/Series, PC) · Trophäenleitfaden (51 Trophäen) · Interaktive Karte (Tauben, Stunts, Brücken, Autodiebstähle, Zufallsbegegnungen, Möwen) · Sammelobjekte & 100 % · Story-Missionen · Cheats |
-| **Fallout 3** | Infoseite (PS3, Xbox 360, PC) · Trophäenleitfaden (73 Trophäen inkl. DLC) · Sammelobjekte (Wackelköpfe, Fähigkeitsbücher, Nuka-Cola Quantum, Schaltpläne, seltene Waffen, Holobänder) · Quests (Haupt, Neben, DLC) |
+| **Fallout 3** | Infoseite (PS3, Xbox 360, PC) · Trophäenleitfaden (73 Trophäen inkl. DLC) · Interaktive Karte (Orte, Wackelköpfe, Fertigkeitsbücher, Quantum, Unikate, Werkbänke) · Kodex Waffen & Rüstungen · Sammelobjekte (Wackelköpfe, Fähigkeitsbücher, Nuka-Cola Quantum, Schaltpläne, seltene Waffen, Holobänder) · Quests (Haupt, Neben, DLC) |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.

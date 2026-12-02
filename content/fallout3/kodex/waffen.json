@@ -1,0 +1,9137 @@
+{
+"titel": "Waffen",
+"gruppen": {
+"waffenlos": "Waffenlos",
+"stumpfe-waffen": "Stumpfe Waffen",
+"scharfe-waffen": "Scharfe Waffen",
+"pistolen": "Pistolen",
+"gewehre": "Gewehre",
+"flinten": "Flinten",
+"halbautomatische-waffen": "Halbautomatische Waffen",
+"energiepistolen": "Energiepistolen",
+"energiegewehre": "Energiegewehre",
+"direkttreffer": "Direkttreffer",
+"umgebungseffekt": "Umgebungseffekt",
+"platziert": "Platziert",
+"geworfen": "Geworfen",
+"selbstbauwaffen": "Selbstbauwaffen"
+},
+"quelle": "Daten und Bilder: Fallout-Wiki (fallout.fandom.com/de, CC BY-SA). Bilder © Bethesda Softworks.",
+"eintraege": [
+{
+"id": "schlagring",
+"name": "Schlagring",
+"g": "waffenlos",
+"k": "Waffenlos",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Schaden/Sek.",
+"9.5"
+],
+[
+"Angriffe/Sek.",
+"1.58"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"6"
+],
+[
+"AP-Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"0.7"
+],
+[
+"Haltbarkeit",
+"667"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Wert/Gewicht",
+"20"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_schlagring.webp",
+"t": "Schlagringe sind eine einfache Waffe für den Nahkampf.",
+"wiki": "https://fallout.fandom.com/de/wiki/Schlagring"
+},
+{
+"id": "stahlschlagring",
+"name": "Stahlschlagring",
+"g": "waffenlos",
+"k": "Waffenlos · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"9"
+],
+[
+"Schaden/Sek.",
+"14.2"
+],
+[
+"Angriffe/Sek.",
+"1.58"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"9"
+],
+[
+"AP-Kosten",
+"14"
+],
+[
+"Schaden/AP",
+"1.3"
+],
+[
+"Haltbarkeit",
+"1111"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Wert/Gewicht",
+"20"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_stahlschlagring.webp",
+"f": "Man erhält ihn von Everett, wenn man ihm während der Quest Werksarbeiter 30 Rohstahlbarren bringt.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Stahlschlagring"
+},
+{
+"id": "todeskrallen-handschuh",
+"name": "Todeskrallen-Handschuh",
+"g": "waffenlos",
+"k": "Waffenlos",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"32.6"
+],
+[
+"Angriffe/Sek.",
+"1.6"
+],
+[
+"Krit.-Multiplikator",
+"x5"
+],
+[
+"Krit.-Schaden",
+"30"
+],
+[
+"AP-Kosten",
+"26"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Haltbarkeit",
+"600"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Wert/Gewicht",
+"15"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_todeskrallen-handschuh.webp",
+"t": "Der Todeskrallenhandschuh gehört zur Waffenart „ Waffenlos “. Dieser wird wie ein Handschuh über die Hand gestülpt. Der Todeskrallenhandschuh kann mithilfe einer Bauanleitung, sofern man die entsprechenden Teile besitzt, an einer Werkbank gebaut werden,",
+"wiki": "https://fallout.fandom.com/de/wiki/Todeskrallen-Handschuh"
+},
+{
+"id": "powerfaust",
+"name": "Powerfaust",
+"g": "waffenlos",
+"k": "Waffenlos",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"21.8"
+],
+[
+"Angriffe/Sek.",
+"1.09"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"20"
+],
+[
+"AP-Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"1.4"
+],
+[
+"Haltbarkeit",
+"500"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert/Gewicht",
+"17"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_powerfaust.webp",
+"t": "Eine Powerfaust ist eine Art von Waffe, die in jeder Verkörperung des Fallout-Universums bisher veröffentlicht wurde, eine von sehr wenigen Waffen, um diesen Status zu behaupten. In all ihren Inkarnationen, erscheint sie als eine Variante des Handschuhs oder gepanzerten Handschuh, mit einem angetriebenen Stoß oder einer ähnlichen Vorrichtung, die den Einfluss der unbewaffneten Schläge des Verwenders verbessert.",
+"wiki": "https://fallout.fandom.com/de/wiki/Powerfaust"
+},
+{
+"id": "fisto",
+"name": "Fisto!",
+"g": "waffenlos",
+"k": "Waffenlos",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"27.3"
+],
+[
+"Angriffe/Sek.",
+"1.09"
+],
+[
+"Krit.-Multiplikator",
+"x1.5"
+],
+[
+"Krit.-Schaden",
+"25"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"2.0"
+],
+[
+"Haltbarkeit",
+"480"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert/Gewicht",
+"17"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_fisto.webp",
+"t": "Fisto! ist eine einzigartige Waffe aus Fallout 3.",
+"f": "Fisto! befindet sich im oberen Stockwerk des verlassenen Kraftwerks gegenüber des Kraftwerks MDPL-13, neben einem Terminal auf einem Schreibtisch. Dieser Ort befindet sich nordwestlich von Minefield. Innerhalb des Kraftwerks lauern einige wilde Ghule und abhängig vom Level kann man auch Leuchtenden und sogar Wildghul-Plünderern begegnen, falls man Broken Steel installiert hat.",
+"wiki": "https://fallout.fandom.com/de/wiki/Fisto!"
+},
+{
+"id": "der-schocker",
+"name": "Der Schocker",
+"g": "waffenlos",
+"k": "Waffenlos",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"20 +25 Roboter"
+],
+[
+"Schaden/Sek.",
+"21.8"
+],
+[
+"Angriffe/Sek.",
+"1.09"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"20"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"1.6"
+],
+[
+"Haltbarkeit",
+"400"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_der-schocker.webp",
+"t": "' Der Schocker (oder FSGv118-b Modell Schockhandschuh) ist eine Waffenlos Waffe aus ' Fallout 3. Es ist eine einzigartige Version der Powerfaust, die zusätzlichen elektrischen Schaden an Roboter austeilt.",
+"f": "Der Schocker befindet sich (inklusive Holoband-Anweisungen) am Ende der Überfluteten Metro, westlich der Bibliothek von Arlington, gegenüber einem großen Stapel Müll. Der Spieler muss viele Mirelurks tötet, mit einem höheren Level auch Mirelurk Könige, außerdem muss er durch verstrahltes Wasser laufen, um den Raum zu erreichen. Der Raum selbst wird von einer Gewehrfalle mit einem Stolperdraht im Türrahmen gesichert.",
+"wiki": "https://fallout.fandom.com/de/wiki/Der_Schocker"
+},
+{
+"id": "nagelschlagring",
+"name": "Nagelschlagring",
+"g": "waffenlos",
+"k": "Waffenlos",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"9"
+],
+[
+"Schaden/Sek.",
+"14.2"
+],
+[
+"Angriffe/Sek.",
+"1.58"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"9"
+],
+[
+"AP-Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"0.9"
+],
+[
+"Haltbarkeit",
+"667"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_nagelschlagring.webp"
+},
+{
+"id": "plunketts-gueltige-punkte",
+"name": "Plunketts gültige Punkte",
+"g": "waffenlos",
+"k": "Waffenlos",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"18.9"
+],
+[
+"Angriffe/Sek.",
+"1.58"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"12"
+],
+[
+"AP-Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"1.6"
+],
+[
+"Haltbarkeit",
+"333"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Wert/Gewicht",
+"30"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_plunketts-gueltige-punkte.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Plunketts_g%C3%BCltige_Punkte"
+},
+{
+"id": "baseballschlaeger",
+"name": "Baseballschläger",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"9"
+],
+[
+"Schaden/Sek.",
+"12.9"
+],
+[
+"Angriffe/Sek.",
+"1.4"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"9"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"0.72"
+],
+[
+"Haltbarkeit",
+"889"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"55"
+],
+[
+"Wert/Gewicht",
+"18"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_baseballschlaeger.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Baseballschl%C3%A4ger_(Fallout_3)"
+},
+{
+"id": "bleirohr",
+"name": "Bleirohr",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"9"
+],
+[
+"Schaden/Sek.",
+"20.8"
+],
+[
+"Angriffe/Sek.",
+"2.3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"18"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"0.75"
+],
+[
+"Haltbarkeit",
+"667"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_bleirohr.webp",
+"t": "Das Bleirohr ist eine Nahkampfwaffe aus Fallout 3.",
+"f": "Wird von Raidern im Ödland der Hauptstadt verwendet. Man findet sie bei alten Bahnhöfen, zum Beispiel beim Warrington-Güterbahnhof. Insgesamt 17 Bleirohre befinden sich im Lagerraum der mobilen Plattformbasis der Enklave. Im Jefferson Memorial in Bigsley's Büro befinden sich viele, gut reparierte Bleirohre. Eins bekommt man von Split Jack während Broken Steel, wenn man ihn davon überzeugt, ein neues Mitglied seiner Bande zu werden. Die Garys in Vault 108 und verrückten Überlebenden in Vault 106 tragen Bleirohre. In vielen Briefkästen im Ödland, vor allem in Minefield.",
+"wiki": "https://fallout.fandom.com/de/wiki/Bleirohr_(Fallout_3)"
+},
+{
+"id": "nagelbrett",
+"name": "Nagelbrett",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"8"
+],
+[
+"Schaden/Sek.",
+"11.4"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"0.6"
+],
+[
+"Haltbarkeit",
+"150"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Wert/Gewicht",
+"7.5"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_nagelbrett.webp",
+"t": "Das Nagelbrett ist eine Nahkampfwaffe aus Fallout 3, die aus einem einfachen Holzbrett besteht, durch dessen Ende Nägel geschlagen wurden. Es wird meistens von Supermutanten benutzt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Nagelbrett_(Fallout_3)"
+},
+{
+"id": "lehrstock",
+"name": "Lehrstock",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"17.1"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"12"
+],
+[
+"AP-Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"0.9"
+],
+[
+"Haltbarkeit",
+"250"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Wert/Gewicht",
+"15"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_lehrstock.webp",
+"t": "Der Lehrstock ist ein einzigartiges Nagelbrett, das sich bei den Klippenhütten befindet. Es ist ein einfaches Brett, durch das Nägel geschlagen wurden, genau wie alle anderen Nagelbretter im Ödland.",
+"wiki": "https://fallout.fandom.com/de/wiki/Lehrstock"
+},
+{
+"id": "polizeiknueppel",
+"name": "Polizeiknüppel",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"4"
+],
+[
+"Schaden/Sek.",
+"9.2"
+],
+[
+"Angriffe/Sek.",
+"2.3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"4"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"0.32"
+],
+[
+"Haltbarkeit",
+"1250"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert/Gewicht",
+"35"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_polizeiknueppel.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Polizeikn%C3%BCppel_(Fallout_3)"
+},
+{
+"id": "billardqueue",
+"name": "Billardqueue",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"3"
+],
+[
+"Schaden/Sek.",
+"4.3"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"0.2"
+],
+[
+"Haltbarkeit",
+"333"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"15"
+],
+[
+"Wert/Gewicht",
+"15"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_billardqueue.webp",
+"f": "Ein Paar Billardqueues kann man auf fast allen Billardtischen im Ödland finden, zum Beispiel auf den Tischen in Rivet City und der Föderalistenlounge. Drei im Evergreen Mills Basar Drei im Restaurant des Statesman Hotels Zwei auf dem Marktplatz von Rivet City Zwei im La Maison Beauregard Vier in der Lobby des Tenpenny Towers Zwei in der Museum Station Billardqueues findet man oft als Beute bei Raidern oder Ödländern",
+"wiki": "https://fallout.fandom.com/de/wiki/Billardqueue_(Fallout_3)"
+},
+{
+"id": "carambolage",
+"name": "Carambolage",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Schaden/Sek.",
+"8.6"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"6"
+],
+[
+"AP-Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"0.4"
+],
+[
+"Haltbarkeit",
+"667"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_carambolage.webp",
+"f": "Der Carambolage befindet sich auf einem Billardtisch im Zentrum von Paradise Falls, neben dem kochenden Brahmin bei Eulogys Bude.",
+"wiki": "https://fallout.fandom.com/de/wiki/Carambolage"
+},
+{
+"id": "abwehrmittel-stick",
+"name": "Abwehrmittel-Stick",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"5"
+],
+[
+"Schaden/Sek.",
+"11.5"
+],
+[
+"Angriffe/Sek.",
+"2.3"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"40"
+],
+[
+"Schaden/AP",
+"0.25"
+],
+[
+"Haltbarkeit",
+"2000"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"Wert/Gewicht",
+"40"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_abwehrmittel-stick.webp",
+"t": "Der Abwehrmittelstick ist eine Nahkampfwaffe aus Fallout 3, die man während der Quest Ödland-Überlebenshandbuch erhält. Der Stick war dafür vorgesehen, sich Maulwurfsratten vom Hals zu halten, jedoch löst er eine allergische Reaktion aus, durch die die Köpfe der Maulwurfsratten explodieren.",
+"f": "Man kann ihn nach der Quest im Craterside Supply Store erwerben. Moira Brown überlässt dem Protagonisten den Stick, wenn dieser den Optionalen Teil der Quest erfüllt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Abwehrmittel-Stick"
+},
+{
+"id": "nudelholz",
+"name": "Nudelholz",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"3"
+],
+[
+"Schaden/Sek.",
+"5.2"
+],
+[
+"Angriffe/Sek.",
+"1.7"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"0.3"
+],
+[
+"Haltbarkeit",
+"667"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"Wert/Gewicht",
+"10"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_nudelholz.webp",
+"t": "Das Nudelholz ist eine Waffe aus Fallout 3.",
+"wiki": "https://fallout.fandom.com/de/wiki/Nudelholz_(Fallout_3)"
+},
+{
+"id": "nudelholz-tranquility-lane",
+"name": "Nudelholz (Tranquility Lane)",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"46"
+],
+[
+"Angriffe/Sek.",
+"2.3"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"1.6"
+],
+[
+"Haltbarkeit",
+"100"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"Wert/Gewicht",
+"5"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_nudelholz-tranquility-lane.webp",
+"t": "Das Nudelholz ist eine Waffe aus Fallout 3.",
+"wiki": "https://fallout.fandom.com/de/wiki/Nudelholz_(Fallout_3)"
+},
+{
+"id": "elektroschockstab",
+"name": "Elektroschockstab",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"20 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"48.2"
+],
+[
+"Angriffe/Sek.",
+"2.31"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"4"
+],
+[
+"AP-Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"2.6"
+],
+[
+"Haltbarkeit",
+"250"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"Wert/Gewicht",
+"35"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_elektroschockstab.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Mothership_Zeta_(Add-On)"
+},
+{
+"id": "elektrounterdruecker",
+"name": "Elektrounterdrücker",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"57.7"
+],
+[
+"Angriffe/Sek.",
+"2.31"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"4"
+],
+[
+"AP-Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"3.3"
+],
+[
+"Haltbarkeit",
+"200"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"Wert/Gewicht",
+"35"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_elektrounterdruecker.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Mothership_Zeta_(Add-On)"
+},
+{
+"id": "holzhammer",
+"name": "Holzhammer",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"28.6"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"10"
+],
+[
+"AP-Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Haltbarkeit",
+"500"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"130"
+],
+[
+"Wert/Gewicht",
+"11"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_holzhammer.webp",
+"f": "Ein Holzhammer kann in Megaton in Lucas Simms ' Haus gefunden werden. Muss gestohlen werden. Auf einem Regal im Waffengeschäft in Rivet City Sie sind typische Bewaffnung von nahkampforientierten Supermutantenbiestern, zudem können sie von nahkampforientierten Raidern auf einem höheren Level verwendet werden Ein weiterer kann in einem Regal im Zimmer von Herbert \"Daring\" Dashwood im Tenpenny Tower gefunden werden. Auch dieser muss gestohlen werden Caleb Smith könnte einen tragen oder verwenden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Holzhammer"
+},
+{
+"id": "der-zartmacher",
+"name": "Der Zartmacher",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"42.9"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"15"
+],
+[
+"AP-Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"1.6"
+],
+[
+"Haltbarkeit",
+"500"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"230"
+],
+[
+"Wert/Gewicht",
+"19"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_der-zartmacher.webp",
+"t": "Der Zartmacher ist ein einzigartiger Holzhammer aus Fallout 3. Wegen seinem Namen, dem Effekt und dem Fundort (einer Mirelurk-Brutstätte) ist er im warsten Sinne des Wortes dazu da, die Mirelurks zart zu machen.",
+"f": "Den Zartmacher findet man im Anchorage Memorial in einem zerstörten Aufbewahrungsraum. Man kann die Tür öffnen, wenn man den Türenbestandteil gefunden hat, jedoch brauch man einen Wissenschafts- oder Dietrich-Skill von mindestens 50, um den Safe zu öffnen, in dem sich das Teil befindet. Man kann hinter den Nuka-Cola Automaten sehen, um das Passwort zu erhalten, was den Computer im gleichen Raum freischaltet, um den Safe zu öffnen. Mit dem Bestandteil braucht man einen Reparieren-Skill von mindestens 35, um die Tür zu reparieren, ohne den Bestandteil muss man mindestens 95 haben.",
+"wiki": "https://fallout.fandom.com/de/wiki/Der_Zartmacher"
+},
+{
+"id": "superhammer",
+"name": "Superhammer",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"35.7"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"25"
+],
+[
+"AP-Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"1.3"
+],
+[
+"Haltbarkeit",
+"600"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"Wert/Gewicht",
+"9"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_superhammer.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Superhammer_(Fallout_3)"
+},
+{
+"id": "fawkes-superhammer",
+"name": "Fawkes Superhammer",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"32"
+],
+[
+"Schaden/Sek.",
+"45.7"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"32"
+],
+[
+"AP-Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"1.7"
+],
+[
+"Haltbarkeit",
+"625"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert/Gewicht",
+"17"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_fawkes-superhammer.webp",
+"t": "Fawkes Superhammer ist ein einzigartiger Superhammer, der von Fawkes bei der Flucht aus Vault 87 getragen wird. Er wiegt ein bisschen weniger, macht mehr Schaden und ist länger haltbar als ein normaler Superhammer.",
+"f": "Wie schon gesagt befindet sich der Superhammer im Inventar von Fawkes, wenn man aus der Vault 87 entkommt. Man kann ihn dann durch ganz normalen Handel bekommen. Sollte man die Gelegenheit verpasst haben, kann man auch noch mit ihm reden, nachdem man aus Raven Rock geflüchtet ist. Dann kann man den Superhammer unter den selben Bedingungen bekommen. Vorausgesetzt natürlich, dass er den Hammer immer noch besitzt. Falls nicht, muss man sich Fawkes als Begleiter holen und mit ihm in die Laborgänge der Vault 87 gehen, wo er ursprünglich mit dem Hammer ausgestattet war. Dann bekommt er ihn wieder. Hat man schlechtes Karma, will Fawkes einen nicht begleiten, dann muss man ihn töten oder bestehlen. Mit Broken Steel hat Fawkes den Superhammer vielleicht während Bring ihn zurück!, die Vorraussetzung ist wieder, dass er der aktive Begleiter ist.",
+"wiki": "https://fallout.fandom.com/de/wiki/Fawkes_Superhammer"
+},
+{
+"id": "kreuzschluessel",
+"name": "Kreuzschlüssel",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Schaden/Sek.",
+"13.8"
+],
+[
+"Angriffe/Sek.",
+"2.31"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"6"
+],
+[
+"AP-Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"0.4"
+],
+[
+"Haltbarkeit",
+"667"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Wert/Gewicht",
+"13"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_kreuzschluessel.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Kreuzschl%C3%BCssel_(Fallout_3)"
+},
+{
+"id": "wegelagerers-freund",
+"name": "Wegelagerers Freund",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"23.1"
+],
+[
+"Angriffe/Sek.",
+"2.31"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"10"
+],
+[
+"AP-Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"0.7"
+],
+[
+"Haltbarkeit",
+"1000"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert/Gewicht",
+"15"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_wegelagerers-freund.webp",
+"t": "Wegelagerers Freund ist ein einzigartiger Kreuzschlüssel aus Fallout 3. Man findet ihn auf einem Regal im Haus von Dominic und Machete in Canterbury Commons.",
+"wiki": "https://fallout.fandom.com/de/wiki/Wegelagerers_Freund"
+},
+{
+"id": "automatische-axt",
+"name": "Automatische Axt",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"35"
+],
+[
+"Schaden/Sek.",
+"35"
+],
+[
+"Angriffe/Sek.",
+"1.0"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Haltbarkeit",
+"457"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"10"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_automatische-axt.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Automatische_Axt"
+},
+{
+"id": "menschenoeffner",
+"name": "Menschenöffner",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"35"
+],
+[
+"Schaden/Sek.",
+"35"
+],
+[
+"Angriffe/Sek.",
+"1.0"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Haltbarkeit",
+"457"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"10"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_menschenoeffner.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Menschen%C3%B6ffner"
+},
+{
+"id": "stahlsaege",
+"name": "Stahlsäge",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"16"
+],
+[
+"Schaden/Sek.",
+"16"
+],
+[
+"Angriffe/Sek.",
+"1.0"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"0.5"
+],
+[
+"Haltbarkeit",
+"625"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"10"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_stahlsaege.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Stahls%C3%A4ge"
+},
+{
+"id": "der-schlaeger",
+"name": "Der Schläger",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"45"
+],
+[
+"Schaden/Sek.",
+"45"
+],
+[
+"Angriffe/Sek.",
+"1.0"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"1.8"
+],
+[
+"Haltbarkeit",
+"356"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"10"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_der-schlaeger.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Der_Schl%C3%A4ger"
+},
+{
+"id": "axt",
+"name": "Axt",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"28.6"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"30"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.7"
+],
+[
+"Haltbarkeit",
+"500"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"Wert/Gewicht",
+"10"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_axt.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Axt"
+},
+{
+"id": "der-amputierer",
+"name": "Der Amputierer",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"35.7"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"40"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.7"
+],
+[
+"Haltbarkeit",
+"480"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"55"
+],
+[
+"Wert/Gewicht",
+"9"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_der-amputierer.webp",
+"f": "Man bekommt die Waffe, indem man Pliks Safari abschließt.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Der_Amputierer"
+},
+{
+"id": "chinesisches-offiziersschwert",
+"name": "Chinesisches Offiziersschwert",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"23.1"
+],
+[
+"Angriffe/Sek.",
+"2.31"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"15"
+],
+[
+"AP-Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"0.72"
+],
+[
+"Haltbarkeit",
+"1000"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/Chinesisches_Offiziersschwert"
+},
+{
+"id": "jingwei-s-schockschwert",
+"name": "Jingwei's Schockschwert",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"35 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"82.8"
+],
+[
+"Angriffe/Sek.",
+"2.31"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"25"
+],
+[
+"AP-Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"2.9"
+],
+[
+"Haltbarkeit",
+"486"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"167"
+]
+],
+"t": "Das Schockschwert von Jingwei ist ein einzigartiges Chinesisches Offiziersschwert, das dem chinesischen General in Anchorage gehört, General Jingwei. Man bekommt es nur im Add-On Operation: Anchorage. Man kann es mit normalen chinesischen Offiziersschwertern und der Vampirklinge reparieren. Es verpasst dem Gegner einen Stromschlag, der alle 5 Sekunden 2 Schaden macht. Leider verschlechtert sich sein Zustand auch schnell. An der Seite läuft eine blaue elektrische Leitung lang. Das Schockschwert von Jingwei teilt sich Platz 2 der besten Nahkampfwaffen mit dem Rösti, Platz 1 ist für den Menschenöffner reserviert (außer der Spieler hat das \" Pyromane \"-Extra, was das Rösti um 50% stärker macht).",
+"f": "Nachdem man die Anchorage Rückgewinnungssimulation abgeschlossen hat, kann man eine verschlossene Waffenkammer öffnen, in der sich Gegenstände befinden, die man nur im Add-On bekommt. Es befindet sich hinten im Raum, wo auch die Wintertaugliche T-51b-Powerrüstung steht. Direkt am Ende der Simulation befindet es sich in der Hand von General Jingwei. Man kann es ihm aus der Hand schießen und aufheben, um es im finalen Kampf zu benutzen.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Schockschwert_von_Jingwei"
+},
+{
+"id": "vampirklinge",
+"name": "Vampirklinge",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Schaden/Sek.",
+"34.6"
+],
+[
+"Angriffe/Sek.",
+"2.31"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"20"
+],
+[
+"AP-Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Haltbarkeit",
+"1000"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert/Gewicht",
+"100"
+]
+],
+"t": "Die Vampirklinge ist ein einzigartiges chinesisches Offiziersschwert aus Fallout 3. Es macht mehr Schaden als die normale Version,hat weniger Gewicht (1 statt 3) und gehört zu den Nahkampfwaffen.",
+"f": "Der Schrank ist schwer verschlossen, es wird mindestens einen Dietrich-Skill von 75 benötigt. Vance trägt auch einen Schlüssel, den man ihm klauen kann, jedoch ist er sehr schwer zu beklauen. Sogar mit einem Stealth Boy kann es schwer sein. Der Schlüssel kann natürlich auch seiner Leiche entnommen werden, wenn man Vance umbringt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Vampirklinge"
+},
+{
+"id": "kampfmesser",
+"name": "Kampfmesser",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"7"
+],
+[
+"Schaden/Sek.",
+"21"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"13"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.82"
+],
+[
+"Haltbarkeit",
+"1286"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_kampfmesser.webp",
+"f": "Kampfmesser werden von Raidern und Söldnern der Talon Company im Ödland der Hauptstadt benutzt. Drei Kampfmesser befinden sich im Regulatoren-Hauptquartier der Regulatoren. 13 Kampfmesser in perfektem Zustand befinden sich in der Küche der mobilen Basis der Enklave (Broken Steel wird benötigt). Eins liegt im Waffenladen Flak'n'Shrapnels in Rivet City.",
+"wiki": "https://fallout.fandom.com/de/wiki/Kampfmesser_(Fallout_3)"
+},
+{
+"id": "occams-rasierklinge",
+"name": "Occams Rasierklinge",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"13"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.2"
+],
+[
+"Haltbarkeit",
+"1200"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"65"
+],
+[
+"Wert/Gewicht",
+"65"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_occams-rasierklinge.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Occams_Rasierklinge"
+},
+{
+"id": "verschaerftes-messer",
+"name": "Verschärftes Messer",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x4"
+],
+[
+"Krit.-Schaden",
+"15"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.2"
+],
+[
+"Haltbarkeit",
+"1200"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"65"
+],
+[
+"Wert/Gewicht",
+"65"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_verschaerftes-messer.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Versch%C3%A4rftes_Messer"
+},
+{
+"id": "grabenmesser",
+"name": "Grabenmesser",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"7"
+],
+[
+"Schaden/Sek.",
+"21"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"13"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.8"
+],
+[
+"Haltbarkeit",
+"1286"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_grabenmesser.webp",
+"t": "Das Grabenmesser gehört zu den Nahkampfwaffen und wurde mit Operation: Anchorage in das Spiel integriert. Es ist eine einzigartige Variation des Kampfmessers.",
+"f": "Obwohl es während der Anchorage Rückgewinnungssimulation verwendet wird, können Sie es für den Einsatz im Ödland der Hauptstadt aus der versiegelten Waffenkammer mitnehmen, welche sich im Außenposten der Ausgestoßenen befindet und nach Abschluss der Kampagne von Operation:Anchorage geöffnet werden kann.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Grabenmesser"
+},
+{
+"id": "messer",
+"name": "Messer",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"4"
+],
+[
+"Schaden/Sek.",
+"12"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"4"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"0.4"
+],
+[
+"Haltbarkeit",
+"500"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Wert/Gewicht",
+"20"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_messer.webp",
+"t": "Das Messer ist eine Nahkampfwaffe aus Fallout 3. Es scheint sich um ein rostiges Küchenmesser zu handeln.",
+"f": "Messer können zufällig bei Raidern und Ödländern gefunden werden, aber auch in Küchen, Krankenhäusern und vielen anderen Orten im Ödland der Hauptstadt. Wenn man die Vault 101 verlässt, kann man direkt eins in Silver's Haus finden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Messer_(Fallout_3)"
+},
+{
+"id": "ameisenstachel",
+"name": "Ameisenstachel",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"4 +4 /10s"
+],
+[
+"Schaden/Sek.",
+"16"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"4"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"2.4"
+],
+[
+"Haltbarkeit",
+"1250"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"Wert/Gewicht",
+"30"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_ameisenstachel.webp",
+"t": "Der Ameisenstachel gehört zur Waffenart „ Nahkampfwaffen “. Der Ameisenstachel ist eigentlich ein normales Messer, allerdings kann dieses Messer den Gegner zusätzlich noch vergiften.",
+"f": "Nach der Quest \" Der übermenschliche Gambit \" bekommt man diese Waffe, wenn man der Ameisterin die Rüstung des Mechanisten bringt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Ameisenstachel"
+},
+{
+"id": "ritualmesser",
+"name": "Ritualmesser",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Schaden/Sek.",
+"18"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"18"
+],
+[
+"AP-Kosten",
+"12"
+],
+[
+"Schaden/AP",
+"1.0"
+],
+[
+"Haltbarkeit",
+"1333"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Wert/Gewicht",
+"20"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_ritualmesser.webp",
+"f": "Das Ritualmesser kann im Ausgebrannten Keller am Ort des Rituals gefunden werden. Es steckt in einem Schädel auf dem Ritualtisch neben dem Krivbeknih, nachdem die Quest Das finstere Herz von Blackhall gestartet wurde.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Ritualmesser"
+},
+{
+"id": "schlitzermesser",
+"name": "Schlitzermesser",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"115.4"
+],
+[
+"Angriffe/Sek.",
+"2.3"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"0"
+],
+[
+"Schaden/AP",
+"0"
+],
+[
+"Haltbarkeit",
+"400"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_schlitzermesser.webp"
+},
+{
+"id": "spielzeugmesser",
+"name": "Spielzeugmesser",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"1"
+],
+[
+"Schaden/Sek.",
+"3"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"10"
+],
+[
+"AP-Kosten",
+"10"
+],
+[
+"Schaden/AP",
+"0.2"
+],
+[
+"Haltbarkeit",
+"200"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Wert/Gewicht",
+"20"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_spielzeugmesser.webp",
+"f": "Das Spielzeugmesser kann südlich des Gefangenenlager Turtledove gefunden werden, nordwestlich der gelben Schilder. Es liegt hinter einem Busch zusammen mit einer Hockeymaske auf einer Holzkiste.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Spielzeugmesser"
+},
+{
+"id": "trennmesser",
+"name": "Trennmesser",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Angriffe/Sek.",
+"1.0"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"0.92"
+],
+[
+"Haltbarkeit",
+"400"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert/Gewicht",
+"17"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_trennmesser.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Trennmesser"
+},
+{
+"id": "jack",
+"name": "Jack",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Angriffe/Sek.",
+"1.0"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"15"
+],
+[
+"AP-Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"0.92"
+],
+[
+"Haltbarkeit",
+"533"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"33"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_jack.webp",
+"t": "Jack ist ein einzigartiges Trennmesser aus Fallout 3.",
+"f": "Nach der Quest Das Wasser des Lebens erscheint Jack im Todeskrallen-Gebiet, bei der Leiche eines Enklave-Offiziers in der südlichen Hälfte der Höhle. Die Leiche wird von anderen Toten umgeben, unter anderem auch einer Riesenameise. Wenn alle Todeskrallen vorher getötet wurden, spawnt der Offizier mit sehr wenig Leben - meistens nur noch 2 Striche.",
+"wiki": "https://fallout.fandom.com/de/wiki/Jack_(Waffe)"
+},
+{
+"id": "samuraischwert",
+"name": "Samuraischwert",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"24"
+],
+[
+"Schaden/Sek.",
+"55.4"
+],
+[
+"Angriffe/Sek.",
+"2.31"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"40"
+],
+[
+"AP-Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"2.52"
+],
+[
+"Haltbarkeit",
+"833"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_samuraischwert.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Mothership_Zeta_(Add-On)"
+},
+{
+"id": "roesti",
+"name": "Rösti",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"35 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"80.8"
+],
+[
+"Angriffe/Sek.",
+"2.3"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"24"
+],
+[
+"AP-Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"3.21"
+],
+[
+"Haltbarkeit",
+"429"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"67"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_roesti.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/R%C3%B6sti"
+},
+{
+"id": "schaufel",
+"name": "Schaufel",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"17.1"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"20"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.2"
+],
+[
+"Haltbarkeit",
+"500"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"55"
+],
+[
+"Wert/Gewicht",
+"18"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_schaufel.webp",
+"f": "Vor der Herzogmine Bei einem Grab nördlich von Marguerites Hütte Im Dove Delta bei einem Skelett",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Schaufel_(Fallout_3)"
+},
+{
+"id": "duengemittelschaufel",
+"name": "Düngemittelschaufel",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"15 +4 /10s"
+],
+[
+"Schaden/Sek.",
+"25.4"
+],
+[
+"Angriffe/Sek.",
+"1.43"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"30"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"3.5"
+],
+[
+"Haltbarkeit",
+"533"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"55"
+],
+[
+"Wert/Gewicht",
+"18"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_duengemittelschaufel.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/D%C3%BCngemittelschaufel"
+},
+{
+"id": "springmesser",
+"name": "Springmesser",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"5"
+],
+[
+"Schaden/Sek.",
+"15"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"9"
+],
+[
+"AP-Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"0.56"
+],
+[
+"Haltbarkeit",
+"400"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"Wert/Gewicht",
+"35"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_springmesser.webp",
+"f": "Springmesser werden zufällig von Raidern oder Söldnern der Talon Company im Ödland der Hauptstadt getragen. In der Schule von Springvale, im ersten Stock, wurde eins in den Tisch gerammt, auf dem auch das Terminal mit den Tagebucheinträgen steht. Vault 101, wenn man während seiner Flucht Butch beklaut oder umbringt. Canterbury Commons, zwei befinden sich im Haus von Dominic und Machete. Old Olney, in einem Posteinwurfkasten. Bessie Lynn im Warrington-Güterbahnhof trägt eins. Man muss sie bestehlen oder töten. Gegenüber des GNR Plazas steht eine alte Schule, durch die man auch in der Quest Der Tritt in seine Fußstapfen gehen muss. Wenn man die Tische durchsucht, findet man eins.",
+"wiki": "https://fallout.fandom.com/de/wiki/Springmesser_(Fallout_3)"
+},
+{
+"id": "butchs-zahnstocher",
+"name": "Butchs Zahnstocher",
+"g": "scharfe-waffen",
+"k": "Scharfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Angriffe/Sek.",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x2.5"
+],
+[
+"Krit.-Schaden",
+"13"
+],
+[
+"AP-Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"1.12"
+],
+[
+"Haltbarkeit",
+"300"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"10"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_butchs-zahnstocher.webp",
+"t": "Butchs Zahnstocher ist einzigartiges Springmesser aus Fallout 3.",
+"f": "Butch trägt dieses einzigartige Springmesser während der Quest Ärger an der Heimatfront.",
+"wiki": "https://fallout.fandom.com/de/wiki/Butchs_Zahnstocher"
+},
+{
+"id": "32-pistole",
+"name": ".32-Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Schaden/Sek.",
+"18"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"6"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"0.3"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+".32 Kaliber"
+],
+[
+"Magazin",
+"5"
+],
+[
+"Haltbarkeit",
+"556"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"110"
+],
+[
+"Wert/Gewicht",
+"55"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_32-pistole.webp",
+"t": "Die Smith & Wesson.32-Pistole war eine günstigere und beliebte Vorkriegs-Seitenwaffe, die an die Öffentlichkeit aus dem späten Neunzehnten Jahrhundert bis zum frühen Zwanzigsten Jahrhundert verkauft wurde. Jedoch hat ihre Verwendung bis zum Großen Krieg und danach gedauert, weshalb sie sich als beliebt bei Raidern, Siedlern und anderen Ödländern erweist.",
+"wiki": "https://fallout.fandom.com/de/wiki/.32-Pistole"
+},
+{
+"id": "seitenwaffe-von-wild-bill",
+"name": "Seitenwaffe von Wild Bill",
+"g": "pistolen",
+"k": "Pistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"15"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"0.5"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+".32 Kaliber"
+],
+[
+"Magazin",
+"5"
+],
+[
+"Haltbarkeit",
+"833"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"Wert/Gewicht",
+"125"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_seitenwaffe-von-wild-bill.webp",
+"f": "Die Waffe liegt auf dem Werkshof in der Nähe von Wernhers Versteck neben der Leiche von Wild Bill.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Seitenwaffe_von_Wild_Bill_(Fallout_3)"
+},
+{
+"id": "10-mm-pistole",
+"name": "10-mm-Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"9"
+],
+[
+"Schaden/Sek.",
+"54"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"9"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.53"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"10-mm"
+],
+[
+"Magazin",
+"12"
+],
+[
+"Haltbarkeit",
+"556"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"225"
+],
+[
+"Wert/Gewicht",
+"75"
+]
+],
+"t": "Die 10-mm-Pistole oder auch N99 10-mm-Pistole, ist eine Waffe in Fallout 3 und gehört zur Waffenart Kleine Waffen.",
+"f": "Dies ist die erste echte verfügbare Waffe, als Amata sie dem Einsamen Wanderer zu Beginn der Quest Flucht! anbietet, kann er sie akzeptieren oder ihr sagen, sie könne sie behalten. Die Pistole ist in perfektem Zustand und damit nützlich für Spieler mit niedrigem Level. Kann überall im Ödland der Hauptstadt gefunden werden, da Raider mit niedrigem und mittlerem Level und Ödländer diese oft verwenden. Auch in vielen Safes zu finden, die zumeist leicht verschlossen sind. Amata wird eine Pistole ausgerüstet haben, wenn man sich entscheidet nach der Quest Ärger an der Heimatfront alle Bewohner aus der Vault herauszubringen. Die Officers Wilkins, Wolfe, Richards, O'Brian, Taylor und Gomez tragen alle die 10-mm-Pistole. Vier in der Ausrüstungskammer im Brückenturm von Rivet City. Alphonse Almodovar wird während Ärger an der Heimatfront ebenfalls eine ausgerüstet haben. Millicent Wellington wird",
+"wiki": "https://fallout.fandom.com/de/wiki/10-mm-Pistole_(Fallout_3)"
+},
+{
+"id": "col-autumns-10-mm-pistole",
+"name": "Col. Autumns 10-mm-Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"13"
+],
+[
+"Schaden/Sek.",
+"78"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"13"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.77"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"10-mm"
+],
+[
+"Magazin",
+"12"
+],
+[
+"Haltbarkeit",
+"577"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"325"
+],
+[
+"Wert/Gewicht",
+"108"
+]
+],
+"t": "Col. Autumns 10-mm-Pistole ist eine einzigartige N99 10-mm-Pistole in Fallout 3. Sie befindet sich im Besitz von Colonel Augustus Autumn.",
+"f": "Wenn Augustus Autumn während der Quest Das Wasser des Lebens \"stirbt\", kann man seine Sachen nehmen, solange er in der Nähe der Tür liegt. Man muss in der \"First-Person\"-Ansicht mit dem Corsor direkt auf den Körper von Autumn zeigen. Sobald dies geschehen ist, hält man die Taste zur Änderung der Perspektive fest und die Kamera sollte jetzt drehbar sein. Dann dreht man sich um 180 Grad und man sollte den Hinweis \"Colonel Autumn durchsuchen\" sehen. Nimmt man die Waffe nicht, befindet sie sich nach Bring ihn zurück! nicht in seinem Inventar und wird durch Col. Autumns Laserpistole oder, bei installiertem Broken Steel (Add-On), durch Col. Autumns Laserpistole (Broken Steel) ersetzt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Col._Autumns_10-mm-Pistole"
+},
+{
+"id": "10-mm-pistole-mit-schalldaempfer",
+"name": "10-mm-Pistole mit Schalldämpfer",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"8"
+],
+[
+"Schaden/Sek.",
+"48"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"5"
+],
+[
+"AP-Kosten",
+"21"
+],
+[
+"Schaden/AP",
+"0.38"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"10-mm"
+],
+[
+"Magazin",
+"12"
+],
+[
+"Haltbarkeit",
+"333"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"Wert/Gewicht",
+"83"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_10-mm-pistole-mit-schalldaempfer.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/N99_10-mm-Pistole_mit_Schalld%C3%A4mpfer"
+},
+{
+"id": "chinesische-pistole",
+"name": "Chinesische Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"4"
+],
+[
+"Schaden/Sek.",
+"24"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"4"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.24"
+],
+[
+"Streuung",
+"1.0"
+],
+[
+"Munition",
+"10-mm"
+],
+[
+"Magazin",
+"10"
+],
+[
+"Haltbarkeit",
+"1250"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"190"
+],
+[
+"Wert/Gewicht",
+"95"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_chinesische-pistole.webp",
+"t": "Die Chinesische Pistole gehört zur Waffenart \" Kleine Waffen \". Die Chinesische Pistole stammt aus China und wurde vor dem Krieg von Spionen verwendet. Sie ist die schwächste Schusswaffe im gesamten Spiel. Das Model basiert auf der deutschen Mauser C96.",
+"f": "Versprengte chinesische Soldaten zufällig bei Raidern zufälig bei anderen Personen im Ödland",
+"wiki": "https://fallout.fandom.com/de/wiki/Chinesische_Pistole"
+},
+{
+"id": "zhu-rong-v418-chinesische-pistole",
+"name": "Zhu-Rong v418 Chinesische Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"4 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"20"
+],
+[
+"Feuerrate",
+"4.5"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"4"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.24"
+],
+[
+"Streuung",
+"1"
+],
+[
+"Munition",
+"10-mm"
+],
+[
+"Magazin",
+"10"
+],
+[
+"Haltbarkeit",
+"1667"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"290"
+],
+[
+"Wert/Gewicht",
+"145"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_zhu-rong-v418-chinesische-pistole.webp",
+"f": "Die Chinesische Pistole Zhu-Rong v418 kann im Gebäude der L.O.B. Enterprises, im Büro des Direktors gefunden werden. Sie befindet sich in einem verschlossenen Koffer der auf dem Schreibtisch des Direktors liegt. Der Schlüssel für den Koffer befindet sich im Schreibtisch. Um das Büro des Direktors erreichen zu können ist entweder eine Dietrich - Fertigkeit von 100 von nöten oder man betritt das Büro durch die Hintertür indem man sich durch einen Raum mit grösstenteils zerstörtem Fussboden kämpft.",
+"wiki": "https://fallout.fandom.com/de/wiki/Chinesische_Pistole_Zhu-Rong_v418"
+},
+{
+"id": "pfeilpistole",
+"name": "Pfeilpistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"6 +8 /8s"
+],
+[
+"Schaden/Sek.",
+"44"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Krit.-Multiplikator",
+"x2.5"
+],
+[
+"Krit.-Schaden",
+"12"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"0.24"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"Pfeil"
+],
+[
+"Magazin",
+"1"
+],
+[
+"Haltbarkeit",
+"883"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"167"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_pfeilpistole.webp",
+"t": "Die Pfeilpistole gehört zur Kategorie der Kleinen Waffen und kann selbst hergestellt werden. Zum Bau wird eine Lackierpistole, ein Giftdrüse eines RAD-Skorpions, ein Spielzeugauto und ein Operationsschlauch benötigt. Zu den besonderen Effekten dieser Waffe zählt die sichere Verkrüppelung der Beine des Gegners, was zu einem erheblichen Geschwindigkeitsverlust bei humanoiden und zweibeinigen Gegnern führt. Die Verkrüppelung ist besonders im Kampf gegen Todeskrallen effektiv, da diese durch einen Treffer so langsam werden, dass sie den Spieler nicht mehr einholen können. Hat man einmal mit der Pfeilpistole getroffen, kann man in Ruhe mit einer anderen Schusswaffe die Todeskralle töten. Die Waff",
+"f": "Belohnung von Hannibal Hamlin nach der Quest Staatsoberhaupt. Von Lydia Montenegro im Tenpenny Tower. In der MDPL-05 Power Station.",
+"wiki": "https://fallout.fandom.com/de/wiki/Pfeilpistole"
+},
+{
+"id": "44er-magnum-mit-zielvorrichtung",
+"name": "44er Magnum mit Zielvorrichtung",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"35"
+],
+[
+"Schaden/Sek.",
+"78.8"
+],
+[
+"Feuerrate",
+"2.25"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"35"
+],
+[
+"AP-Kosten",
+"32"
+],
+[
+"Schaden/AP",
+"1.09"
+],
+[
+"Streuung",
+"0.3"
+],
+[
+"Munition",
+".44 Magnum"
+],
+[
+"Magazin",
+"6"
+],
+[
+"Haltbarkeit",
+"229"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert/Gewicht",
+"75"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_44er-magnum-mit-zielvorrichtung.webp",
+"t": "Die 44er Magnum mit Zielvorrichtung ist eine Version des.44 Magnum-Revolver aufgerüstet mit einem Zielfernrohr.",
+"wiki": "https://fallout.fandom.com/de/wiki/44er_Magnum_mit_Zielvorrichtung"
+},
+{
+"id": "blackhawk",
+"name": "Blackhawk",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"55"
+],
+[
+"Schaden/Sek.",
+"123.8"
+],
+[
+"Feuerrate",
+"2.25"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"45"
+],
+[
+"AP-Kosten",
+"32"
+],
+[
+"Schaden/AP",
+"1.72"
+],
+[
+"Streuung",
+"0.3"
+],
+[
+"Munition",
+".44 Magnum"
+],
+[
+"Magazin",
+"6"
+],
+[
+"Haltbarkeit",
+"218"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"125"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_blackhawk.webp",
+"f": "Die Blackhawk ist eine Questbelohnung der Nebenquest Agathas Lied. Ist man unfreundlich zu Agatha, halbieren sich ihre Werte.",
+"wiki": "https://fallout.fandom.com/de/wiki/Blackhawk"
+},
+{
+"id": "callahans-magnum",
+"name": "Callahans Magnum",
+"g": "pistolen",
+"k": "Pistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"65"
+],
+[
+"Schaden/Sek.",
+"146.3"
+],
+[
+"Feuerrate",
+"2.25"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"50"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"2.6"
+],
+[
+"Streuung",
+"0.3"
+],
+[
+"Munition",
+".44 Magnum"
+],
+[
+"Magazin",
+"6"
+],
+[
+"Haltbarkeit",
+"205"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"750"
+],
+[
+"Wert/Gewicht",
+"188"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_callahans-magnum.webp",
+"f": "Man kann die Waffe in einem schwer verschlossenen Safe in den Ruinen der Zitadelle finden, wenn man in der Quest Wer wagt, gewinnt auf der mobilen Plattformbasis der Enklave die Zitadelle als Einschlagsziel auswählt. Man muss im Krater die Tür am Boden betreten, die Treppe hochgehen und die Wand am Ende des Raums ansteuern. Für den Safe benötigt man Dietrich 75, doch es gibt auch ein Terminal, um den Safe zu öffnen, für das man Wissenschaft 75 braucht. Wenn man die Zitadelle nicht zerstören will, ist diese Waffe nicht verfügbar, außer, man verwendet Konsolenbefehle.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Callahans_Magnum"
+},
+{
+"id": "revolver-von-paulson",
+"name": "Revolver von Paulson",
+"g": "pistolen",
+"k": "Pistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"45 (5x9)"
+],
+[
+"Schaden/Sek.",
+"101.3"
+],
+[
+"Feuerrate",
+"2.25"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"315 (35x9)"
+],
+[
+"AP-Kosten",
+"32"
+],
+[
+"Schaden/AP",
+"1.4"
+],
+[
+"Streuung",
+"3"
+],
+[
+"Munition",
+".44 Magnum"
+],
+[
+"Magazin",
+"6"
+],
+[
+"Haltbarkeit",
+"178"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert/Gewicht",
+"75"
+]
+],
+"t": "Paulsons Revolver (oder auch \"Revolver von Paulson\", siehe Trivia) ist eine einzigartige Waffe aus dem Fallout 3 Add-On Mothership Zeta. Er ist eine Variante der 44er Magnum und gehört zu der Waffenklasse der kleinen Waffen.",
+"f": "Paulson trägt die Waffe bei sich und benutzt sie als seine Primärwaffe. Sie kann nur erlangt werden, indem man sie von ihm nimmt, wobei sie nicht durch Taschendiebstahl geklaut werden kann. Solange Paulson am Leben ist benutzt er eine nicht spielbare Version des Revolvers. Die spielbare Waffe wird erst dem Inventar hinzugefügt, wenn Paulson stirbt. Man kann die Waffe nur erhalten, bevor man das Alien-Schiff verlässt. Sobald Paulson das Schiff verlässt wird er mitsamt seinem Inventar aus dem Spiel entfernt. Ein einfacher Weg um den Revolver zu erhalten istder, Paulson als Begleiter mitzunehmen und ihn allein in den Kampf gegen die Aliens zu schicken. Dies resultiert meistens in seinem Tod.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Paulsons_Revolver"
+},
+{
+"id": "sturmgewehr",
+"name": "Sturmgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"8"
+],
+[
+"Schaden/Sek.",
+"64"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Krit.-Multiplikator",
+"x0.125"
+],
+[
+"Krit.-Schaden",
+"8"
+],
+[
+"AP-Kosten",
+"23"
+],
+[
+"Schaden/AP",
+"1.04"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Munition",
+"5.56-mm"
+],
+[
+"Magazin",
+"24"
+],
+[
+"Haltbarkeit",
+"1250"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert/Gewicht",
+"43"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_sturmgewehr.webp",
+"t": "Das Sturmgewehr ist eine vollautomatische kleine Waffe. Es wird von den meisten Fraktionen im Ödland der Hauptstadt verwendet.",
+"f": "Bei Sklavenhändlern Bei Raidern Bei Supermutanten Bei Söldnern der Talon Company Waffenhändler",
+"wiki": "https://fallout.fandom.com/de/wiki/Sturmgewehr_(Fallout_3)"
+},
+{
+"id": "infiltrierer",
+"name": "Infiltrierer",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"7"
+],
+[
+"Schaden/Sek.",
+"56"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Krit.-Multiplikator",
+"x0.125"
+],
+[
+"Krit.-Schaden",
+"10"
+],
+[
+"AP-Kosten",
+"23"
+],
+[
+"Schaden/AP",
+"0.91"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Munition",
+"5.56-mm"
+],
+[
+"Magazin",
+"24"
+],
+[
+"Haltbarkeit",
+"1429"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"400"
+],
+[
+"Wert/Gewicht",
+"57"
+]
+],
+"f": "Gruber im Loch trägt diese Waffe. Mex und die anderen Wachen am Tor zu The Pitt tragen sie auch.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Infiltrierer_(Waffe)"
+},
+{
+"id": "perforierer",
+"name": "Perforierer",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"60"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Krit.-Multiplikator",
+"x0.33"
+],
+[
+"Krit.-Schaden",
+"14"
+],
+[
+"AP-Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"0.86"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"5.56-mm"
+],
+[
+"Magazin",
+"24"
+],
+[
+"Haltbarkeit",
+"1000"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"600"
+],
+[
+"Wert/Gewicht",
+"86"
+]
+],
+"f": "Man erhält ihn von Everett, wenn man ihm während der Quest Werksarbeiter 90 Rohstahlbarren bringt.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Perforierer"
+},
+{
+"id": "luftgewehr",
+"name": "Luftgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"4"
+],
+[
+"Schaden/Sek.",
+"3"
+],
+[
+"Feuerrate",
+"0.8"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"4"
+],
+[
+"AP-Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"0.14"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"LGM"
+],
+[
+"Magazin",
+"100"
+],
+[
+"Haltbarkeit",
+"417"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"36"
+],
+[
+"Wert/Gewicht",
+"18"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_luftgewehr.webp",
+"t": "Das Luftgewehr ist eine Waffe in Fallout 3. Sie ist gemeinsam mit der Chinesischen Pistole die schlechteste Waffe im ganzen Spiel. Fast jede Waffe (außer das Nudelholz, das Billardqueue und das Mesmetron) machen mehr Schaden pro Schuss. Wenn man eins findet, verkauft man es am besten. Die Waffe ist jedoch schallgedämpft, was am Anfang des Spiels nützlich sein kann. Zum ersten Mal erhält man es bei seinem Geburtstag. Später im Spiel kann man es mit etwas Munition auch kaufen, etwa bei Flak & Shrapnels in Rivet City. Am Anfang ist es nützlich, da es Feinde schneller umhaut als eine Nahkampfwaffe. Außerdem kann es zum Auslösen von Minen verwendet werden, jedoch werden dafür mehrere Schüsse benö",
+"wiki": "https://fallout.fandom.com/de/wiki/Luftgewehr_(Fallout_3)"
+},
+{
+"id": "chinesisches-sturmgewehr",
+"name": "Chinesisches Sturmgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"11"
+],
+[
+"Schaden/Sek.",
+"88"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Krit.-Multiplikator",
+"x0.125"
+],
+[
+"Krit.-Schaden",
+"10"
+],
+[
+"AP-Kosten",
+"23"
+],
+[
+"Schaden/AP",
+"1.44"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Munition",
+"5.56-mm"
+],
+[
+"Magazin",
+"24"
+],
+[
+"Haltbarkeit",
+"1212"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"71"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_chinesisches-sturmgewehr.webp",
+"t": "Das Typ 93 Chinesische Sturmgewehr ist eine vollautomatische, zweihändige starke Waffe, welche die chinesischen Soldaten im 3. Weltkrieg mit in die USA nahmen. Es ist überall im Ödland zu finden. Das Model basiert auf der AK-47 Typ 86s, die auch von der chinesischen Armee im 21. Jahrhundert verwendet wurde.",
+"f": "Lucas Simms trägt ein chinesisches Sturmgewehr. Kann in der Megaton Waffenkammer gefunden werden. Einige Talon Company Söldner tragen diese Waffe. Mehrere Chinesische Sturmgewehre können bei toten Talon-Söldnern in der Metro Central gefunden werden. Fast jeder chinesischer versprengter Soldat in Mama Dolce' trägt eins. Herr der Supermutanten verwenden oft diese Waffe. 7 kann man im Chinesischen Geheimdienstbunker in Point Lookout finden. Es können ein oder zwei bei Flak 'N Shrapnel's gekauft werden, die aller paar Tage ihren Bestand erneuern.",
+"wiki": "https://fallout.fandom.com/de/wiki/Chinesisches_Sturmgewehr"
+},
+{
+"id": "xuanlong-sturmgewehr",
+"name": "Xuanlong-Sturmgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"96"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Krit.-Multiplikator",
+"x0.125"
+],
+[
+"Krit.-Schaden",
+"12"
+],
+[
+"AP-Kosten",
+"23"
+],
+[
+"Schaden/AP",
+"1.57"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Munition",
+"5.56-mm"
+],
+[
+"Magazin",
+"36"
+],
+[
+"Haltbarkeit",
+"1111"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"400"
+],
+[
+"Wert/Gewicht",
+"57"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_xuanlong-sturmgewehr.webp",
+"t": "Das Xuanlong Sturmgewehr ist eine verbesserte Version des Chinesischen Sturmgewehrs, welche nach einer unbenannten Quest, Jiggs Beute in einem Diner gegenüber der Jury Street Metro Station gefunden werden kann.",
+"wiki": "https://fallout.fandom.com/de/wiki/Xuanlong-Sturmgewehr"
+},
+{
+"id": "jagdgewehr",
+"name": "Jagdgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"18.75"
+],
+[
+"Feuerrate",
+"0.75"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"25"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"1"
+],
+[
+"Streuung",
+"0.3"
+],
+[
+"Munition",
+".32 Kaliber"
+],
+[
+"Magazin",
+"5"
+],
+[
+"Haltbarkeit",
+"667"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_jagdgewehr.webp",
+"t": "Zusammenfassend ist ein Jagdgewehr ein hochkalibriges Gewehr für weite Entfernungen, dass für die Jagd eines mittelleveligen Charakters ausgelegt ist. Sie sind nicht so effektiv, wie die militärische Variante, das Scharfschützengewehr, gleichen diesen Nachteil jedoch dadurch aus, dass sie wesentlich leichter zu finden sind.",
+"wiki": "https://fallout.fandom.com/de/wiki/Jagdgewehr"
+},
+{
+"id": "harrystutzen",
+"name": "Harrystutzen",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"33.75"
+],
+[
+"Feuerrate",
+"0.75"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"30"
+],
+[
+"AP-Kosten",
+"23"
+],
+[
+"Schaden/AP",
+"1.3"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+".32 Kaliber"
+],
+[
+"Magazin",
+"5"
+],
+[
+"Haltbarkeit",
+"556"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"Wert/Gewicht",
+"42"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_harrystutzen.webp",
+"t": "Der Harrystutzen ist eine einzigartige und verbesserte Jagdflinte.",
+"f": "Der Harrystutzen befindet sich in Präsident Daves Safe. Dieser kann nur mit dem Schlüssel von Dave aufgeschlossen werden. Um an den Schlüssel zu kommen, kann man sich als Taschendieb betätigen. Er kann nach einer freien Quest, in der es darum geht, einen Präsidenten für die Republik Dave zu wählen oder ihn im Verlauf der Quest Schieß auf den Kopf erlangt werden, indem man eine Sprachaufgabe löst oder Dave tötet. Für was auch immer man sich entscheidet, das öffnen des Safes und die Entnahme des Harrystutzen wird als Diebstahl angesehen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Harrystutzen"
+},
+{
+"id": "unterhebelrepetiergewehr",
+"name": "Unterhebelrepetiergewehr",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"40"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Feuerrate",
+"0.75"
+],
+[
+"Krit.-Multiplikator",
+"x5"
+],
+[
+"Krit.-Schaden",
+"40"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.33"
+],
+[
+"Streuung",
+"0.25"
+],
+[
+"Munition",
+"10-mm"
+],
+[
+"Magazin",
+"10"
+],
+[
+"Haltbarkeit",
+"250"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_unterhebelrepetiergewehr.webp",
+"t": "Das Unterhebelrepetiergewehr ist eine Waffe die mit dem Point Lookout DLC zu Fallout 3 hinzugefügt wurde. Sie wird von den Einheimischen, den Sumpfbewohnern und den ansässigen Händlern verwendet.",
+"f": "Haley und Panada verkaufen welche. Randalierer, Leisetreter und Raufbolde tragen diese Waffe oft bei sich. Während der Quest Stimmen aus dem Nichts können mehrere Gewehre in der Seehöhle am Boden des Raumes mit Jackson gefunden werden. Auf der Werkbank in der Fallenstellerhütte. Beim T-Rex Skelett südlich der Küstengrotte. Unterhebelrepetiergewehre kommen nur im Fallout 3 DLC Point Lookout vor.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Unterhebelrepetiergewehr"
+},
+{
+"id": "hinterwaeldlergewehr",
+"name": "Hinterwäldlergewehr",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"45"
+],
+[
+"Schaden/Sek.",
+"33.75"
+],
+[
+"Feuerrate",
+"0.75"
+],
+[
+"Krit.-Multiplikator",
+"x5"
+],
+[
+"Krit.-Schaden",
+"45"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Streuung",
+"0.25"
+],
+[
+"Munition",
+"10-mm"
+],
+[
+"Magazin",
+"10"
+],
+[
+"Haltbarkeit",
+"519"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"Wert/Gewicht",
+"36"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_hinterwaeldlergewehr.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Hinterw%C3%A4ldlergewehr"
+},
+{
+"id": "lincolns-repetiergewehr",
+"name": "Lincolns Repetiergewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"37.5"
+],
+[
+"Feuerrate",
+"0.75"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"50"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"2"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+".44 Magnum"
+],
+[
+"Magazin",
+"15"
+],
+[
+"Haltbarkeit",
+"400"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"100"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_lincolns-repetiergewehr.webp",
+"f": "In den Büros des Geschichtsmuseums. Um das Repetiergewehr zu finden, geht man zuerst die Treppen hinauf und durch den Raum, bis man dessen Ende erreicht hat. Dort steiget man nochmals Treppen hinauf und betritt den zentralen Raum. Auf der Westseite am Ende des Raumes befindet sich die Waffe in einer Glasvitrine.",
+"wiki": "https://fallout.fandom.com/de/wiki/Lincolns_Repetiergewehr_(Fallout_3)"
+},
+{
+"id": "gleisgewehr",
+"name": "Gleisgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"60"
+],
+[
+"Feuerrate",
+"2.0"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"30"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"1.25"
+],
+[
+"Streuung",
+"0.75"
+],
+[
+"Munition",
+"Gleis nägel"
+],
+[
+"Magazin",
+"8"
+],
+[
+"Haltbarkeit",
+"224"
+],
+[
+"Gewicht",
+"9"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"22"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_gleisgewehr.webp",
+"t": "Das Gleisgewehr ist eines von sieben herstellbaren Waffen. Diese Waffe richtet ernormen Schaden an, deshalb ist es empfehlenswert, sie möglichst früh herzustellen. Als Munition werden Gleisnägel verwendet, die man in fast jedem Behälter finden kann. Ein Nachteil ist allerdings, dass es sehr schnell kaputt geht und man es teuer reparieren lassen muss.",
+"f": "Das Gleisgewehr könnt ihr nur herstellen, wenn ihr mindestens 1 von 4 Diagrammen gefunden habt. Fundorte der Diagramme: Mit jedem weiteren Diagramm lässt sich das Gleisgewehr aufwerten.",
+"wiki": "https://fallout.fandom.com/de/wiki/Gleisgewehr_(Fallout_3)"
+},
+{
+"id": "heckenschuetzengewehr",
+"name": "Heckenschützengewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"40"
+],
+[
+"Schaden/Sek.",
+"42.85"
+],
+[
+"Feuerrate",
+"1.07"
+],
+[
+"Krit.-Multiplikator",
+"x5"
+],
+[
+"Krit.-Schaden",
+"40"
+],
+[
+"AP-Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"1.05"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+".308 Kaliber"
+],
+[
+"Magazin",
+"5"
+],
+[
+"Haltbarkeit",
+"83"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert/Gewicht",
+"30"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_heckenschuetzengewehr.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Heckensch%C3%BCtzengewehr_(Fallout_3)"
+},
+{
+"id": "reservistengewehr",
+"name": "Reservistengewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"40"
+],
+[
+"Schaden/Sek.",
+"64.28"
+],
+[
+"Feuerrate",
+"1.61"
+],
+[
+"Krit.-Multiplikator",
+"x5"
+],
+[
+"Krit.-Schaden",
+"40"
+],
+[
+"AP-Kosten",
+"32"
+],
+[
+"Schaden/AP",
+"1.25"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+".308 Kaliber"
+],
+[
+"Magazin",
+"3"
+],
+[
+"Haltbarkeit",
+"125"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_reservistengewehr.webp",
+"t": "Das Reservistengewehr ist eine Sonderform des Heckenschützengewehrs in Fallout 3. Im Großen und Ganzen ist dieses Scharfschützengewehr identisch mit der Basiswaffe. Allerdings ist die Schussrate etwas höher, dafür ist das Magazin kleiner. Es kann mit Heckenschützengewehren repariert werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Reservistengewehr"
+},
+{
+"id": "siegesgewehr",
+"name": "Siegesgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"40"
+],
+[
+"Schaden/Sek.",
+"42.85"
+],
+[
+"Feuerrate",
+"1.07"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"40"
+],
+[
+"AP-Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"0.89"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+".308 Kaliber"
+],
+[
+"Magazin",
+"5"
+],
+[
+"Haltbarkeit",
+"250"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"450"
+],
+[
+"Wert/Gewicht",
+"45"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_siegesgewehr.webp",
+"t": "Das Siegesgewehr ist eine Sonderform des Heckenschützengewehrs in Fallout 3. Im Vergleich zur Basiswaffe ist es wesentlich robuster und wirft (ausgenommen Mirelurk-Jäger) jeden Gegner mit einem kritischen Treffer für 2 Sekunden um.",
+"wiki": "https://fallout.fandom.com/de/wiki/Siegesgewehr"
+},
+{
+"id": "kampfflinte",
+"name": "Kampfflinte",
+"g": "flinten",
+"k": "Flinten",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"55 (6.1x9)"
+],
+[
+"Schaden/Sek.",
+"82.5"
+],
+[
+"Feuerrate",
+"1.5"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"243 (27x9)"
+],
+[
+"AP-Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"2.04"
+],
+[
+"Streuung",
+"3"
+],
+[
+"Munition",
+"Schrotpatrone"
+],
+[
+"Magazin",
+"12"
+],
+[
+"Haltbarkeit",
+"145"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"29"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_kampfflinte.webp",
+"f": "Rivet City - Auf dem Ladentisch von Flak 'N Shrapnel's, es kann gekauft und gestohlen werden. Fairfax-Ruinen - Einige Raider dort tragen welche. Megaton - Im Waffen und Munitonslagerhaus liegt eine. Dickerson Tabernacle-Kapelle - Im hinteren Bereich des Gebäudes liegt eine. Carolina Red, Lana Danvers, Leroy Walker, Rocksalt und Ryan Brigg tragen eine. Simone Cameron trägt eine falls man den Sklaven beim Lincoln Memorial geholfen hat",
+"wiki": "https://fallout.fandom.com/de/wiki/Kampfflinte"
+},
+{
+"id": "die-furcht-erregende-flinte",
+"name": "Die Furcht erregende Flinte",
+"g": "flinten",
+"k": "Flinten",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"80 (8.9x9)"
+],
+[
+"Schaden/Sek.",
+"120"
+],
+[
+"Feuerrate",
+"1.5"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"360 (40x9)"
+],
+[
+"AP-Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"2.96"
+],
+[
+"Streuung",
+"6"
+],
+[
+"Munition",
+"Schrotpatrone"
+],
+[
+"Magazin",
+"12"
+],
+[
+"Haltbarkeit",
+"146"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_die-furcht-erregende-flinte.webp",
+"f": "Die Waffe befindet sich im Besitz von Smiling Jack, einem Raider-Händler in Evergreen Mills welchen man im Hauptgebäude finden kann. Um an die Waffe zu gelangen gibt es mehrere Möglichkeiten: Man tötet Smiling Jack (kein Karmaverlust) Man verwickelt Smiling Jack in einen Kampf, schießt ihm die Waffe aus der Hand und hebt sie auf bevor er es tut. Nachdem man das Gebäude verlässt, ist Smiling Jack einem 72 Stunden später nicht mehr feindlich gesinnt. Man legt eine Nahkampfwaffe in seinem Inventar ab, beginnt einen \" Nahkampf \" mit ihm und verlässt das Gebäude. Nachdem man nach 72 Stunden wiederkommt hat er die \" Nahkampfwaffe \" ausgerüstet und man kann nun die Flinte aus seinem Inventar klauen. Manchmal liegt die Flinte auch auf dem Tresen vor Smiling Jack. In diesem Fall kann man die Flinte aufheben und sie schließlich an einem Platz, an dem Jack einen nicht sieht, mitnehmen. (Negatives K",
+"wiki": "https://fallout.fandom.com/de/wiki/Die_Furcht_erregende_Flinte"
+},
+{
+"id": "doppellaeufige-flinte",
+"name": "Doppelläufige Flinte",
+"g": "flinten",
+"k": "Flinten · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"85 (9.4x9)"
+],
+[
+"Schaden/Sek.",
+"34.8"
+],
+[
+"Feuerrate",
+"2.25"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"270 (30x9)"
+],
+[
+"AP-Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.43"
+],
+[
+"Streuung",
+"5"
+],
+[
+"Munition",
+"Schrotpatrone"
+],
+[
+"Magazin",
+"2 (1)"
+],
+[
+"Haltbarkeit",
+"118"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"175"
+],
+[
+"Wert/Gewicht",
+"29"
+]
+],
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Doppell%C3%A4ufige_Flinte"
+},
+{
+"id": "abgesaegte-schrotflinte",
+"name": "Abgesägte Schrotflinte",
+"g": "flinten",
+"k": "Flinten",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"50 (5.6x9)"
+],
+[
+"Schaden/Sek.",
+"112.5"
+],
+[
+"Feuerrate",
+"2.25"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"37"
+],
+[
+"Schaden/AP",
+"1.35"
+],
+[
+"Streuung",
+"7"
+],
+[
+"Munition",
+"Schrotpatrone"
+],
+[
+"Magazin",
+"2"
+],
+[
+"Haltbarkeit",
+"167"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"190"
+],
+[
+"Wert/Gewicht",
+"32"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_abgesaegte-schrotflinte.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Abges%C3%A4gte_Schrotflinte_(Fallout_3)"
+},
+{
+"id": "der-kniekracher",
+"name": "Der Kniekracher",
+"g": "flinten",
+"k": "Flinten",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"75 (8.3x9)"
+],
+[
+"Schaden/Sek.",
+"140.62"
+],
+[
+"Feuerrate",
+"1.88"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"37"
+],
+[
+"Schaden/AP",
+"2.03"
+],
+[
+"Streuung",
+"4"
+],
+[
+"Munition",
+"Schrotpatrone"
+],
+[
+"Magazin",
+"2"
+],
+[
+"Haltbarkeit",
+"111"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"350"
+],
+[
+"Wert/Gewicht",
+"70"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_der-kniekracher.webp",
+"t": "Der Kniekracher ist eine einzigartige abgesägte Schrotflinte aus Fallout 3.",
+"f": "Man kann den Kniekracher von Ronald Laren in Girdershade bekommen, indem man ihn entweder tötet oder seine Munition klaut und wartet, bis er den Kniekracher ins Inventar nimmt. Weibliche Charaktere können Ronald mit dem \" Schwarze Witwe \"-Perk davon überzeugen, selbst nach der Formel für Nuka-Cola zu suchen. Man findet ihn dann tot im Eingang vom Nuka-Cola Werk, wo man den Kniekracher aus seiner Leiche nehmen kann. Man kann den Kniekracher auch stehlen, wenn Ronald schläft. Weil er dann nicht damit ausgerüstet ist, befindet sich der Kniekracher im Inventar.",
+"wiki": "https://fallout.fandom.com/de/wiki/Der_Kniekracher"
+},
+{
+"id": "10-mm-maschinenpistole",
+"name": "10-mm-Maschinenpistole",
+"g": "halbautomatische-waffen",
+"k": "Halbautomatische Waffen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"7"
+],
+[
+"Schaden/Sek.",
+"70"
+],
+[
+"Feuerrate",
+"10"
+],
+[
+"Krit.-Multiplikator",
+"x0.1"
+],
+[
+"Krit.-Schaden",
+"7"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.4"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Munition",
+"10-mm"
+],
+[
+"Magazin",
+"30"
+],
+[
+"Haltbarkeit",
+"1190"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"330"
+],
+[
+"Wert/Gewicht",
+"66"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_10-mm-maschinenpistole.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/10-mm-Maschinenpistole_(Fallout_3)"
+},
+{
+"id": "sydneys-10mm-ultra-smg",
+"name": "Sydneys 10mm \"Ultra\" SMG",
+"g": "halbautomatische-waffen",
+"k": "Halbautomatische Waffen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaden",
+"9"
+],
+[
+"Schaden/Sek.",
+"90"
+],
+[
+"Feuerrate",
+"10"
+],
+[
+"Krit.-Multiplikator",
+"x0.1"
+],
+[
+"Krit.-Schaden",
+"9"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.8"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Munition",
+"10-mm"
+],
+[
+"Magazin",
+"50"
+],
+[
+"Haltbarkeit",
+"926"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"430"
+],
+[
+"Wert/Gewicht",
+"86"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_sydneys-10mm-ultra-smg.webp",
+"t": "Sydneys 10mm \"Ultra\" SMG ist ist eine einzigartige 10-mm-Maschinenpistole in Fallout 3. Sie ist die mit Abstand stärkste 10mm-Waffe sowie eine der stärksten kleinen Waffen überhaupt, die man im Spiel finden kann. Die Waffe kann mit handelsüblichen 10-mm-Maschinenpistolen repariert werde.",
+"f": "Im Laufe der Mission Der Raub der Unabhängigkeit trifft man im Nationalarchiv auf Sydney, die den gleichen Auftrag hat. Zusammen mit ihr kämpft man gegen zahlreiche Supermutanten und diverse Roboter. Um an die 10mm \"Ultra\" SMG zu kommen gibt es nun mehrere Möglichkeiten : Man beachtet Sydney während der Mission nicht, da sie dann höchstwahrscheinlich stirbt. Man legt Sydney selbst um, was allerdings negatives Karma zur Folge hat. Man bringt Sydney die Holodisk Notiz von Little Moonbeams Vater, welche man im Statesman Hotel auf der Ebene mit dem Lift zum Restaurantbereich auf einem Bett findet.",
+"wiki": "https://fallout.fandom.com/de/wiki/Sydneys_10mm__Ultra__SMG"
+},
+{
+"id": "alien-atomisator",
+"name": "Alien-Atomisator",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"35"
+],
+[
+"Schaden/Sek.",
+"105"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"40"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.75"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"Energiemodul"
+],
+[
+"Magazin",
+"20"
+],
+[
+"Haltbarkeit",
+"714"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"250"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_alien-atomisator.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Alien-Atomisator"
+},
+{
+"id": "atomzerstaeuber",
+"name": "Atomzerstäuber",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"37"
+],
+[
+"Schaden/Sek.",
+"111"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"40"
+],
+[
+"AP-Kosten",
+"12"
+],
+[
+"Schaden/AP",
+"3.08"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"Energiemodul"
+],
+[
+"Magazin",
+"20"
+],
+[
+"Haltbarkeit",
+"676"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"250"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_atomzerstaeuber.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Atomzerst%C3%A4uber"
+},
+{
+"id": "alien-blaster",
+"name": "Alien-Blaster",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"100"
+],
+[
+"Schaden/Sek.",
+"300"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x100"
+],
+[
+"Krit.-Schaden",
+"100"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"5"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"Alien- Energiezelle"
+],
+[
+"Magazin",
+"10"
+],
+[
+"Haltbarkeit",
+"125"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"250"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_alien-blaster.webp",
+"f": "Nördlich des Kraftwerks MDPL-13 und nordwestlich der Endlagerungsstätte befindet sich das abgestürzte Aufklärungsschiff Theta. Unmittelbar vor dem Raumschiff befinden sich ein toter Alien, der Alien-Blaster, sowie 120 Alien-Energiezellen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Alien-Blaster_(Fallout_3)"
+},
+{
+"id": "seitenwaffe-des-captains",
+"name": "Seitenwaffe des Captains",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"35 (5.9x6)"
+],
+[
+"Schaden/Sek.",
+"105"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"240 (40x6)"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.75"
+],
+[
+"Streuung",
+"3.0"
+],
+[
+"Munition",
+"Energiemodul"
+],
+[
+"Magazin",
+"30 (10)"
+],
+[
+"Haltbarkeit",
+"714"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"250"
+]
+],
+"t": "Die Seitenwaffe des Captains ist eine Waffe aus dem Fallout 3 Add-On Mothership Zeta. Sie ist eine ist eine leicht veränderte Version des Alien-Blasters und wird von dem Alien-Captain verwendet.",
+"f": "Die Seitenwaffe bekommt man im Zuge der Hauptquest von Mothership Zeta. Man findet sie beim Captain, nachdem man ihn getötet hat.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Seitenwaffe_des_Captains"
+},
+{
+"id": "feuerlanze",
+"name": "Feuerlanze",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"80 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"242"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x100"
+],
+[
+"Krit.-Schaden",
+"80"
+],
+[
+"AP-Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"4.5"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"Alien- Energiezelle"
+],
+[
+"Magazin",
+"10"
+],
+[
+"Haltbarkeit",
+"63"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"750"
+],
+[
+"Wert/Gewicht",
+"375"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_feuerlanze.webp",
+"f": "Die Feuerlanze kann bei einer einmaligen Zufallsbegegnung mit einem Unidentifizierten Flugobjekt gefunden werden. Man hört einen lauten Knall und am Himmel ist eine Explosion zu erkennen. In der Nähe gibt es radioaktive Strahlung, sowie die Feuerlanze und einige Alien-Energiezellen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Feuerlanze"
+},
+{
+"id": "laserpistole",
+"name": "Laserpistole",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"72"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Krit.-Multiplikator",
+"x1.5"
+],
+[
+"Krit.-Schaden",
+"12"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.71"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"EZ"
+],
+[
+"Magazin",
+"30"
+],
+[
+"Haltbarkeit",
+"729"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"320"
+],
+[
+"Wert/Gewicht",
+"107"
+]
+],
+"t": "Die Laserpistole ist eine Energiewaffen. Sie wird hauptsächlich von der Enklave, der Stählernen Bruderschaft und der Talon Company verwendet.",
+"wiki": "https://fallout.fandom.com/de/wiki/Laserpistole_(Fallout_3)"
+},
+{
+"id": "col-autumns-laserpistole",
+"name": "Col. Autumns Laserpistole",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"120"
+],
+[
+"Feuerrate",
+"12"
+],
+[
+"Krit.-Multiplikator",
+"x0.08"
+],
+[
+"Krit.-Schaden",
+"22"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.18"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"EZ"
+],
+[
+"Magazin",
+"30"
+],
+[
+"Haltbarkeit",
+"1250"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"420"
+],
+[
+"Wert/Gewicht",
+"210"
+]
+],
+"f": "Man findet sie in der Leiche von Col. Augustus Autumn im Jefferson Memorial während der Quest Bring ihn zurück!.",
+"wiki": "https://fallout.fandom.com/de/wiki/Col._Autumns_Laserpistole"
+},
+{
+"id": "col-autumns-laserpistole-broken-steel",
+"name": "Col. Autumns Laserpistole (Broken Steel)",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"18"
+],
+[
+"Schaden/Sek.",
+"108"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Krit.-Multiplikator",
+"x1.5"
+],
+[
+"Krit.-Schaden",
+"18"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"EZ"
+],
+[
+"Magazin",
+"30"
+],
+[
+"Haltbarkeit",
+"694"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"420"
+],
+[
+"Wert/Gewicht",
+"140"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/Broken_Steel"
+},
+{
+"id": "blick-des-protektrons",
+"name": "Blick des Protektrons",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"24 (4.9x5)"
+],
+[
+"Schaden/Sek.",
+"72"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"120 (24x5)"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.41"
+],
+[
+"Streuung",
+"2.5"
+],
+[
+"Munition",
+"EZ"
+],
+[
+"Magazin",
+"20"
+],
+[
+"Haltbarkeit",
+"521"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"320"
+],
+[
+"Wert/Gewicht",
+"107"
+]
+],
+"t": "Der Blick des Protektrons ist eine einzigartige AEP7 Laserpistole aus Fallout 3.",
+"f": "Man bekommt die Laserpistole, nachdem man das Kostüm der Ameisterin zum Mechanisten bringt. Der Mechanist sagt, dass der Blick des Protektrons aus den Teilen seines treuen Protektrons gemacht wurde, der jedoch von den Ameisen der Ameisterin getötet wurde. Das war der Augenblick, als der normale Bürger zum Mechanisten wurde.",
+"wiki": "https://fallout.fandom.com/de/wiki/Blick_des_Protektrons"
+},
+{
+"id": "schmugglers-ende",
+"name": "Schmugglers Ende",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"18"
+],
+[
+"Schaden/Sek.",
+"108"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Krit.-Multiplikator",
+"x1.5"
+],
+[
+"Krit.-Schaden",
+"18"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.06"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"EZ"
+],
+[
+"Magazin",
+"30"
+],
+[
+"Haltbarkeit",
+"694"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"450"
+],
+[
+"Wert/Gewicht",
+"225"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/Schmugglers_Ende"
+},
+{
+"id": "mesmetron",
+"name": "Mesmetron",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"1"
+],
+[
+"Schaden/Sek.",
+"1"
+],
+[
+"Feuerrate",
+"1.03"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"0.015"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"Mesmetron energie zelle"
+],
+[
+"Magazin",
+"5"
+],
+[
+"Haltbarkeit",
+"2500"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"250"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_mesmetron.webp",
+"f": "Man bekommt den Mesmetron von Grouse am Eingang zu Paradise Falls.",
+"wiki": "https://fallout.fandom.com/de/wiki/Mesmetron"
+},
+{
+"id": "mikrowellensender",
+"name": "Mikrowellensender",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"60"
+],
+[
+"Schaden/Sek.",
+"62.1"
+],
+[
+"Feuerrate",
+"1.03"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"100"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"2.0"
+],
+[
+"Streuung",
+"0.2"
+],
+[
+"Munition",
+"MFZ"
+],
+[
+"Magazin",
+"5"
+],
+[
+"Haltbarkeit",
+"375"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"63"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_mikrowellensender.webp",
+"f": "Am Ende der Quest Begegnung der Gehirne findet man den Mikrowellensender im Bunker im Unterirdischen Labor. Der Mikrowellensender kommt nur im Fallout 3 DLC Point Lookout vor.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Mikrowellensender"
+},
+{
+"id": "plasmapistole",
+"name": "Plasmapistole",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"75"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"25"
+],
+[
+"AP-Kosten",
+"21"
+],
+[
+"Schaden/AP",
+"1.2"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"EZ"
+],
+[
+"Magazin",
+"16"
+],
+[
+"Haltbarkeit",
+"400"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"360"
+],
+[
+"Wert/Gewicht",
+"120"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_plasmapistole.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Plasmapistole_(Fallout_3)"
+},
+{
+"id": "mplx-novastrahl",
+"name": "MPLX Novastrahl",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"80"
+],
+[
+"Schaden/Sek.",
+"240"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Krit.-Multiplikator",
+"x3"
+],
+[
+"Krit.-Schaden",
+"75"
+],
+[
+"AP-Kosten",
+"21"
+],
+[
+"Schaden/AP",
+"3.8"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"EZ"
+],
+[
+"Magazin",
+"16 (8)"
+],
+[
+"Haltbarkeit",
+"188"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"850"
+],
+[
+"Wert/Gewicht",
+"142"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_mplx-novastrahl.webp",
+"t": "Die MPLX Novastrahl ist eine einzigartige Plasmapistole.",
+"f": "Die MPLX Novastrahl befindet sich im Frachtraum des Mothership Zeta, in Reid Underwood's Safe, welcher nur über Reid Underwood's Terminal geöffnet werden kann. Der Frachtraum wird unzugänglich, nachdem man sich auf die Brücke teleportiert hat, wodurch die Waffe unerreichbar wird. Die MPLX Novastrahl kommt nur im Fallout 3 DLC Mothership Zeta vor.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/MPLX_Novastrahl"
+},
+{
+"id": "alien-desintegrator",
+"name": "Alien-Desintegrator",
+"g": "energiegewehre",
+"k": "Energiegewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"65"
+],
+[
+"Schaden/Sek.",
+"130"
+],
+[
+"Feuerrate",
+"2"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"50"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"2.2"
+],
+[
+"Streuung",
+"1.0"
+],
+[
+"Munition",
+"Energiemodul"
+],
+[
+"Magazin",
+"100"
+],
+[
+"Haltbarkeit",
+"385"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert/Gewicht",
+"43"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_alien-desintegrator.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Alien-Desintegrator"
+},
+{
+"id": "destabilisator",
+"name": "Destabilisator",
+"g": "energiegewehre",
+"k": "Energiegewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"135"
+],
+[
+"Feuerrate",
+"4.5"
+],
+[
+"Krit.-Multiplikator",
+"x0.44"
+],
+[
+"Krit.-Schaden",
+"20"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"1.2"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Munition",
+"Energiemodul"
+],
+[
+"Magazin",
+"100"
+],
+[
+"Haltbarkeit",
+"1250"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"1200"
+],
+[
+"Wert/Gewicht",
+"171"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_destabilisator.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Mothership_Zeta_(Add-On)"
+},
+{
+"id": "gaussgewehr",
+"name": "Gaußgewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"100"
+],
+[
+"Schaden/Sek.",
+"30.6"
+],
+[
+"Feuerrate",
+"1.1"
+],
+[
+"Krit.-Multiplikator",
+"x5"
+],
+[
+"Krit.-Schaden",
+"50"
+],
+[
+"AP-Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"2.63"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"MFZ"
+],
+[
+"Magazin",
+"1"
+],
+[
+"Haltbarkeit",
+"375"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"42"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_gaussgewehr.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Operation__Anchorage_(Add-On)"
+},
+{
+"id": "lasergewehr",
+"name": "Lasergewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"23"
+],
+[
+"Schaden/Sek.",
+"47"
+],
+[
+"Feuerrate",
+"2.05"
+],
+[
+"Krit.-Multiplikator",
+"x1.5"
+],
+[
+"Krit.-Schaden",
+"22"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.35"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"MFZ"
+],
+[
+"Magazin",
+"24"
+],
+[
+"Haltbarkeit",
+"1087"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert/Gewicht",
+"125"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_lasergewehr.webp",
+"t": "Das Lasergewehr (Fallout 3) gehört zur Waffenart Energiewaffen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Lasergewehr_(Fallout_3)"
+},
+{
+"id": "metallsprenger",
+"name": "Metallsprenger",
+"g": "energiegewehre",
+"k": "Energiegewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"55 (6.1x9)"
+],
+[
+"Schaden/Sek.",
+"112.5"
+],
+[
+"Feuerrate",
+"2.05"
+],
+[
+"Krit.-Multiplikator",
+"x1.5"
+],
+[
+"Krit.-Schaden",
+"243 (27x9)"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"3.24"
+],
+[
+"Streuung",
+"2.5"
+],
+[
+"Munition",
+"MFZ"
+],
+[
+"Magazin",
+"24"
+],
+[
+"Haltbarkeit",
+"455"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert/Gewicht",
+"125"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_metallsprenger.webp",
+"f": "Man erhält den Metallsprenger von Everett, wenn man ihm während der Quest Werksarbeiter 50 Rohstahlbarren bringt.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Metallsprenger"
+},
+{
+"id": "wazergewehr",
+"name": "Wazergewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"29"
+],
+[
+"Schaden/Sek.",
+"59.3"
+],
+[
+"Feuerrate",
+"2.05"
+],
+[
+"Krit.-Multiplikator",
+"x1.5"
+],
+[
+"Krit.-Schaden",
+"28"
+],
+[
+"AP-Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.65"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"MFZ"
+],
+[
+"Magazin",
+"30"
+],
+[
+"Haltbarkeit",
+"1552"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"900"
+],
+[
+"Wert/Gewicht",
+"113"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_wazergewehr.webp",
+"t": "Das Wazergewehr ist die einzigartige Variante des AER9 Lasergewehrs.",
+"wiki": "https://fallout.fandom.com/de/wiki/Wazergewehr"
+},
+{
+"id": "plasmagewehr",
+"name": "Plasmagewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"45"
+],
+[
+"Schaden/Sek.",
+"90"
+],
+[
+"Feuerrate",
+"2.0"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"44"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"1.8"
+],
+[
+"Streuung",
+"0.2"
+],
+[
+"Munition",
+"MFZ"
+],
+[
+"Magazin",
+"12"
+],
+[
+"Haltbarkeit",
+"500"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"1799"
+],
+[
+"Wert/Gewicht",
+"225"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_plasmagewehr.webp",
+"t": "Das Plasmagewehr der Enklave gehört zur Waffenart \"Energiewaffe\" und verwendet Mikro-Fusionszellen. Die Enklave verwendet neben den Plasmagewehren auch Lasergewehre. Nachdem Project Purity aktiviert wurde, verwenden allerdings auch die Stählerne Bruderschaft und das Sicherheitspersonal von Rivet City Plasmawaffen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Plasmagewehr_(Fallout_3)"
+},
+{
+"id": "a3-21-s-plasmagewehr",
+"name": "A3-21's Plasmagewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"100"
+],
+[
+"Feuerrate",
+"2.0"
+],
+[
+"Krit.-Multiplikator",
+"x2.5"
+],
+[
+"Krit.-Schaden",
+"50"
+],
+[
+"AP-Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"2.0"
+],
+[
+"Streuung",
+"0.2"
+],
+[
+"Munition",
+"MFZ"
+],
+[
+"Magazin",
+"12"
+],
+[
+"Haltbarkeit",
+"600"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"2200"
+],
+[
+"Wert/Gewicht",
+"275"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_a3-21-s-plasmagewehr.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/A3-21s_Plasmagewehr"
+},
+{
+"id": "tesla-kanone",
+"name": "Tesla-Kanone",
+"g": "energiegewehre",
+"k": "Energiegewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"40 +80 +20 /2s"
+],
+[
+"Schaden/Sek.",
+"31.6"
+],
+[
+"Feuerrate",
+"1.6"
+],
+[
+"Krit.-Multiplikator",
+"x2"
+],
+[
+"Krit.-Schaden",
+"30"
+],
+[
+"AP-Kosten",
+"37"
+],
+[
+"Schaden/AP",
+"3.78"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Munition",
+"ELT"
+],
+[
+"Magazin",
+"1"
+],
+[
+"Haltbarkeit",
+"563"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"1799"
+],
+[
+"Wert/Gewicht",
+"225"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_tesla-kanone.webp",
+"t": "Die Tesla-Kanone ist eine von der Schulter abgefeuerte, Waffe im Fallout 3 Add-On Broken Steel. Hierbei handelt es sich um eine Energiewaffe, welche starke elektrische Schockwellen verschießt. Sie wird mit Elektronenladeteilen betrieben. Es wird vermutet, dass sie auf eine Idee von Nikola Tesla [ 1 ] zurückgeht.",
+"f": "Die erste Tesla-Kanone kann man gleich bei der Ankunft auf der Adams Air Force Base finden. Sie befindet sich in einer Nachschubkiste links an der Wand, gleich nachdem man die Präsidentenmetro verlassen hat. Wenn man die Adams Air Force Base verlässt und die Zitadelle nicht gesprengt hat, findet man 2 weitere Tesla-Kanonen im Labor der Zitadelle, auf einem Tisch vor der Stelle wo Liberty Prime vorher stand, nachdem man die Quest \"Wer wagt, Gewinnt\" abgeschlossen hat. Wenn man die Adams Air Force Base verlässt und die Zitadelle gesprengt hat, findet man 2 Tesla-Kanonen in der Waffenkammer deren Zugang nun unten im entstandenen Krater liegt. Wenn man zur Adams Air Force Base zurückkehrt nachdem man die Quest \"Wer wagt, Gewinnt\" abgeschlossen hat, kann man noch 8 weitere Tesla-Kanonen finden. Die ersten beiden kann man auf dem Weg zu den Hangars finden. Gehe von der Metro des Präsidenten au",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Tesla-Kanone_(Fallout_3)"
+},
+{
+"id": "dreistrahliges-lasergewehr",
+"name": "Dreistrahliges Lasergewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"75 (25x3)"
+],
+[
+"Schaden/Sek.",
+"204.5"
+],
+[
+"Feuerrate",
+"2.73"
+],
+[
+"Krit.-Multiplikator",
+"x1.5"
+],
+[
+"Krit.-Schaden",
+"45 (15x3)"
+],
+[
+"AP-Kosten",
+"23"
+],
+[
+"Schaden/AP",
+"3.26"
+],
+[
+"Streuung",
+"2.0"
+],
+[
+"Munition",
+"MFZ"
+],
+[
+"Magazin",
+"24 (8)"
+],
+[
+"Haltbarkeit",
+"333"
+],
+[
+"Gewicht",
+"9"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert/Gewicht",
+"111"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_dreistrahliges-lasergewehr.webp",
+"t": "Das Dreistrahlige Lasergewehr ist eine Waffe aus Fallout 3, die dem Spiel mit dem Installieren des Add-Ons Broken Steel hinzugefügt wird. Sie wird von Supermutantenüberlords benutzt.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Tristrahl-Lasergewehr_(Fallout_3)"
+},
+{
+"id": "drohnenkanone",
+"name": "Drohnenkanone",
+"g": "direkttreffer",
+"k": "Direkttreffer · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"40 +100"
+],
+[
+"Schaden/Sek.",
+"466.7"
+],
+[
+"Feuerrate",
+"3.33"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"50"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"4.67"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"Energiemodul"
+],
+[
+"Magazin",
+"1"
+],
+[
+"Haltbarkeit",
+"417"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"1999"
+],
+[
+"Wert/Gewicht",
+"111"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_drohnenkanone.webp",
+"f": "Die Drohnenkanone ist die Waffe einer Wächterdrohne. Wenn man diese ausschaltet, kann man von ihnen die Waffe, zusammen mit einigen Energiemodulen, erbeuten.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Drohnenkanone"
+},
+{
+"id": "drohnenkanone-ex-b",
+"name": "Drohnenkanone Ex-B",
+"g": "direkttreffer",
+"k": "Direkttreffer · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"40 +100"
+],
+[
+"Schaden/Sek.",
+"466.7"
+],
+[
+"Feuerrate",
+"3.33"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"50"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"4.67"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"Energiemodul"
+],
+[
+"Magazin",
+"1"
+],
+[
+"Haltbarkeit",
+"417"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"1999"
+],
+[
+"Wert/Gewicht",
+"111"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_drohnenkanone-ex-b.webp",
+"t": "Die Drohnenkanone Ex-B ist eine außerirdische Waffe, die mit dem Mothership Zeta Add-On in Fallout 3 eingeführt wurde. Sie ist die einzigartige Variante der Drohnenkanone, die man von der experimentellen Waffendrohne erbeuten kann.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Drohnenkanone_Ex-B"
+},
+{
+"id": "flammenwerfer",
+"name": "Flammenwerfer",
+"g": "direkttreffer",
+"k": "Direkttreffer",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"16 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"130"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Krit.-Multiplikator",
+"x0.5"
+],
+[
+"Krit.-Schaden",
+"1 +2 /5s"
+],
+[
+"AP-Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"1.6"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"Brenn stoff"
+],
+[
+"Magazin",
+"60"
+],
+[
+"Haltbarkeit",
+"208"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"33"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_flammenwerfer.webp",
+"t": "Diesen Waffen gemein ist, dass sie sowohl von NPCs als auch vom Spieler verwendet werden können. Flammenwerfer produzieren während der Abzug gehalten wird (und noch genug Munition vorhanden ist) einen nach vorne gerichteten Flammenstrahl, der Gegnern (Hitze)schaden zufügt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Flammenwerfer"
+},
+{
+"id": "flammenspeier",
+"name": "Flammenspeier",
+"g": "direkttreffer",
+"k": "Direkttreffer",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"24 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"194"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Krit.-Multiplikator",
+"x0.5"
+],
+[
+"Krit.-Schaden",
+"1 +2 /5s"
+],
+[
+"AP-Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"2.0"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"Brenn stoff"
+],
+[
+"Magazin",
+"60"
+],
+[
+"Haltbarkeit",
+"139"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"33"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_flammenspeier.webp",
+"t": "Der Flammenspeier ist ein einzigartiger Flammenwerfer aus Fallout 3.",
+"f": "Der Flammenspeier befindet sich in der Franklin Utility Metro, ein Tunnelsystem unter der Falls Church/Mason Dst Metro Station. Es wäre angebracht, die Ghul-Maske anzuziehen, wenn man sie hat, denn dort befinden sich diverse wilde Ghule, abhängig vom Level auch Leuchtende und Wildhgul Plünderer. Wenn man die Tunnels gefunden hat (sie befinden sich in der Metro, nachdem man nach dem Zwischenstock die Schienen entlang geht), muss man dem Gang folgen, bis es ins Wasser geht. Danach muss man im Wasser nach links durch ein Loch in den anderen Tunnel. Hat man noch keinen Strahlenanzug, kann man im Wasser einfach weiter geradeaus gehen, es gibt eine Kiste mit einer Mini-Atombombe drauf, in dieser Kiste ist ein Strahlenanzug. Zum Flammenspeier muss man weiter nach rechts schwimmen, bis es eine Rampe hochgeht. Weiter geht es durch einen Raum mit radioaktiven Fässern. Rad-X, RadAway oder ein Strah",
+"wiki": "https://fallout.fandom.com/de/wiki/Flammenspeier"
+},
+{
+"id": "schnellbrand-flammenwerfer",
+"name": "Schnellbrand flammenwerfer",
+"g": "direkttreffer",
+"k": "Direkttreffer · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"16 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"130"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Krit.-Multiplikator",
+"x0.5"
+],
+[
+"Krit.-Schaden",
+"1 +2 /5s"
+],
+[
+"AP-Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"1.6"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"Brenn stoff"
+],
+[
+"Magazin",
+"60"
+],
+[
+"Haltbarkeit",
+"208"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"33"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_schnellbrand-flammenwerfer.webp",
+"f": "Der Schnellbrandflammenwerfer befindet sich in der Adams-Lagerhalle, ein bisschen südlich von dem Ort, an dem die mobile Plattformbasis stand. Er liegt auf einer Theke zusammen mit mehreren Raketen, zwei Mini-Atombomben, einer Nuka-Cola Quantum und diversen anderen Items.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Schnellbrandflammenwerfer"
+},
+{
+"id": "langbrand-flammenwerfer",
+"name": "Langbrand flammenwerfer",
+"g": "direkttreffer",
+"k": "Direkttreffer · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"18 +8 /5s"
+],
+[
+"Schaden/Sek.",
+"152"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Krit.-Multiplikator",
+"x0.5"
+],
+[
+"Krit.-Schaden",
+"1 +2 /5s"
+],
+[
+"AP-Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"3.5"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"Brenn stoff"
+],
+[
+"Magazin",
+"60"
+],
+[
+"Haltbarkeit",
+"185"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"33"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_langbrand-flammenwerfer.webp",
+"f": "Man findet den Langbrandflammenwerfer auf der Start-Plattform innerhalb der Mobilen Basis der Enklave. Der Langbrandflammenwerfer wird durch ein Abstossungsfeld geschützt. Dieses kann mit dem Terminal auf der linken Seite deaktivert werden. Innerhalb des Feldes liegt die Waffe rechts auf dem Tisch.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Langbrandflammenwerfer"
+},
+{
+"id": "gatling-laser",
+"name": "Gatling-Laser",
+"g": "direkttreffer",
+"k": "Direkttreffer",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"8"
+],
+[
+"Schaden/Sek.",
+"160"
+],
+[
+"Feuerrate",
+"20"
+],
+[
+"Krit.-Multiplikator",
+"x0.05"
+],
+[
+"Krit.-Schaden",
+"6"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"2.13"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"ELT"
+],
+[
+"Magazin",
+"240"
+],
+[
+"Haltbarkeit",
+"3125"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"2000"
+],
+[
+"Wert/Gewicht",
+"111"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_gatling-laser.webp",
+"t": "Der Gatling-Laser ist die am weitesten von Menschen entwickelte Energiewaffe (nach diversen Alienwaffen wie z.B. dem Alien-Blaster). Vom Funktionsprinzip basiert der Gatling Laser auf dem der Minigun. Der Hauptunterschied besteht darin, dass der Gatling-Laser, wie der Name schon ausdrückt, Laser anstatt konventionelle Projektile verschießt. Diese Schusswaffe erscheint in Fallout, Fallout 2, Fallout 3, Fallout: New Vegas und Fallout Tactics.",
+"wiki": "https://fallout.fandom.com/de/wiki/Gatling-Laser"
+},
+{
+"id": "gatling-praezisionslaser",
+"name": "Gatling-Präzisionslaser",
+"g": "direkttreffer",
+"k": "Direkttreffer · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"8"
+],
+[
+"Schaden/Sek.",
+"160"
+],
+[
+"Feuerrate",
+"20"
+],
+[
+"Krit.-Multiplikator",
+"x0.2"
+],
+[
+"Krit.-Schaden",
+"6"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"2.13"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"ELT"
+],
+[
+"Magazin",
+"240"
+],
+[
+"Haltbarkeit",
+"3125"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"3000"
+],
+[
+"Wert/Gewicht",
+"167"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_gatling-praezisionslaser.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Gatling-Pr%C3%A4zisionslaser"
+},
+{
+"id": "rache",
+"name": "Rache",
+"g": "direkttreffer",
+"k": "Direkttreffer",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"11"
+],
+[
+"Schaden/Sek.",
+"220"
+],
+[
+"Feuerrate",
+"20"
+],
+[
+"Krit.-Multiplikator",
+"x0.05"
+],
+[
+"Krit.-Schaden",
+"12"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"2.93"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"ELT"
+],
+[
+"Magazin",
+"240"
+],
+[
+"Haltbarkeit",
+"3030"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"2400"
+],
+[
+"Wert/Gewicht",
+"133"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_rache.webp",
+"t": "Rache ist die einzigartige Version des Gatling-Lasers aus Fallout 3.",
+"f": "Rache liegt im Todeskrallengebiet, das sich in einem Berg westlich von Paradise Falls befindet, südwestlich vom Fort Constantine und direkt neben dem Sendeturm KB5. Außerhalb befinden sich ein paar Todeskrallen und innerhalb auch um die 10 Individuen. Ganz nahe beim Eingang liegt ein Außenposten der Enklave. Rache liegt im südöstlichen Teil der Höhle, neben einem wortwörtlichen Pool aus Blut und zerstückelten Menschenbrocken unter einem Felsen. Man findet den Ort leicht wenn man auf tropfendes Wasser achtet.",
+"wiki": "https://fallout.fandom.com/de/wiki/Rache"
+},
+{
+"id": "hochleistungsofen",
+"name": "Hochleistungsofen",
+"g": "direkttreffer",
+"k": "Direkttreffer · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"35 +45 +8 /5s"
+],
+[
+"Schaden/Sek.",
+"328"
+],
+[
+"Feuerrate",
+"4"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"5"
+],
+[
+"AP-Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"2.4"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"Brenn stoff"
+],
+[
+"Magazin",
+"24"
+],
+[
+"Haltbarkeit",
+"222"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"33"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_hochleistungsofen.webp",
+"t": "Der Hochleistungsofen ist die modifizierte Enklaven -Variante des normalen Flammenwerfers und zählt zur Kategorie der großen Waffen. Diese Waffe wird meistens von speziellen Enklave-Einheiten den sogenannten Höllenfeuer-Einheiten benutzt.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Hochleistungsofen"
+},
+{
+"id": "minigun",
+"name": "Minigun",
+"g": "direkttreffer",
+"k": "Direkttreffer",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"5"
+],
+[
+"Schaden/Sek.",
+"100"
+],
+[
+"Feuerrate",
+"20"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.33"
+],
+[
+"Streuung",
+"2.0"
+],
+[
+"Munition",
+"5mm"
+],
+[
+"Magazin",
+"240"
+],
+[
+"Haltbarkeit",
+"3333"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert/Gewicht",
+"56"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_minigun.webp",
+"t": "Eine Minigun ist ein Mehrlauf-Maschinengewehr mit einer hohen Feuerrate. Es handelt sich hierbei um eine Waffe, die über bis zu sechs Gatling-artige 5 mm-Projektil-Läufe verfügt und binnen kurzer Zeit abfeuern kann. Es war eine militärische Standardwaffe vor dem Großen Krieg mit der CZ Reihe von Rockwell 's, was die populärste Wahl in den Vereinigten Staaten von Amerika ist. Die Genauigkeit und Nachladezeit der Waffe lassen zu wünschen übrig, zudem hat sie eine verzögerte Anlaufzeit, sodass sie zwei Sekunden braucht bis der erste Schuss die Waffe verlässt. Es wird von vielen Splittergruppen wie den Supermutanten, der stählernen Bruderschaft und der Enklave wegen seiner außergewöhnlichen Feue",
+"wiki": "https://fallout.fandom.com/de/wiki/Minigun"
+},
+{
+"id": "eugene",
+"name": "Eugene",
+"g": "direkttreffer",
+"k": "Direkttreffer",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"7"
+],
+[
+"Schaden/Sek.",
+"140"
+],
+[
+"Feuerrate",
+"20"
+],
+[
+"Krit.-Multiplikator",
+"x0"
+],
+[
+"Krit.-Schaden",
+"0"
+],
+[
+"AP-Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.87"
+],
+[
+"Streuung",
+"2.0"
+],
+[
+"Munition",
+"5mm"
+],
+[
+"Magazin",
+"240"
+],
+[
+"Haltbarkeit",
+"3571"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"Wert/Gewicht",
+"83"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_eugene.webp",
+"t": "Eugene ist eine eine einzigartige Minigun in Fallout 3, die man als Belohnung der Quest \" Reillys Rangers \" erhalten kann.",
+"wiki": "https://fallout.fandom.com/de/wiki/Eugene_(Waffe)"
+},
+{
+"id": "rock-it-werfer",
+"name": "Rock-It-Werfer",
+"g": "direkttreffer",
+"k": "Direkttreffer",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"167"
+],
+[
+"Feuerrate",
+"3.3"
+],
+[
+"Krit.-Multiplikator",
+"x1"
+],
+[
+"Krit.-Schaden",
+"25"
+],
+[
+"AP-Kosten",
+"32"
+],
+[
+"Schaden/AP",
+"1.56"
+],
+[
+"Streuung",
+"1.0"
+],
+[
+"Munition",
+"Schrott"
+],
+[
+"Magazin",
+"N/A"
+],
+[
+"Haltbarkeit",
+"100"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_rock-it-werfer.webp",
+"t": "Der Rock-It-Werfer ist eine große Waffe, die selbst hergestellt werden kann und jeden Müll als Munition verwendet.",
+"f": "Diese Waffe muss zusammengebaut werden, weil es keine festen Fundorte im Spiel gibt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Rock-It-Werfer"
+},
+{
+"id": "fatman",
+"name": "Fatman",
+"g": "umgebungseffekt",
+"k": "Umgebungseffekt",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"10 +1600"
+],
+[
+"Schaden/Sek.",
+"443.1"
+],
+[
+"Feuerrate",
+"1.58"
+],
+[
+"AP-Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"24.77"
+],
+[
+"Streuung",
+"2.0"
+],
+[
+"Munition",
+"Mini-Atombombe"
+],
+[
+"Magazin",
+"1"
+],
+[
+"Haltbarkeit",
+"167"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert/Gewicht",
+"33"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_fatman.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Fatman_(Fallout_3)"
+},
+{
+"id": "experimentelles-mirv",
+"name": "Experimentelles MIRV",
+"g": "umgebungseffekt",
+"k": "Umgebungseffekt",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"80 (10x8) +12800"
+],
+[
+"Schaden/Sek.",
+"3545"
+],
+[
+"Feuerrate",
+"1.58"
+],
+[
+"AP-Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"198.15"
+],
+[
+"Streuung",
+"13.0"
+],
+[
+"Munition",
+"Mini-Atombombe"
+],
+[
+"Magazin",
+"8"
+],
+[
+"Haltbarkeit",
+"63"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Wert (Kronkorken)",
+"2498"
+],
+[
+"Wert/Gewicht",
+"83"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_experimentelles-mirv.webp",
+"f": "Der Spieler muss Die Transkripte der Familie Keller (Quest) finden, bevor er den abgesperrten Bereich im Keller vom Depot der Nationalgarde betreten kann, in dem sich das Experimentelles MIRV und 5 Mini-Atombomben befinden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Experimentelles_MIRV"
+},
+{
+"id": "raketenwerfer",
+"name": "Raketenwerfer",
+"g": "umgebungseffekt",
+"k": "Umgebungseffekt",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"20 +150"
+],
+[
+"Schaden/Sek.",
+"36"
+],
+[
+"Feuerrate",
+"1.6"
+],
+[
+"AP-Kosten",
+"55"
+],
+[
+"Schaden/AP",
+"3.09"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"Rakete"
+],
+[
+"Magazin",
+"1"
+],
+[
+"Haltbarkeit",
+"83"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert/Gewicht",
+"25"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_raketenwerfer.webp",
+"t": "Raketenwerfer (Fallout 3) Raketenwerfer (Fallout: New Vegas) Raketenwerfer (Fallout Shelter) Raketenwegwerfer Raketenwerfer M-235",
+"wiki": "https://fallout.fandom.com/de/wiki/Raketenwerfer"
+},
+{
+"id": "raketenwegwerfer",
+"name": "Raketenwegwerfer",
+"g": "umgebungseffekt",
+"k": "Umgebungseffekt",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaden",
+"20 +200"
+],
+[
+"Schaden/Sek.",
+"47"
+],
+[
+"Feuerrate",
+"1.58"
+],
+[
+"AP-Kosten",
+"55"
+],
+[
+"Schaden/AP",
+"4.0"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Munition",
+"Rakete"
+],
+[
+"Magazin",
+"1"
+],
+[
+"Haltbarkeit",
+"83"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"400"
+],
+[
+"Wert/Gewicht",
+"27"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_raketenwegwerfer.webp",
+"f": "Es ist möglich, den Kampf mit den Bewohnern zu vermeiden, indem man vor dem Betreten des Forts die unmarkierte Quest Sammeln für die Ausgestoßenen abgeschlossen hat und Protector Casdin einem vertraut. Dadurch werden die Ausgestoßenen im Fort freundlich. Innerhalb des Forts begibt man sich in die untere Ebene. Es gibt zwei Eingänge in den Keller. Der erste Weg führt durch einen Außeneingang mit einer schwer verschlossenen Tür, der direkt in die untere Ebene führt. Der andere Weg führt durch den Haupteingang und dann in die untere Ebene. Die zweite Methode führt jedoch zu einer verschlossenen Tür, die nur mit einem schwer verschlossenen Terminal geöffnet werden kann. Wenn man das Terminal nicht hacken möchte oder kann, findet man das Passwort in dem Schreibtisch neben der Tür.",
+"wiki": "https://fallout.fandom.com/de/wiki/Raketenwegwerfer_(Fallout_3)"
+},
+{
+"id": "kronkorkenmine",
+"name": "Kronkorkenmine",
+"g": "platziert",
+"k": "Platziert",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +500"
+],
+[
+"Schaden/Sek.",
+"155"
+],
+[
+"Angriffe/Sek.",
+"0.31"
+],
+[
+"Wirkungsradius",
+"256"
+],
+[
+"AP-Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"14.31"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert/Gewicht",
+"150"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_kronkorkenmine.webp",
+"t": "Eine Kronkorkenmine ist eine herstellbare Landmine in Fallout 3. Sie macht fünf mal mehr Schaden als eine herkömmliche Splittermine.",
+"f": "Eine einzelne Kronkorkenmine kann auf fast jeder Werkbank im Spiel gefunden werden. Dies gilt auch für die käufliche Werkbank im eigenen Haus in Megaton. In NPC-eigenen Häusern und Geschäften wird das Mitnehmen als Diebstahl gewertet. 3 oder 4 können im Super Duper Mart gefunden werden. 1 kann auf der Werkbank im Rivet City Markt gefunden werden. Alle Einzelteile können auch in Pinkertons Zimmer im abgebrochenem Teil von gefunden werden, darunter ein Haufen (Rivet City) Korken. Belohnung von Moira Brown während der Quest Ödland-Überlebenshandbuch, für das Erledigen aller optionalen Aufgaben. Jocko's Pop & Gas Stop. wird von Knick Knack verkauft/getragen. Questbelohnung von Herbert Dashwood, wenn man ihm von Argyles Schicksal berichtet. Kann in Dashwood's Safe gefunden werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Kronkorkenmine_(Fallout_3)"
+},
+{
+"id": "kryomine",
+"name": "Kryomine",
+"g": "platziert",
+"k": "Platziert · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1"
+],
+[
+"Schaden/Sek.",
+"0.47"
+],
+[
+"Angriffe/Sek.",
+"0.47"
+],
+[
+"Wirkungsradius",
+"210"
+],
+[
+"AP-Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"0.03"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert/Gewicht",
+"50"
+],
+[
+"Sonstiges",
+"Blenden & Erstarren für 3s"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_kryomine.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Mothership_Zeta_(Add-On)"
+},
+{
+"id": "splittermine",
+"name": "Splittermine",
+"g": "platziert",
+"k": "Platziert",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +100"
+],
+[
+"Schaden/Sek.",
+"47"
+],
+[
+"Angriffe/Sek.",
+"0.47"
+],
+[
+"Wirkungsradius",
+"192"
+],
+[
+"AP-Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.89"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert/Gewicht",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_splittermine.webp",
+"t": "Splitterminen sind Sprengsätze, die explodieren, wenn sich ein Ziel in der Nähe aufhält. Sie sind an vielen Orten im Ödland zu finden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Splittermine_(Fallout_3)"
+},
+{
+"id": "plasmamine",
+"name": "Plasmamine",
+"g": "platziert",
+"k": "Platziert",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +150"
+],
+[
+"Schaden/Sek.",
+"71"
+],
+[
+"Angriffe/Sek.",
+"0.47"
+],
+[
+"Wirkungsradius",
+"192"
+],
+[
+"AP-Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"4.31"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"100"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_plasmamine.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Plasmamine"
+},
+{
+"id": "impulsmine",
+"name": "Impulsmine",
+"g": "platziert",
+"k": "Platziert",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +10"
+],
+[
+"Schaden/Sek.",
+"5.17"
+],
+[
+"Angriffe/Sek.",
+"0.47"
+],
+[
+"Wirkungsradius",
+"450"
+],
+[
+"AP-Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"0.31"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Wert/Gewicht",
+"80"
+],
+[
+"Sonstiges",
+"+200 auf Roboter"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_impulsmine.webp",
+"t": "Impulsminen sind Sprengsätze, die explodieren, wenn man zu nahe an sie herangeht. Zuweilen sind sie auch im scharfen Zustand im Ödland zu finden. Diese Minen sind, wie die Impulsgranaten, nur bei Robotern sinnvoll. Außerdem werden sie von schwebenden Gegnern nicht ausgelöst.",
+"wiki": "https://fallout.fandom.com/de/wiki/Impulsmine"
+},
+{
+"id": "kryo-granate",
+"name": "Kryo-Granate",
+"g": "geworfen",
+"k": "Geworfen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1"
+],
+[
+"Schaden/Sek.",
+"0.65"
+],
+[
+"Angriffe/Sek.",
+"0.65"
+],
+[
+"Wirkungsradius",
+"250"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"0.04"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"100"
+],
+[
+"Sonstiges",
+"Blenden & Erstarren für 3s"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_kryo-granate.webp",
+"t": "Die Kryo-Granate ist ein explosives Wurfgeschoss aus dem Fallout 3 DLC Mothership Zeta.",
+"f": "Nachdem man die 3 Personen vom Tiefschlaf geweckt hat muss man dem Arzt Elliot rekrutieren und mit ihm zu den Kryo-Laboren gehen. Nachdem der Generator beim Kryo-Labor zerstört ist gibt Elliiot dem Spieler alle 3 Stunden 2 Kryo-Granaten und 2 Kryo-Minen",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Kryo-Granate"
+},
+{
+"id": "splittergranate",
+"name": "Splittergranate",
+"g": "geworfen",
+"k": "Geworfen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +100"
+],
+[
+"Schaden/Sek.",
+"65.6"
+],
+[
+"Angriffe/Sek.",
+"0.65"
+],
+[
+"Wirkungsradius",
+"450"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"4.21"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert/Gewicht",
+"50"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_splittergranate.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Splittergranate"
+},
+{
+"id": "nuka-granate",
+"name": "Nuka-Granate",
+"g": "geworfen",
+"k": "Geworfen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +500 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"275"
+],
+[
+"Angriffe/Sek.",
+"0.65"
+],
+[
+"Wirkungsradius",
+"328"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"20.95"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"100"
+],
+[
+"Sonstiges",
+"+100"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_nuka-granate.webp",
+"t": "Eine Nuka-Granate ist eine Granatenart aus Fallout 3, die eine sehr hohe Wucht besitzt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Nuka-Granate_(Fallout_3)"
+},
+{
+"id": "plasmagranate",
+"name": "Plasmagranate",
+"g": "geworfen",
+"k": "Geworfen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +150"
+],
+[
+"Schaden/Sek.",
+"98.5"
+],
+[
+"Angriffe/Sek.",
+"0.65"
+],
+[
+"Wirkungsradius",
+"450"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"6.29"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"100"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_plasmagranate.webp",
+"t": "Die Plasmagranate ist die stärkste zu findene Granate im Spiel (dazu zählt nicht die Nuka-Granate). Sie explodiert in einer Art grünen Schockwelle, die einen sehr hohen Flächenschaden besitzt. In der Uncut-Version kann es passieren, das Feinde zu Schleim/Plasma werden. Der Explosionsradius ist allerdings im Vergleich zur Splittergranate nicht größer, wirkt aber so, wegen des hohen Schadens.",
+"f": "Plasmagranaten findet man meist erst später im Spiel. Zum Beispiel in verschiedenen Basen der Enklave, sowie auf dem Mutterschiff der Aliens findet man Plasmagranaten, jedoch sehr selten. Käuflich sind sie bei keinem Händler.",
+"wiki": "https://fallout.fandom.com/de/wiki/Plasmagranate_(Fallout_3)"
+},
+{
+"id": "impulsgranate",
+"name": "Impulsgranate",
+"g": "geworfen",
+"k": "Geworfen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +10"
+],
+[
+"Schaden/Sek.",
+"7.17"
+],
+[
+"Angriffe/Sek.",
+"0.65"
+],
+[
+"Wirkungsradius",
+"450"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"0.46"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Wert/Gewicht",
+"80"
+],
+[
+"Sonstiges",
+"+200 auf Roboter"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_impulsgranate.webp",
+"t": "Eine Impulsgranate setzt bei der Explosion einen elektrischen Impuls frei, der Roboter schwer beschädigt, Menschen und Tiere jedoch nur sehr leicht verletzt. Impulsgranaten sind überall zu finden. Um die Roboter besser zu treffen wird V.A.T.S. empfohlen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Impulsgranate"
+},
+{
+"id": "bio-gas-canister",
+"name": "Bio-Gas Canister",
+"g": "geworfen",
+"k": "Geworfen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1"
+],
+[
+"Schaden/Sek.",
+"0"
+],
+[
+"Angriffe/Sek.",
+"N/A"
+],
+[
+"AP-Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"5"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert/Gewicht",
+"100"
+]
+],
+"b": "/inhalt/fallout3/kodex/bilder/w_bio-gas-canister.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Bio-Gas_Canister"
+},
+{
+"id": "gleisgewehr-2",
+"name": "Gleisgewehr",
+"g": "selbstbauwaffen",
+"k": "Selbstbauwaffen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaltplan",
+"Diagramm - Gleisgewehr"
+],
+[
+"Bauteile",
+"Krücke Kernspaltungsbatterie Druckkochtopf Dampfanzeige"
+]
+],
+"t": "Das Gleisgewehr ist eines von sieben herstellbaren Waffen. Diese Waffe richtet ernormen Schaden an, deshalb ist es empfehlenswert, sie möglichst früh herzustellen. Als Munition werden Gleisnägel verwendet, die man in fast jedem Behälter finden kann. Ein Nachteil ist allerdings, dass es sehr schnell kaputt geht und man es teuer reparieren lassen muss.",
+"f": "Das Gleisgewehr könnt ihr nur herstellen, wenn ihr mindestens 1 von 4 Diagrammen gefunden habt. Fundorte der Diagramme: Mit jedem weiteren Diagramm lässt sich das Gleisgewehr aufwerten.",
+"wiki": "https://fallout.fandom.com/de/wiki/Gleisgewehr_(Fallout_3)"
+},
+{
+"id": "kronkorkenmine-2",
+"name": "Kronkorkenmine",
+"g": "selbstbauwaffen",
+"k": "Selbstbauwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaltplan",
+"Diagramm - Kronkorkenmine"
+],
+[
+"Bauteile",
+"Kronkorken x10 Cherrybomb Lunchbox Sensormodul"
+]
+],
+"t": "Eine Kronkorkenmine ist eine herstellbare Landmine in Fallout 3. Sie macht fünf mal mehr Schaden als eine herkömmliche Splittermine.",
+"f": "Eine einzelne Kronkorkenmine kann auf fast jeder Werkbank im Spiel gefunden werden. Dies gilt auch für die käufliche Werkbank im eigenen Haus in Megaton. In NPC-eigenen Häusern und Geschäften wird das Mitnehmen als Diebstahl gewertet. 3 oder 4 können im Super Duper Mart gefunden werden. 1 kann auf der Werkbank im Rivet City Markt gefunden werden. Alle Einzelteile können auch in Pinkertons Zimmer im abgebrochenem Teil von gefunden werden, darunter ein Haufen (Rivet City) Korken. Belohnung von Moira Brown während der Quest Ödland-Überlebenshandbuch, für das Erledigen aller optionalen Aufgaben. Jocko's Pop & Gas Stop. wird von Knick Knack verkauft/getragen. Questbelohnung von Herbert Dashwood, wenn man ihm von Argyles Schicksal berichtet. Kann in Dashwood's Safe gefunden werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Kronkorkenmine_(Fallout_3)"
+},
+{
+"id": "nuka-granate-2",
+"name": "Nuka-Granate",
+"g": "selbstbauwaffen",
+"k": "Selbstbauwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaltplan",
+"Diagramm - Nuka-Granate"
+],
+[
+"Bauteile",
+"Abraxo-Putzmittel Nuka-Cola Quantum Blechdose Terpentin"
+]
+],
+"t": "Eine Nuka-Granate ist eine Granatenart aus Fallout 3, die eine sehr hohe Wucht besitzt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Nuka-Granate_(Fallout_3)"
+},
+{
+"id": "pfeilpistole-2",
+"name": "Pfeilpistole",
+"g": "selbstbauwaffen",
+"k": "Selbstbauwaffen",
+"w": [
+[
+"Fertigkeit",
+"Kleine Waffen"
+],
+[
+"Schaltplan",
+"Diagramm - Pfeilpistole"
+],
+[
+"Bauteile",
+"Lackierpistole Giftdrüse eines RAD-Skorpions Operationsschlauch Spielzeugauto"
+]
+],
+"t": "Die Pfeilpistole gehört zur Kategorie der Kleinen Waffen und kann selbst hergestellt werden. Zum Bau wird eine Lackierpistole, ein Giftdrüse eines RAD-Skorpions, ein Spielzeugauto und ein Operationsschlauch benötigt. Zu den besonderen Effekten dieser Waffe zählt die sichere Verkrüppelung der Beine des Gegners, was zu einem erheblichen Geschwindigkeitsverlust bei humanoiden und zweibeinigen Gegnern führt. Die Verkrüppelung ist besonders im Kampf gegen Todeskrallen effektiv, da diese durch einen Treffer so langsam werden, dass sie den Spieler nicht mehr einholen können. Hat man einmal mit der Pfeilpistole getroffen, kann man in Ruhe mit einer anderen Schusswaffe die Todeskralle töten. Die Waff",
+"f": "Belohnung von Hannibal Hamlin nach der Quest Staatsoberhaupt. Von Lydia Montenegro im Tenpenny Tower. In der MDPL-05 Power Station.",
+"wiki": "https://fallout.fandom.com/de/wiki/Pfeilpistole"
+},
+{
+"id": "rock-it-werfer-2",
+"name": "Rock-It-Werfer",
+"g": "selbstbauwaffen",
+"k": "Selbstbauwaffen",
+"w": [
+[
+"Fertigkeit",
+"Große Waffen"
+],
+[
+"Schaltplan",
+"Diagramm - Rock-It-Werfer"
+],
+[
+"Bauteile",
+"Elektrischer Leiter Löschschlauchspritzdüse Laubbläser Staubsauger"
+]
+],
+"t": "Der Rock-It-Werfer ist eine große Waffe, die selbst hergestellt werden kann und jeden Müll als Munition verwendet.",
+"f": "Diese Waffe muss zusammengebaut werden, weil es keine festen Fundorte im Spiel gibt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Rock-It-Werfer"
+},
+{
+"id": "roesti-2",
+"name": "Rösti",
+"g": "selbstbauwaffen",
+"k": "Selbstbauwaffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaltplan",
+"Diagramm - Rösti"
+],
+[
+"Bauteile",
+"Rasenmähermesser Motorrad-Benzintank Motorrad-Handbremse Zündflamme"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/R%C3%B6sti"
+},
+{
+"id": "todeskrallen-handschuh-2",
+"name": "Todeskrallen-Handschuh",
+"g": "selbstbauwaffen",
+"k": "Selbstbauwaffen",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaltplan",
+"Diagramm - Todeskrallenhandschuh"
+],
+[
+"Bauteile",
+"Todeskrallenhand Ledergürtel Stützbandage Wunderkleber"
+]
+],
+"t": "Der Todeskrallenhandschuh gehört zur Waffenart „ Waffenlos “. Dieser wird wie ein Handschuh über die Hand gestülpt. Der Todeskrallenhandschuh kann mithilfe einer Bauanleitung, sofern man die entsprechenden Teile besitzt, an einer Werkbank gebaut werden,",
+"wiki": "https://fallout.fandom.com/de/wiki/Todeskrallen-Handschuh"
+}
+]
+}

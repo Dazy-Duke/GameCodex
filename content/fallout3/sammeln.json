@@ -14,141 +14,321 @@
 "id": "w_strength",
 "name": "Wackelkopf: Stärke",
 "region": "Megaton",
-"ort": "Megaton. In Megaton.",
-"hinweis": "+1 Stärke"
+"ort": "Megaton: Lucas Simms' Haus, auf dem Schreibtisch im Schlafzimmer im oberen Stock (die Tür links). Das Haus befindet sich auf der rechten Seite (vom Stadteingang aus).",
+"hinweis": "+1 Stärke",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.49122,
+"y": 0.71305,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_perception",
 "name": "Wackelkopf: Wahrnehmung",
-"region": "Republic of Dave",
-"ort": "Republic of Dave",
-"hinweis": "+1 Wahrnehmung"
+"region": "Republik Dave",
+"ort": "Republik Dave: Im Museum von Dave, auf einem Bücherregal rechts im Raum.",
+"hinweis": "+1 Wahrnehmung",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.82493,
+"y": 0.06856,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_endurance",
 "name": "Wackelkopf: Ausdauer",
-"region": "Deathclaw Sanctuary",
-"ort": "Deathclaw Sanctuary",
-"hinweis": "+1 Ausdauer"
+"region": "Todeskrallengebiet",
+"ort": "Todeskrallengebiet: Nach dem Eingang den Abhang hinunter, auf einem kleinen Sockel neben dem verwesten Brahmin.",
+"hinweis": "+1 Ausdauer",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.16391,
+"y": 0.19722,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_charisma",
 "name": "Wackelkopf: Charisma",
 "region": "Vault 108",
-"ort": "Vault 108. Vault 108 (Klone).",
-"hinweis": "+1 Charisma"
+"ort": "Vault 108: Im Klonlabor, auf einem Tisch im Raum mit den vier Krankenbetten und einer Kopie von Lügen wie im Kongress.",
+"hinweis": "+1 Charisma",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.81628,
+"y": 0.47186,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_intelligence",
 "name": "Wackelkopf: Intelligenz",
 "region": "Rivet City",
-"ort": "Rivet City. Rivet City.",
-"hinweis": "+1 Intelligenz"
+"ort": "Rivet City: Im Labor, die Treppen hinunter, auf einem Tisch im Zentrum des Labors. Das Labor kann über das Mitteldeck oder das Oberdeck erreicht werden.",
+"hinweis": "+1 Intelligenz",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.82732,
+"y": 0.94034,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_agility",
 "name": "Wackelkopf: Beweglichkeit",
-"region": "Greener Pastures Disposal Site",
-"ort": "Greener Pastures Disposal Site",
-"hinweis": "+1 Beweglichkeit"
+"region": "Endlagerstätte Greener Pastures",
+"ort": "Endlagerstätte Greener Pastures: Im Büro, auf dem Schreibtisch neben dem Terminal.",
+"hinweis": "+1 Beweglichkeit",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.60046,
+"y": 0.17901,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_luck",
 "name": "Wackelkopf: Glück",
-"region": "Arlington Cemetery North",
-"ort": "Arlington Cemetery North",
-"hinweis": "+1 Glück"
+"region": "Arlington Cemetery Nord",
+"ort": "Arlington Cemetery: Im Arlington Haus auf einem Hügel in der Nähe des Friedhofzentrums. Auf einem Regal im Keller.",
+"hinweis": "+1 Glück",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.62536,
+"y": 0.82958,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_barter",
 "name": "Wackelkopf: Feilschen",
 "region": "Evergreen Mills",
-"ort": "Evergreen Mills",
-"hinweis": "+10 Feilschen"
+"ort": "Evergreen Mills: Im Basar, in der Höhle mit Smiling Jack. Um die Wackelpuppe zu erreichen über die Werkbank hinten rechts springen, die Wackelpuppe steht auf einem Regal dahinter.",
+"hinweis": "+10 Feilschen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.20854,
+"y": 0.72535,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_big-guns",
 "name": "Wackelkopf: Große Waffen",
 "region": "Fort Constantine",
-"ort": "Fort Constantine",
-"hinweis": "+10 Große Waffen"
+"ort": "Fort Constantine: In den Offiziersquartieren, im Keller in einem offenen Safe.",
+"hinweis": "+10 Große Waffen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.22741,
+"y": 0.07826,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_energy-weapons",
 "name": "Wackelkopf: Energiewaffen",
 "region": "Raven Rock",
-"ort": "Raven Rock",
-"hinweis": "+10 Energiewaffen"
+"ort": "Raven Rock: Auf dem rechten Schreibtisch in Colonel Augustus Autumns Schlafzimmer. Das Zimmer befindet sich nach dem großen Tor von der Sektion 2B zur Sektion 2C. Zwei Soldaten der Enklave kommen aus der rechten Tür, das Schlafzimmer ist links.",
+"hinweis": "+10 Energiewaffen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.05022,
+"y": 0.04361,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_explosives",
 "name": "Wackelkopf: Sprengstoff",
-"region": "WKML Broadcast Station",
-"ort": "WKML Broadcast Station",
-"hinweis": "+10 Sprengstoff"
+"region": "WKML-Sendestation",
+"ort": "WKML-Sendestation: Im Bunker an der südlichen Seite der Station.",
+"hinweis": "+10 Sprengstoff",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.23613,
+"y": 0.24922,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_lockpick",
-"name": "Wackelkopf: Schlossknacken",
-"region": "Bethesda Ruins",
-"ort": "Bethesda Ruins",
-"hinweis": "+10 Schlossknacken"
+"name": "Wackelkopf: Dietrich",
+"region": "Ruinen von Bethesda",
+"ort": "Ruinen von Bethesda: In den östlichen Büros, im oberen Stock: auf dem Schreibtisch mit der funktionierenden Lampe.",
+"hinweis": "+10 Dietrich",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.61715,
+"y": 0.54206,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_medicine",
 "name": "Wackelkopf: Medizin",
 "region": "Vault 101",
-"ort": "Vault 101. Im Büro von Dad in Vault 101 – vor der Flucht mitnehmen, später nur noch über „Ärger an der Heimfront“ erreichbar.",
-"hinweis": "+10 Medizin"
+"ort": "Vault 101: Während der Quest Flucht! während dem G.O.A.T. auf dem Schreibtisch von Papa oder während der Quest Ärger an der Heimatfront auf einem Schreibtisch im Hinterzimmer in der Klinik, in der man mit Amata spricht.",
+"hinweis": "+10 Medizin. Im Büro von Dad in Vault 101 – vor der Flucht mitnehmen, später nur noch über „Ärger an der Heimfront“ erreichbar.",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.44772,
+"y": 0.66486,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_melee-weapons",
 "name": "Wackelkopf: Nahkampfwaffen",
-"region": "Dunwich Building",
-"ort": "Dunwich Building",
-"hinweis": "+10 Nahkampfwaffen"
+"region": "Dunwich-Gebäude",
+"ort": "Dunwich-Gebäude: In den verstrahlten Unterkammern, in der Mitte des Raumes mit dem Ausgang zum Dunwich-Gebäude.",
+"hinweis": "+10 Nahkampfwaffen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.08884,
+"y": 0.93283,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_repair",
 "name": "Wackelkopf: Reparieren",
 "region": "Arefu",
-"ort": "Arefu",
-"hinweis": "+10 Reparieren"
+"ort": "Arefu: Im Haus von Evan King (Dietrich 50, man verliert kein Karma). Auf dem weißen Tisch, links im Raum. Wenn der Dietrich beim Knacken des Schlosses bricht, ist die Wackelpuppe unerreichbar.",
+"hinweis": "+10 Reparieren",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.33508,
+"y": 0.45019,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_science",
 "name": "Wackelkopf: Wissenschaft",
 "region": "Vault 106",
-"ort": "Vault 106",
-"hinweis": "+10 Wissenschaft"
+"ort": "Vault 106: In den Wohnquartieren, auf einem Metallregal im östlichen Raum auf der oberen Ebene.",
+"hinweis": "+10 Wissenschaft",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.36622,
+"y": 0.5711,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_small-guns",
-"name": "Wackelkopf: Handfeuerwaffen",
-"region": "National Guard Depot",
-"ort": "National Guard Depot",
-"hinweis": "+10 Handfeuerwaffen"
+"name": "Wackelkopf: Kleine Waffen",
+"region": "Depot der Nationalgarde",
+"ort": "Depot der Nationalgarde: In der Kammer im EG vor der verschlossenen Tür zum Bunker auf einem Regal. Der Schalter für die Tür zur Waffenkammer befindet sich im obersten Stock und kann nur über den Trainingsflügel und die Büros erreicht werden.",
+"hinweis": "+10 Kleine Waffen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.81081,
+"y": 0.65336,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_sneak",
 "name": "Wackelkopf: Schleichen",
 "region": "Yao Gaai Tunnels",
-"ort": "Yao Gaai Tunnels",
-"hinweis": "+10 Schleichen"
+"ort": "Yao-Guai-Tunnel: Im großen Raum der Höhle, auf einer Metallbox im NO beim Wasserteich.",
+"hinweis": "+10 Schleichen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.05551,
+"y": 0.66864,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_speech",
 "name": "Wackelkopf: Sprache",
 "region": "Paradise Falls",
-"ort": "Paradise Falls",
-"hinweis": "+10 Sprache"
+"ort": "Paradise Falls: In Eulogys Bude, auf einem Tisch in der Nähe des Terminals.",
+"hinweis": "+10 Sprache",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.39049,
+"y": 0.3012,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "w_unarmed",
 "name": "Wackelkopf: Waffenlos",
-"region": "Smith Casey's Garage",
-"ort": "Smith Casey's Garage",
-"hinweis": "+10 Waffenlos"
+"region": "Smith Caseys Garage",
+"ort": "Rockopolis: Im Westen von Smith Caseys Garage und nördlich von Girdershade. Der Eingang ist durch eine Lichterkette unter einem Felsen gekennzeichnet. Die Wackelpuppe liegt neben der Leiche von Argyle.",
+"hinweis": "+10 Waffenlos",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.08603,
+"y": 0.72848,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 }
 ]
 },
@@ -852,44 +1032,107 @@
 {
 "id": "sp_bottlecap-mine",
 "name": "Kronkorkenmine",
-"ort": "Englisch: Bottlecap Mine",
-"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+"ort": "Innenbereich: Jocko's Pop Stop · Nahe: Jocko's Pop & Gas Stop · Englisch: Bottlecap Mine",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.15844,
+"y": 0.81826,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "sp_dart-gun",
 "name": "Pfeilpistole",
-"ort": "Englisch: Dart Gun",
-"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+"ort": "Nahe: Kraftwerk MDPL-05 · Englisch: Dart Gun",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.07109,
+"y": 0.11416,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "sp_deathclaw-gauntlet",
-"name": "Todesklauen-Handschuh",
-"ort": "Englisch: Deathclaw Gauntlet",
-"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+"name": "Todeskrallen-Handschuh",
+"ort": "Nahe: F. Scott Key Pfad und Campingplatz · Englisch: Deathclaw Gauntlet",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.07049,
+"y": 0.88819,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "sp_nuka-grenade",
 "name": "Nuka-Granate",
-"ort": "Englisch: Nuka-Grenade",
-"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+"ort": "Innenbereich: Yao-Guai-Höhle · Nahe: Klippenhöhle · Englisch: Nuka-Grenade",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.37462,
+"y": 0.91239,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "sp_railway-rifle",
-"name": "Eisenbahngewehr",
-"ort": "Englisch: Railway Rifle",
-"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+"name": "Gleisgewehr",
+"ort": "Innenbereich: Umspannwerk · Nahe: Kraftwerk MDPL-13 · Englisch: Railway Rifle",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.54948,
+"y": 0.26286,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "sp_rock-it-launcher",
-"name": "Rock-It-Launcher",
-"ort": "Englisch: Rock-It Launcher",
-"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+"name": "Rock-It-Werfer",
+"ort": "Innenbereich: Brückenturm · Nahe: Rivet City · Englisch: Rock-It Launcher",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.8372,
+"y": 0.93291,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 },
 {
 "id": "sp_shishkebab",
-"name": "Shishkebab",
-"ort": "Englisch: Shishkebab",
-"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+"name": "Rösti",
+"ort": "Nahe: SatCom-Schaltmatrix NN-03d · Englisch: Shishkebab",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen",
+"marker": true,
+"pos": {
+"k": "oedland",
+"x": 0.2864,
+"y": 0.10367,
+"ca": true,
+"genau": true
+},
+"karte": "oedland"
 }
 ]
 },

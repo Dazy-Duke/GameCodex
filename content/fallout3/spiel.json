@@ -89,11 +89,32 @@
    "url": "sammeln.html"
   },
   {
+   "id": "karte",
+   "titel": "Interaktive Karte",
+   "kicker": "Karte",
+   "text": "Das Ödland der Hauptstadt in 16.384 px mit Siedlungen, 148 Orten, Wackelköpfen, 303 Fertigkeitsbüchern, 96 Quantum-Flaschen, Schaltplänen, Unikaten und Werkbänken – abhakbar.",
+   "url": "karte.html"
+  },
+  {
+   "id": "kodex",
+   "titel": "Waffen & Rüstungen",
+   "kicker": "Kodex",
+   "text": "Alle Waffen und alle Rüstungen und Kleidungsstücke mit Bild, Werten, Beschreibung und Fundort.",
+   "url": "kodex.html"
+  },
+  {
    "id": "loesung",
    "titel": "Quests",
    "kicker": "Questliste",
    "text": "Alle Haupt-, Neben- und unmarkierten Quests samt DLC zum Abhaken – mit Ort und Questgeber.",
    "url": "loesung.html"
+  }
+ ],
+ "bildkarten": [
+  {
+   "id": "oedland",
+   "name": "Ödland der Hauptstadt",
+   "anleitung": "Satellitenkarte des Ödlands der Hauptstadt mit Orten, Wackelköpfen, Fertigkeitsbüchern, Nuka-Cola Quantum, Schaltplänen, Unikaten und Werkbänken."
   }
  ],
  "links": [
