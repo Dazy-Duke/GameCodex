@@ -1,0 +1,395 @@
+{
+"spiel": "naughtybear",
+"kategorien": [
+{
+"id": "pokale",
+"name": "Platin-Pokale",
+"kurz": "P",
+"farbe": "#ffc23d",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Jedes Kapitel hat die Story-Episode und vier Herausforderungen (die vierte ist Top Hat). Für „Spinner!!!!!“ reichen 28 der 35 Platin-Pokale. Abhaken, sobald ein Level Platin hat.",
+"eintraege": [
+{
+"id": "pk_1_0",
+"name": "Kapitel 1 · Story-Episode",
+"ort": "Kapitel 1",
+"hinweis": ""
+},
+{
+"id": "pk_1_1",
+"name": "Kapitel 1 · Herausforderung 1-1",
+"ort": "Kapitel 1",
+"hinweis": ""
+},
+{
+"id": "pk_1_2",
+"name": "Kapitel 1 · Herausforderung 1-2",
+"ort": "Kapitel 1",
+"hinweis": ""
+},
+{
+"id": "pk_1_3",
+"name": "Kapitel 1 · Herausforderung 1-3",
+"ort": "Kapitel 1",
+"hinweis": ""
+},
+{
+"id": "pk_1_4",
+"name": "Kapitel 1 · Herausforderung 1-4 (Top Hat)",
+"ort": "Kapitel 1",
+"hinweis": "Gold in Top Hat schaltet ein Kostüm für „Voller Kleiderschrank“ frei"
+},
+{
+"id": "pk_2_0",
+"name": "Kapitel 2 · Story-Episode",
+"ort": "Kapitel 2",
+"hinweis": ""
+},
+{
+"id": "pk_2_1",
+"name": "Kapitel 2 · Herausforderung 2-1",
+"ort": "Kapitel 2",
+"hinweis": ""
+},
+{
+"id": "pk_2_2",
+"name": "Kapitel 2 · Herausforderung 2-2",
+"ort": "Kapitel 2",
+"hinweis": ""
+},
+{
+"id": "pk_2_3",
+"name": "Kapitel 2 · Herausforderung 2-3",
+"ort": "Kapitel 2",
+"hinweis": ""
+},
+{
+"id": "pk_2_4",
+"name": "Kapitel 2 · Herausforderung 2-4 (Top Hat)",
+"ort": "Kapitel 2",
+"hinweis": "Gold in Top Hat schaltet ein Kostüm für „Voller Kleiderschrank“ frei"
+},
+{
+"id": "pk_3_0",
+"name": "Kapitel 3 · Story-Episode",
+"ort": "Kapitel 3",
+"hinweis": ""
+},
+{
+"id": "pk_3_1",
+"name": "Kapitel 3 · Herausforderung 3-1",
+"ort": "Kapitel 3",
+"hinweis": ""
+},
+{
+"id": "pk_3_2",
+"name": "Kapitel 3 · Herausforderung 3-2",
+"ort": "Kapitel 3",
+"hinweis": ""
+},
+{
+"id": "pk_3_3",
+"name": "Kapitel 3 · Herausforderung 3-3",
+"ort": "Kapitel 3",
+"hinweis": ""
+},
+{
+"id": "pk_3_4",
+"name": "Kapitel 3 · Herausforderung 3-4 (Top Hat)",
+"ort": "Kapitel 3",
+"hinweis": "Gold in Top Hat schaltet ein Kostüm für „Voller Kleiderschrank“ frei"
+},
+{
+"id": "pk_4_0",
+"name": "Kapitel 4 · Story-Episode",
+"ort": "Kapitel 4",
+"hinweis": ""
+},
+{
+"id": "pk_4_1",
+"name": "Kapitel 4 · Herausforderung 4-1",
+"ort": "Kapitel 4",
+"hinweis": ""
+},
+{
+"id": "pk_4_2",
+"name": "Kapitel 4 · Herausforderung 4-2",
+"ort": "Kapitel 4",
+"hinweis": ""
+},
+{
+"id": "pk_4_3",
+"name": "Kapitel 4 · Herausforderung 4-3",
+"ort": "Kapitel 4",
+"hinweis": ""
+},
+{
+"id": "pk_4_4",
+"name": "Kapitel 4 · Herausforderung 4-4 (Top Hat)",
+"ort": "Kapitel 4",
+"hinweis": "Gold in Top Hat schaltet ein Kostüm für „Voller Kleiderschrank“ frei"
+},
+{
+"id": "pk_5_0",
+"name": "Kapitel 5 · Story-Episode",
+"ort": "Kapitel 5",
+"hinweis": ""
+},
+{
+"id": "pk_5_1",
+"name": "Kapitel 5 · Herausforderung 5-1",
+"ort": "Kapitel 5",
+"hinweis": ""
+},
+{
+"id": "pk_5_2",
+"name": "Kapitel 5 · Herausforderung 5-2",
+"ort": "Kapitel 5",
+"hinweis": ""
+},
+{
+"id": "pk_5_3",
+"name": "Kapitel 5 · Herausforderung 5-3",
+"ort": "Kapitel 5",
+"hinweis": ""
+},
+{
+"id": "pk_5_4",
+"name": "Kapitel 5 · Herausforderung 5-4 (Top Hat)",
+"ort": "Kapitel 5",
+"hinweis": "Gold in Top Hat schaltet ein Kostüm für „Voller Kleiderschrank“ frei"
+},
+{
+"id": "pk_6_0",
+"name": "Kapitel 6 · Story-Episode",
+"ort": "Kapitel 6",
+"hinweis": ""
+},
+{
+"id": "pk_6_1",
+"name": "Kapitel 6 · Herausforderung 6-1",
+"ort": "Kapitel 6",
+"hinweis": ""
+},
+{
+"id": "pk_6_2",
+"name": "Kapitel 6 · Herausforderung 6-2",
+"ort": "Kapitel 6",
+"hinweis": ""
+},
+{
+"id": "pk_6_3",
+"name": "Kapitel 6 · Herausforderung 6-3",
+"ort": "Kapitel 6",
+"hinweis": ""
+},
+{
+"id": "pk_6_4",
+"name": "Kapitel 6 · Herausforderung 6-4 (Top Hat)",
+"ort": "Kapitel 6",
+"hinweis": "Gold in Top Hat schaltet ein Kostüm für „Voller Kleiderschrank“ frei"
+},
+{
+"id": "pk_7_0",
+"name": "Kapitel 7 · Story-Episode",
+"ort": "Kapitel 7",
+"hinweis": ""
+},
+{
+"id": "pk_7_1",
+"name": "Kapitel 7 · Herausforderung 7-1",
+"ort": "Kapitel 7",
+"hinweis": ""
+},
+{
+"id": "pk_7_2",
+"name": "Kapitel 7 · Herausforderung 7-2",
+"ort": "Kapitel 7",
+"hinweis": ""
+},
+{
+"id": "pk_7_3",
+"name": "Kapitel 7 · Herausforderung 7-3",
+"ort": "Kapitel 7",
+"hinweis": ""
+},
+{
+"id": "pk_7_4",
+"name": "Kapitel 7 · Herausforderung 7-4 (Top Hat)",
+"ort": "Kapitel 7",
+"hinweis": "Gold in Top Hat schaltet ein Kostüm für „Voller Kleiderschrank“ frei"
+}
+]
+},
+{
+"id": "missionen",
+"name": "Morde & Missionen",
+"kurz": "M",
+"farbe": "#e3262e",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Ironische Morde, geheime Missionen und Kostüm-Ultrakills.",
+"eintraege": [
+{
+"id": "mm_nb_13",
+"name": "Partyverderber!",
+"ort": "Töte Daddles ironisch mit dem Plattenspieler.",
+"hinweis": "Episode 1 bzw. die Herausforderung mit dem Plattenspieler."
+},
+{
+"id": "mm_nb_14",
+"name": "Die Politik wird ertränkt!",
+"ort": "Töte Chubby ironisch mit der Disco-Toilette.",
+"hinweis": "Episode 2 bzw. die Herausforderung mit der Disco-Toilette."
+},
+{
+"id": "mm_nb_15",
+"name": "Sieh mal HIER, Cozy!",
+"ort": "Töte Cozy ironisch mit dem Fernseher in der Hütte.",
+"hinweis": "Episode 3 bzw. die Herausforderung mit dem Fernseher in der Hütte."
+},
+{
+"id": "mm_nb_16",
+"name": "Immer cool bleiben!",
+"ort": "Töte Nibbles ironisch mit dem Kühlschrank in der Hütte.",
+"hinweis": "Episode 4 bzw. die Herausforderung mit dem Kühlschrank in der Hütte."
+},
+{
+"id": "mm_nb_17",
+"name": "Trembles' Energieproblem!",
+"ort": "Töte Trembles ironisch mit dem Stromkasten.",
+"hinweis": "Episode 5 bzw. die Herausforderung mit dem Stromkasten."
+},
+{
+"id": "mm_nb_18",
+"name": "Getriebekopf!",
+"ort": "Töte Fluffy ironisch mit dem Förderband.",
+"hinweis": "Episode 6 bzw. die Herausforderung mit dem Förderband."
+},
+{
+"id": "mm_nb_19",
+"name": "Heiß wie die Sonne!",
+"ort": "Töte Sunbeam ironisch mit dem Lagerfeuer.",
+"hinweis": "Episode 7 bzw. die Herausforderung mit dem Lagerfeuer."
+},
+{
+"id": "mm_nb_20",
+"name": "Maximale Sicherheit",
+"ort": "Rufe vier Polizisten auf die Insel.",
+"hinweis": "Episode 1."
+},
+{
+"id": "mm_nb_21",
+"name": "Harakiri",
+"ort": "Treibe vier Ninjas in den Wahnsinn, bis sie sich selbst töten.",
+"hinweis": "Episode 2."
+},
+{
+"id": "mm_nb_22",
+"name": "Gib mir meinen Frieden!",
+"ort": "Zerstöre alle Vogelkameras.",
+"hinweis": "Episode 3."
+},
+{
+"id": "mm_nb_23",
+"name": "Wettlauf mit dem Tod",
+"ort": "Verhindere, dass Zombären andere Bären töten.",
+"hinweis": "Episode 4."
+},
+{
+"id": "mm_nb_24",
+"name": "Elitetrottel",
+"ort": "Töte jeden SWAT-Bären mit einem Objekt, ohne entdeckt zu werden.",
+"hinweis": "Episode 5."
+},
+{
+"id": "mm_nb_25",
+"name": "Rebellion",
+"ort": "Stürze RoboPrime und greife Fluffy an.",
+"hinweis": "Episode 6."
+},
+{
+"id": "mm_nb_26",
+"name": "Auflösung",
+"ort": "Töte alle Alien-Bären per Ultrakill mit der Strahlenpistole.",
+"hinweis": "Episode 7."
+},
+{
+"id": "mm_nb_27",
+"name": "Kampf der Zwillinge",
+"ort": "Töte Wachtmeister Gordon per Revolver-Ultrakill.",
+"hinweis": "Kostüm „Wachtmeister Gordon“ (Gold in 1-1, 1-2 und 1-3)."
+},
+{
+"id": "mm_nb_28",
+"name": "Befehlskette",
+"ort": "Töte Colonel Ketchup per Uzi-Ultrakill.",
+"hinweis": "Kostüm „Hauptmann Naughty“ (Bronze in 3-1, 3-2 und 3-3)."
+},
+{
+"id": "mm_nb_29",
+"name": "In Bärenstadt geht das Böse um",
+"ort": "Töte vier Polizisten per Knochen-Ultrakill.",
+"hinweis": "Kostüm „Zombär-Oodoo“ (Gold in 4-1, 4-2 und 4-3)."
+},
+{
+"id": "mm_nb_30",
+"name": "Erforschung neuer Technologien",
+"ort": "Töte R0B0-PR1M3 per Strahlenpistolen-Ultrakill.",
+"hinweis": "Kostüm „Imperator Xoon“ (Gold in 7-1, 7-2 und 7-3)."
+},
+{
+"id": "mm_nb_31",
+"name": "Chi vs Voodoo",
+"ort": "Exekutiere Oodoo per Schwert-Ultrakill.",
+"hinweis": "Kostüm „Meister Miyagi“ (Gold in 2-1, 2-2 und 2-3)."
+},
+{
+"id": "mm_nb_32",
+"name": "Attentat auf Attentäter",
+"ort": "Töte Miyagi per Ultrakill mit der schallgedämpften Pistole.",
+"hinweis": "Kostüm „E.L.I.T.E Mahoney“ (Gold in 5-1, 5-2 und 5-3)."
+},
+{
+"id": "mm_nb_33",
+"name": "Laut vs Lautlos",
+"ort": "Töte E.L.I.T.E Mahoney per Power-Faust-Ultrakill.",
+"hinweis": "Kostüm „R0B0-PR1M3“ (Gold in 6-1, 6-2 und 6-3)."
+},
+{
+"id": "mm_nb_34",
+"name": "Rache!",
+"ort": "Besiege Imperator Xoon mit Verhornung.",
+"hinweis": "Kostüm „Naughtyhorn“ (100 Millionen Gemeinheitspunkte)."
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Gemeinheitspunkte",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#c9a98c",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Gesamtpunkte in Millionen eintragen (Statistik im Spiel).",
+"eintraege": [
+{
+"id": "z_punkte",
+"name": "Gemeinheitspunkte (Millionen)",
+"ziel": 250,
+"ort": "Klub der Allergemeinsten",
+"hinweis": "Zwischenstufen: 1 · 10 · 25 · 50 · 75 · 100 Mio."
+},
+{
+"id": "z_platin",
+"name": "Platin-Pokale",
+"ziel": 28,
+"ort": "Spinner!!!!!",
+"hinweis": ""
+}
+]
+}
+]
+}

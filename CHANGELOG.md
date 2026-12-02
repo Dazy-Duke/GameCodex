@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.17.0 – 02.12.2026
+- Neues Spiel: Naughty Bear (PS3, Xbox 360) – Infoseite im Plüsch-und-Blut-Design (Pink/Rot/Gelb, Schrift Bangers, OFL).
+- Platin-Leitfaden auf Deutsch: Roadmap in sechs Schritten, Hinweise und alle 51 Hauptspiel-Trophäen plus 16 DLC-Trophäen (Episode 9 „Der Schatz von Bärbart“, Episode 10 „Das Vamphorn“) mit Beschreibung, Voraussetzungen und Tipps; Online-Trophäen und DLC-Fehler markiert.
+- Platin-Checkliste: alle 35 Level für die Platin-Pokale, ironische Morde, geheime Missionen, Kostüm-Ultrakills sowie Zähler für Gemeinheitspunkte und Platin-Pokale.
+
 ## 1.16.0 – 02.12.2026
 - Sacred 2 Remaster: neuer Unique-Kodex mit 281 Uniques aus der SacredWiki – 169 für alle Klassen (Stäbe, Fernkampf, Schwerter, Stumpfe Waffen, Stangenwaffen, Dolche, Schilde, Ringe, Amulette), 95 Klassen-Uniques der sieben Helden und 17 Quest-Uniques.
 - Jeder Eintrag mit Spielbild, Werte-Tooltip als Bild, Stufen-Intervall, Handhabung, Attribut, Fertigkeit, zugehöriger Quest (deutsch) und Link zur SacredWiki; Suche, Filter, Sortierung und „gesammelt“-Markierung.

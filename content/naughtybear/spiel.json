@@ -1,0 +1,86 @@
+{
+ "id": "naughtybear",
+ "titel": "Naughty Bear",
+ "kurztitel": "Naughty Bear",
+ "theme": "naughtybear",
+ "genre": "Action (Third Person, schwarzer Humor)",
+ "entwickler": "Artificial Mind and Movement (A2M) · Publisher 505 Games",
+ "release": "2010",
+ "plattformen": [
+  "PS3",
+  "Xbox 360"
+ ],
+ "beschreibung": "Auf Perfection Island wird Naughty Bear nicht zur Party eingeladen – also rächt sich der Teddy mit Sabotage, Fallen und „Ultrakills“ an den anderen Plüschbären. Sieben Episoden, viele Herausforderungen, Kostüme und Punktejagd.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   51,
+   "1 Platin · 3 Gold · 5 Silber · 42 Bronze"
+  ],
+  [
+   "DLC-Trophäen",
+   16,
+   "Episode 9 + 10"
+  ],
+  [
+   "Episoden",
+   7
+  ],
+  [
+   "Platin-Pokale",
+   28,
+   "für „Spinner!!!!!“"
+  ],
+  [
+   "Online",
+   2,
+   "im Hauptspiel"
+  ]
+ ],
+ "hinweis": "Für Platin zählen nur die Hauptspiel-Trophäen. Zwei davon sind online. Bei den DLC-Episoden offline spielen – ein online geholter Platin-Pokal kann die Gold-Trophäen sperren.",
+ "cover": {
+  "igdb_suche": "Naughty Bear"
+ },
+ "igdb_suche": "Naughty Bear",
+ "versionen": [
+  {
+   "id": "ps3",
+   "name": "PS3",
+   "info": "51 Trophäen inkl. Platin + 16 DLC",
+   "art": "platin"
+  },
+  {
+   "id": "x360",
+   "name": "Xbox 360",
+   "info": "Erfolge · 1000 G",
+   "art": "erfolge",
+   "gamerscore": 1000
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Platin-Leitfaden",
+   "kicker": "Leitfaden",
+   "text": "Deutscher Leitfaden mit Roadmap, allen 51 Hauptspiel- und 16 DLC-Trophäen samt Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Platin-Checkliste",
+   "kicker": "Checkliste",
+   "text": "Alle 35 Level für die Platin-Pokale (inkl. Top Hat), ironische Morde, geheime Missionen, Kostüm-Ultrakills und Punktezähler.",
+   "url": "sammeln.html"
+  }
+ ],
+ "links": [
+  [
+   "Trophäen-Leitfaden (trophies.de)",
+   "https://www.trophies.de/forum/thema/36426-troph%C3%A4en-leitfaden-naughty-bear/"
+  ],
+  [
+   "Panic in Paradise – Trophy Guide (playstationtrophies.org)",
+   "https://www.playstationtrophies.org/game/naughty-bear-panic-in-paradise/guide/"
+  ]
+ ]
+}
