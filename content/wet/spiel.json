@@ -1,0 +1,89 @@
+{
+ "id": "wet",
+ "titel": "WET",
+ "kurztitel": "WET",
+ "theme": "wet",
+ "genre": "Third-Person-Action (Grindhouse-Stil)",
+ "entwickler": "Artificial Mind and Movement (A2M) · Publisher Bethesda Softworks",
+ "release": "2009",
+ "plattformen": [
+  "PS3",
+  "Xbox 360"
+ ],
+ "beschreibung": "Die Auftragskillerin Rubi Malone springt, rutscht und schießt sich in Zeitlupe durch zwölf Kapitel im Stil alter Grindhouse-Filme – inklusive Filmrauschen, Rockabilly-Soundtrack und blutroter Raserei-Abschnitte.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   41,
+   "1 Platin · 4 Gold · 10 Silber · 26 Bronze"
+  ],
+  [
+   "Kapitel",
+   12
+  ],
+  [
+   "Durchgänge",
+   "3+",
+   "Fixer, Femme Fatale, Golden Bullets"
+  ],
+  [
+   "Zeit",
+   "15–25 h",
+   "Schwierigkeit 7/10"
+  ],
+  [
+   "Online",
+   0
+  ]
+ ],
+ "hinweis": "Nichts ist endgültig verpassbar, aber Stilpunkte („Halte die Bilanz“) und Upgrades hängen an einem Story-Durchgang – erst 50.000 ansparen, dann alles kaufen.",
+ "cover": {
+  "igdb_suche": "WET"
+ },
+ "igdb_suche": "WET",
+ "versionen": [
+  {
+   "id": "ps3",
+   "name": "PS3",
+   "info": "41 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "x360",
+   "name": "Xbox 360",
+   "info": "Erfolge · 1000 G",
+   "art": "erfolge",
+   "gamerscore": 1000
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Platin-Leitfaden",
+   "kicker": "Leitfaden",
+   "text": "Deutscher Leitfaden mit Roadmap und allen 41 Trophäen inkl. Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Platin-Checkliste",
+   "kicker": "Checkliste",
+   "text": "Durchgänge, Affen und Zielpunkte je Kapitel, Kill-Zähler, Upgrades und Boneyard zum Abhaken.",
+   "url": "sammeln.html"
+  }
+ ],
+ "links": [
+  [
+   "Trophäen-Leitfaden (trophies.de)",
+   "https://www.trophies.de/forum/thema/12902-troph%C3%A4en-leitfaden-wet/"
+  ],
+  [
+   "Roadmap & Trophy Guide (playstationtrophies.org)",
+   "https://www.playstationtrophies.org/forum/topic/20071-wet-road-map-and-trophy-guide/"
+  ],
+  [
+   "Trophy Guide (playstationtrophies.org)",
+   "https://www.playstationtrophies.org/game/wet/guide/"
+  ]
+ ]
+}

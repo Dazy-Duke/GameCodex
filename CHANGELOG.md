@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.13.0 – 02.12.2026
+- Neues Spiel: WET (PS3, Xbox 360) – Infoseite im Grindhouse-Design (Filmkorn, Rot/Gelb, Schrift Anton, OFL).
+- Platin-Leitfaden auf Deutsch: Roadmap in sechs Schritten, Hinweise und alle 41 Trophäen (deutsche PS3-Namen soweit bekannt, sonst englisch) mit Beschreibung, Voraussetzungen und Tipps.
+- Platin-Checkliste: drei Durchgänge, Affenspielzeuge und Zielpunktestand je Kapitel, Kill- und Stilpunkt-Zähler, Upgrades und Boneyard.
+
 ## 1.12.0 – 02.12.2026
 - Neues Spiel: Lichdom: Battlemage – Infoseite (PS4, Xbox One, PC) im eigenen Design (Arkan-Violett und Feuer-Orange, Schrift Cinzel, OFL).
 - Eigener 100-%-Platin-Leitfaden auf Deutsch: Roadmap in fünf Schritten, allgemeine Hinweise und alle 40 Trophäen (Namen englisch wie auf der PS4) mit deutscher Beschreibung, Voraussetzungen und ausführlichen Tipps.

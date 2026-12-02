@@ -1,0 +1,309 @@
+{
+"spiel": "wet",
+"kategorien": [
+{
+"id": "durchgaenge",
+"name": "Durchgänge",
+"kurz": "D",
+"farbe": "#ffcf2e",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Die drei Story-Durchgänge laut Roadmap.",
+"eintraege": [
+{
+"id": "d_fixer",
+"name": "Story auf „Fixer“ (schwer)",
+"ort": "Harte Zeiten · Ein ganz normaler Arbeitstag · Kein Problem",
+"hinweis": ""
+},
+{
+"id": "d_femme",
+"name": "Story auf „Femme Fatale“ (ultraschwer)",
+"ort": "Blut, Schweiß und Tränen",
+"hinweis": ""
+},
+{
+"id": "d_golden",
+"name": "Story auf „Golden Bullets“",
+"ort": "Schnelle Kills",
+"hinweis": "Affen + Stilpunkte + Upgrades in diesem Durchgang"
+}
+]
+},
+{
+"id": "affen",
+"name": "Affenspielzeuge je Kapitel",
+"kurz": "A",
+"farbe": "#ff7a2e",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Abhaken, sobald alle Affen eines Kapitels gefunden sind (Fortschritt im Kapitelmenü). Fehlende im Punktezählmodus nachholen.",
+"eintraege": [
+{
+"id": "af_01",
+"name": "Kapitel 1: Chinatown Rundown",
+"ort": "Kapitel 1",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_02",
+"name": "Kapitel 2: Vehicular Carnage",
+"ort": "Kapitel 2",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_03",
+"name": "Kapitel 3: Boneyard Workout",
+"ort": "Kapitel 3",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_04",
+"name": "Kapitel 4: You Dirty Rat",
+"ort": "Kapitel 4",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_05",
+"name": "Kapitel 5: Everybody Runs",
+"ort": "Kapitel 5",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_06",
+"name": "Kapitel 6: Falling for Kafka",
+"ort": "Kapitel 6",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_07",
+"name": "Kapitel 7: Uninvited Guest",
+"ort": "Kapitel 7",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_08",
+"name": "Kapitel 8: Breaking the Ice",
+"ort": "Kapitel 8",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_09",
+"name": "Kapitel 9: The Opera House",
+"ort": "Kapitel 9",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_10",
+"name": "Kapitel 10: Shock Therapy",
+"ort": "Kapitel 10",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_11",
+"name": "Kapitel 11: Road Rage",
+"ort": "Kapitel 11",
+"hinweis": "Alle Affen gefunden"
+},
+{
+"id": "af_12",
+"name": "Kapitel 12: Head to Head",
+"ort": "Kapitel 12",
+"hinweis": "Alle Affen gefunden"
+}
+]
+},
+{
+"id": "punkte",
+"name": "Zielpunktestand je Kapitel",
+"kurz": "P",
+"farbe": "#e8322e",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Punktezählmodus: Zielpunktestand in jedem Kapitel übertreffen.",
+"eintraege": [
+{
+"id": "pz_01",
+"name": "Kapitel 1: Chinatown Rundown",
+"ort": "Kapitel 1",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_02",
+"name": "Kapitel 2: Vehicular Carnage",
+"ort": "Kapitel 2",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_03",
+"name": "Kapitel 3: Boneyard Workout",
+"ort": "Kapitel 3",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_04",
+"name": "Kapitel 4: You Dirty Rat",
+"ort": "Kapitel 4",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_05",
+"name": "Kapitel 5: Everybody Runs",
+"ort": "Kapitel 5",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_06",
+"name": "Kapitel 6: Falling for Kafka",
+"ort": "Kapitel 6",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_07",
+"name": "Kapitel 7: Uninvited Guest",
+"ort": "Kapitel 7",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_08",
+"name": "Kapitel 8: Breaking the Ice",
+"ort": "Kapitel 8",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_09",
+"name": "Kapitel 9: The Opera House",
+"ort": "Kapitel 9",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_10",
+"name": "Kapitel 10: Shock Therapy",
+"ort": "Kapitel 10",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_11",
+"name": "Kapitel 11: Road Rage",
+"ort": "Kapitel 11",
+"hinweis": "Zielpunktestand übertroffen"
+},
+{
+"id": "pz_12",
+"name": "Kapitel 12: Head to Head",
+"ort": "Kapitel 12",
+"hinweis": "Zielpunktestand übertroffen"
+}
+]
+},
+{
+"id": "kills",
+"name": "Kill-Zähler",
+"kurz": "K",
+"typ": "zaehler",
+"farbe": "#c9c9c9",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Stand eintragen (im Spiel unter Statistiken einsehbar).",
+"eintraege": [
+{
+"id": "k_pist",
+"name": "Pistolen in Zeitlupe",
+"ziel": 200,
+"ort": "Revolver Onslaught!",
+"hinweis": ""
+},
+{
+"id": "k_schrot",
+"name": "Schrotflinten in Zeitlupe",
+"ziel": 200,
+"ort": "Shotgun Wallop!",
+"hinweis": ""
+},
+{
+"id": "k_mp",
+"name": "Maschinenpistolen in Zeitlupe",
+"ziel": 200,
+"ort": "Full-Auto Frenzy!",
+"hinweis": ""
+},
+{
+"id": "k_arm",
+"name": "Armbrüste in Zeitlupe",
+"ziel": 200,
+"ort": "Crossbow Blitz!",
+"hinweis": ""
+},
+{
+"id": "k_schwert",
+"name": "Akrobatische Schwert-Kills",
+"ziel": 200,
+"ort": "Säbelrassler",
+"hinweis": ""
+},
+{
+"id": "k_geschuetz",
+"name": "Kills mit stationären Geschützen",
+"ziel": 100,
+"ort": "Geschützturmsyndrom",
+"hinweis": ""
+},
+{
+"id": "k_umgebung",
+"name": "Kills durch Umgebung/Explosionen",
+"ziel": 30,
+"ort": "Nicht die Waffe tötet…",
+"hinweis": ""
+},
+{
+"id": "k_stil",
+"name": "Stilpunkte auf dem Konto (in Tausend)",
+"ziel": 50,
+"ort": "Halte die Bilanz",
+"hinweis": ""
+}
+]
+},
+{
+"id": "sonstiges",
+"name": "Upgrades & Boneyard",
+"kurz": "•",
+"farbe": "#ffe9a8",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Einmalige Ziele.",
+"eintraege": [
+{
+"id": "s_faeh",
+"name": "Alle Fähigkeiten-Upgrades gekauft",
+"ort": "Hochbegabt!",
+"hinweis": ""
+},
+{
+"id": "s_waffe",
+"name": "Alle Waffen-Upgrades gekauft",
+"ort": "Optimal bestückt!",
+"hinweis": ""
+},
+{
+"id": "s_skorp",
+"name": "Alle Skorpione auf dem Boneyard getötet",
+"ort": "Skorpion",
+"hinweis": ""
+},
+{
+"id": "s_gold",
+"name": "Gold in jeder Boneyard-Aufgabe",
+"ort": "Totaler Dickschädel",
+"hinweis": ""
+},
+{
+"id": "s_gruppe",
+"name": "3 Gegner gleichzeitig getötet",
+"ort": "Gruppentherapie",
+"hinweis": ""
+}
+]
+}
+]
+}

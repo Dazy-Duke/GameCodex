@@ -16,6 +16,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 | **Grand Theft Auto IV** | Infoseite (PS3, Xbox 360/One/Series, PC) · Trophäenleitfaden (51 Trophäen) · Interaktive Karte (Tauben, Stunts, Brücken, Autodiebstähle, Zufallsbegegnungen, Möwen) · Sammelobjekte & 100 % · Story-Missionen · Cheats |
 | **Fallout 3** | Infoseite (PS3, Xbox 360, PC) · Trophäenleitfaden (73 Trophäen inkl. DLC) · Interaktive Karte (Orte, Wackelköpfe, Fertigkeitsbücher, Quantum, Unikate, Werkbänke) · Kodex Waffen & Rüstungen · Sammelobjekte (Wackelköpfe, Fähigkeitsbücher, Nuka-Cola Quantum, Schaltpläne, seltene Waffen, Holobänder) · Quests (Haupt, Neben, DLC) |
 | **Lichdom: Battlemage** | Infoseite (PS4, Xbox One, PC) · Eigener Platin-Leitfaden (40 Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste |
+| **WET** | Infoseite (PS3, Xbox 360) · Platin-Leitfaden (41 Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.
