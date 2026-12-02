@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.14.2 – 02.12.2026
+- Checklisten (alle Spiele): Jeder Eintrag hat jetzt wie im Trophäenleitfaden „⬆ Video hochladen“ (eigenes Video, gespeichert in appdata unter videos/) und „+ Video-Link“ (YouTube wird direkt eingebettet, auch mit Startzeit).
+
 ## 1.14.1 – 02.12.2026
 - Wanted: Weapons of Fate: Die Platin-Checkliste enthält jetzt alle 62 Prämiengegenstände und alle 6 explosiven Ratten einzeln – mit Typ, deutscher Fundortbeschreibung, Warnungen bei Stellen ohne Rückweg und Direktlink auf die passende Stelle im Video des Akts (Quelle: Collectible & Rat Guide von solstice, playstationtrophies.org).
 
