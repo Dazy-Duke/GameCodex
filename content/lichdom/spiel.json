@@ -1,0 +1,98 @@
+{
+ "id": "lichdom",
+ "titel": "Lichdom: Battlemage",
+ "kurztitel": "Lichdom",
+ "theme": "lichdom",
+ "genre": "Action-Rollenspiel (Ego-Perspektive, Magie)",
+ "entwickler": "Xaviant · PS4/Xbox-Umsetzung Bigmoon Entertainment",
+ "release": "PC 2014 · PS4/Xbox One 2016 (Maximum Games)",
+ "plattformen": [
+  "PS4",
+  "Xbox One",
+  "PC"
+ ],
+ "beschreibung": "Ein Kampfmagier ohne Mana-Grenzen: Du stellst aus Siegeln, Mustern und Verstärkungen eigene Zauber her, kombinierst Feuer, Eis, Blitz, Nekromantie und mehr zu Synergien und jagst den Kultführer Shax. Nach dem Abspann wartet ein endloses New Game Plus mit Vortex-Portalen und steigender Beute.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   40,
+   "1 Platin · 5 Gold · 5 Silber · 29 Bronze"
+  ],
+  [
+   "Siegel",
+   8,
+   "je auf Stufe 16"
+  ],
+  [
+   "Bosse",
+   5,
+   "auf „Badass“ = 3 Trophäen"
+  ],
+  [
+   "Zeit",
+   "75–100 h",
+   "Schwierigkeit 5/10"
+  ],
+  [
+   "Verpassbar",
+   0
+  ]
+ ],
+ "hinweis": "Keine Trophäe ist verpassbar. Achtung beim Schwierigkeitsgrad „Badass“: Abgewählte Siegel fallen dort auf Stufe 1 zurück – Siegel nur auf niedrigeren Stufen tauschen und leveln. Disc-Version: zuerst Patch 1.01 installieren.",
+ "cover": {
+  "steam_appid": 261760,
+  "igdb_suche": "Lichdom: Battlemage"
+ },
+ "igdb_suche": "Lichdom: Battlemage",
+ "versionen": [
+  {
+   "id": "ps4",
+   "name": "PS4",
+   "info": "40 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "xone",
+   "name": "Xbox One / Series",
+   "info": "Erfolge · 1000 G",
+   "art": "erfolge",
+   "gamerscore": 1000
+  },
+  {
+   "id": "pc",
+   "name": "PC (Steam/GOG)",
+   "info": "Steam-Erfolge (mehr als auf PS4)",
+   "art": "erfolge"
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Platin-Leitfaden",
+   "kicker": "Leitfaden",
+   "text": "Eigener 100-%-Leitfaden auf Deutsch: Roadmap, alle 40 Trophäen mit Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Platin-Checkliste",
+   "kicker": "Checkliste",
+   "text": "Bosse auf Badass, acht Siegel bis Stufe 16, NG+-Portale bis Stufe 20, Crafting und Kleinigkeiten zum Abhaken.",
+   "url": "sammeln.html"
+  }
+ ],
+ "links": [
+  [
+   "Trophäenliste (trophies.de)",
+   "https://www.trophies.de/forum/thema/132744-troph%C3%A4en-leitfaden-lichdom-battlemage/"
+  ],
+  [
+   "Trophy Guide (playstationtrophies.org)",
+   "https://www.playstationtrophies.org/game/lichdom-battlemage/guide/"
+  ],
+  [
+   "Steam-Erfolgsleitfaden",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=2836147336"
+  ]
+ ]
+}

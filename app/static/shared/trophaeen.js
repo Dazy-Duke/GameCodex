@@ -129,7 +129,7 @@
     if (f.verp && !t.verpassbar) return false;
     if (f.stufe !== 'alle' && t.stufe !== f.stufe) return false;
     if (f.gruppe !== 'alle' && (t.gruppe || 'haupt') !== f.gruppe) return false;
-    if (f.q) { var q = norm(f.q), p = psnOf(t.id); if ((norm(t.name) + ' ' + norm(t.beschreibung) + ' ' + norm(t.tipp) + ' ' + norm(p && p.name)).indexOf(q) < 0) return false; }
+    if (f.q) { var q = norm(f.q), p = psnOf(t.id); if ((norm(t.name) + ' ' + norm(t.beschreibung) + ' ' + norm(t.tipp) + ' ' + norm(t.voraussetzung) + ' ' + norm(p && p.name)).indexOf(q) < 0) return false; }
     return true;
   }
   function renderList() {
@@ -153,6 +153,7 @@
       if (p && p.progress && !p.earned) tags.push('<span class="tag psn">Fortschritt ' + esc(p.progress.current) + ' / ' + esc(p.progress.target) + '</span>');
       if (p && p.earned) tags.push('<span class="tag psn">PSN: erhalten ' + esc(fmtDate(p.earned_at)) + '</span>');
       if (t.sammeln) tags.push('<a class="tag" href="' + esc(t.sammeln) + '">→ Checkliste</a>');
+      var vor = t.voraussetzung ? '<div class="tp vs"><p><b>Voraussetzungen:</b> ' + esc(t.voraussetzung) + '</p></div>' : '';
       var tip = (t.tipp || '').split(/\n+/).filter(Boolean).map(function (x) { return '<p>' + esc(x) + '</p>'; }).join('');
       var vu = videoOf(t), vid = ytId(vu), ev = VID[t.id];
       var vbar = '<div class="mx-row" style="margin-top:8px;gap:8px">' +
@@ -162,7 +163,7 @@
         (vid && offenVid[t.id] ? '<div style="margin-top:10px;aspect-ratio:16/9;max-width:720px"><iframe src="https://www.youtube-nocookie.com/embed/' + vid + (ytStart(vu) ? '?start=' + ytStart(vu) : '') + '" title="Video zu ' + esc(t.name) + '" style="width:100%;height:100%;border:0;border-radius:10px" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>' : '');
       var a = document.createElement('article'); a.className = 'tr' + (d ? ' done' : '');
       a.innerHTML = '<div class="ic">' + icon + '</div><div><div class="nm"><b>' + esc(name) + '</b>' + (p && t.name && norm(p.name) !== norm(t.name) ? '<small class="mx-muted">(' + esc(t.name) + ')</small>' : '') + '</div>' +
-        '<p class="ds">' + esc(desc) + '</p><div class="tags">' + tags.join('') + '</div>' + (tip ? '<div class="tp">' + tip + '</div>' : '') + vbar + '</div>' +
+        '<p class="ds">' + esc(desc) + '</p><div class="tags">' + tags.join('') + '</div>' + vor + (tip ? '<div class="tp">' + tip + '</div>' : '') + vbar + '</div>' +
         '<button class="ck" aria-pressed="' + d + '"' + (p && p.earned ? ' disabled title="Laut PSN erhalten"' : '') + '><span class="box">' + (d ? check() : '') + '</span>' + (p && p.earned ? 'PSN' : d ? 'Erledigt' : 'Abhaken') + '</button>';
       a.querySelector('.ck').onclick = function () { setMan(t.id, m ? null : Date.now()); render(); };
       var eo = a.querySelector('[data-eo]'); if (eo) eo.onclick = function () { offenEig[t.id] = !offenEig[t.id]; renderList(); };

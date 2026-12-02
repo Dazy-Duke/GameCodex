@@ -22,6 +22,7 @@
 .tr .nm b{font-size:17px}
 .tr .ds{color:var(--text);opacity:.9;margin:4px 0 0;line-height:1.45}
 .tr .tp{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--gold);background:var(--card2);border-radius:0 8px 8px 0;line-height:1.55;color:var(--text)}
+.tr .tp.vs{border-left-color:var(--blau,#7cc4ff);background:var(--card)}
 .tr .tp p{margin:0 0 6px}.tr .tp p:last-child{margin:0}
 .tr .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .tag{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--card2);color:var(--muted);border:1px solid var(--line)}

@@ -1,0 +1,257 @@
+{
+"spiel": "lichdom",
+"kategorien": [
+{
+"id": "bosse",
+"name": "Bosse auf „Badass“",
+"kurz": "B",
+"farbe": "#ff9a3c",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Jeder Boss auf „Badass“ gibt drei Trophäen (normal, Badass, Battlemage). Kurz vorher umstellen, danach zurück.",
+"eintraege": [
+{
+"id": "bo_rogiro",
+"name": "Rogiro & untoter Koloss",
+"ort": "Old Drivasser",
+"hinweis": "Trophäen: The First of Many · The First of Many (Badass) · The First of Many (Battlemage)"
+},
+{
+"id": "bo_frostclaw",
+"name": "Frostclaw",
+"ort": "Maelstrom",
+"hinweis": "Trophäen: Surf and Turf · Surf and Turf (Badass) · Surf and Turf (Battlemage)"
+},
+{
+"id": "bo_golem",
+"name": "Uralter Golem",
+"ort": "mit Hedaro",
+"hinweis": "Trophäen: Dust In The Wind · Dust In The Wind (Badass) · Dust In The Wind (Battlemage)"
+},
+{
+"id": "bo_hediras",
+"name": "Hediras",
+"ort": "Ende von Soddentrod",
+"hinweis": "Trophäen: Bitter Victory · Bitter Victory (Badass) · Bitter Victory (Battlemage)"
+},
+{
+"id": "bo_shax",
+"name": "Shax (Endboss)",
+"ort": "Finale",
+"hinweis": "Trophäen: I Am the Dragon · I Am the Dragon (Badass) · I Am the Dragon (Battlemage)"
+}
+]
+},
+{
+"id": "siegel",
+"name": "Siegel auf Stufe 16",
+"kurz": "S",
+"typ": "zaehler",
+"farbe": "#b07cff",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Aktuelle Siegelstufe eintragen. Drei Siegel gleichzeitig leveln – nicht auf „Badass“.",
+"eintraege": [
+{
+"id": "si_feuer",
+"name": "Siegel: Feuer",
+"ziel": 16,
+"ort": "Trophäe „Pyrosmith“",
+"hinweis": ""
+},
+{
+"id": "si_eis",
+"name": "Siegel: Eis",
+"ziel": 16,
+"ort": "Trophäe „Cryosmith“",
+"hinweis": ""
+},
+{
+"id": "si_blitz",
+"name": "Siegel: Blitz",
+"ziel": 16,
+"ort": "Trophäe „Electrosmith“",
+"hinweis": ""
+},
+{
+"id": "si_verderbnis",
+"name": "Siegel: Verderbnis (Corruption)",
+"ziel": 16,
+"ort": "Trophäe „Plaguesmith“",
+"hinweis": ""
+},
+{
+"id": "si_nekromantie",
+"name": "Siegel: Nekromantie",
+"ziel": 16,
+"ort": "Trophäe „Corpsesmith“",
+"hinweis": ""
+},
+{
+"id": "si_wahn",
+"name": "Siegel: Wahn (Delirium)",
+"ziel": 16,
+"ort": "Trophäe „Psychosmith“",
+"hinweis": ""
+},
+{
+"id": "si_kinese",
+"name": "Siegel: Kinese (Kinesis)",
+"ziel": 16,
+"ort": "Trophäe „Forcesmith“",
+"hinweis": ""
+},
+{
+"id": "si_phase",
+"name": "Siegel: Phase",
+"ziel": 16,
+"ort": "Trophäe „Phasesmith“",
+"hinweis": ""
+}
+]
+},
+{
+"id": "ngplus",
+"name": "New Game Plus",
+"kurz": "N",
+"farbe": "#7cc4ff",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Sechs Portale eines Hubs an einem Stück abschließen; danach Portale bis Stufe 20 spielen.",
+"eintraege": [
+{
+"id": "ng_p1",
+"name": "Portal 1 des aktuellen Hubs",
+"ort": "NG+-Hub",
+"hinweis": "Alle sechs ohne Unterbrechung → Mouthful"
+},
+{
+"id": "ng_p2",
+"name": "Portal 2 des aktuellen Hubs",
+"ort": "NG+-Hub",
+"hinweis": "Alle sechs ohne Unterbrechung → Mouthful"
+},
+{
+"id": "ng_p3",
+"name": "Portal 3 des aktuellen Hubs",
+"ort": "NG+-Hub",
+"hinweis": "Alle sechs ohne Unterbrechung → Mouthful"
+},
+{
+"id": "ng_p4",
+"name": "Portal 4 des aktuellen Hubs",
+"ort": "NG+-Hub",
+"hinweis": "Alle sechs ohne Unterbrechung → Mouthful"
+},
+{
+"id": "ng_p5",
+"name": "Portal 5 des aktuellen Hubs",
+"ort": "NG+-Hub",
+"hinweis": "Alle sechs ohne Unterbrechung → Mouthful"
+},
+{
+"id": "ng_p6",
+"name": "Portal 6 des aktuellen Hubs",
+"ort": "NG+-Hub",
+"hinweis": "Alle sechs ohne Unterbrechung → Mouthful"
+}
+]
+},
+{
+"id": "fortschritt",
+"name": "Zähler",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#7cc4ff",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Portalstufe und hergestellte Synergie-Zauber eintragen.",
+"eintraege": [
+{
+"id": "ng_tier",
+"name": "NG+-Portalstufe",
+"ziel": 20,
+"ort": "Stufe im Portalnamen ablesen – ab 20 droppen Stufe-20-Teile",
+"hinweis": ""
+},
+{
+"id": "cr_syn",
+"name": "Synergie-Zauber hergestellt",
+"ziel": 12,
+"ort": "A need to acquire every permutation – Tagebuch → Synergien",
+"hinweis": ""
+}
+]
+},
+{
+"id": "crafting",
+"name": "Crafting",
+"kurz": "C",
+"farbe": "#ffc98a",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Die Zauber-Trophäen – am besten mit Stufe-20-Material.",
+"eintraege": [
+{
+"id": "cr_erst",
+"name": "Ersten Zauber hergestellt",
+"ort": "Artificer",
+"hinweis": ""
+},
+{
+"id": "cr_t20",
+"name": "10 Zauber der Stufe 20 ausgerüstet (3 pro Siegel + Schild)",
+"ort": "It does not get any better than this",
+"hinweis": ""
+},
+{
+"id": "cr_unik",
+"name": "9 einzigartige Zauber ausgerüstet (max. 3 Synergien)",
+"ort": "Truly A Badass",
+"hinweis": ""
+},
+{
+"id": "cr_4leg",
+"name": "Einzigartiges Muster mit 4 legendären Verstärkungen",
+"ort": "This better be good...",
+"hinweis": "Muster mit 4 Slots nötig"
+}
+]
+},
+{
+"id": "sonstiges",
+"name": "Story & Sonstiges",
+"kurz": "•",
+"farbe": "#d8c8f5",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Kleinigkeiten, die nebenbei kommen.",
+"eintraege": [
+{
+"id": "so_lava",
+"name": "In die Lava im Maelstrom gesprungen",
+"ort": "It's Comin' Outta Me Like Lava!",
+"hinweis": ""
+},
+{
+"id": "so_kiste",
+"name": "Soddentrod-Kiste aus der Nähe zerstört (Gas abbekommen)",
+"ort": "A Salt Shaker Half Full",
+"hinweis": ""
+},
+{
+"id": "so_kiste2",
+"name": "Soddentrod-Kiste mit Gegner daneben gesprengt",
+"ort": "Especially When It's Waving …",
+"hinweis": ""
+},
+{
+"id": "so_rocks",
+"name": "Under the Rocks erhalten (sonst Frostclaw wiederholen)",
+"ort": "Maelstrom",
+"hinweis": "Bekannter Fehler"
+}
+]
+}
+]
+}

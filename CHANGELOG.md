@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.12.0 – 02.12.2026
+- Neues Spiel: Lichdom: Battlemage – Infoseite (PS4, Xbox One, PC) im eigenen Design (Arkan-Violett und Feuer-Orange, Schrift Cinzel, OFL).
+- Eigener 100-%-Platin-Leitfaden auf Deutsch: Roadmap in fünf Schritten, allgemeine Hinweise und alle 40 Trophäen (Namen englisch wie auf der PS4) mit deutscher Beschreibung, Voraussetzungen und ausführlichen Tipps.
+- Platin-Checkliste: fünf Bosse auf „Badass“, acht Siegel bis Stufe 16, NG+-Portale, Portalstufe und Synergie-Zähler, Crafting und Kleinigkeiten.
+- Allgemein: Trophäen können jetzt „Voraussetzungen“ haben, die über dem Tipp angezeigt werden.
+
 ## 1.11.0 – 02.12.2026
 - Fallout 3: neue interaktive Karte des Ödlands der Hauptstadt (16.384 px, Kacheln von lostgamer.io) mit 16 Siedlungen, 148 Orten in elf Kategorien, 303 Fertigkeitsbüchern (mit deutscher Fundortbeschreibung aus dem Fallout-Wiki), 96 einzelnen Nuka-Cola-Quantum-Flaschen, 13 einzigartigen Waffen und 47 Werkbänken – alles auf Deutsch und abhakbar.
 - Wackelköpfe und Schaltpläne der Checkliste liegen jetzt genau auf der Karte; die Wackelköpfe haben deutsche Fundortbeschreibungen.
