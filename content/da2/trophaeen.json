@@ -513,7 +513,7 @@
    "gs": null,
    "beschreibung": "Verbessere die Rüstung eines Gefährten vollständig.",
    "voraussetzung": "Alle 4 Verbesserungen eines Gefährten.",
-   "tipp": "Nicht mit Bethany/Carver. Einfach sind Anders, Isabela, Merrill oder Fenris. Avelines „Ableitende Nähte“ fehlen manchmal; Varrics Unterkleid braucht einen Awakening-Import mit Nathaniel.",
+   "tipp": "Nicht mit Bethany/Carver. Einfach sind Anders, Isabela, Merrill oder Fenris. Avelines „Bewegliche Gelenke“ fehlen manchmal; Varrics Drachenleder-Beinschienen brauchen einen Awakening-Import mit Nathaniel.",
    "kategorie": "Gefährten",
    "gruppe": "haupt",
    "verpassbar": true
@@ -794,7 +794,7 @@
    "gs": null,
    "beschreibung": "Stelle den Schuldigen am Mord an den Vaels.",
    "voraussetzung": "Akt 2, Quest „Buße“ (nach „Pflicht“).",
-   "tipp": "Am Ende den Verlangensdämon besiegen. Im Weinkeller den Starkhaven-Langbogen mitnehmen!",
+   "tipp": "Am Ende den Verlangensdämon besiegen. Im Weinkeller den Starkhaven-Langbogen mitnehmen! Hier liegt auch Sebastians Erweiterung „Ketten-Untertunika“.",
    "kategorie": "Der verbannte Prinz",
    "gruppe": "prinz",
    "verpassbar": true

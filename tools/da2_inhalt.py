@@ -2,7 +2,7 @@
 
 Eigener deutscher 100-%-Platin-Leitfaden inkl. DLCs (Der verbannte Prinz, Das Vermächtnis, Das Zeichen der Assassinin).
 Grundlagen (eigene Worte): trophies.de-Leitfaden (Thema 56087) und „Trophy Guide and Road Map with DLC“ von playstationtrophies.org
-(SiteForge-Kopie). Alles ohne Gewähr. Copyright (c) 2026 by: Sascha Pick
+(SiteForge-Kopie), Rüstungserweiterungen und Geschenke nach dem deutschen Dragon-Age-Wiki (CC BY-SA). Alles ohne Gewähr. Copyright (c) 2026 by: Sascha Pick
 """
 import json, pathlib, re
 
@@ -71,7 +71,7 @@ T = [
     ('Schatzjäger', 'Treasure Hunter', 'silber', 'Öffne 50 Truhen.', 'Keine.', 'Alles durchsuchen. Ein Schurke mit Klugheit 40 öffnet alle Schlösser.', 'Sammeln', H, False, False),
     ('Ein Freund in Not', 'A Friend in Need', 'bronze', 'Verbessere die Rüstung eines Gefährten.', 'Eine Gefährten-Verbesserung.', 'Verbesserungen wirken schon beim Aufheben. Liste in der Platin-Checkliste.', 'Gefährten', H, True, False),
     ('Die Sicherheit anderer', 'I Got Your Back', 'bronze', 'Verbessere die Rüstung eines Gefährten vollständig.', 'Alle 4 Verbesserungen eines Gefährten.',
-     'Nicht mit Bethany/Carver. Einfach sind Anders, Isabela, Merrill oder Fenris. Avelines „Ableitende Nähte“ fehlen manchmal; Varrics Unterkleid braucht einen Awakening-Import mit Nathaniel.', 'Gefährten', H, True, False),
+     'Nicht mit Bethany/Carver. Einfach sind Anders, Isabela, Merrill oder Fenris. Avelines „Bewegliche Gelenke“ fehlen manchmal; Varrics Drachenleder-Beinschienen brauchen einen Awakening-Import mit Nathaniel.', 'Gefährten', H, True, False),
     # Gefährten
     ('Schenkender', 'Gift Giver', 'bronze', 'Mache einem Gefährten ein Geschenk.', 'Ein Geschenk.', 'Geschenke mit Fundort in der Platin-Checkliste.', 'Gefährten', H, False, False),
     ('Freund', 'Friend', 'bronze', 'Gewinne die Freundschaft eines Gefährten.', '100 % Freundschaft.', FREUND, 'Gefährten', H, True, False),
@@ -99,7 +99,7 @@ T = [
     # DLC Der verbannte Prinz
     ('Vergeltung', 'Retribution', 'bronze', 'Rechne mit den Söldnern ab, die die Familie Vael getötet haben.', 'DLC „Der verbannte Prinz“, Akt 1 oder 2.',
      'Szene vor der Kirche ansehen, Aushang am Brett nehmen → Quest „Pflicht“ abschließen. Sebastian ist ab Akt 3 nicht mehr rekrutierbar.', 'Der verbannte Prinz', VP, True, True),
-    ('Gerächt', 'Avenged', 'bronze', 'Stelle den Schuldigen am Mord an den Vaels.', 'Akt 2, Quest „Buße“ (nach „Pflicht“).', 'Am Ende den Verlangensdämon besiegen. Im Weinkeller den Starkhaven-Langbogen mitnehmen!', 'Der verbannte Prinz', VP, True, False),
+    ('Gerächt', 'Avenged', 'bronze', 'Stelle den Schuldigen am Mord an den Vaels.', 'Akt 2, Quest „Buße“ (nach „Pflicht“).', 'Am Ende den Verlangensdämon besiegen. Im Weinkeller den Starkhaven-Langbogen mitnehmen! Hier liegt auch Sebastians Erweiterung „Ketten-Untertunika“.', 'Der verbannte Prinz', VP, True, False),
     ('Andenken', 'Memento', 'bronze', 'Gib Sebastian ein Familienerbstück.', 'Starkhaven-Langbogen.', 'Im Weinkeller des Harimann-Anwesens bei der Leiche eines Flint-Söldners – danach in der Kirche schenken.', 'Der verbannte Prinz', VP, True, False),
     ('Nacht und Nebel', 'Cloak and Dagger', 'bronze', 'Triff heimlich den Agenten der Göttlichen.', 'Akt 3, Quest „Glauben“.', 'Kommt nach dem Gespräch von Sebastian mit der Großklerikerin.', 'Der verbannte Prinz', VP, False, False),
     ('Loyalität des Prinzen', 'Loyalty of the Prince', 'bronze', 'Gewinne Sebastians Freundschaft oder Feindschaft.', 'Sebastian ab Akt 2.',
@@ -187,27 +187,33 @@ HOEHLEN = [('Sunderhügel-Durchgang', 'Akt 1 – „Ein langer Heimweg“'), ('T
            ('Sklavenhändler-Höhlen (Verwundete Küste)', 'Akt 1 – „Der eigensinnige Sohn“'), ('Höhle der Flüchtigen', 'Akt 2 – „Akt der Gnade“'), ('Varterral-Jagdgebiet (Sunderhügel)', 'Akt 2 – „Spiegelbild“'),
            ('Verlassenes Sklavenhändlerversteck', 'Akt 2 – „Eine bittere Pille“'), ('Kürzlich geöffneter Durchgang (Sunderhügel)', 'Akt 2 – „Verbotenes Wissen“'), ('Feuchte Höhle (Verwundete Küste)', 'Akt 2 – „Verbotenes Wissen“'),
            ('Höhle (Knochengrube)', 'Akt 2 – „Verbotenes Wissen“'), ('Drachenstein-Mine (Knochengrube)', 'Akt 3 – „Gerechtigkeit“'), ('Ende des Stolzes (Sunderhügel)', 'Akt 3 – „Ein neuer Weg“')]
-GESCH = [('Porträt der Mutter', 'Akt 1 – „Geburtsrecht“, Truhe im Lagerraum des Amell-Anwesens.', 'Bethany (nur wenn sie den Prolog überlebt)'),
-         ('Brief des Vaters', 'Akt 1 – Quest „Familiengeschichte“ im Amell-Anwesen; Brief zu Tobrius in die Galgenburg.', 'Carver'),
-         ('Halla-Statuette', 'Akt 2 – kaufen bei Meister Ilen (Sunderhügel).', 'Merrill'), ('Sylvanholzring', 'Akt 3 – „Krähenmord“, beim Anführer der Diebe (Sunderhügel).', 'Merrill'),
-         ('Siegelring', 'Akt 2 – kaufen bei „Wunderwelt des Schmucks“ (Unterstadt).', 'Varric'), ('Modellschiff', 'Akt 2 – „Schwarzpulver-Gefälligkeit“, Schmugglerstieg, Truhe südlich des Ausgangs.', 'Isabela'),
-         ('Amulett der Kirche von Tevinter', 'Akt 2 – „Eine bittere Pille“, verlassenes Sklavenhändlerversteck, Truhe im Nordwesten des Mittelraums.', 'Anders'),
+GESCH = [('Jugendporträt von Leandra', 'Akt 1 – „Geburtsrecht“, Truhe im Lagerraum des Amell-Anwesens.', 'Bethany (nur wenn sie den Prolog überlebt)'),
+         ('Tobrius’ Dokumente', 'Akt 1 – „Geburtsrecht“ (Amell-Anwesen); Brief zu Tobrius in die Galgenburg bringen.', 'Carver'),
+         ('Hölzerne Halla', 'Akt 2 – kaufen bei Meister Ilen (Sunderhügel).', 'Merrill'), ('Ring aus Sylvanholz', 'Akt 3 – „Krähenmord“, beim Anführer der Diebe (Sunderhügel).', 'Merrill'),
+         ('Siegelring des Hauses Tethras', 'Akt 2 – kaufen bei „Wunderwelt des Schmucks“ (Unterstadt).', 'Varric'),
+         ('Flaschenschiff', 'Akt 2 – „Schwarzpulver-Gefälligkeit“, Schmugglerstieg, Truhe südlich des Ausgangs.', 'Isabela'), ('Talisman von Rivain', 'Akt 3 – Stillgelegter Gang (Docks, nachts).', 'Isabela'),
+         ('Kirchenamulett von Tevinter', 'Akt 2 – „Eine bittere Pille“, verlassenes Sklavenhändlerversteck, Truhe im Nordwesten des Mittelraums.', 'Anders'),
          ('Schild der ersten Ritterin', 'Akt 2 – Ser Varnells Zuflucht („Angeboten und verloren“), Kiste am Ausgang.', 'Aveline'),
-         ('Gnadenklinge', 'Akt 3 – „Am besten kalt serviert“, geheimer Treffpunkt an den Docks, Truhe im Erdgeschoss.', 'Fenris'),
+         ('Das Buch von Shartan', 'Akt 2 – Gesindeviertel bei Nacht.', 'Fenris'), ('Gnadenklinge', 'Akt 3 – „Am besten kalt serviert“, geheimer Treffpunkt an den Docks, Truhe im Erdgeschoss.', 'Fenris'),
          ('Starkhaven-Langbogen', 'Akt 2 – „Buße“, Harimann-Anwesen, Leiche eines Flint-Söldners im Weinkeller.', 'Sebastian (DLC)')]
-UPG = {'Varric': [('Beschrifteter Lederharnisch', 'Akt 1 – kaufen: Bekleidungsgeschäft, Unterstadt'), ('Mantelfutter mit verborgenen Taschen', 'Akt 2 – kaufen: Zwielichtige Waren, Docks'),
-                  ('Silberitverstärkte Verschlüsse', 'Akt 2 – „Familienangelegenheiten“, Bartrands Anwesen'), ('Unterkleid aus Drachenhaut', 'Akt 3 – „Suche nach Nathaniel“, Tiefe Wege, Truhe (nur mit Awakening-Import)')],
-       'Anders': [('Rüstungsbänder', 'Akt 2 – kaufen: Lirenes fereldische Importwaren'), ('Lyriumgewebe', 'Akt 2 – kaufen: Waren für Magier'),
-                  ('Geistessenz', 'Akt 2 – „Unstimmigkeiten“, Kerker der Galgenburg, Kiste'), ('Siegel der Untergrundbewegung der Magier', 'Akt 3 – „Am besten kalt serviert“, geheimer Treffpunkt, Kiste')],
-       'Aveline': [('Polsterung', 'Akt 1 – kaufen: Rüstungsladen, Unterstadt'), ('Wuchtpanzerung', 'Akt 2 – kaufen: Rüstungsladen, Unterstadt'),
-                   ('Biegsame Kette', 'Akt 2 – „Seeräuber auf den Klippen“, Verwundete Küste'), ('Ableitende Nähte', 'Akt 3 – „Gefälligkeiten und Schuld“, bei Jeven (erscheint nicht immer)')],
-       'Isabela': [('Feste Verschnürung', 'Akt 2 – kaufen: Bekleidungsgeschäft, Unterstadt'), ('Stützende Korsage', 'Akt 2 – kaufen: Roben von Jean Luc, Oberstadt'),
-                   ('Innensohlen aus Lammwolle', 'Akt 2 – „Auf der Jagd nach Dieben“, Gießerei, Kiste'), ('Gesiedete Lederplatten', 'Akt 3 – „Krähenmord“, Berghöhle, Knochenberg')],
-       'Merrill': [('Samit-Futter', 'Akt 2 – kaufen: Roben von Jean Luc, Oberstadt'), ('Geschnitzte Knöpfe aus Eisenborke', 'Akt 2 – kaufen: Meister Ilens Laden, Sunderhügel'),
-                   ('Silberdurchsetzte Dalish-Stickerei', 'Akt 2 – Sunderhügel, oberes Ende des Pfads vom Berg-Friedhof, Knochenberg'), ('Verschlüsse aus Halla-Horn', 'Akt 3 – „Ein neuer Weg“, Ende des Stolzes, Leiche')],
-       'Fenris': [('Tevinter-Geistsymbol', 'Akt 2 – kaufen: Roben von Jean Luc, Oberstadt'), ('Lyriumschuppen', 'Akt 2 – kaufen: Zwielichtige Waren, Docks'),
-                  ('Verstärkter Riemen', 'Akt 2 – „Eine bittere Pille“, Sklavenhändlerversteck, Truhe'), ('Verzaubertes Harz', 'Akt 3 – „Minenmassaker“, Beute vom Hohen Drachen')],
-       'Sebastian (DLC)': [('Verstärkte Armschützer', 'Akt 2 – kaufen: Olafs Waffenkammer, Oberstadt-Markt'), ('Verbesserte Scharniere', 'Akt 2 – kaufen: Rüstungshändler, Hof der Galgenburg')]}
+# Rüstungserweiterungen nach dem deutschen Dragon-Age-Wiki (Rüstungserweiterungen (Dragon Age II), CC BY-SA): (Name, Fundort, Effekt)
+UPG = {'Anders': [('Rüstungsbänder', 'Akt 2 – kaufen: Lirenes fereldische Importwaren, Unterstadt', '+10 % Rüstung'), ('Lyriumgewebe', 'Akt 2 – kaufen: Waren für Magier, Galgenburg', '+0,5 Attacke'),
+                  ('Geistesessenz', 'Akt 2 – „Unstimmigkeiten“, Kerker der Galgenburg', '+10 % Magieresistenz'), ('Siegel der Untergrundbewegung', 'Akt 3 – „Am besten kalt serviert“, geheimer Treffpunkt', 'Runenplatz')],
+       'Aveline': [('Polsterung', 'Akt 1 – kaufen: Rüstungshändler, Unterstadt', '+0,5 Attacke'), ('Wucht-Panzerung', 'Akt 2 – kaufen: Rüstungshändler, Unterstadt', '+10 % Rüstung'),
+                   ('Biegsame Ketten', 'Akt 2 – „Seeräuber auf den Klippen“, Verwundete Küste', 'Runenplatz'), ('Bewegliche Gelenke', 'Akt 3 – „Gefälligkeiten und Schuld“, bei Jeven (erscheint nicht immer)', '+0,25 Verteidigung')],
+       'Bethany': [('Schutzsiegel-Erbstück', 'Akt 1 – „Geburtsrecht“, Keller des Amell-Anwesens', '+10 % Magieresistenz – nur diese eine Erweiterung')],
+       'Carver': [('Fereldische Gurtpanzerung', 'Akt 1 – „Geburtsrecht“, Keller des Amell-Anwesens', '+10 % Rüstung – nur diese eine Erweiterung')],
+       'Fenris': [('Tevinter-Geistsymbol', 'Akt 2 – kaufen: Roben von Jean Luc, Oberstadt', 'Runenplatz'), ('Lyriumschuppen', 'Akt 2 – kaufen: Zwielichtige Ware, Docks', 'Runenplatz'),
+                  ('Verstärkte Riemen', 'Akt 2 – „Eine bittere Pille“, Sklavenhändlerversteck', '+0,5 Attacke'), ('Verzaubertes Harz', 'Akt 3 – „Minenmassaker“, Beute vom Hohen Drachen', 'Runenplatz')],
+       'Isabela': [('Feste Verschnürung', 'Akt 2 – kaufen: Bekleidungsgeschäft, Unterstadt', '+0,25 Verteidigung'), ('Stützende Korsage', 'Akt 2 – kaufen: Roben von Jean Luc, Oberstadt', 'Runenplatz'),
+                   ('Innensohlen aus Lammwolle', 'Akt 2 – „Auf der Jagd nach einem Dieb“, Gießerei', '+2 % kritische Trefferchance'), ('Gesiedete Lederplatten', 'Akt 3 – „Krähenmord“, Berghöhle, Knochenberg', 'Runenplatz')],
+       'Merrill': [('Samitfutter', 'Akt 2 – kaufen: Roben von Jean Luc, Oberstadt', 'Runenplatz'), ('Geschnitzte Knöpfe aus Eisenborke', 'Akt 2 – kaufen: Ilens Handwerkswaren, Sunderhügel', '+10 Gesundheit'),
+                   ('Silberdurchsetzte Dalish-Stickereien', 'Akt 2 – Sunderhügel, Gipfel (Knochenberg am Ende des Pfads vom Berg-Friedhof)', '+20 Gesundheitsregeneration'), ('Verschlüsse aus Halla-Horn', 'Akt 3 – „Ein neuer Weg“, Ende des Stolzes', 'Runenplatz')],
+       'Sebastian (DLC)': [('Verstärkte Armschützer', 'Akt 2 – kaufen: Rüstungsladen, Galgenburg', '+0,5 Attacke'), ('Verbesserte Scharniere', 'Akt 2 – kaufen: Olafs Waffenkammer, Oberstadt', 'Runenplatz'),
+                           ('Ketten-Untertunika', 'Akt 2 – „Buße“', '+2 % kritische Trefferchance'), ('Schutz des Glaubens', 'Akt 3 – „Am besten kalt serviert“', 'Runenplatz')],
+       'Varric': [('Beschrifteter Lederharnisch', 'Akt 1 – kaufen: Bekleidungsgeschäft, Unterstadt', 'Runenplatz'), ('Mantelfutter mit verborgenen Taschen', 'Akt 2 – kaufen: Zwielichtige Ware, Docks', '+0,5 Attacke'),
+                  ('Silberitverstärkte Verschlüsse', 'Akt 2 – „Familienangelegenheit“, Bartrands Anwesen', 'Runenplatz'), ('Drachenleder-Beinschienen', 'Akt 3 – „Suche nach Nathaniel“, Tiefe Wege (nur mit Awakening-Import)', 'Runenplatz'),
+                  ('Lyriumsplitter', 'Akt 3 – „Spuk“', 'Runenplatz für Bianca (zählt nicht zu den vier Rüstungserweiterungen)')]}
 GEF = [('Anders', 'Mag: Magier, Nettigkeit · Hasst: Templer, Blutmagie', 'Gut mit Aveline, Bethany, Isabela, Varric, Sebastian'),
        ('Aveline', 'Mag: Recht, Ordnung, Nettigkeit · Hasst: Böses, Korruption, Blutmagie, Mord, kriminelle Quests', 'Kommt mit fast allen aus'),
        ('Bethany', 'Mag: Magier, Nettigkeit · Hasst: Templer, Blutmagie, Gemeinheit', 'Gut mit Anders, Aveline, Isabela, Varric, Sebastian'),
@@ -235,7 +241,7 @@ KOEDER = [('Drachenjungen-Kadaver', 'Jagdgebiet West: nach dem Drachenkampf auf 
           ('Wyvern-Balzruf', 'Jagdgebiet West: etwa Kartenmitte (Abzweig nach Norden ist eine Sackgasse).'), ('Überreste', 'Jagdgebiet Ost: Südwesten der großen Lichtung.'),
           ('Nug-Schrei', 'Jagdgebiet Ost: nördlicher Weg kurz vor dem Kampfplatz.')]
 
-upg = [{'id': f'up_{re.sub(r"[^a-z]", "", g.lower())}_{i}', 'name': n, 'region': g, 'ort': o, 'hinweis': ''} for g, l in UPG.items() for i, (n, o) in enumerate(l, 1)]
+upg = [{'id': f'up_{re.sub(r"[^a-z]", "", g.lower())}_{i}', 'name': n, 'region': g, 'ort': o, 'hinweis': 'Effekt: ' + e} for g, l in UPG.items() for i, (n, o, e) in enumerate(l, 1)]
 KAT = [
     {'id': 'entscheidungen', 'name': 'Magier oder Templer', 'kurz': 'M', 'farbe': '#8e44ad', 'trophaee': 'Arkaner Verteidiger / Magierjäger', 'quelle': 'playstationtrophies.org, übersetzt',
      'beschreibung': 'Acht Entscheidungen – 5× eine Seite pro Trophäe.', 'eintraege': E('mt', MT)},
@@ -243,10 +249,10 @@ KAT = [
      'beschreibung': 'Alle Schritte in der richtigen Reihenfolge.', 'eintraege': E('ar', ARI)},
     {'id': 'gefaehrten', 'name': 'Gefährten (Freundschaft/Feindschaft)', 'kurz': 'G', 'farbe': '#d4a24c', 'trophaee': 'Freund · Feind · Große Geister denken gleich', 'quelle': 'playstationtrophies.org, übersetzt',
      'beschreibung': 'Abhaken, wenn 100 % erreicht – für „Große Geister“ vier auf derselben Seite.', 'eintraege': E('gf', GEF)},
-    {'id': 'geschenke', 'name': 'Geschenke', 'kurz': '♥', 'farbe': '#e74c3c', 'trophaee': 'Schenkender', 'quelle': 'trophies.de / playstationtrophies.org',
-     'beschreibung': 'Persönliche Geschenke mit Fundort.', 'eintraege': [{'id': f'gs_{i:02d}', 'name': n, 'region': g, 'ort': o, 'hinweis': ''} for i, (n, o, g) in enumerate(GESCH, 1)]},
-    {'id': 'ruestung', 'name': 'Rüstungsverbesserungen', 'kurz': 'R', 'farbe': '#5dade2', 'trophaee': 'Ein Freund in Not · Die Sicherheit anderer', 'quelle': 'trophies.de, zusammengefasst',
-     'beschreibung': 'Vier Verbesserungen bei einem Gefährten reichen.', 'eintraege': upg},
+    {'id': 'geschenke', 'name': 'Geschenke', 'kurz': '♥', 'farbe': '#e74c3c', 'trophaee': 'Schenkender', 'quelle': 'Dragon-Age-Wiki (de) / trophies.de / playstationtrophies.org',
+     'beschreibung': 'Persönliche Geschenke mit Fundort (Namen wie in der deutschen Version).', 'eintraege': [{'id': f'gs_{i:02d}', 'name': n, 'region': g, 'ort': o, 'hinweis': ''} for i, (n, o, g) in enumerate(GESCH, 1)]},
+    {'id': 'ruestung', 'name': 'Rüstungsverbesserungen', 'kurz': 'R', 'farbe': '#5dade2', 'trophaee': 'Ein Freund in Not · Die Sicherheit anderer', 'quelle': 'Dragon-Age-Wiki (de, CC BY-SA) / trophies.de',
+     'beschreibung': 'Vier Erweiterungen bei einem Gefährten reichen. Bethany und Carver haben nur je eine.', 'eintraege': upg},
     {'id': 'raetsel', 'name': 'Rätsel von Kirkwall', 'kurz': '?', 'farbe': '#27ae60', 'trophaee': 'Archäologe', 'quelle': 'playstationtrophies.org / trophies.de',
      'beschreibung': 'Je Akt 3 von 4 nötig.', 'eintraege': E('rk', RAETSEL)},
     {'id': 'genitivi', 'name': 'Geschichte der Kirche', 'kurz': 'K', 'farbe': '#f1c40f', 'trophaee': 'Kirchen-Historiker', 'quelle': 'trophies.de / playstationtrophies.org', 'beschreibung': 'Vier Kapitel von Bruder Genitivi.', 'eintraege': E('gk', GENI)},

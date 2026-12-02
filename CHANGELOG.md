@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.20.1 – 02.12.2026
+- Dragon Age II: Rüstungserweiterungen und Geschenke nach dem deutschen Dragon-Age-Wiki – Namen wie in der deutschen Version, Effekt je Erweiterung, dazu Bethany/Carver (je 1), Sebastians vollständige vier Erweiterungen, Varrics Lyriumsplitter für Bianca sowie die Geschenke „Das Buch von Shartan“ (Fenris) und „Talisman von Rivain“ (Isabela).
+
 ## 1.20.0 – 02.12.2026
 - Neues Spiel: Dragon Age II (PS3, Xbox 360, PC) – Infoseite im Kirkwall-Design (Schwarz/Silber/Blutrot, Schrift IM Fell English SC).
 - Platin-Leitfaden auf Deutsch (trophies.de + playstationtrophies.org): Roadmap, Akt-Fallen und alle 51 Hauptspiel-Trophäen plus 15 DLC-Trophäen (Der verbannte Prinz, Das Vermächtnis, Das Zeichen der Assassinin) mit deutschem/englischem Namen, Voraussetzungen und Tipps.

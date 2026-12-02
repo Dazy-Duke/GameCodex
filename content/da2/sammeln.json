@@ -184,74 +184,88 @@
 "kurz": "♥",
 "farbe": "#e74c3c",
 "trophaee": "Schenkender",
-"quelle": "trophies.de / playstationtrophies.org",
-"beschreibung": "Persönliche Geschenke mit Fundort.",
+"quelle": "Dragon-Age-Wiki (de) / trophies.de / playstationtrophies.org",
+"beschreibung": "Persönliche Geschenke mit Fundort (Namen wie in der deutschen Version).",
 "eintraege": [
 {
 "id": "gs_01",
-"name": "Porträt der Mutter",
+"name": "Jugendporträt von Leandra",
 "region": "Bethany (nur wenn sie den Prolog überlebt)",
 "ort": "Akt 1 – „Geburtsrecht“, Truhe im Lagerraum des Amell-Anwesens.",
 "hinweis": ""
 },
 {
 "id": "gs_02",
-"name": "Brief des Vaters",
+"name": "Tobrius’ Dokumente",
 "region": "Carver",
-"ort": "Akt 1 – Quest „Familiengeschichte“ im Amell-Anwesen; Brief zu Tobrius in die Galgenburg.",
+"ort": "Akt 1 – „Geburtsrecht“ (Amell-Anwesen); Brief zu Tobrius in die Galgenburg bringen.",
 "hinweis": ""
 },
 {
 "id": "gs_03",
-"name": "Halla-Statuette",
+"name": "Hölzerne Halla",
 "region": "Merrill",
 "ort": "Akt 2 – kaufen bei Meister Ilen (Sunderhügel).",
 "hinweis": ""
 },
 {
 "id": "gs_04",
-"name": "Sylvanholzring",
+"name": "Ring aus Sylvanholz",
 "region": "Merrill",
 "ort": "Akt 3 – „Krähenmord“, beim Anführer der Diebe (Sunderhügel).",
 "hinweis": ""
 },
 {
 "id": "gs_05",
-"name": "Siegelring",
+"name": "Siegelring des Hauses Tethras",
 "region": "Varric",
 "ort": "Akt 2 – kaufen bei „Wunderwelt des Schmucks“ (Unterstadt).",
 "hinweis": ""
 },
 {
 "id": "gs_06",
-"name": "Modellschiff",
+"name": "Flaschenschiff",
 "region": "Isabela",
 "ort": "Akt 2 – „Schwarzpulver-Gefälligkeit“, Schmugglerstieg, Truhe südlich des Ausgangs.",
 "hinweis": ""
 },
 {
 "id": "gs_07",
-"name": "Amulett der Kirche von Tevinter",
+"name": "Talisman von Rivain",
+"region": "Isabela",
+"ort": "Akt 3 – Stillgelegter Gang (Docks, nachts).",
+"hinweis": ""
+},
+{
+"id": "gs_08",
+"name": "Kirchenamulett von Tevinter",
 "region": "Anders",
 "ort": "Akt 2 – „Eine bittere Pille“, verlassenes Sklavenhändlerversteck, Truhe im Nordwesten des Mittelraums.",
 "hinweis": ""
 },
 {
-"id": "gs_08",
+"id": "gs_09",
 "name": "Schild der ersten Ritterin",
 "region": "Aveline",
 "ort": "Akt 2 – Ser Varnells Zuflucht („Angeboten und verloren“), Kiste am Ausgang.",
 "hinweis": ""
 },
 {
-"id": "gs_09",
+"id": "gs_10",
+"name": "Das Buch von Shartan",
+"region": "Fenris",
+"ort": "Akt 2 – Gesindeviertel bei Nacht.",
+"hinweis": ""
+},
+{
+"id": "gs_11",
 "name": "Gnadenklinge",
 "region": "Fenris",
 "ort": "Akt 3 – „Am besten kalt serviert“, geheimer Treffpunkt an den Docks, Truhe im Erdgeschoss.",
 "hinweis": ""
 },
 {
-"id": "gs_10",
+"id": "gs_12",
 "name": "Starkhaven-Langbogen",
 "region": "Sebastian (DLC)",
 "ort": "Akt 2 – „Buße“, Harimann-Anwesen, Leiche eines Flint-Söldners im Weinkeller.",
@@ -265,190 +279,225 @@
 "kurz": "R",
 "farbe": "#5dade2",
 "trophaee": "Ein Freund in Not · Die Sicherheit anderer",
-"quelle": "trophies.de, zusammengefasst",
-"beschreibung": "Vier Verbesserungen bei einem Gefährten reichen.",
+"quelle": "Dragon-Age-Wiki (de, CC BY-SA) / trophies.de",
+"beschreibung": "Vier Erweiterungen bei einem Gefährten reichen. Bethany und Carver haben nur je eine.",
 "eintraege": [
-{
-"id": "up_varric_1",
-"name": "Beschrifteter Lederharnisch",
-"region": "Varric",
-"ort": "Akt 1 – kaufen: Bekleidungsgeschäft, Unterstadt",
-"hinweis": ""
-},
-{
-"id": "up_varric_2",
-"name": "Mantelfutter mit verborgenen Taschen",
-"region": "Varric",
-"ort": "Akt 2 – kaufen: Zwielichtige Waren, Docks",
-"hinweis": ""
-},
-{
-"id": "up_varric_3",
-"name": "Silberitverstärkte Verschlüsse",
-"region": "Varric",
-"ort": "Akt 2 – „Familienangelegenheiten“, Bartrands Anwesen",
-"hinweis": ""
-},
-{
-"id": "up_varric_4",
-"name": "Unterkleid aus Drachenhaut",
-"region": "Varric",
-"ort": "Akt 3 – „Suche nach Nathaniel“, Tiefe Wege, Truhe (nur mit Awakening-Import)",
-"hinweis": ""
-},
 {
 "id": "up_anders_1",
 "name": "Rüstungsbänder",
 "region": "Anders",
-"ort": "Akt 2 – kaufen: Lirenes fereldische Importwaren",
-"hinweis": ""
+"ort": "Akt 2 – kaufen: Lirenes fereldische Importwaren, Unterstadt",
+"hinweis": "Effekt: +10 % Rüstung"
 },
 {
 "id": "up_anders_2",
 "name": "Lyriumgewebe",
 "region": "Anders",
-"ort": "Akt 2 – kaufen: Waren für Magier",
-"hinweis": ""
+"ort": "Akt 2 – kaufen: Waren für Magier, Galgenburg",
+"hinweis": "Effekt: +0,5 Attacke"
 },
 {
 "id": "up_anders_3",
-"name": "Geistessenz",
+"name": "Geistesessenz",
 "region": "Anders",
-"ort": "Akt 2 – „Unstimmigkeiten“, Kerker der Galgenburg, Kiste",
-"hinweis": ""
+"ort": "Akt 2 – „Unstimmigkeiten“, Kerker der Galgenburg",
+"hinweis": "Effekt: +10 % Magieresistenz"
 },
 {
 "id": "up_anders_4",
-"name": "Siegel der Untergrundbewegung der Magier",
+"name": "Siegel der Untergrundbewegung",
 "region": "Anders",
-"ort": "Akt 3 – „Am besten kalt serviert“, geheimer Treffpunkt, Kiste",
-"hinweis": ""
+"ort": "Akt 3 – „Am besten kalt serviert“, geheimer Treffpunkt",
+"hinweis": "Effekt: Runenplatz"
 },
 {
 "id": "up_aveline_1",
 "name": "Polsterung",
 "region": "Aveline",
-"ort": "Akt 1 – kaufen: Rüstungsladen, Unterstadt",
-"hinweis": ""
+"ort": "Akt 1 – kaufen: Rüstungshändler, Unterstadt",
+"hinweis": "Effekt: +0,5 Attacke"
 },
 {
 "id": "up_aveline_2",
-"name": "Wuchtpanzerung",
+"name": "Wucht-Panzerung",
 "region": "Aveline",
-"ort": "Akt 2 – kaufen: Rüstungsladen, Unterstadt",
-"hinweis": ""
+"ort": "Akt 2 – kaufen: Rüstungshändler, Unterstadt",
+"hinweis": "Effekt: +10 % Rüstung"
 },
 {
 "id": "up_aveline_3",
-"name": "Biegsame Kette",
+"name": "Biegsame Ketten",
 "region": "Aveline",
 "ort": "Akt 2 – „Seeräuber auf den Klippen“, Verwundete Küste",
-"hinweis": ""
+"hinweis": "Effekt: Runenplatz"
 },
 {
 "id": "up_aveline_4",
-"name": "Ableitende Nähte",
+"name": "Bewegliche Gelenke",
 "region": "Aveline",
 "ort": "Akt 3 – „Gefälligkeiten und Schuld“, bei Jeven (erscheint nicht immer)",
-"hinweis": ""
+"hinweis": "Effekt: +0,25 Verteidigung"
 },
 {
-"id": "up_isabela_1",
-"name": "Feste Verschnürung",
-"region": "Isabela",
-"ort": "Akt 2 – kaufen: Bekleidungsgeschäft, Unterstadt",
-"hinweis": ""
+"id": "up_bethany_1",
+"name": "Schutzsiegel-Erbstück",
+"region": "Bethany",
+"ort": "Akt 1 – „Geburtsrecht“, Keller des Amell-Anwesens",
+"hinweis": "Effekt: +10 % Magieresistenz – nur diese eine Erweiterung"
 },
 {
-"id": "up_isabela_2",
-"name": "Stützende Korsage",
-"region": "Isabela",
-"ort": "Akt 2 – kaufen: Roben von Jean Luc, Oberstadt",
-"hinweis": ""
-},
-{
-"id": "up_isabela_3",
-"name": "Innensohlen aus Lammwolle",
-"region": "Isabela",
-"ort": "Akt 2 – „Auf der Jagd nach Dieben“, Gießerei, Kiste",
-"hinweis": ""
-},
-{
-"id": "up_isabela_4",
-"name": "Gesiedete Lederplatten",
-"region": "Isabela",
-"ort": "Akt 3 – „Krähenmord“, Berghöhle, Knochenberg",
-"hinweis": ""
-},
-{
-"id": "up_merrill_1",
-"name": "Samit-Futter",
-"region": "Merrill",
-"ort": "Akt 2 – kaufen: Roben von Jean Luc, Oberstadt",
-"hinweis": ""
-},
-{
-"id": "up_merrill_2",
-"name": "Geschnitzte Knöpfe aus Eisenborke",
-"region": "Merrill",
-"ort": "Akt 2 – kaufen: Meister Ilens Laden, Sunderhügel",
-"hinweis": ""
-},
-{
-"id": "up_merrill_3",
-"name": "Silberdurchsetzte Dalish-Stickerei",
-"region": "Merrill",
-"ort": "Akt 2 – Sunderhügel, oberes Ende des Pfads vom Berg-Friedhof, Knochenberg",
-"hinweis": ""
-},
-{
-"id": "up_merrill_4",
-"name": "Verschlüsse aus Halla-Horn",
-"region": "Merrill",
-"ort": "Akt 3 – „Ein neuer Weg“, Ende des Stolzes, Leiche",
-"hinweis": ""
+"id": "up_carver_1",
+"name": "Fereldische Gurtpanzerung",
+"region": "Carver",
+"ort": "Akt 1 – „Geburtsrecht“, Keller des Amell-Anwesens",
+"hinweis": "Effekt: +10 % Rüstung – nur diese eine Erweiterung"
 },
 {
 "id": "up_fenris_1",
 "name": "Tevinter-Geistsymbol",
 "region": "Fenris",
 "ort": "Akt 2 – kaufen: Roben von Jean Luc, Oberstadt",
-"hinweis": ""
+"hinweis": "Effekt: Runenplatz"
 },
 {
 "id": "up_fenris_2",
 "name": "Lyriumschuppen",
 "region": "Fenris",
-"ort": "Akt 2 – kaufen: Zwielichtige Waren, Docks",
-"hinweis": ""
+"ort": "Akt 2 – kaufen: Zwielichtige Ware, Docks",
+"hinweis": "Effekt: Runenplatz"
 },
 {
 "id": "up_fenris_3",
-"name": "Verstärkter Riemen",
+"name": "Verstärkte Riemen",
 "region": "Fenris",
-"ort": "Akt 2 – „Eine bittere Pille“, Sklavenhändlerversteck, Truhe",
-"hinweis": ""
+"ort": "Akt 2 – „Eine bittere Pille“, Sklavenhändlerversteck",
+"hinweis": "Effekt: +0,5 Attacke"
 },
 {
 "id": "up_fenris_4",
 "name": "Verzaubertes Harz",
 "region": "Fenris",
 "ort": "Akt 3 – „Minenmassaker“, Beute vom Hohen Drachen",
-"hinweis": ""
+"hinweis": "Effekt: Runenplatz"
+},
+{
+"id": "up_isabela_1",
+"name": "Feste Verschnürung",
+"region": "Isabela",
+"ort": "Akt 2 – kaufen: Bekleidungsgeschäft, Unterstadt",
+"hinweis": "Effekt: +0,25 Verteidigung"
+},
+{
+"id": "up_isabela_2",
+"name": "Stützende Korsage",
+"region": "Isabela",
+"ort": "Akt 2 – kaufen: Roben von Jean Luc, Oberstadt",
+"hinweis": "Effekt: Runenplatz"
+},
+{
+"id": "up_isabela_3",
+"name": "Innensohlen aus Lammwolle",
+"region": "Isabela",
+"ort": "Akt 2 – „Auf der Jagd nach einem Dieb“, Gießerei",
+"hinweis": "Effekt: +2 % kritische Trefferchance"
+},
+{
+"id": "up_isabela_4",
+"name": "Gesiedete Lederplatten",
+"region": "Isabela",
+"ort": "Akt 3 – „Krähenmord“, Berghöhle, Knochenberg",
+"hinweis": "Effekt: Runenplatz"
+},
+{
+"id": "up_merrill_1",
+"name": "Samitfutter",
+"region": "Merrill",
+"ort": "Akt 2 – kaufen: Roben von Jean Luc, Oberstadt",
+"hinweis": "Effekt: Runenplatz"
+},
+{
+"id": "up_merrill_2",
+"name": "Geschnitzte Knöpfe aus Eisenborke",
+"region": "Merrill",
+"ort": "Akt 2 – kaufen: Ilens Handwerkswaren, Sunderhügel",
+"hinweis": "Effekt: +10 Gesundheit"
+},
+{
+"id": "up_merrill_3",
+"name": "Silberdurchsetzte Dalish-Stickereien",
+"region": "Merrill",
+"ort": "Akt 2 – Sunderhügel, Gipfel (Knochenberg am Ende des Pfads vom Berg-Friedhof)",
+"hinweis": "Effekt: +20 Gesundheitsregeneration"
+},
+{
+"id": "up_merrill_4",
+"name": "Verschlüsse aus Halla-Horn",
+"region": "Merrill",
+"ort": "Akt 3 – „Ein neuer Weg“, Ende des Stolzes",
+"hinweis": "Effekt: Runenplatz"
 },
 {
 "id": "up_sebastiandlc_1",
 "name": "Verstärkte Armschützer",
 "region": "Sebastian (DLC)",
-"ort": "Akt 2 – kaufen: Olafs Waffenkammer, Oberstadt-Markt",
-"hinweis": ""
+"ort": "Akt 2 – kaufen: Rüstungsladen, Galgenburg",
+"hinweis": "Effekt: +0,5 Attacke"
 },
 {
 "id": "up_sebastiandlc_2",
 "name": "Verbesserte Scharniere",
 "region": "Sebastian (DLC)",
-"ort": "Akt 2 – kaufen: Rüstungshändler, Hof der Galgenburg",
-"hinweis": ""
+"ort": "Akt 2 – kaufen: Olafs Waffenkammer, Oberstadt",
+"hinweis": "Effekt: Runenplatz"
+},
+{
+"id": "up_sebastiandlc_3",
+"name": "Ketten-Untertunika",
+"region": "Sebastian (DLC)",
+"ort": "Akt 2 – „Buße“",
+"hinweis": "Effekt: +2 % kritische Trefferchance"
+},
+{
+"id": "up_sebastiandlc_4",
+"name": "Schutz des Glaubens",
+"region": "Sebastian (DLC)",
+"ort": "Akt 3 – „Am besten kalt serviert“",
+"hinweis": "Effekt: Runenplatz"
+},
+{
+"id": "up_varric_1",
+"name": "Beschrifteter Lederharnisch",
+"region": "Varric",
+"ort": "Akt 1 – kaufen: Bekleidungsgeschäft, Unterstadt",
+"hinweis": "Effekt: Runenplatz"
+},
+{
+"id": "up_varric_2",
+"name": "Mantelfutter mit verborgenen Taschen",
+"region": "Varric",
+"ort": "Akt 2 – kaufen: Zwielichtige Ware, Docks",
+"hinweis": "Effekt: +0,5 Attacke"
+},
+{
+"id": "up_varric_3",
+"name": "Silberitverstärkte Verschlüsse",
+"region": "Varric",
+"ort": "Akt 2 – „Familienangelegenheit“, Bartrands Anwesen",
+"hinweis": "Effekt: Runenplatz"
+},
+{
+"id": "up_varric_4",
+"name": "Drachenleder-Beinschienen",
+"region": "Varric",
+"ort": "Akt 3 – „Suche nach Nathaniel“, Tiefe Wege (nur mit Awakening-Import)",
+"hinweis": "Effekt: Runenplatz"
+},
+{
+"id": "up_varric_5",
+"name": "Lyriumsplitter",
+"region": "Varric",
+"ort": "Akt 3 – „Spuk“",
+"hinweis": "Effekt: Runenplatz für Bianca (zählt nicht zu den vier Rüstungserweiterungen)"
 }
 ]
 },
