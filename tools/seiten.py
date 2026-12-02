@@ -69,4 +69,8 @@ if __name__ == '__main__':
     (g4 / 'loesung.html').write_text(sammeln('gta4', 'gta4.css', 'GTA IV').replace('Sammelobjekte', 'Story-Missionen').replace('<script src="/shared/sammeln.js">', '<script>window.GC_SAMMEL_DATEI = "loesung";</script>\n<script src="/shared/sammeln.js">'), 'utf-8')
     (g4 / 'karte.html').write_text(bildkarte('gta4', 'gta4.css', 'GTA IV'), 'utf-8')
     (g4 / 'cheats.html').write_text(page('gta4', 'gta4.css', 'Cheats', 'GTA IV', '<main class="mx-main" id="ch"><div class="mx-panel mx-muted">Lade Cheats …</div></main>', '<script src="cheats.js"></script>'), 'utf-8')
+    f3 = B / 'fallout3'; f3.mkdir(exist_ok=True)
+    (f3 / 'trophaeen.html').write_text(leitfaden('fallout3', 'fallout3.css', 'Fallout 3'), 'utf-8')
+    (f3 / 'sammeln.html').write_text(sammeln('fallout3', 'fallout3.css', 'Fallout 3'), 'utf-8')
+    (f3 / 'loesung.html').write_text(sammeln('fallout3', 'fallout3.css', 'Fallout 3').replace('Sammelobjekte', 'Quests').replace('<script src="/shared/sammeln.js">', '<script>window.GC_SAMMEL_DATEI = "loesung";</script>\n<script src="/shared/sammeln.js">'), 'utf-8')
     print('Seiten erzeugt')

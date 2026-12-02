@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.10.0 – 02.12.2026
+- Neues Spiel: Fallout 3 – Infoseite (PS3, Xbox 360, PC) im eigenen Pip-Boy-Design (Phosphorgrün, Schrift Share Tech Mono, OFL) mit nützlichen Links (interaktive Karte von lostgamer.io, Trophäenleitfaden trophies.de, Fallout-Wiki).
+- Trophäenleitfaden mit allen 73 Trophäen (51 Hauptspiel, 22 aus den fünf DLCs Operation: Anchorage, The Pitt, Broken Steel, Point Lookout, Mothership Zeta), verpassbare Trophäen markiert, Tipps auf Deutsch und Roadmap.
+- Checklisten: 20 Wackelköpfe, Fähigkeitsbücher, 83 Fundorte für Nuka-Cola Quantum, Schaltpläne, seltene Waffen, Holobänder und Zähler.
+- Quest-Checkliste mit 106 Quests (Hauptquests, Nebenquests, unmarkierte Quests und DLC).
+
 ## 1.9.0 – 02.12.2026
 - Neues Spiel: Grand Theft Auto IV – Infoseite (PS3, Xbox 360/One/Series, PC) im eigenen Liberty-City-Design (Asphalt, Taxi-Gelb, Schrift Barlow Condensed, OFL) mit nützlichen Links.
 - Trophäenleitfaden mit allen 51 Trophäen (deutsche Namen nach trophies.de, Tipps auf Deutsch, Online- und verpassbare Trophäen markiert) und Roadmap.

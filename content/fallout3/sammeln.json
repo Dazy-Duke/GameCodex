@@ -1,0 +1,1296 @@
+{
+"spiel": "fallout3",
+"kategorien": [
+{
+"id": "wackelkoepfe",
+"name": "Vault-Tec-Wackelköpfe",
+"kurz": "W",
+"farbe": "#7cff9a",
+"trophaee": "Vault-Tec-Generaldirektor",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "20 Wackelköpfe: 7 S.P.E.C.I.A.L. (+1 Attribut) und 13 Fertigkeiten (+10). 10 für „Ja, ich spiele mit Puppen“, alle 20 für Gold. Den Medizin-Wackelkopf in Vault 101 vor der Flucht mitnehmen.",
+"eintraege": [
+{
+"id": "w_strength",
+"name": "Wackelkopf: Stärke",
+"region": "Megaton",
+"ort": "Megaton. In Megaton.",
+"hinweis": "+1 Stärke"
+},
+{
+"id": "w_perception",
+"name": "Wackelkopf: Wahrnehmung",
+"region": "Republic of Dave",
+"ort": "Republic of Dave",
+"hinweis": "+1 Wahrnehmung"
+},
+{
+"id": "w_endurance",
+"name": "Wackelkopf: Ausdauer",
+"region": "Deathclaw Sanctuary",
+"ort": "Deathclaw Sanctuary",
+"hinweis": "+1 Ausdauer"
+},
+{
+"id": "w_charisma",
+"name": "Wackelkopf: Charisma",
+"region": "Vault 108",
+"ort": "Vault 108. Vault 108 (Klone).",
+"hinweis": "+1 Charisma"
+},
+{
+"id": "w_intelligence",
+"name": "Wackelkopf: Intelligenz",
+"region": "Rivet City",
+"ort": "Rivet City. Rivet City.",
+"hinweis": "+1 Intelligenz"
+},
+{
+"id": "w_agility",
+"name": "Wackelkopf: Beweglichkeit",
+"region": "Greener Pastures Disposal Site",
+"ort": "Greener Pastures Disposal Site",
+"hinweis": "+1 Beweglichkeit"
+},
+{
+"id": "w_luck",
+"name": "Wackelkopf: Glück",
+"region": "Arlington Cemetery North",
+"ort": "Arlington Cemetery North",
+"hinweis": "+1 Glück"
+},
+{
+"id": "w_barter",
+"name": "Wackelkopf: Feilschen",
+"region": "Evergreen Mills",
+"ort": "Evergreen Mills",
+"hinweis": "+10 Feilschen"
+},
+{
+"id": "w_big-guns",
+"name": "Wackelkopf: Große Waffen",
+"region": "Fort Constantine",
+"ort": "Fort Constantine",
+"hinweis": "+10 Große Waffen"
+},
+{
+"id": "w_energy-weapons",
+"name": "Wackelkopf: Energiewaffen",
+"region": "Raven Rock",
+"ort": "Raven Rock",
+"hinweis": "+10 Energiewaffen"
+},
+{
+"id": "w_explosives",
+"name": "Wackelkopf: Sprengstoff",
+"region": "WKML Broadcast Station",
+"ort": "WKML Broadcast Station",
+"hinweis": "+10 Sprengstoff"
+},
+{
+"id": "w_lockpick",
+"name": "Wackelkopf: Schlossknacken",
+"region": "Bethesda Ruins",
+"ort": "Bethesda Ruins",
+"hinweis": "+10 Schlossknacken"
+},
+{
+"id": "w_medicine",
+"name": "Wackelkopf: Medizin",
+"region": "Vault 101",
+"ort": "Vault 101. Im Büro von Dad in Vault 101 – vor der Flucht mitnehmen, später nur noch über „Ärger an der Heimfront“ erreichbar.",
+"hinweis": "+10 Medizin"
+},
+{
+"id": "w_melee-weapons",
+"name": "Wackelkopf: Nahkampfwaffen",
+"region": "Dunwich Building",
+"ort": "Dunwich Building",
+"hinweis": "+10 Nahkampfwaffen"
+},
+{
+"id": "w_repair",
+"name": "Wackelkopf: Reparieren",
+"region": "Arefu",
+"ort": "Arefu",
+"hinweis": "+10 Reparieren"
+},
+{
+"id": "w_science",
+"name": "Wackelkopf: Wissenschaft",
+"region": "Vault 106",
+"ort": "Vault 106",
+"hinweis": "+10 Wissenschaft"
+},
+{
+"id": "w_small-guns",
+"name": "Wackelkopf: Handfeuerwaffen",
+"region": "National Guard Depot",
+"ort": "National Guard Depot",
+"hinweis": "+10 Handfeuerwaffen"
+},
+{
+"id": "w_sneak",
+"name": "Wackelkopf: Schleichen",
+"region": "Yao Gaai Tunnels",
+"ort": "Yao Gaai Tunnels",
+"hinweis": "+10 Schleichen"
+},
+{
+"id": "w_speech",
+"name": "Wackelkopf: Sprache",
+"region": "Paradise Falls",
+"ort": "Paradise Falls",
+"hinweis": "+10 Sprache"
+},
+{
+"id": "w_unarmed",
+"name": "Wackelkopf: Waffenlos",
+"region": "Smith Casey's Garage",
+"ort": "Smith Casey's Garage",
+"hinweis": "+10 Waffenlos"
+}
+]
+},
+{
+"id": "buecher",
+"name": "Fertigkeitsbücher",
+"kurz": "B",
+"farbe": "#e8d68a",
+"typ": "zaehler",
+"trophaee": null,
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Jedes Buch gibt +1 auf seine Fertigkeit (+2 mit dem Extra „Kluger Kopf“). Zähler für die Anzahl im Spiel.",
+"eintraege": [
+{
+"id": "b_tales-of-a-junktown-jerky-vendor",
+"name": "Tales of a Junktown Jerky Vendor",
+"ziel": 23,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_u-s-army-30-handy-flamethrower-recipes",
+"name": "U.S. Army: 30 Handy Flamethrower Recipes",
+"ziel": 25,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_nikola-tesla-and-you",
+"name": "Nikola Tesla and You",
+"ziel": 25,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_duck-and-cover",
+"name": "Duck and Cover!",
+"ziel": 25,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_tumblers-today",
+"name": "Tumblers Today",
+"ziel": 25,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_d-c-journal-of-internal-medicine",
+"name": "D.C. Journal of Internal Medicine",
+"ziel": 25,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_grognak-the-barbarian",
+"name": "Grognak the Barbarian",
+"ziel": 25,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_dean-s-electronics",
+"name": "Dean's Electronics",
+"ziel": 24,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_guns-and-bullets",
+"name": "Guns and Bullets",
+"ziel": 26,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_chinese-army-special-ops-training",
+"name": "Chinese Army: Special Ops Training",
+"ziel": 26,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_lying-congressional-style",
+"name": "Lying, Congressional Style",
+"ziel": 23,
+"ort": "",
+"hinweis": ""
+},
+{
+"id": "b_pugilism-illustrated",
+"name": "Pugilism Illustrated",
+"ziel": 25,
+"ort": "",
+"hinweis": ""
+}
+]
+},
+{
+"id": "quantum",
+"name": "Nuka-Cola Quantum",
+"kurz": "Q",
+"farbe": "#4fc3ff",
+"trophaee": "Der Nuka Cola-Wettbewerb",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "109 Flaschen an 83 Orten – 30 für Sierra in Girdershade. Nie verkaufen!",
+"eintraege": [
+{
+"id": "q_adams-air-force-base",
+"name": "Adams Air Force Base",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_alexandria-arms",
+"name": "Alexandria Arms",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_anchorage-memorial",
+"name": "Anchorage Memorial",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_andale",
+"name": "Andale",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_antagonizer-s-lair",
+"name": "AntAgonizer's Lair",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_arefu",
+"name": "Arefu",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_arlington-library",
+"name": "Arlington Library",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_bethesda-ruins",
+"name": "Bethesda Ruins",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_calvert-mansion",
+"name": "Calvert Mansion",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_charnel-house",
+"name": "Charnel House",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_chaste-acres-dairy-farm",
+"name": "Chaste Acres Dairy Farm",
+"region": "Hauptspiel",
+"ort": "6× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_chryslus-building",
+"name": "Chryslus Building",
+"region": "Hauptspiel",
+"ort": "2× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_cliffside-cavern",
+"name": "Cliffside Cavern",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_deathclaw-sanctuary",
+"name": "Deathclaw Sanctuary",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_dukov-s-place",
+"name": "Dukov's Place",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_dunwich-building",
+"name": "Dunwich Building",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_evergreen-mills",
+"name": "Evergreen Mills",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_flooded-metro",
+"name": "Flooded Metro",
+"region": "Hauptspiel",
+"ort": "2× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_foggy-bottom-station",
+"name": "Foggy Bottom Station",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_fort-bannister",
+"name": "Fort Bannister",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_fort-constantine",
+"name": "Fort Constantine",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_fort-independence",
+"name": "Fort Independence",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_franklin-metro-utility",
+"name": "Franklin Metro Utility",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_georgetown-west",
+"name": "Georgetown West",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_germantown-police-hq",
+"name": "Germantown Police HQ",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_ghoul-outpost",
+"name": "Ghoul Outpost",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_greener-pastures-disposal-site",
+"name": "Greener Pastures Disposal Site",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_hamilton-s-hideaway",
+"name": "Hamilton's Hideaway",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_hubris-comics",
+"name": "Hubris Comics",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_jalbert-brothers-waste-disposal",
+"name": "Jalbert Brothers Waste Disposal",
+"region": "Hauptspiel",
+"ort": "2× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_jocko-s-pop-gas-stop",
+"name": "Jocko's Pop & Gas Stop",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_jury-street-metro-station",
+"name": "Jury Street Metro Station",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_l-o-b-enterprises",
+"name": "L.O.B. Enterprises",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_la-maison-beauregard",
+"name": "La Maison Beauregard",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_lincoln-memorial",
+"name": "Lincoln Memorial",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_lucky-s",
+"name": "Lucky's",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_mama-dolce-s",
+"name": "Mama Dolce's",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_marigold-station",
+"name": "Marigold Station",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_mdpl-mass-relay-station",
+"name": "MDPL Mass Relay Station",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_mdpl-13-power-station",
+"name": "MDPL-13 Power Station",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_mdpl-16-power-station",
+"name": "MDPL-16 Power Station",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_minefield",
+"name": "Minefield",
+"region": "Hauptspiel",
+"ort": "2× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_mirelurk-nesting-hole",
+"name": "Mirelurk Nesting Hole",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_murder-pass",
+"name": "Murder Pass",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_museum-of-history",
+"name": "Museum of History",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_museum-of-technology",
+"name": "Museum of Technology",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_national-guard-depot",
+"name": "National Guard Depot",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_nuka-cola-plant",
+"name": "Nuka-Cola Plant",
+"region": "Hauptspiel",
+"ort": "4× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_oasis",
+"name": "Oasis",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_olney-sewers",
+"name": "Olney Sewers",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_paradise-falls",
+"name": "Paradise Falls",
+"region": "Hauptspiel",
+"ort": "5× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_potomac-river",
+"name": "Potomac River",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_red-racer-factory",
+"name": "Red Racer Factory",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_regulator-hq",
+"name": "Regulator HQ",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_republic-of-dave",
+"name": "Republic of Dave",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_rockbreaker-s-last-gas",
+"name": "Rockbreaker's Last Gas",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_rock-creek-caverns",
+"name": "Rock Creek Caverns",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_roosevelt-academy",
+"name": "Roosevelt Academy",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_satcom-array-nn-03d",
+"name": "Satcom Array NN-03d",
+"region": "Hauptspiel",
+"ort": "2× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_sewer-waystation",
+"name": "Sewer Waystation",
+"region": "Hauptspiel",
+"ort": "2× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_smith-casey-s-garage",
+"name": "Smith Casey's Garage",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_springvale-elementary",
+"name": "Springvale Elementary",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_statesman-hotel-restaurant",
+"name": "Statesman Hotel Restaurant",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_super-duper-mart",
+"name": "Super Duper Mart",
+"region": "Hauptspiel",
+"ort": "3× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_taft-tunnels",
+"name": "Taft Tunnels",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_takoma-industrial",
+"name": "Takoma Industrial",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_tenleytown-friendship-station",
+"name": "Tenleytown/Friendship Station",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_vapl-58-power-station",
+"name": "VAPL-58 Power Station",
+"region": "Hauptspiel",
+"ort": "2× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_vault-87",
+"name": "Vault 87",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_vault-92",
+"name": "Vault 92",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_vault-108",
+"name": "Vault 108",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_vault-tec-headquarters",
+"name": "Vault-Tec Headquarters",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_vernon-square-east",
+"name": "Vernon Square East",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_warrington-station",
+"name": "Warrington Station",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_yao-guai-tunnels",
+"name": "Yao Guai Tunnels",
+"region": "Hauptspiel",
+"ort": "1× Nuka-Cola Quantum",
+"hinweis": ""
+},
+{
+"id": "q_museum-authority-building",
+"name": "Museum Authority Building",
+"region": "Broken Steel",
+"ort": "1× Nuka-Cola Quantum (Broken Steel)",
+"hinweis": ""
+},
+{
+"id": "q_old-olney-underground",
+"name": "Old Olney Underground",
+"region": "Broken Steel",
+"ort": "1× Nuka-Cola Quantum (Broken Steel)",
+"hinweis": ""
+},
+{
+"id": "q_presidential-metro",
+"name": "Presidential Metro",
+"region": "Broken Steel",
+"ort": "1× Nuka-Cola Quantum (Broken Steel)",
+"hinweis": ""
+},
+{
+"id": "q_engineering-core",
+"name": "Engineering Core",
+"region": "Mothership Zeta",
+"ort": "3× Nuka-Cola Quantum (Mothership Zeta)",
+"hinweis": ""
+},
+{
+"id": "q_flooded-sinkhole",
+"name": "Flooded Sinkhole",
+"region": "Point Lookout",
+"ort": "2× Nuka-Cola Quantum (Point Lookout)",
+"hinweis": ""
+},
+{
+"id": "q_ritual-site",
+"name": "Ritual Site",
+"region": "Point Lookout",
+"ort": "1× Nuka-Cola Quantum (Point Lookout)",
+"hinweis": ""
+},
+{
+"id": "q_trapper-shack",
+"name": "Trapper Shack",
+"region": "Point Lookout",
+"ort": "1× Nuka-Cola Quantum (Point Lookout)",
+"hinweis": ""
+},
+{
+"id": "q_abandoned-apartments",
+"name": "Abandoned Apartments",
+"region": "The Pitt",
+"ort": "3× Nuka-Cola Quantum (The Pitt)",
+"hinweis": ""
+}
+]
+},
+{
+"id": "schaltplaene",
+"name": "Spezialwaffen (Schaltpläne)",
+"kurz": "S",
+"farbe": "#ffb347",
+"trophaee": "Waffenschmied",
+"quelle": "trophies.de",
+"beschreibung": "Je einen Schaltplan finden und die Waffe an einer Werkbank bauen. Weitere Pläne derselben Waffe erhöhen die Haltbarkeit.",
+"eintraege": [
+{
+"id": "sp_bottlecap-mine",
+"name": "Kronkorkenmine",
+"ort": "Englisch: Bottlecap Mine",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+},
+{
+"id": "sp_dart-gun",
+"name": "Pfeilpistole",
+"ort": "Englisch: Dart Gun",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+},
+{
+"id": "sp_deathclaw-gauntlet",
+"name": "Todesklauen-Handschuh",
+"ort": "Englisch: Deathclaw Gauntlet",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+},
+{
+"id": "sp_nuka-grenade",
+"name": "Nuka-Granate",
+"ort": "Englisch: Nuka-Grenade",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+},
+{
+"id": "sp_railway-rifle",
+"name": "Eisenbahngewehr",
+"ort": "Englisch: Railway Rifle",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+},
+{
+"id": "sp_rock-it-launcher",
+"name": "Rock-It-Launcher",
+"ort": "Englisch: Rock-It Launcher",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+},
+{
+"id": "sp_shishkebab",
+"name": "Shishkebab",
+"ort": "Englisch: Shishkebab",
+"hinweis": "Schaltplan finden und an einer Werkbank bauen"
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Zähler für Trophäen",
+"kurz": "#",
+"farbe": "#9fe0ff",
+"typ": "zaehler",
+"trophaee": null,
+"quelle": "trophies.de",
+"beschreibung": "Fortschritt für die Zähl-Trophäen – im Spiel unter „Statistik“ im Pip-Boy nachsehen.",
+"eintraege": [
+{
+"id": "z_terminals",
+"name": "Terminals gehackt",
+"ziel": 50,
+"ort": "Trophäe „Datenklauspezialist“",
+"hinweis": ""
+},
+{
+"id": "z_schloesser",
+"name": "Schlösser geknackt",
+"ziel": 50,
+"ort": "Trophäe „Nur Feiglinge brauchen Schlüssel“",
+"hinweis": ""
+},
+{
+"id": "z_sprache",
+"name": "Sprachproben gewonnen",
+"ziel": 50,
+"ort": "Trophäe „Teufel mit der silbernen Zunge“",
+"hinweis": ""
+},
+{
+"id": "z_orte",
+"name": "Orte entdeckt",
+"ziel": 100,
+"ort": "Trophäe „Ein-Mann-Spähertrupp“",
+"hinweis": ""
+},
+{
+"id": "z_behemoth",
+"name": "Supermutanten-Behemoths getötet",
+"ziel": 5,
+"ort": "Trophäe „Je größer, desto …“",
+"hinweis": ""
+},
+{
+"id": "z_menschen",
+"name": "Menschen getötet",
+"ziel": 300,
+"ort": "Trophäe „Schlechter Teamplayer“",
+"hinweis": ""
+},
+{
+"id": "z_kreaturen",
+"name": "Kreaturen getötet",
+"ziel": 300,
+"ort": "Trophäe „Schlächter der Bestien“",
+"hinweis": ""
+},
+{
+"id": "z_stahl",
+"name": "Rohstahlbarren (The Pitt)",
+"ziel": 100,
+"ort": "Trophäe „Werksarbeiter“ – bei Everett abgeben",
+"hinweis": ""
+}
+]
+},
+{
+"id": "selten",
+"name": "Seltene Gegenstände",
+"kurz": "R",
+"farbe": "#d7a6ff",
+"trophaee": null,
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Lincoln-Andenken für Abraham Washington oder Hannibal, Notenblätter für Agatha, Buttercup-Spielzeug und mehr.",
+"eintraege": [
+{
+"id": "r_museum-of-history-items-lincoln-s-repeater",
+"name": "Lincoln's Repeater",
+"region": "Museum of History (Lincoln-Gegenstände)",
+"ort": "Museum of History",
+"hinweis": "Museum of History (Lincoln-Gegenstände)"
+},
+{
+"id": "r_museum-of-history-items-lincoln-s-hat",
+"name": "Lincoln's Hat",
+"region": "Museum of History (Lincoln-Gegenstände)",
+"ort": "Museum of History",
+"hinweis": "Museum of History (Lincoln-Gegenstände)"
+},
+{
+"id": "r_museum-of-history-items-lincoln-s-voice",
+"name": "Lincoln's Voice",
+"region": "Museum of History (Lincoln-Gegenstände)",
+"ort": "Museum of History",
+"hinweis": "Museum of History (Lincoln-Gegenstände)"
+},
+{
+"id": "r_museum-of-history-items-action-abe-action-figure",
+"name": "'Action Abe' Action Figure",
+"region": "Museum of History (Lincoln-Gegenstände)",
+"ort": "Museum of History",
+"hinweis": "Museum of History (Lincoln-Gegenstände)"
+},
+{
+"id": "r_museum-of-history-items-civil-war-draft-poster",
+"name": "Civil War Draft Poster",
+"region": "Museum of History (Lincoln-Gegenstände)",
+"ort": "Museum of History",
+"hinweis": "Museum of History (Lincoln-Gegenstände)"
+},
+{
+"id": "r_museum-of-history-items-lincoln-s-diary",
+"name": "Lincoln's Diary",
+"region": "Museum of History (Lincoln-Gegenstände)",
+"ort": "Museum of History",
+"hinweis": "Museum of History (Lincoln-Gegenstände)"
+},
+{
+"id": "r_museum-of-history-items-abe-lincoln-coin-collection",
+"name": "Abe Lincoln Coin Collection",
+"region": "Museum of History (Lincoln-Gegenstände)",
+"ort": "Museum of History",
+"hinweis": "Museum of History (Lincoln-Gegenstände)"
+},
+{
+"id": "r_museum-of-history-items-john-wilkes-booth-wanted-poster",
+"name": "John Wilkes Booth Wanted Poster",
+"region": "Museum of History (Lincoln-Gegenstände)",
+"ort": "Museum of History",
+"hinweis": "Museum of History (Lincoln-Gegenstände)"
+},
+{
+"id": "r_sheet-music-books-sheet-1",
+"name": "Notenblatt 1",
+"region": "Notenblätter (Agathas Lied)",
+"ort": "Vault 92",
+"hinweis": "Notenblätter (Agathas Lied)"
+},
+{
+"id": "r_sheet-music-books-sheet-2",
+"name": "Notenblatt 2",
+"region": "Notenblätter (Agathas Lied)",
+"ort": "Arlington Library",
+"hinweis": "Notenblätter (Agathas Lied)"
+},
+{
+"id": "r_sheet-music-books-sheet-3",
+"name": "Notenblatt 3",
+"region": "Notenblätter (Agathas Lied)",
+"ort": "The National Archives",
+"hinweis": "Notenblätter (Agathas Lied)"
+},
+{
+"id": "r_sheet-music-books-sheet-4",
+"name": "Notenblatt 4",
+"region": "Notenblätter (Agathas Lied)",
+"ort": "Springvale School",
+"hinweis": "Notenblätter (Agathas Lied)"
+},
+{
+"id": "r_sheet-music-books-sheet-5",
+"name": "Notenblatt 5",
+"region": "Notenblätter (Agathas Lied)",
+"ort": "The Statesman Hotel",
+"hinweis": "Notenblätter (Agathas Lied)"
+},
+{
+"id": "r_sheet-music-books-sheet-6",
+"name": "Notenblatt 6",
+"region": "Notenblätter (Agathas Lied)",
+"ort": "Roosevelt Academy",
+"hinweis": "Notenblätter (Agathas Lied)"
+},
+{
+"id": "r_buttercup-toy-toy-1",
+"name": "Spielzeug 1",
+"region": "Buttercup-Spielzeug (Mothership Zeta)",
+"ort": "Engineering Core",
+"hinweis": "Buttercup-Spielzeug (Mothership Zeta)"
+},
+{
+"id": "r_buttercup-toy-toy-2",
+"name": "Spielzeug 2",
+"region": "Buttercup-Spielzeug (Mothership Zeta)",
+"ort": "Engineering Core",
+"hinweis": "Buttercup-Spielzeug (Mothership Zeta)"
+},
+{
+"id": "r_buttercup-toy-toy-3",
+"name": "Spielzeug 3",
+"region": "Buttercup-Spielzeug (Mothership Zeta)",
+"ort": "Weapons Lab",
+"hinweis": "Buttercup-Spielzeug (Mothership Zeta)"
+},
+{
+"id": "r_buttercup-toy-toy-4",
+"name": "Spielzeug 4",
+"region": "Buttercup-Spielzeug (Mothership Zeta)",
+"ort": "Research Lab",
+"hinweis": "Buttercup-Spielzeug (Mothership Zeta)"
+},
+{
+"id": "r_other-experimental-rho-id",
+"name": "Experimental Rho ID",
+"region": "Sonstiges",
+"ort": "Camp RHO",
+"hinweis": "Sonstiges"
+}
+]
+},
+{
+"id": "aufnahmen",
+"name": "Aufnahmen der Entführten",
+"kurz": "A",
+"farbe": "#9fffb0",
+"trophaee": "Das außerirdische Archiv",
+"untertitel": "Mothership Zeta",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "25 Aufnahmen auf dem Mutterschiff. Achtung: Nr. 19 (Abfallentsorgung) ist nur einmal erreichbar.",
+"eintraege": [
+{
+"id": "l_log-01",
+"name": "Aufnahme Nr. 01",
+"region": "Holding Cells",
+"ort": "Holding Cells",
+"hinweis": ""
+},
+{
+"id": "l_log-02",
+"name": "Aufnahme Nr. 02",
+"region": "Cryo Lab",
+"ort": "Cryo Lab",
+"hinweis": ""
+},
+{
+"id": "l_log-03",
+"name": "Aufnahme Nr. 03",
+"region": "Holding Cells",
+"ort": "Holding Cells",
+"hinweis": ""
+},
+{
+"id": "l_log-04",
+"name": "Aufnahme Nr. 04",
+"region": "Cryo Lab",
+"ort": "Cryo Lab",
+"hinweis": ""
+},
+{
+"id": "l_log-05",
+"name": "Aufnahme Nr. 05",
+"region": "Engineering Core",
+"ort": "Engineering Core",
+"hinweis": ""
+},
+{
+"id": "l_log-06",
+"name": "Aufnahme Nr. 06",
+"region": "Engineering Core",
+"ort": "Engineering Core",
+"hinweis": ""
+},
+{
+"id": "l_log-07",
+"name": "Aufnahme Nr. 07",
+"region": "Engineering Core",
+"ort": "Engineering Core",
+"hinweis": ""
+},
+{
+"id": "l_log-08",
+"name": "Aufnahme Nr. 08",
+"region": "Engineering Core",
+"ort": "Engineering Core",
+"hinweis": ""
+},
+{
+"id": "l_log-09",
+"name": "Aufnahme Nr. 09",
+"region": "Experimentation Lab",
+"ort": "Experimentation Lab",
+"hinweis": ""
+},
+{
+"id": "l_log-10",
+"name": "Aufnahme Nr. 10",
+"region": "Experimentation Lab",
+"ort": "Experimentation Lab",
+"hinweis": ""
+},
+{
+"id": "l_log-11",
+"name": "Aufnahme Nr. 11",
+"region": "Holding Cells",
+"ort": "Holding Cells",
+"hinweis": ""
+},
+{
+"id": "l_log-12",
+"name": "Aufnahme Nr. 12",
+"region": "Holding Cells",
+"ort": "Holding Cells",
+"hinweis": ""
+},
+{
+"id": "l_log-13",
+"name": "Aufnahme Nr. 13",
+"region": "Research Lab",
+"ort": "Research Lab",
+"hinweis": ""
+},
+{
+"id": "l_log-14",
+"name": "Aufnahme Nr. 14",
+"region": "Holding Cells",
+"ort": "Holding Cells",
+"hinweis": ""
+},
+{
+"id": "l_log-15",
+"name": "Aufnahme Nr. 15",
+"region": "Holding Cells",
+"ort": "Holding Cells",
+"hinweis": ""
+},
+{
+"id": "l_log-16",
+"name": "Aufnahme Nr. 16",
+"region": "Cryo Storage",
+"ort": "Cryo Storage",
+"hinweis": ""
+},
+{
+"id": "l_log-17",
+"name": "Aufnahme Nr. 17",
+"region": "Cryo Lab",
+"ort": "Cryo Lab",
+"hinweis": ""
+},
+{
+"id": "l_log-18",
+"name": "Aufnahme Nr. 18",
+"region": "Biological Research",
+"ort": "Biological Research",
+"hinweis": ""
+},
+{
+"id": "l_log-19",
+"name": "Aufnahme Nr. 19",
+"region": "Waste Disposal",
+"ort": "Waste Disposal",
+"hinweis": "Nur einmal erreichbar!"
+},
+{
+"id": "l_log-20",
+"name": "Aufnahme Nr. 20",
+"region": "Experimentation Lab",
+"ort": "Experimentation Lab",
+"hinweis": ""
+},
+{
+"id": "l_log-21",
+"name": "Aufnahme Nr. 21",
+"region": "Research Lab",
+"ort": "Research Lab",
+"hinweis": ""
+},
+{
+"id": "l_log-22",
+"name": "Aufnahme Nr. 22",
+"region": "Holding Cells",
+"ort": "Holding Cells",
+"hinweis": ""
+},
+{
+"id": "l_log-23",
+"name": "Aufnahme Nr. 23",
+"region": "Living Quarters",
+"ort": "Living Quarters",
+"hinweis": ""
+},
+{
+"id": "l_log-24",
+"name": "Aufnahme Nr. 24",
+"region": "Weapons Lab",
+"ort": "Weapons Lab",
+"hinweis": ""
+},
+{
+"id": "l_log-25",
+"name": "Aufnahme Nr. 25",
+"region": "Cryo Storage",
+"ort": "Cryo Storage",
+"hinweis": ""
+}
+]
+}
+]
+}

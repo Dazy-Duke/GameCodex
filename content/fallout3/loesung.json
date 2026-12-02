@@ -1,0 +1,843 @@
+{
+"spiel": "fallout3",
+"kategorien": [
+{
+"id": "main_main",
+"name": "Hauptquests",
+"kurz": "H",
+"farbe": "#7cff9a",
+"trophaee": null,
+"untertitel": "",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Questnamen auf Deutsch, wo eine Trophäe den offiziellen Namen verrät – sonst englischer Originalname.",
+"eintraege": [
+{
+"id": "qu_main-baby-steps-vault-101",
+"name": "Baby Steps",
+"region": "Vault 101",
+"ort": "Vault 101 – Questgeber: Dad",
+"hinweis": "Hauptquest"
+},
+{
+"id": "qu_main-growing-up-fast-vault-101",
+"name": "Growing Up Fast",
+"region": "Vault 101",
+"ort": "Vault 101 – Questgeber: Overseer",
+"hinweis": "Hauptquest"
+},
+{
+"id": "qu_main-future-imperfect-vault-101",
+"name": "Future Imperfect",
+"region": "Vault 101",
+"ort": "Vault 101 – Questgeber: Dad",
+"hinweis": "Hauptquest"
+},
+{
+"id": "qu_main-escape-vault-101",
+"name": "Flucht! (Escape)",
+"region": "Vault 101",
+"ort": "Vault 101 – Questgeber: Amata",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_main-following-in-his-footsteps-megaton",
+"name": "Der Tritt in Seine Fußstapfen (Following in His Footsteps)",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: nach Escape!",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_main-galaxy-news-radio-megaton",
+"name": "Galaxy News Radio",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Three Dog",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_main-scientific-pursuits-rivet-city",
+"name": "Wissenschaftliche Anstrengungen (Scientific Pursuits)",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Three Dog / Dr. Lee",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_main-tranquility-lane-rivet-city",
+"name": "Tranquility Lane",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: After Scientific Pursuits",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_main-the-waters-of-life-rivet-city",
+"name": "Das Wasser des Lebens (The Waters of Life)",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Dad",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_main-picking-up-the-trail-the-citadel",
+"name": "Die Spur wird aufgenommen (Picking Up the Trail)",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: Elder Lyons",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_main-the-american-dream-the-citadel",
+"name": "Der amerikanische Traum (The American Dream)",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: President Eden",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_main-take-it-back-the-citadel",
+"name": "Bring ihn zurück! (Take It Back!)",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: Elder Lyons",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_main-project-impurity-the-citadel",
+"name": "Project Impurity",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: President Eden",
+"hinweis": "Hauptquest"
+}
+]
+},
+{
+"id": "main_side",
+"name": "Nebenquests",
+"kurz": "N",
+"farbe": "#7cff9a",
+"trophaee": null,
+"untertitel": "",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Questnamen auf Deutsch, wo eine Trophäe den offiziellen Namen verrät – sonst englischer Originalname.",
+"eintraege": [
+{
+"id": "qu_main-trouble-on-the-homefront-vault-101",
+"name": "Ärger an der Heimfront (Trouble on the Homefront)",
+"region": "Vault 101",
+"ort": "Vault 101 – Questgeber: Vault 101 Distress Signal",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-blood-ties-megaton",
+"name": "Blutsverwandtschaft (Blood Ties)",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Lucy West / Evan King",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-the-power-of-the-atom-megaton",
+"name": "Die Kraft des Atoms (The Power of the Atom)",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Lucas Sims / Mister Burke",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-wasteland-survival-guide-megaton",
+"name": "Das Ödland-Überlebenshandbuch (Wasteland Survival Guide)",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Moira Brown",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-stealing-independence-rivet-city",
+"name": "Der Raub der Unabhängigkeit (Stealing Independence)",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Abraham Washington",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-the-replicated-man-rivet-city",
+"name": "Der vervielfältigte Mensch (The Replicated Man)",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Dr. Zimmer",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-strictly-business-paradise-falls",
+"name": "Alles rein geschäftlich (Strictly Business)",
+"region": "Paradise Falls",
+"ort": "Paradise Falls – Questgeber: Grouse",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-rescue-from-paradise-paradise-falls",
+"name": "Rettung aus dem Paradies (Rescue from Paradise)",
+"region": "Paradise Falls",
+"ort": "Paradise Falls – Questgeber: Mayor MacCready / Sammy",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-strictly-profitable-paradise-falls",
+"name": "Strictly Profitable",
+"region": "Paradise Falls",
+"ort": "Paradise Falls – Questgeber: Grouse",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-fungus-deal-little-lamplight",
+"name": "Fungus Deal",
+"region": "Little Lamplight",
+"ort": "Little Lamplight – Questgeber: Lucy / Eclair",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-zip-s-nuka-fix-little-lamplight",
+"name": "Zip's Nuka Fix",
+"region": "Little Lamplight",
+"ort": "Little Lamplight – Questgeber: Zip",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-you-gotta-shoot-em-in-the-head-underworld",
+"name": "Schieß auf den Kopf (You Gotta Shoot 'Em in the Head)",
+"region": "Underworld",
+"ort": "Underworld – Questgeber: Mister Crowley",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-agatha-s-song-agatha-s-house",
+"name": "Agathas Lied (Agatha's Song)",
+"region": "Agatha's House",
+"ort": "Agatha's House – Questgeber: Agatha",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-big-trouble-in-big-town-anyone-in-big-town",
+"name": "Big Trouble in Big Town",
+"region": "Anyone in Big Town",
+"ort": "Anyone in Big Town – Questgeber: Big Town",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-head-of-state-temple-of-the-union",
+"name": "Staatsoberhaupt (Head of State)",
+"region": "Temple of the Union",
+"ort": "Temple of the Union – Questgeber: Hannibal Hamlin",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-oasis-oasis",
+"name": "Oasis",
+"region": "Oasis",
+"ort": "Oasis – Questgeber: Harold",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-tenpenny-tower-tenpenny-tower",
+"name": "Tenpenny Tower",
+"region": "Tenpenny Tower",
+"ort": "Tenpenny Tower – Questgeber: Gustavo / Roy Phillips",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-the-superhuman-gambit-canterbury-commons",
+"name": "Der übermenschliche Gambit (The Superhuman Gambit)",
+"region": "Canterbury Commons",
+"ort": "Canterbury Commons – Questgeber: Uncle Roe",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-those-grayditch",
+"name": "Formicula! (Those!)",
+"region": "Grayditch",
+"ort": "Grayditch – Questgeber: Brain Wilks",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-geomapping-with-reilly-ranger-compound",
+"name": "Geomapping with Reilly",
+"region": "Ranger Compound",
+"ort": "Ranger Compound – Questgeber: Reilly",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-i-want-to-drink-your-blood-meresti-metro-station",
+"name": "I Want to Drink Your Blood",
+"region": "Meresti Metro Station",
+"ort": "Meresti Metro Station – Questgeber: Vance",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-mississippi-quantum-pie-girdershade",
+"name": "Der Nuka Cola-Wettbewerb (Mississippi Quantum Pie) (Mississippi Quantum Pie)",
+"region": "Girdershade",
+"ort": "Girdershade – Questgeber: Sierra Petrovita",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_main-murphy-s-bombing-run-northwest-seneca-station",
+"name": "Murphy's Bombing Run",
+"region": "Northwest Seneca Station",
+"ort": "Northwest Seneca Station – Questgeber: Murphy",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-nectar-collecting-for-fun-and-profit-grayditch",
+"name": "Nectar Collecting for Fun and Profit",
+"region": "Grayditch",
+"ort": "Grayditch – Questgeber: Doctor Lesko",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-ryan-brigg-s-wonder-meat-jury-st-station",
+"name": "Ryan Brigg's Wonder Meat",
+"region": "Jury St. Station",
+"ort": "Jury St. Station – Questgeber: Wonder Meat Maker",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-the-outcast-collection-agent-fort-independence",
+"name": "The Outcast Collection Agent",
+"region": "Fort Independence",
+"ort": "Fort Independence – Questgeber: Protector Casdin",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-water-beggars-tenpenny-tower",
+"name": "Water Beggars",
+"region": "Tenpenny Tower",
+"ort": "Tenpenny Tower – Questgeber: Willy, outside Tenpenny Tower",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_main-yearning-for-learning-arlington-library",
+"name": "Yearning for Learning",
+"region": "Arlington Library",
+"ort": "Arlington Library – Questgeber: Scribe Yearling",
+"hinweis": "Nebenquest"
+}
+]
+},
+{
+"id": "main_unmarked",
+"name": "Unmarkierte Quests",
+"kurz": "U",
+"farbe": "#7cff9a",
+"trophaee": null,
+"untertitel": "",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Questnamen auf Deutsch, wo eine Trophäe den offiziellen Namen verrät – sonst englischer Originalname.",
+"eintraege": [
+{
+"id": "qu_main-leo-s-drug-habit-megaton",
+"name": "Leo's Drug Habit",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Doc Church / Mister Burke",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-treatment-megaton",
+"name": "Treatment",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Walter",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-jigg-s-loot-megaton",
+"name": "Jigg's Loot",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Prime (via terminal)",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-church-donations-megaton",
+"name": "Church Donations",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Confessor Cromwell",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-walter-s-scrap-metal-megaton",
+"name": "Walter's Scrap Metal",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Walter",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-water-beggars-megaton",
+"name": "Water Beggars",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Micky, outside Megaton",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-a-nice-day-for-a-right-wedding-rivet-city",
+"name": "A Nice Day for a Right Wedding",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Angela Staley",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-council-seat-rivet-city",
+"name": "Council Seat",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Bannon",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-slave-hunt-rivet-city",
+"name": "Slave Hunt",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Mei Wong",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-overdose-rivet-city",
+"name": "Overdose",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Paulie Cantelli",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-water-beggars-rivet-city",
+"name": "Water Beggars",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Carlos, outside Rivet City",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-church-donations-rivet-city",
+"name": "Church Donations",
+"region": "Rivet City",
+"ort": "Rivet City – Questgeber: Father Clifford",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-gallows-humor-the-citadel",
+"name": "Gallows Humor",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: Paladin Kodiak",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-collecting-holotags-the-citadel",
+"name": "Collecting Holotags",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: Scribe Jameson",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-economics-of-violence-paradise-falls",
+"name": "Economics of Violence",
+"region": "Paradise Falls",
+"ort": "Paradise Falls – Questgeber: Pronto",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-the-kid-kidnapper-paradise-falls",
+"name": "The Kid-Kidnapper",
+"region": "Paradise Falls",
+"ort": "Paradise Falls – Questgeber: Eulogy Jones",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-happy-birthday-to-you-little-lamplight",
+"name": "Happy Birthday to You",
+"region": "Little Lamplight",
+"ort": "Little Lamplight – Questgeber: Sticky",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-hired-help-underworld",
+"name": "Hired Help",
+"region": "Underworld",
+"ort": "Underworld – Questgeber: Ahzrukhal",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-this-old-house-underworld",
+"name": "This Old House",
+"region": "Underworld",
+"ort": "Underworld – Questgeber: Winthrop",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-a-manhandled-manservant-rockopolis",
+"name": "A Manhandled Manservant",
+"region": "Rockopolis",
+"ort": "Rockopolis – Questgeber: Argyle's Corpse",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-election-day-the-republic-of-dave",
+"name": "Election Day",
+"region": "The Republic of Dave",
+"ort": "The Republic of Dave – Questgeber: Dave",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-grady-s-package-marigold-station",
+"name": "Grady's Package",
+"region": "Marigold Station",
+"ort": "Marigold Station – Questgeber: Grady's Corpse",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-just-for-the-taste-of-it-nuka-cola-plant-red-racer-factory",
+"name": "Just for the Taste of It",
+"region": "Nuka Cola Plant / Red Racer Factory",
+"ort": "Nuka Cola Plant / Red Racer Factory – Questgeber: Winger Mercier's Corpse",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-keller-family-refuge-capital-wasteland",
+"name": "Keller Family Refuge",
+"region": "Capital Wasteland",
+"ort": "Capital Wasteland – Questgeber: A keller family transcript",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-lincoln-s-profit-margins-museum-of-history",
+"name": "Lincoln's Profit Margins",
+"region": "Museum of History",
+"ort": "Museum of History – Questgeber: Abraham Washington / Hannibal Hamlin / Leroy Walker",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-merchant-empire-canterbury-commons",
+"name": "Merchant Empire",
+"region": "Canterbury Commons",
+"ort": "Canterbury Commons – Questgeber: Uncle Roe",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-our-little-secret-andale",
+"name": "Our Little Secret",
+"region": "Andale",
+"ort": "Andale – Questgeber: Old Man Harris",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-searching-for-cheryl-l-enfant-south",
+"name": "Searching for Cheryl",
+"region": "L'Enfant South",
+"ort": "L'Enfant South – Questgeber: Finding the burial mound",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_main-the-lost-initiate-falls-church",
+"name": "The Lost Initiate",
+"region": "Falls Church",
+"ort": "Falls Church – Questgeber: Argyle's Corpse",
+"hinweis": "Unmarkierte Quest"
+}
+]
+},
+{
+"id": "broken_steel_alle",
+"name": "Broken Steel",
+"kurz": "B",
+"farbe": "#7cff9a",
+"trophaee": null,
+"untertitel": "Broken Steel",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Questnamen auf Deutsch, wo eine Trophäe den offiziellen Namen verrät – sonst englischer Originalname.",
+"eintraege": [
+{
+"id": "qu_broken-steel-death-from-above-the-citadel",
+"name": "Tod von oben (Death From Above)",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: Owens Lyons",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_broken-steel-shock-value-the-citadel",
+"name": "Schreckfaktor (Shock Value)",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: Paladin Tristan",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_broken-steel-who-dares-wins-the-citadel",
+"name": "Wer wagt, gewinnt (Who Dares Wins)",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: Paladin Tristan",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_broken-steel-holy-water-jefferson-memorial",
+"name": "Holy Water",
+"region": "Jefferson Memorial",
+"ort": "Jefferson Memorial – Questgeber: Scribe Bigsley",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_broken-steel-protecting-the-water-way-jefferson-memorial",
+"name": "Protecting the Water Way",
+"region": "Jefferson Memorial",
+"ort": "Jefferson Memorial – Questgeber: Scribe Bigsley",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_broken-steel-the-amazing-aqua-cura-museum-of-history",
+"name": "The Amazing Aqua Cura!",
+"region": "Museum of History",
+"ort": "Museum of History – Questgeber: Scribe Bigsley",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_broken-steel-the-sorrowful-suitor-presidential-metro",
+"name": "The Sorrowful Suitor",
+"region": "Presidential Metro",
+"ort": "Presidential Metro – Questgeber: Sorry, My Darling holotape",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_broken-steel-water-caravan-squabble-megaton",
+"name": "Water Caravan Squabble",
+"region": "Megaton",
+"ort": "Megaton – Questgeber: Caravan Guards / Megaton Settlers",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_broken-steel-getting-ready-for-prime-time-the-citadel",
+"name": "Getting Ready for Prime Time",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: Scribe Rothchild",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_broken-steel-blood-brotherhood-the-citadel",
+"name": "Blood Brotherhood",
+"region": "The Citadel",
+"ort": "The Citadel – Questgeber: Paladin Tristan",
+"hinweis": "Unmarkierte Quest"
+}
+]
+},
+{
+"id": "operation_anchorage_alle",
+"name": "Operation Anchorage",
+"kurz": "O",
+"farbe": "#7cff9a",
+"trophaee": null,
+"untertitel": "Operation Anchorage",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Questnamen auf Deutsch, wo eine Trophäe den offiziellen Namen verrät – sonst englischer Originalname.",
+"eintraege": [
+{
+"id": "qu_operation-anchorage-aiding-the-outcasts-bailey-s-crossroads",
+"name": "Hilfe für die Ausgestoßenen (Aiding the Outcasts)",
+"region": "Bailey's Crossroads",
+"ort": "Bailey's Crossroads – Questgeber: Outcast Distress Signal",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_operation-anchorage-the-guns-of-anchorage-anchorage-reclamation-simulation",
+"name": "Die Geschütze von Anchorage (The Guns of Anchorage)",
+"region": "Anchorage Reclamation Simulation",
+"ort": "Anchorage Reclamation Simulation – Questgeber: Sgt. Benjamin Montgomery",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_operation-anchorage-paving-the-way-anchorage-reclamation-simulation",
+"name": "Bahnbrecher (Paving the Way)",
+"region": "Anchorage Reclamation Simulation",
+"ort": "Anchorage Reclamation Simulation – Questgeber: General Chase",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_operation-anchorage-operation-anchorage-anchorage-reclamation-simulation",
+"name": "Operation: Anchorage!",
+"region": "Anchorage Reclamation Simulation",
+"ort": "Anchorage Reclamation Simulation – Questgeber: General Chase",
+"hinweis": "Nebenquest · Trophäe"
+}
+]
+},
+{
+"id": "the_pitt_alle",
+"name": "The Pitt",
+"kurz": "T",
+"farbe": "#7cff9a",
+"trophaee": null,
+"untertitel": "The Pitt",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Questnamen auf Deutsch, wo eine Trophäe den offiziellen Namen verrät – sonst englischer Originalname.",
+"eintraege": [
+{
+"id": "qu_the-pitt-into-the-pitt-radio-tower",
+"name": "Nach Pitt (Into The Pitt)",
+"region": "Radio Tower",
+"ort": "Radio Tower – Questgeber: Wernher",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_the-pitt-unsafe-working-conditions-pitt-steelyard",
+"name": "Ungeschützte Arbeitsbedingungen (Unsafe Working Conditions)",
+"region": "Pitt Steelyard",
+"ort": "Pitt Steelyard – Questgeber: Midea",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_the-pitt-free-labor-haven",
+"name": "Freie Arbeit (Free Labor)",
+"region": "Haven",
+"ort": "Haven – Questgeber: Kernshaw",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_the-pitt-mill-worker-pitt-steelyard",
+"name": "Werksarbeiter (Mill Worker)",
+"region": "Pitt Steelyard",
+"ort": "Pitt Steelyard – Questgeber: Everett",
+"hinweis": "Unmarkierte Quest · Trophäe"
+},
+{
+"id": "qu_the-pitt-wild-bill-s-last-stand-downtown",
+"name": "Wild Bill's Last Stand",
+"region": "Downtown",
+"ort": "Downtown – Questgeber: Milly",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_the-pitt-slave-snitch-the-mill",
+"name": "Slave Snitch",
+"region": "The Mill",
+"ort": "The Mill – Questgeber: Brand",
+"hinweis": "Unmarkierte Quest"
+},
+{
+"id": "qu_the-pitt-toys-for-tots-downtown-haven",
+"name": "Toys for Tots",
+"region": "Downtown / Haven",
+"ort": "Downtown / Haven – Questgeber: Midea / Sandra",
+"hinweis": "Nebenquest"
+}
+]
+},
+{
+"id": "point_lookout_alle",
+"name": "Point Lookout",
+"kurz": "P",
+"farbe": "#7cff9a",
+"trophaee": null,
+"untertitel": "Point Lookout",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Questnamen auf Deutsch, wo eine Trophäe den offiziellen Namen verrät – sonst englischer Originalname.",
+"eintraege": [
+{
+"id": "qu_point-lookout-the-local-flavor-riverboat-landing",
+"name": "Einheimische Eigenarten (The Local Flavor)",
+"region": "Riverboat Landing",
+"ort": "Riverboat Landing – Questgeber: Notification",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_point-lookout-walking-with-spirits-ark-dove-cathedral",
+"name": "Von Geistern umgeben (Walking with Spirits)",
+"region": "Ark & Dove Cathedral",
+"ort": "Ark & Dove Cathedral – Questgeber: Desmond",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_point-lookout-hearing-voices-ark-dove-cathedral",
+"name": "Hearing Voices",
+"region": "Ark & Dove Cathedral",
+"ort": "Ark & Dove Cathedral – Questgeber: Desmond",
+"hinweis": "Hauptquest"
+},
+{
+"id": "qu_point-lookout-thought-control-calvert-mansion",
+"name": "Thought Control",
+"region": "Calvert Mansion",
+"ort": "Calvert Mansion – Questgeber: Desmond",
+"hinweis": "Hauptquest"
+},
+{
+"id": "qu_point-lookout-a-meeting-of-the-minds-calvert-mansion",
+"name": "Begegnung der Gehirne (A Meeting of the Minds)",
+"region": "Calvert Mansion",
+"ort": "Calvert Mansion – Questgeber: Desmond",
+"hinweis": "Hauptquest · Trophäe"
+},
+{
+"id": "qu_point-lookout-a-spoonful-of-whiskey-marguerite-s-shack",
+"name": "A Spoonful of Whiskey",
+"region": "Marguerite's Shack",
+"ort": "Marguerite's Shack – Questgeber: Marguerite",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_point-lookout-an-antique-land-uss-ozymandias",
+"name": "An Antique Land",
+"region": "USS Ozymandias",
+"ort": "USS Ozymandias – Questgeber: Notification",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_point-lookout-plik-s-safari-coastal-grotto",
+"name": "Plik's Safari",
+"region": "Coastal Grotto",
+"ort": "Coastal Grotto – Questgeber: Plik",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_point-lookout-the-dark-heart-of-blackhall-blackhall-manor",
+"name": "The Dark Heart of Blackhall",
+"region": "Blackhall Manor",
+"ort": "Blackhall Manor – Questgeber: Obadiah Blackhall",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_point-lookout-the-velvet-curtain-homestead-motel",
+"name": "The Velvet Curtain",
+"region": "Homestead Motel",
+"ort": "Homestead Motel – Questgeber: Terminal in Room 1D",
+"hinweis": "Nebenquest"
+},
+{
+"id": "qu_point-lookout-tailing-the-tomboy-riverboat-landing",
+"name": "Tailing the Tomboy",
+"region": "Riverboat Landing",
+"ort": "Riverboat Landing – Questgeber: Catherine",
+"hinweis": "Unmarkierte Quest"
+}
+]
+},
+{
+"id": "zeta_alle",
+"name": "Mothership Zeta",
+"kurz": "M",
+"farbe": "#7cff9a",
+"trophaee": null,
+"untertitel": "Mothership Zeta",
+"quelle": "koalanis/fallout3-checklist",
+"beschreibung": "Questnamen auf Deutsch, wo eine Trophäe den offiziellen Namen verrät – sonst englischer Originalname.",
+"eintraege": [
+{
+"id": "qu_zeta-not-of-this-world-mothership-zeta",
+"name": "Nicht von dieser Welt (Not of This World)",
+"region": "Mothership Zeta",
+"ort": "Mothership Zeta – Questgeber: Notification",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_zeta-among-the-stars-mothership-zeta",
+"name": "Im Sternenhimmel (Among the Stars)",
+"region": "Mothership Zeta",
+"ort": "Mothership Zeta – Questgeber: Sally",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_zeta-this-galaxy-ain-t-big-enough-mothership-zeta",
+"name": "Die Galaxie ist nicht groß genug (This Galaxy Ain't Big Enough...)",
+"region": "Mothership Zeta",
+"ort": "Mothership Zeta – Questgeber: Sally",
+"hinweis": "Nebenquest · Trophäe"
+},
+{
+"id": "qu_zeta-the-legend-of-zeta-mothership-zeta",
+"name": "The Legend of Zeta",
+"region": "Mothership Zeta",
+"ort": "Mothership Zeta – Questgeber: Self",
+"hinweis": "Nebenquest"
+}
+]
+}
+]
+}
