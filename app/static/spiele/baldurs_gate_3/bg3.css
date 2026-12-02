@@ -1,0 +1,55 @@
+/* Baldur's Gate 3 – Kodex, Fundortkarte, Build-Planer. Copyright (c) 2026 by: Sascha Pick */
+.b3i{display:inline-block;flex:0 0 auto;filter:drop-shadow(0 2px 3px #000a)}
+.b3b{flex:0 0 auto;object-fit:contain;border-radius:4px;background:radial-gradient(circle,#2a2030,#120d09)}
+.b3b.rund,.b3i.rund,.b3l.rund{border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--gold3),0 0 0 3px #0b0806,0 3px 8px #000}
+.b3b.breit{width:100%;max-width:380px;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--gold3);border-radius:3px}
+.b3l{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;border-radius:4px;background:radial-gradient(circle at 35% 30%,#5b2a8a,#24123a);color:#f3dc9c;font-family:var(--head);font-size:20px}
+.kx-it{position:relative;border-left:3px solid var(--rar,#3a2c1c)}
+.kx-it .b3i,.kx-it .b3b{box-shadow:0 0 0 1px color-mix(in srgb,var(--rar,#5a4426) 70%,transparent)}
+.b3pin{position:absolute;right:8px;top:6px;color:var(--gold);font-size:14px;opacity:.8}
+.rarc i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--rar)}
+.kx-dh.breit{flex-direction:column;align-items:flex-start}
+.kx-dh h3{-webkit-text-fill-color:#4a1a6a!important;color:#4a1a6a!important}
+.kx-dh .kx-gruppe{color:color-mix(in srgb,var(--rar,#6a4a2a) 55%,#3a2a1a)}
+.kx-detail h4 small{font-family:Alegreya,serif;font-size:13px;color:#7a5a3a}
+.kx-desc i{font-style:italic;color:#5a1a6a}
+.b3kbtn{display:inline-flex;align-items:center;margin-top:8px;color:var(--text)!important}
+.kx-siegel{background:radial-gradient(circle at 35% 30%,#7a3ab3,#4a1a7a 60%,#24103a)!important}
+/* Karte */
+#bkMap{background:#0b0806}
+#bkMap .leaflet-container,#bkMap.leaflet-container{background:radial-gradient(ellipse at center,#1a1420,#0b0806 75%)!important}
+.bk-side{padding:16px;gap:10px;overflow:hidden}
+.b3hint{font-size:13px;margin:0}
+.b3akt small{display:block;font-family:var(--head);color:#b98ae6;letter-spacing:1px;margin:4px 0}
+.b3akt div{display:flex;flex-wrap:wrap;gap:6px}.b3akt .chip{height:30px;font-size:13px;padding:0 10px}
+.b3rar{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px}.b3rar label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
+.b3rar i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.b3st{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.b3liste{overflow:auto;flex:1;display:flex;flex-direction:column;gap:4px;margin:0 -6px;padding:0 6px}
+.b3li{display:flex;gap:10px;align-items:center;padding:5px 8px;border:1px solid transparent;border-radius:3px;background:none;cursor:pointer;text-align:left;color:var(--text)}
+.b3li:hover{background:#2a1f14}.b3li.on{border-color:var(--gold);background:#2a1f14}
+.b3li span{display:flex;flex-direction:column;min-width:0}.b3li b{font-weight:600;font-size:14px}.b3li small{color:var(--muted);font-size:12px}
+.b3zone span{display:block;text-align:center;font-family:var(--head);font-size:14px;color:#e8d6ad;text-shadow:0 0 4px #000,0 0 8px #000;white-space:nowrap;pointer-events:none;opacity:.85}
+.b3-fern .b3zone span{font-size:11px;opacity:.6}
+.b3ax{font-size:11px;color:#8a6a2f;font-family:FiraC,sans-serif;white-space:nowrap}
+.b3pop{display:flex;gap:10px;align-items:flex-start}.b3pop>div{display:flex;flex-direction:column;gap:2px}.b3pop small{color:#5a3a1a}.b3pop p{margin:6px 0 0;font-size:13px;line-height:1.4}
+/* Planer */
+.pl-wrap{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:22px;align-items:start}
+.pl-in h3{margin:22px 0 10px;font-size:22px}.pl-in h3 small{font-family:Alegreya,serif;font-size:14px;-webkit-text-fill-color:var(--muted)}
+.pl-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pl-f{display:flex;flex-direction:column;gap:4px;margin-bottom:8px}.pl-f span{font-size:13px;color:var(--muted)}
+.pl-f .mx-input,.pl-f .mx-sel,.pl-tal .mx-sel,.pl-lv .mx-sel{height:42px;padding:0 10px}
+.pl-k{color:var(--muted);font-size:14px;line-height:1.5}
+.pl-att{border-collapse:collapse}.pl-att th,.pl-att td{padding:5px 12px;text-align:center}.pl-att th:first-child{text-align:left;font-family:var(--head);color:var(--gold2)}
+.pl-att td b{display:inline-block;width:32px}.pl-m{height:32px!important;width:32px;padding:0!important}
+.pl-att input{width:18px;height:18px;accent-color:#d9b46a}.pl-end{font-size:18px;color:var(--gold2)}
+.pl-att tr.zuviel td b{color:#e07a6a}.pl-warn{color:#e0a15a}
+.pl-lv{display:flex;flex-direction:column;gap:6px;padding-left:28px}.pl-lv li{display:flex;gap:8px}.pl-lv .mx-sel{min-width:220px}
+.pl-tal{display:grid;grid-template-columns:170px 1fr 120px;gap:8px;align-items:center;margin-bottom:8px}.pl-tal small{grid-column:2/4;color:var(--muted);font-size:13px}
+.pl-akt{display:flex;gap:10px;margin-top:20px}
+.pl-out{position:sticky;top:14px}.pl-sub{color:var(--muted);margin:4px 0 14px}
+.pl-kz{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.pl-kz div{border:1px solid #3a2c1c;padding:8px;text-align:center;display:flex;flex-direction:column}.pl-kz small{font-size:11px;color:var(--muted)}.pl-kz b{font-size:22px;color:var(--gold2);font-family:var(--head);font-weight:400}
+.pl-attr{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:12px}.pl-attr div{border:1px solid #3a2c1c;padding:6px 2px;text-align:center;display:flex;flex-direction:column}
+.pl-attr div.rw{border-color:var(--gold);box-shadow:0 0 8px #d9b46a44}.pl-attr small{font-family:var(--head);color:#b98ae6}.pl-attr b{font-size:20px}.pl-attr i{font-style:normal;color:var(--muted);font-size:13px}
+.pl-out h4{font-family:var(--head);font-weight:400;color:var(--gold2);margin:16px 0 6px}.pl-out ul{padding-left:18px;margin:0;line-height:1.5;font-size:15px}
+@media (max-width:1100px){.pl-wrap,.kx-wrap{grid-template-columns:1fr}.pl-row{grid-template-columns:1fr}}

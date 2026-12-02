@@ -94,3 +94,5 @@
 .ticon.gross{width:52px;height:52px}
 .tr .ic:has(.ticon.gross){background:radial-gradient(circle at 50% 40%,#3a332a,var(--card2) 70%)}
 .tbadge.gs{background:radial-gradient(circle at 35% 30%,#d8ffd0,#4a9a3a 60%,#1f4d18);color:#0d2208;font-size:12px}
+
+.co-bild{width:48px;height:48px;object-fit:cover;border-radius:6px;flex:0 0 auto}.co-bild.rund{border-radius:50%;box-shadow:0 0 0 2px var(--gold3,#8a6a2f),0 3px 8px #000}

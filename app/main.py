@@ -652,6 +652,37 @@ def psn_icon(stufe: str, groesse: int = 128):
     return FileResponse(f, media_type='image/png', headers={'Cache-Control': 'public, max-age=604800'})
 
 
+BILDCACHE = DATA / 'bildcache'
+BILD_HOSTS = {'bg3.wiki'}
+_BILD_TYPEN = {b'\x89PNG': 'image/png', b'RIFF': 'image/webp', b'\xff\xd8\xff': 'image/jpeg', b'GIF8': 'image/gif'}
+
+
+@app.get('/bildcache')
+def bildcache(u: str):
+    """Bilder aus erlaubten Wikis (z. B. bg3.wiki) – einmal geladen, dann dauerhaft aus appdata."""
+    p = urllib.parse.urlparse(u)
+    if p.scheme != 'https' or p.hostname not in BILD_HOSTS or '/w/images/' not in p.path:
+        raise HTTPException(400, 'Quelle nicht erlaubt')
+    import hashlib
+    f = BILDCACHE / (hashlib.sha1(u.encode()).hexdigest() + '.bin')
+    if not f.exists():
+        try:
+            ziel = urllib.parse.urlunparse(p._replace(path=urllib.parse.quote(urllib.parse.unquote(p.path), safe="/+()'!,:;@~-_.")))
+            req = urllib.request.Request(ziel, headers={'User-Agent': 'GameCodex/' + VERSION + ' (privater Bildcache)'})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                data = r.read(8_000_000)
+        except Exception as e:
+            log.warning('Bild nicht ladbar: %s (%s)', u, e)
+            raise HTTPException(404, 'Bild nicht verfügbar')
+        if not any(data.startswith(k) for k in _BILD_TYPEN):
+            raise HTTPException(404, 'Kein Bild')
+        BILDCACHE.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(data)
+    data = f.read_bytes()[:12]
+    typ = next((t for k, t in _BILD_TYPEN.items() if data.startswith(k)), 'application/octet-stream')
+    return FileResponse(f, media_type=typ, headers={'Cache-Control': 'public, max-age=2592000'})
+
+
 @app.post('/api/psn/symbole/neu')
 def psn_icons_reset():
     shutil.rmtree(PSN_ICONS, ignore_errors=True)

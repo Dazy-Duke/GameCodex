@@ -1,0 +1,141 @@
+{
+ "id": "baldurs_gate_3",
+ "titel": "Baldur's Gate 3",
+ "kurztitel": "Baldur's Gate 3",
+ "theme": "baldur3",
+ "genre": "Rollenspiel (D&D 5. Edition, rundenbasiert)",
+ "entwickler": "Larian Studios",
+ "release": "PC 03.08.2023 · PS5 06.09.2023 · Xbox Series X|S 07.12.2023",
+ "plattformen": [
+  "PS5",
+  "Xbox Series X|S",
+  "PC",
+  "Mac"
+ ],
+ "dlc": [
+  "Patch 7 (Mod-Unterstützung, böse Enden)",
+  "Patch 8 (12 neue Unterklassen, Fotomodus, Crossplay)"
+ ],
+ "beschreibung": "Ein Nautiloid der Gedankenschinder entführt dich und setzt dir eine Kaulquappe ins Auge – eigentlich der sichere Weg zur Zeremorphose. Doch die Verwandlung bleibt aus. Gemeinsam mit anderen Infizierten suchst du an der Schwertküste, im Unterreich, in den schattenverfluchten Landen und schließlich in Baldurs Tor nach Heilung – und stößt auf den Kult des Absoluten und drei Auserwählte toter Götter.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   54,
+   "1 Platin · 2 Gold · 4 Silber · 47 Bronze"
+  ],
+  [
+   "Verpassbar",
+   36,
+   "Story-, Begleiter- und Kampf-Trophäen"
+  ],
+  [
+   "Durchgänge",
+   "mind. 3",
+   "Taktiker + Enden (Speicherstände nutzen)"
+  ],
+  [
+   "Akte",
+   3,
+   "Prolog, Akt 1–3, Epilog"
+  ],
+  [
+   "Online",
+   0,
+   "Koop möglich, aber nicht nötig"
+  ]
+ ],
+ "hinweis": "Die vier Enden (Held, Absoluter Machtrausch, Ganz der Papa, Zeremorphose) lassen sich mit einem Speicherstand vor dem Endkampf auf dem Nesserhirn nacheinander holen. „Ganz der Papa“, „Dem Verlangen nachgeben“ und „Mord in Baldurs Tor“ brauchen die Ursprungsfigur „Der Dunkle Drang“. „Kritischer Treffer“ verlangt einen kompletten Durchgang auf Taktiker – Speichern ist dort erlaubt.",
+ "cover": {
+  "steam_appid": 1086940,
+  "igdb_suche": "Baldur's Gate 3"
+ },
+ "igdb_suche": "Baldur's Gate 3",
+ "versionen": [
+  {
+   "id": "ps5",
+   "name": "PS5",
+   "info": "Eigene Trophäenliste · 54 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "xsx",
+   "name": "Xbox Series X|S",
+   "info": "Eigene Erfolgsliste · 1000 G (dieselben Erfolge wie PS5, ohne Platin)",
+   "art": "erfolge",
+   "gamerscore": 1000
+  },
+  {
+   "id": "pc",
+   "name": "PC (Steam/GOG)",
+   "info": "Steam-Erfolge inkl. „Foehammer“ (Ehrenmodus)",
+   "art": "erfolge"
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Trophäenleitfaden",
+   "kicker": "Leitfaden",
+   "text": "Alle 54 Trophäen mit Roadmap, verpassbaren Momenten und Tipps – Fortschritt automatisch aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "kodex",
+   "titel": "Kodex",
+   "kicker": "Datenbank",
+   "text": "Waffen, Rüstungen, Ringe, Amulette, Tränke, Begleiter, Mietlinge, Zauber, Kreaturen, Bosse, Händler, Orte und permanente Boni – mit Bild, Werten und Fundort.",
+   "url": "kodex.html"
+  },
+  {
+   "id": "karte",
+   "titel": "Fundortkarte",
+   "kicker": "Koordinaten",
+   "text": "Alle Fundorte mit Spielkoordinaten (X/Y) je Region – nach Akt, Gebiet und Seltenheit filterbar, direkt mit dem Kodex verknüpft.",
+   "url": "karte.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Gegenstands-Checkliste",
+   "kicker": "Checkliste",
+   "text": "Über 700 empfehlenswerte Gegenstände nach Akt und Gebiet zum Abhaken – dazu Begleiter, Mietlinge und permanente Boni.",
+   "url": "sammeln.html"
+  },
+  {
+   "id": "planer",
+   "titel": "Build-Planer",
+   "kicker": "Werkzeug",
+   "text": "Klasse, Unterklasse, Volk, Hintergrund, Point-Buy (27 Punkte), +2/+1, Multiklasse bis Stufe 12 und Talente – mit TP, Übungsbonus und Rettungswürfen.",
+   "url": "planer.html"
+  }
+ ],
+ "links": [
+  [
+   "Walkthrough-Planer (Lehoczky)",
+   "https://github.com/Lehoczky/baldurs-gate-3-walkthrough-planner"
+  ],
+  [
+   "Interaktive Karte (wand.com)",
+   "https://wand.com/de/maps/baldurs-gate-3"
+  ],
+  [
+   "Build-Planer (eip.gg)",
+   "https://eip.gg/bg3/build-planner/"
+  ],
+  [
+   "Build-Planer (gamestegy)",
+   "https://gamestegy.com/bg3/build-planner"
+  ],
+  [
+   "Mod: Nexus Mods 26685",
+   "https://www.nexusmods.com/baldursgate3/mods/26685"
+  ],
+  [
+   "Trophäen-Leitfaden (trophies.de)",
+   "https://www.trophies.de/forum/thema/192806-troph%C3%A4en-leitfaden-baldurs-gate-iii/"
+  ],
+  [
+   "bg3.wiki",
+   "https://bg3.wiki/"
+  ]
+ ]
+}

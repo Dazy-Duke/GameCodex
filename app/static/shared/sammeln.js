@@ -46,7 +46,7 @@
       } else right = '<button class="ck" aria-pressed="' + d + '"><span class="box">' + (d ? check() : '') + '</span>' + (d ? 'Gefunden' : 'Abhaken') + '</button>';
       var mp = pos.get(e.id) || e.pos;
       var mapLink = e.marker && mp && mp.k !== '_aus' ? '<button class="lk" data-map="1">Auf der Karte zeigen</button>' : (e.marker ? '<span class="mx-muted" style="font-size:13px">Noch nicht auf der Karte platziert</span>' : '');
-      a.innerHTML = (e.sprite && GC.sprite ? GC.sprite(e.sprite, e.sprite.px || 48, e.sprite.rund) : '<span class="tbadge" style="background:var(--card2);color:var(--gold);width:38px;height:38px;font-size:14px">' + (e.nr || i + 1) + '</span>') +
+      a.innerHTML = (e.sprite && GC.sprite ? GC.sprite(e.sprite, e.sprite.px || 48, e.sprite.rund) : e.bild ? '<img class="co-bild' + (e.rund ? ' rund' : '') + '" src="' + esc(e.bild) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">' : '<span class="tbadge" style="background:var(--card2);color:var(--gold);width:38px;height:38px;font-size:14px">' + (e.nr || i + 1) + '</span>') +
         '<div><div class="t">' + esc(e.name) + '</div>' + (meta ? '<div class="mx-muted" style="font-size:13px;margin-top:2px">' + esc(meta) + '</div>' : '') +
         (e.ort ? '<div class="o">' + esc(e.ort) + '</div>' : '') + (e.hinweis ? '<div class="h">' + esc(e.hinweis) + '</div>' : '') +
         (mapLink ? '<div style="margin-top:8px">' + mapLink + '</div>' : '') + '</div>' + right;

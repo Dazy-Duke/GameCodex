@@ -55,4 +55,12 @@ if __name__ == '__main__':
     (b2 / 'trophaeen.html').write_text(leitfaden('baldurs_gate_2', 'baldur2.css', "Baldur's Gate II"), 'utf-8')
     (b2 / 'sammeln.html').write_text(sammeln('baldurs_gate_2', 'baldur2.css', "Baldur's Gate II").replace('Sammelobjekte', 'Begleiter &amp; Sammelobjekte'), 'utf-8')
     (b2 / 'loesung.html').write_text(sammeln('baldurs_gate_2', 'baldur2.css', "Baldur's Gate II").replace('Sammelobjekte', 'Lösungsweg').replace('<script src="/shared/sammeln.js">', '<script>window.GC_SAMMEL_DATEI = "loesung";</script>\n<script src="/shared/sammeln.js">'), 'utf-8')
+    b3 = B / 'baldurs_gate_3'; b3.mkdir(exist_ok=True)
+    k3 = '<link rel="stylesheet" href="/spiel/baldurs_gate/bg_seiten.css">\n<link rel="stylesheet" href="bg3.css">\n'
+    (b3 / 'trophaeen.html').write_text(leitfaden('baldurs_gate_3', 'baldur3.css', "Baldur's Gate 3"), 'utf-8')
+    (b3 / 'sammeln.html').write_text(sammeln('baldurs_gate_3', 'baldur3.css', "Baldur's Gate 3").replace('Sammelobjekte', 'Gegenstands-Checkliste'), 'utf-8')
+    (b3 / 'kodex.html').write_text(page('baldurs_gate_3', 'baldur3.css', 'Kodex', "Baldur's Gate 3", '<main class="mx-main" id="kx"><div class="mx-panel mx-muted">Lade Kodex …</div></main>', '<script src="kodex.js"></script>', k3), 'utf-8')
+    (b3 / 'planer.html').write_text(page('baldurs_gate_3', 'baldur3.css', 'Build-Planer', "Baldur's Gate 3", '<main class="mx-main" id="pl"><div class="mx-panel mx-muted">Lade Build-Planer …</div></main>', '<script src="planer.js"></script>', k3), 'utf-8')
+    (b3 / 'karte.html').write_text(page('baldurs_gate_3', 'baldur3.css', 'Fundortkarte', "Baldur's Gate 3", '<div class="bk"><aside class="bk-side" id="bkSide"></aside><div id="bkMap" style="position:relative"></div></div>',
+        '<script src="/shared/lib/leaflet.js"></script>\n<script src="karte.js"></script>', '<link rel="stylesheet" href="/shared/lib/leaflet.css">\n' + k3).replace('<footer class="w-foot"><span>Copyright (c) 2026 by: Sascha Pick</span><span>GameCodex</span></footer>\n', ''), 'utf-8')
     print('Seiten erzeugt')

@@ -1,5 +1,15 @@
 # Änderungen
 
+## 1.7.0 – 02.12.2026
+- Neues Spiel: Baldur's Gate 3 – Infoseite (PS5, Xbox Series X|S, PC) im eigenen Design (Gold, Schwarz, Illithiden-Violett) mit nützlichen Links (Walkthrough-Planer, wand.com-Karte, Build-Planer von eip.gg und gamestegy, trophies.de).
+- Trophäenleitfaden mit allen 54 Trophäen (deutsche Namen und Beschreibungen, 36 verpassbar, Tipps auf Deutsch) und Roadmap für Taktiker, Enden und den Dunklen Drang.
+- Kodex mit über 2.600 Einträgen und Bildern: Gegenstände (1.338, mit Werten wie Schaden, RK, Gewicht, Wert, Waffenaktionen und deutschem Fundort), Tränke & Schriftrollen, Begleiter & Mietlinge, Zauber (355), Kreaturen, Bosse, Händler, Orte, permanente Boni und Talente.
+- Fundortkarte: alle Fundpunkte nach Spielkoordinaten (X/Y) in 16 Regionen, nach Seltenheit filterbar, mit Kodex und Checkliste verknüpft.
+- Gegenstands-Checkliste mit über 700 empfohlenen Gegenständen nach Akt und Gebiet, dazu Begleiter und permanente Boni.
+- Build-Planer: Volk, Hintergrund, Point-Buy (27), +2/+1, Multiklasse bis Stufe 12, Unterklassen und Talente mit TP, Übungsbonus und Rettungswürfen.
+- Neu: Bildcache – Bilder, die nicht im Paket liegen, lädt der Server einmalig von bg3.wiki und speichert sie in appdata.
+- Checklisten können jetzt auch Bilder (z. B. Porträts) anzeigen.
+
 ## 1.6.0 – 01.12.2026
 - Neues Spiel: Baldur's Gate II: Enhanced Edition – Infoseite (PS4, Xbox One/Series) im Baldur's-Gate-Design, Trophäenleitfaden mit allen 58 Trophäen (Liste nach trophies.de, Tipps nach dem Steam-Leitfaden, auf Deutsch), Roadmap und Zeitfenstern, Lösungsweg mit allen zehn Kapiteln zum Abhaken (Verweis auf rpguides.de), Checklisten für Begleiter, Quests mit Trophäe, Drachen, legendäre Gegenstände und Festungen; Charakterplaner und Tabellen gemeinsam mit Baldur's Gate.
 - Sammel-Seite kann weitere Checklisten-Dateien laden (z. B. Lösungsweg).
