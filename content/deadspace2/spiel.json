@@ -1,0 +1,97 @@
+{
+ "id": "deadspace2",
+ "titel": "Dead Space 2",
+ "kurztitel": "Dead Space 2",
+ "theme": "deadspace2",
+ "genre": "Survival-Horror (Third Person)",
+ "entwickler": "Visceral Games · Publisher Electronic Arts",
+ "release": "2011",
+ "plattformen": [
+  "PS3",
+  "Xbox 360",
+  "PC"
+ ],
+ "beschreibung": "Drei Jahre nach der Ishimura erwacht Isaac Clarke auf der Raumstation „Sprawl“ auf Titan – mitten in einem neuen Necromorph-Ausbruch und verfolgt von Visionen von Nicole und dem Marker.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   51,
+   "1 Platin · 3 Gold · 4 Silber · 43 Bronze"
+  ],
+  [
+   "DLC-Trophäen",
+   8,
+   "Severed"
+  ],
+  [
+   "Kapitel",
+   15
+  ],
+  [
+   "Energieknoten",
+   53,
+   "frei liegend"
+  ],
+  [
+   "Schaltpläne",
+   25,
+   "10 für Trophäe"
+  ]
+ ],
+ "hinweis": "„Fanatiker“ und „Hardcore“ sind zwei getrennte Trophäen – Hardcore schaltet Fanatiker NICHT mit frei. Auf Hardcore darfst du nur dreimal speichern.",
+ "cover": {
+  "steam_appid": 47780,
+  "igdb_suche": "Dead Space 2"
+ },
+ "igdb_suche": "Dead Space 2",
+ "versionen": [
+  {
+   "id": "ps3",
+   "name": "PS3",
+   "info": "51 Trophäen inkl. Platin + 8 DLC",
+   "art": "platin"
+  },
+  {
+   "id": "x360",
+   "name": "Xbox 360",
+   "info": "Erfolge",
+   "art": "erfolge"
+  },
+  {
+   "id": "pc",
+   "name": "PC",
+   "info": "Erfolge (Steam/EA)",
+   "art": "erfolge"
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Platin-Leitfaden",
+   "kicker": "Leitfaden",
+   "text": "Deutscher Leitfaden mit Roadmap (Fanatiker, Hardcore, NG+) und allen 51 Hauptspiel- plus 8 Severed-Trophäen samt Voraussetzungen – Fortschritt aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Platin-Checkliste",
+   "kicker": "Checkliste",
+   "text": "53 Energieknoten, 25 Schaltpläne, Knotenräume, Halbleiter mit Endlos-Glitch, Logs je Kapitel, Verpassbares und 13 Zähler.",
+   "url": "sammeln.html"
+  }
+ ],
+ "links": [
+  [
+   "Trophäen-Leitfaden (trophies.de)",
+   "https://www.trophies.de/forum/thema/53148-troph%C3%A4en-leitfaden-dead-space-2/"
+  ],
+  [
+   "Trophy Guide (powerpyx.com)",
+   "https://www.powerpyx.com/guides/dead_space_2.html"
+  ],
+  [
+   "Kapitel-Übersicht (criticalhits.com.br)",
+   "https://criticalhits.com.br/detonados/dead-space-2-detonado/"
+  ]
+ ]
+}

@@ -1,0 +1,1062 @@
+{
+"spiel": "deadspace2",
+"kategorien": [
+{
+"id": "knoten",
+"name": "Energieknoten",
+"kurz": "◈",
+"farbe": "#4fd3ff",
+"trophaee": "Komplett ausgestattet · Bis an die Zähne bewaffnet",
+"quelle": "criticalhits.com.br, übersetzt",
+"beschreibung": "Freie Knoten je Kapitel. Immer einen für Knotenräume behalten.",
+"eintraege": [
+{
+"id": "en_01_1",
+"name": "Kapitel 1 – Knoten 1",
+"region": "Kapitel 1",
+"ort": "Empfangstheke des Krankenhauses.",
+"hinweis": ""
+},
+{
+"id": "en_01_2",
+"name": "Kapitel 1 – Knoten 2",
+"region": "Kapitel 1",
+"ort": "Leichenhalle, wo die Puker zum ersten Mal auftauchen.",
+"hinweis": ""
+},
+{
+"id": "en_01_3",
+"name": "Kapitel 1 – Knoten 3",
+"region": "Kapitel 1",
+"ort": "Tisch gegenüber dem Tisch mit den Partyballons.",
+"hinweis": ""
+},
+{
+"id": "en_01_4",
+"name": "Kapitel 1 – Knoten 4",
+"region": "Kapitel 1",
+"ort": "Nahe dem Speicherpunkt.",
+"hinweis": ""
+},
+{
+"id": "en_01_5",
+"name": "Kapitel 1 – Knoten 5",
+"region": "Kapitel 1",
+"ort": "Vakuumraum zwischen Shop und Bossraum.",
+"hinweis": ""
+},
+{
+"id": "en_02_1",
+"name": "Kapitel 2 – Knoten 1",
+"region": "Kapitel 2",
+"ort": "Gang nach dem Speicherpunkt, vor der Knotentür.",
+"hinweis": ""
+},
+{
+"id": "en_03_1",
+"name": "Kapitel 3 – Knoten 1",
+"region": "Kapitel 3",
+"ort": "Ecke des Lagerbereichs am Anfang.",
+"hinweis": ""
+},
+{
+"id": "en_03_2",
+"name": "Kapitel 3 – Knoten 2",
+"region": "Kapitel 3",
+"ort": "Ende des Gangs hinter dem Speicherpunkt.",
+"hinweis": ""
+},
+{
+"id": "en_03_3",
+"name": "Kapitel 3 – Knoten 3",
+"region": "Kapitel 3",
+"ort": "Raum in der Ecke unter der Kontrollkabine der Müllpresse.",
+"hinweis": ""
+},
+{
+"id": "en_03_4",
+"name": "Kapitel 3 – Knoten 4",
+"region": "Kapitel 3",
+"ort": "Links beim Verlassen des Batterie-Aufzugs.",
+"hinweis": ""
+},
+{
+"id": "en_04_1",
+"name": "Kapitel 4 – Knoten 1",
+"region": "Kapitel 4",
+"ort": "Lesesaal neben dem Geschenkeladen.",
+"hinweis": ""
+},
+{
+"id": "en_04_2",
+"name": "Kapitel 4 – Knoten 2",
+"region": "Kapitel 4",
+"ort": "Balkon bei der Leiche in der Stalker-Arena (nach dem Kampf).",
+"hinweis": ""
+},
+{
+"id": "en_04_3",
+"name": "Kapitel 4 – Knoten 3",
+"region": "Kapitel 4",
+"ort": "Verwaltungsbüro nach dem Wartungstunnel und der zuschlagenden Tür.",
+"hinweis": ""
+},
+{
+"id": "en_05_1",
+"name": "Kapitel 5 – Knoten 1",
+"region": "Kapitel 5",
+"ort": "Raum des Gravitationsmoduls neben dem Hack-Panel.",
+"hinweis": ""
+},
+{
+"id": "en_05_2",
+"name": "Kapitel 5 – Knoten 2",
+"region": "Kapitel 5",
+"ort": "Büro der Kirchenleitung mit Speicherpunkt.",
+"hinweis": ""
+},
+{
+"id": "en_06_1",
+"name": "Kapitel 6 – Knoten 1",
+"region": "Kapitel 6",
+"ort": "In einem der Schlafsäle nahe dem Start.",
+"hinweis": ""
+},
+{
+"id": "en_06_2",
+"name": "Kapitel 6 – Knoten 2",
+"region": "Kapitel 6",
+"ort": "Neben dem Speicherpunkt.",
+"hinweis": ""
+},
+{
+"id": "en_06_3",
+"name": "Kapitel 6 – Knoten 3",
+"region": "Kapitel 6",
+"ort": "In einem Spind im großen Containerraum mit den Stalkern.",
+"hinweis": ""
+},
+{
+"id": "en_06_4",
+"name": "Kapitel 6 – Knoten 4",
+"region": "Kapitel 6",
+"ort": "Nahe dem Eingang des Kinderbekleidungsladens.",
+"hinweis": ""
+},
+{
+"id": "en_06_5",
+"name": "Kapitel 6 – Knoten 5",
+"region": "Kapitel 6",
+"ort": "In der Rakete beim Karussell auf dem Spielplatz.",
+"hinweis": ""
+},
+{
+"id": "en_07_1",
+"name": "Kapitel 7 – Knoten 1",
+"region": "Kapitel 7",
+"ort": "Abgesenkter Bereich der Kapsel.",
+"hinweis": ""
+},
+{
+"id": "en_07_2",
+"name": "Kapitel 7 – Knoten 2",
+"region": "Kapitel 7",
+"ort": "Neben dem Getränkeautomaten beim Shop.",
+"hinweis": ""
+},
+{
+"id": "en_07_3",
+"name": "Kapitel 7 – Knoten 3",
+"region": "Kapitel 7",
+"ort": "Gang nahe der Werkbank.",
+"hinweis": ""
+},
+{
+"id": "en_07_4",
+"name": "Kapitel 7 – Knoten 4",
+"region": "Kapitel 7",
+"ort": "Peng-Raum hinter dem Großrechner (meist 2 Knoten).",
+"hinweis": ""
+},
+{
+"id": "en_08_1",
+"name": "Kapitel 8 – Knoten 1",
+"region": "Kapitel 8",
+"ort": "Dunkler, zerstörter Gang nach Speicherpunkt und Shop.",
+"hinweis": ""
+},
+{
+"id": "en_08_2",
+"name": "Kapitel 8 – Knoten 2",
+"region": "Kapitel 8",
+"ort": "Knotenraum: erster von zwei Knoten.",
+"hinweis": ""
+},
+{
+"id": "en_08_3",
+"name": "Kapitel 8 – Knoten 3",
+"region": "Kapitel 8",
+"ort": "Knotenraum: zweiter Knoten.",
+"hinweis": ""
+},
+{
+"id": "en_08_4",
+"name": "Kapitel 8 – Knoten 4",
+"region": "Kapitel 8",
+"ort": "Operationszentrum, wo die Marker-Halluzination stattfindet.",
+"hinweis": ""
+},
+{
+"id": "en_08_5",
+"name": "Kapitel 8 – Knoten 5",
+"region": "Kapitel 8",
+"ort": "Kontrollraum, in dem vorher Langford und Stross waren.",
+"hinweis": ""
+},
+{
+"id": "en_09_1",
+"name": "Kapitel 9 – Knoten 1",
+"region": "Kapitel 9",
+"ort": "Ausblas-Raum nach dem Parasiten-Kampf.",
+"hinweis": ""
+},
+{
+"id": "en_09_2",
+"name": "Kapitel 9 – Knoten 2",
+"region": "Kapitel 9",
+"ort": "Links beim Betreten des Stalker-Raums von der Bahn aus.",
+"hinweis": ""
+},
+{
+"id": "en_10_1",
+"name": "Kapitel 10 – Knoten 1",
+"region": "Kapitel 10",
+"ort": "Toilette nahe der Flug-Lounge.",
+"hinweis": ""
+},
+{
+"id": "en_10_2",
+"name": "Kapitel 10 – Knoten 2",
+"region": "Kapitel 10",
+"ort": "Ende der Bahnstrecke, wo die zwei Brutes erscheinen.",
+"hinweis": ""
+},
+{
+"id": "en_10_3",
+"name": "Kapitel 10 – Knoten 3",
+"region": "Kapitel 10",
+"ort": "Ende des Gangs nach dem Dekontaminationsraum.",
+"hinweis": ""
+},
+{
+"id": "en_10_4",
+"name": "Kapitel 10 – Knoten 4",
+"region": "Kapitel 10",
+"ort": "UV-Raum im Medlab neben dem Stase-Paket.",
+"hinweis": ""
+},
+{
+"id": "en_10_5",
+"name": "Kapitel 10 – Knoten 5",
+"region": "Kapitel 10",
+"ort": "Monitorraum mit Nicoles Nachricht in Schleife.",
+"hinweis": ""
+},
+{
+"id": "en_10_6",
+"name": "Kapitel 10 – Knoten 6",
+"region": "Kapitel 10",
+"ort": "Raum neben dem Aufzug in den Stase-Buchten.",
+"hinweis": ""
+},
+{
+"id": "en_10_7",
+"name": "Kapitel 10 – Knoten 7",
+"region": "Kapitel 10",
+"ort": "Schwereloser Gang auf den Bahnschienen mit den Lurkern.",
+"hinweis": ""
+},
+{
+"id": "en_11_1",
+"name": "Kapitel 11 – Knoten 1",
+"region": "Kapitel 11",
+"ort": "Grüne Kiste auf der anderen Seite des Abgrunds.",
+"hinweis": ""
+},
+{
+"id": "en_11_2",
+"name": "Kapitel 11 – Knoten 2",
+"region": "Kapitel 11",
+"ort": "Nahe dem Ausgang der Bergbauplattform zum Lager.",
+"hinweis": ""
+},
+{
+"id": "en_11_3",
+"name": "Kapitel 11 – Knoten 3",
+"region": "Kapitel 11",
+"ort": "Rand der schwerelosen Zone.",
+"hinweis": ""
+},
+{
+"id": "en_11_4",
+"name": "Kapitel 11 – Knoten 4",
+"region": "Kapitel 11",
+"ort": "Obere Bergbauplattform nach der schwerelosen Zone.",
+"hinweis": ""
+},
+{
+"id": "en_11_5",
+"name": "Kapitel 11 – Knoten 5",
+"region": "Kapitel 11",
+"ort": "Gegenüber am großen Aufzug, vor dem Aufstieg.",
+"hinweis": ""
+},
+{
+"id": "en_12_1",
+"name": "Kapitel 12 – Knoten 1",
+"region": "Kapitel 12",
+"ort": "Hinter dem stehenden Bohrer, bevor du einsteigst.",
+"hinweis": ""
+},
+{
+"id": "en_13_1",
+"name": "Kapitel 13 – Knoten 1",
+"region": "Kapitel 13",
+"ort": "Oberer Gang vor der Tür zu Ellie.",
+"hinweis": ""
+},
+{
+"id": "en_13_2",
+"name": "Kapitel 13 – Knoten 2",
+"region": "Kapitel 13",
+"ort": "Zerstörter Gang nahe der Absturzstelle.",
+"hinweis": ""
+},
+{
+"id": "en_13_3",
+"name": "Kapitel 13 – Knoten 3",
+"region": "Kapitel 13",
+"ort": "Stalker-Raum mit der Batterie an der Decke.",
+"hinweis": ""
+},
+{
+"id": "en_13_4",
+"name": "Kapitel 13 – Knoten 4",
+"region": "Kapitel 13",
+"ort": "Laborabteil in der Laserzentrifuge.",
+"hinweis": ""
+},
+{
+"id": "en_14_1",
+"name": "Kapitel 14 – Knoten 1",
+"region": "Kapitel 14",
+"ort": "Direkt nach der gehackten Tür rechts.",
+"hinweis": ""
+},
+{
+"id": "en_14_2",
+"name": "Kapitel 14 – Knoten 2",
+"region": "Kapitel 14",
+"ort": "Hinterer Gang, der ein Sicherheits-RIG zum Öffnen braucht.",
+"hinweis": ""
+},
+{
+"id": "en_14_3",
+"name": "Kapitel 14 – Knoten 3",
+"region": "Kapitel 14",
+"ort": "Neben der verschlossenen Tür im dritten Gang (erster von zwei).",
+"hinweis": ""
+},
+{
+"id": "en_14_4",
+"name": "Kapitel 14 – Knoten 4",
+"region": "Kapitel 14",
+"ort": "Dieselbe Stelle (zweiter Knoten).",
+"hinweis": ""
+},
+{
+"id": "en_14_5",
+"name": "Kapitel 14 – Knoten 5",
+"region": "Kapitel 14",
+"ort": "Raum nach dem Knotenschloss in der Strahlungsisolation.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "schaltplaene",
+"name": "Schaltpläne",
+"kurz": "S",
+"farbe": "#ffb347",
+"trophaee": "Der Mechaniker",
+"quelle": "powerpyx.com / criticalhits.com.br",
+"beschreibung": "25 Schaltpläne – 10 einlösen reicht.",
+"eintraege": [
+{
+"id": "sp_01",
+"name": "Kapitel 1 – Elite-Ingenieursanzug",
+"region": "Kapitel 1",
+"ort": "Nur im Neuen Spiel+.",
+"hinweis": ""
+},
+{
+"id": "sp_02",
+"name": "Kapitel 2 – Energieknoten",
+"region": "Kapitel 2",
+"ort": "Im Knotenraum am Gang mit dem ersten Speicherpunkt.",
+"hinweis": ""
+},
+{
+"id": "sp_03",
+"name": "Kapitel 2 – Stase-Paket",
+"region": "Kapitel 2",
+"ort": "Auf der leeren Bahnplattform.",
+"hinweis": ""
+},
+{
+"id": "sp_04",
+"name": "Kapitel 3 – Impulsgewehr",
+"region": "Kapitel 3",
+"ort": "Im Regal des Lagerraums.",
+"hinweis": ""
+},
+{
+"id": "sp_05",
+"name": "Kapitel 3 – Harpunen-Speere",
+"region": "Kapitel 3",
+"ort": "Neben dem Sofa am Aussichtsfenster des Platzes.",
+"hinweis": ""
+},
+{
+"id": "sp_06",
+"name": "Kapitel 4 – Sicherheitsanzug",
+"region": "Kapitel 4",
+"ort": "Im Lagerraum neben der Luke.",
+"hinweis": ""
+},
+{
+"id": "sp_07",
+"name": "Kapitel 5 – Ripper",
+"region": "Kapitel 5",
+"ort": "Am Rand des Gravitationsgenerator-Raums, unteres Stockwerk.",
+"hinweis": ""
+},
+{
+"id": "sp_08",
+"name": "Kapitel 5 – Mittleres Medipack",
+"region": "Kapitel 5",
+"ort": "Wo im Shunt die Schwerkraft wieder eingeschaltet wird.",
+"hinweis": ""
+},
+{
+"id": "sp_09",
+"name": "Kapitel 5 – Strahlenkanonen-Munition",
+"region": "Kapitel 5",
+"ort": "Im Lagerraum hinter einer Unitologen-Statue.",
+"hinweis": ""
+},
+{
+"id": "sp_10",
+"name": "Kapitel 5 – Detonator",
+"region": "Kapitel 5",
+"ort": "Im Raum mit dem Speicherpunkt.",
+"hinweis": ""
+},
+{
+"id": "sp_11",
+"name": "Kapitel 6 – Suchergewehr",
+"region": "Kapitel 6",
+"ort": "Auf dem Balkon gegenüber der Wäscherei.",
+"hinweis": ""
+},
+{
+"id": "sp_12",
+"name": "Kapitel 6 – Impulsgewehr-Munition",
+"region": "Kapitel 6",
+"ort": "Nahe der Lightspeed-Boy-Statue.",
+"hinweis": ""
+},
+{
+"id": "sp_13",
+"name": "Kapitel 6 – Flammenwerfer",
+"region": "Kapitel 6",
+"ort": "Im letzten Klassenzimmer vor dem Spielplatz.",
+"hinweis": ""
+},
+{
+"id": "sp_14",
+"name": "Kapitel 6 – Elite-Vintage-Anzug",
+"region": "Kapitel 6",
+"ort": "Neben der Raumanzug-Statue – nur im Neuen Spiel+.",
+"hinweis": ""
+},
+{
+"id": "sp_15",
+"name": "Kapitel 7 – Ripper-Klingen",
+"region": "Kapitel 7",
+"ort": "Am Rand des abgesenkten Kapselbereichs.",
+"hinweis": ""
+},
+{
+"id": "sp_16",
+"name": "Kapitel 7 – Energiekanone",
+"region": "Kapitel 7",
+"ort": "In einem Schrank am oberen Ende des Kapsel-Aufstiegs.",
+"hinweis": ""
+},
+{
+"id": "sp_17",
+"name": "Kapitel 7 – Laserkanone",
+"region": "Kapitel 7",
+"ort": "Hinter einer Knotentür (Energieknoten nötig).",
+"hinweis": ""
+},
+{
+"id": "sp_18",
+"name": "Kapitel 8 – Vintage-Anzug",
+"region": "Kapitel 8",
+"ort": "Im Knotenraum.",
+"hinweis": ""
+},
+{
+"id": "sp_19",
+"name": "Kapitel 8 – Detonator-Minen",
+"region": "Kapitel 8",
+"ort": "Im Raum mit der Werkbank.",
+"hinweis": ""
+},
+{
+"id": "sp_20",
+"name": "Kapitel 8 – Großes Medipack",
+"region": "Kapitel 8",
+"ort": "Im Speicherraum am Kapitelende.",
+"hinweis": ""
+},
+{
+"id": "sp_21",
+"name": "Kapitel 9 – Flammenwerfer-Treibstoff",
+"region": "Kapitel 9",
+"ort": "Im Ausblas-Raum nach dem Parasiten-Kampf.",
+"hinweis": ""
+},
+{
+"id": "sp_22",
+"name": "Kapitel 9 – Suchergewehr-Munition",
+"region": "Kapitel 9",
+"ort": "Hinter dem Guardian am Ausgang.",
+"hinweis": ""
+},
+{
+"id": "sp_23",
+"name": "Kapitel 10 – Energiekanonen-Energie",
+"region": "Kapitel 10",
+"ort": "In der Zentrifuge (schwerelos).",
+"hinweis": ""
+},
+{
+"id": "sp_24",
+"name": "Kapitel 11 – Laserkanonen-Energie",
+"region": "Kapitel 11",
+"ort": "Am Fuß der Luftröhre zu den Minen.",
+"hinweis": ""
+},
+{
+"id": "sp_25",
+"name": "Kapitel 11 – Erweiterter Anzug",
+"region": "Kapitel 11",
+"ort": "Im Knotenraum – Trophäe „Sieht toll aus“.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "knotenraeume",
+"name": "Knotenräume",
+"kurz": "▣",
+"farbe": "#9ad0e0",
+"trophaee": null,
+"quelle": "criticalhits.com.br",
+"beschreibung": "Kosten einen Knoten – enthalten oft Logs, Knoten, Halbleiter oder Schaltpläne.",
+"eintraege": [
+{
+"id": "kr_01",
+"name": "Kapitel 2",
+"region": "Kapitel 2",
+"ort": "Gang mit dem ersten Speicherpunkt",
+"hinweis": ""
+},
+{
+"id": "kr_02",
+"name": "Kapitel 3",
+"region": "Kapitel 3",
+"ort": "Nach dem schwerelosen Müllzugang, nahe der Batterie",
+"hinweis": ""
+},
+{
+"id": "kr_03",
+"name": "Kapitel 6",
+"region": "Kapitel 6",
+"ort": "Gang voller Zysten",
+"hinweis": ""
+},
+{
+"id": "kr_04",
+"name": "Kapitel 6",
+"region": "Kapitel 6",
+"ort": "Ende desselben Gangs, nahe der Werkbank",
+"hinweis": ""
+},
+{
+"id": "kr_05",
+"name": "Kapitel 7",
+"region": "Kapitel 7",
+"ort": "Balkon über dem Raum von Wachmann Phillips, vor dem Luftschacht",
+"hinweis": ""
+},
+{
+"id": "kr_06",
+"name": "Kapitel 8",
+"region": "Kapitel 8",
+"ort": "Erste Hälfte des Operationszentrums, hinter dem zerstörten Gang",
+"hinweis": ""
+},
+{
+"id": "kr_07",
+"name": "Kapitel 10",
+"region": "Kapitel 10",
+"ort": "Stase-Buchten im Medlab, neben der Werkbank",
+"hinweis": ""
+},
+{
+"id": "kr_08",
+"name": "Kapitel 11",
+"region": "Kapitel 11",
+"ort": "Raum nach der oberen Bergbauplattform, vor dem Treffen mit Stross",
+"hinweis": ""
+},
+{
+"id": "kr_09",
+"name": "Kapitel 13",
+"region": "Kapitel 13",
+"ort": "Werkbank im Regierungssektor (löst einen Kampf aus)",
+"hinweis": ""
+},
+{
+"id": "kr_10",
+"name": "Kapitel 14",
+"region": "Kapitel 14",
+"ort": "Raum nach der schwerelosen Zone – Endlos-Glitch!",
+"hinweis": ""
+}
+]
+},
+{
+"id": "halbleiter",
+"name": "Halbleiter",
+"kurz": "◆",
+"farbe": "#e0c04f",
+"trophaee": "Der Elektriker",
+"quelle": "criticalhits.com.br / powerpyx.com",
+"beschreibung": "Bekannte feste Fundorte; weitere liegen in Knotenräumen.",
+"eintraege": [
+{
+"id": "hl_1",
+"name": "Kapitel 1",
+"region": "Kapitel 1",
+"ort": "Nach dem Brute-Kampf (im Shop verkaufen).",
+"hinweis": ""
+},
+{
+"id": "hl_2",
+"name": "Kapitel 8",
+"region": "Kapitel 8",
+"ort": "Auf der Kurve des Laufstegs zum Ladebereich – nach oben und hinter dich schauen.",
+"hinweis": ""
+},
+{
+"id": "hl_3",
+"name": "Kapitel 9",
+"region": "Kapitel 9",
+"ort": "Im Schacht des Ausblas-Raums.",
+"hinweis": ""
+},
+{
+"id": "hl_4",
+"name": "Kapitel 9",
+"region": "Kapitel 9",
+"ort": "Hinter dem Guardian am Ausgang (mit Stase und Explosivem).",
+"hinweis": ""
+},
+{
+"id": "hl_5",
+"name": "Kapitel 14",
+"region": "Kapitel 14",
+"ort": "Belohnung für den Lobber in der schwerelosen Zone – nur wenn du kämpfst.",
+"hinweis": ""
+},
+{
+"id": "hl_6",
+"name": "Kapitel 14",
+"region": "Kapitel 14",
+"ort": "Endlos-Glitch: Knotenraum vor dem letzten Speicherpunkt öffnen, speichern, beenden, laden – Knoten und Halbleiter erscheinen neu.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "logs",
+"name": "Logs je Kapitel",
+"kurz": "L",
+"typ": "zaehler",
+"farbe": "#7fe08a",
+"trophaee": "Der Bibliothekar",
+"quelle": "powerpyx.com",
+"beschreibung": "47 aufhebbare Logs; Gespräche zählen zusätzlich bis 100.",
+"eintraege": [
+{
+"id": "lg_01",
+"name": "Kapitel 1",
+"ziel": 5,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_02",
+"name": "Kapitel 2",
+"ziel": 3,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_03",
+"name": "Kapitel 3",
+"ziel": 4,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_04",
+"name": "Kapitel 4",
+"ziel": 4,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_05",
+"name": "Kapitel 5",
+"ziel": 2,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_06",
+"name": "Kapitel 6",
+"ziel": 3,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_07",
+"name": "Kapitel 7",
+"ziel": 3,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_08",
+"name": "Kapitel 8",
+"ziel": 2,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_09",
+"name": "Kapitel 9",
+"ziel": 3,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_10",
+"name": "Kapitel 10",
+"ziel": 5,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_11",
+"name": "Kapitel 11",
+"ziel": 3,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_13",
+"name": "Kapitel 13",
+"ziel": 7,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_14",
+"name": "Kapitel 14",
+"ziel": 2,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+},
+{
+"id": "lg_15",
+"name": "Kapitel 15",
+"ziel": 1,
+"ort": "Aufhebbare Logs",
+"hinweis": ""
+}
+]
+},
+{
+"id": "verpassbar",
+"name": "Verpassbares",
+"kurz": "!",
+"farbe": "#ff5c5c",
+"trophaee": null,
+"quelle": "trophies.de",
+"beschreibung": "Stellen, die nur einmal vorkommen.",
+"eintraege": [
+{
+"id": "vp_1",
+"name": "Lightspeed-Boy-Statue",
+"ort": "Kapitel 3 (oder 6)",
+"hinweis": "Trophäe: Junge von Milo"
+},
+{
+"id": "vp_2",
+"name": "Peng-Schatz",
+"ort": "Kapitel 7",
+"hinweis": "Trophäe: Sammle Peng ein"
+},
+{
+"id": "vp_3",
+"name": "Tripods im Aufzug",
+"ort": "Kapitel 7",
+"hinweis": "Trophäe: Action im Aufzug"
+},
+{
+"id": "vp_4",
+"name": "Erweiterter Anzug (Schaltplan)",
+"ort": "Kapitel 11, Knotenraum",
+"hinweis": "Trophäe: Sieht toll aus"
+},
+{
+"id": "vp_5",
+"name": "100 Logs",
+"ort": "ein Durchgang",
+"hinweis": "Trophäe: Der Bibliothekar"
+},
+{
+"id": "vp_6",
+"name": "Severed: Häcksler",
+"ort": "Kapitel 1",
+"hinweis": "Trophäe: Fleischwolf"
+},
+{
+"id": "vp_7",
+"name": "Severed: Steinbruch-Plattform",
+"ort": "Kapitel 1",
+"hinweis": "Trophäe: Der Größte"
+},
+{
+"id": "vp_8",
+"name": "Severed: Shuttle in 30 s",
+"ort": "Ende Kapitel 1",
+"hinweis": "Trophäe: Schiffsgestalt"
+},
+{
+"id": "vp_9",
+"name": "Severed: 16 Kills am Tor",
+"ort": "Kapitel 2",
+"hinweis": "Trophäe: Rache für Alamo"
+},
+{
+"id": "vp_10",
+"name": "Severed: Peng",
+"ort": "Kapitel 2",
+"hinweis": "Trophäe: Peng mich nochmal"
+}
+]
+},
+{
+"id": "waffen",
+"name": "Ein Kill je Waffe",
+"kurz": "W",
+"farbe": "#c0c8d0",
+"trophaee": "Alleskönner",
+"quelle": "trophies.de",
+"beschreibung": "Mit jeder der zehn Waffen einen Necromorph töten.",
+"eintraege": [
+{
+"id": "wf_1",
+"name": "Plasmacutter",
+"ort": "1 Kill",
+"hinweis": ""
+},
+{
+"id": "wf_2",
+"name": "Strahlenkanone",
+"ort": "1 Kill",
+"hinweis": ""
+},
+{
+"id": "wf_3",
+"name": "Impulsgewehr",
+"ort": "1 Kill",
+"hinweis": ""
+},
+{
+"id": "wf_4",
+"name": "Harpunengewehr",
+"ort": "1 Kill",
+"hinweis": ""
+},
+{
+"id": "wf_5",
+"name": "Flammenwerfer",
+"ort": "1 Kill",
+"hinweis": ""
+},
+{
+"id": "wf_6",
+"name": "Suchergewehr",
+"ort": "1 Kill",
+"hinweis": ""
+},
+{
+"id": "wf_7",
+"name": "Detonator",
+"ort": "1 Kill",
+"hinweis": ""
+},
+{
+"id": "wf_8",
+"name": "Energiekanone",
+"ort": "1 Kill",
+"hinweis": ""
+},
+{
+"id": "wf_9",
+"name": "Laserkanone",
+"ort": "1 Kill",
+"hinweis": ""
+},
+{
+"id": "wf_10",
+"name": "Ripper",
+"ort": "1 Kill",
+"hinweis": ""
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Zähler",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#95a5a6",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Laufen im Neuen Spiel+ weiter.",
+"eintraege": [
+{
+"id": "z_glied",
+"name": "Abgetrennte Gliedmaßen",
+"ziel": 2500,
+"ort": "Schieß auf die Gliedmaßen! · Epische Verstümmelung",
+"hinweis": ""
+},
+{
+"id": "z_logs",
+"name": "Logs (ein Durchgang)",
+"ziel": 100,
+"ort": "Der Bibliothekar",
+"hinweis": ""
+},
+{
+"id": "z_schema",
+"name": "Eingelöste Schaltpläne",
+"ziel": 10,
+"ort": "Der Mechaniker",
+"hinweis": ""
+},
+{
+"id": "z_halb",
+"name": "Halbleiter",
+"ziel": 10,
+"ort": "Der Elektriker",
+"hinweis": ""
+},
+{
+"id": "z_cont",
+"name": "Zertretene Container",
+"ziel": 10,
+"ort": "Trampeltier",
+"hinweis": ""
+},
+{
+"id": "z_all",
+"name": "Ins All gesaugt",
+"ziel": 20,
+"ort": "Staubsauger",
+"hinweis": ""
+},
+{
+"id": "z_kriech",
+"name": "Kriechende Gegner zertreten",
+"ziel": 25,
+"ort": "… Und unten bleiben!",
+"hinweis": ""
+},
+{
+"id": "z_kinese",
+"name": "Kinese-Kills",
+"ziel": 30,
+"ort": "Schnelldenker",
+"hinweis": ""
+},
+{
+"id": "z_crawler",
+"name": "Crawler ohne Explosion",
+"ziel": 30,
+"ort": "Die Nanny",
+"hinweis": ""
+},
+{
+"id": "z_stase",
+"name": "Kills in Stase",
+"ziel": 50,
+"ort": "Eingefroren in der Zeit",
+"hinweis": ""
+},
+{
+"id": "z_heal",
+"name": "Schnelle Heilung",
+"ziel": 10,
+"ort": "Erste Hilfe",
+"hinweis": ""
+},
+{
+"id": "z_minen",
+"name": "Detonator-Kills",
+"ziel": 20,
+"ort": "Das ist eine Falle!",
+"hinweis": ""
+},
+{
+"id": "z_flamme",
+"name": "Flammenwerfer-Kills",
+"ziel": 50,
+"ort": "Flambierte Nekros",
+"hinweis": ""
+}
+]
+}
+]
+}

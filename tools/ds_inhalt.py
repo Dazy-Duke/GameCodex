@@ -48,7 +48,7 @@ T = [
     ('Lieblingskunde', 'bronze', 'Gib 200.000 Credits im Shop aus.', 'Keine.', 'Über die Durchgänge verteilt. Leiterplatinen bringen viel Geld beim Verkauf.', 'Ausrüstung', False),
     ('Geschichtenerzähler', 'bronze', 'Sammle 75 Logs.', 'Keine.', LOGS, 'Sammeln', False),
     ('Legendenerzähler', 'silber', 'Sammle 150 Logs.', 'Ein Durchgang.', LOGS + ' Wenig Spielraum – nichts auslassen.', 'Sammeln', True),
-    ('Es gibt immer Peng!', 'bronze', 'Finde den Peng-Schatz.', 'Kapitel 11, Kinese.', 'Der Schatz ist schon in Kapitel 1 in der Andockbucht zu sehen, erreichbar aber erst in Kapitel 11 mit Kinese.', 'Sammeln', True),
+    ('Es gibt immer Peng!', 'bronze', 'Finde den Peng-Schatz.', 'Kapitel 11, Kinese.', 'Schon in Kapitel 1 im Hangar zu sehen, erreichbar erst in Kapitel 11: am Boden zwischen den beiden großen Laufwegen der Hangarbucht – mit Kinese heranziehen (Wert 30.000 Credits).', 'Sammeln', True),
     ('Z-Baller', 'bronze', 'Schaffe Level 6 im Zero-G-Basketball.', 'Kapitel 10.',
      'Minispiel an der ersten Plattform starten, auf die letzte stellen. Ball mit Kinese (L1 + Kreis) fangen und mit L1 + R1 in die bunten Löcher schießen. Pro Runde mindestens 15 Punkte, danach die Zeit ablaufen lassen. '
      'Alle sechs Level. Belohnung: ein Energieknoten im Spind des Vorraums.', 'Minispiele', True),

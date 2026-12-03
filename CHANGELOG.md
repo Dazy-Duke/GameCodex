@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.24.0 – 03.12.2026
+- Neues Spiel: Dead Space 2 (PS3, Xbox 360, PC) – Infoseite im Sprawl-Design (Eisblau/Rot, Orbitron).
+- Platin-Leitfaden auf Deutsch (trophies.de, ergänzt um Tipps von powerpyx.com): Roadmap Fanatiker → Hardcore (3 Speicherungen) → NG+, alle 51 Hauptspiel- plus 8 Severed-Trophäen mit Voraussetzungen und Tipps.
+- Platin-Checkliste: 53 Energieknoten, 25 Schaltpläne mit Fundort, 10 Knotenräume, Halbleiter inkl. Endlos-Glitch (Kapitel 14), Logs je Kapitel, Verpassbares, Kill je Waffe und 13 Zähler.
+- Dead Space: genauerer Fundort des Peng-Schatzes (Dead-Space-Wiki).
+
 ## 1.23.0 – 03.12.2026
 - Neues Spiel: Dead Space (2008; PS3, Xbox 360, PC) – Infoseite im Ishimura-Design (Holo-Blau/Orange, Schrift Orbitron, OFL).
 - Platin-Leitfaden auf Deutsch nach trophies.de: Roadmap über drei Durchgänge (Neues Spiel+ auf gleicher Schwierigkeit, dann Unmöglich nur mit Plasmacutter), alle 49 Trophäen mit Voraussetzungen und Tipps inkl. Cheat-Codes für Energieknoten.
