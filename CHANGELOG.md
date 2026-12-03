@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.24.1 – 03.12.2026
+- Dead Space 2: Doppel-Platin – die internationale und die deutsche PS3-Version stehen als zwei eigene Platin-Versionen auf der Infoseite (DLC „Severed“ nur international).
+
 ## 1.24.0 – 03.12.2026
 - Neues Spiel: Dead Space 2 (PS3, Xbox 360, PC) – Infoseite im Sprawl-Design (Eisblau/Rot, Orbitron).
 - Platin-Leitfaden auf Deutsch (trophies.de, ergänzt um Tipps von powerpyx.com): Roadmap Fanatiker → Hardcore (3 Speicherungen) → NG+, alle 51 Hauptspiel- plus 8 Severed-Trophäen mit Voraussetzungen und Tipps.

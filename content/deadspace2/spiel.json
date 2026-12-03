@@ -19,18 +19,18 @@
    "1 Platin · 3 Gold · 4 Silber · 43 Bronze"
   ],
   [
+   "Platin",
+   2,
+   "INT + DE möglich"
+  ],
+  [
    "DLC-Trophäen",
    8,
-   "Severed"
+   "Severed (INT)"
   ],
   [
    "Kapitel",
    15
-  ],
-  [
-   "Energieknoten",
-   53,
-   "frei liegend"
   ],
   [
    "Schaltpläne",
@@ -38,7 +38,7 @@
    "10 für Trophäe"
   ]
  ],
- "hinweis": "„Fanatiker“ und „Hardcore“ sind zwei getrennte Trophäen – Hardcore schaltet Fanatiker NICHT mit frei. Auf Hardcore darfst du nur dreimal speichern.",
+ "hinweis": "Doppel-Platin über die internationale und die deutsche PS3-Version möglich. „Fanatiker“ und „Hardcore“ sind zwei getrennte Trophäen – Hardcore schaltet Fanatiker NICHT mit frei. Auf Hardcore darfst du nur dreimal speichern.",
  "cover": {
   "steam_appid": 47780,
   "igdb_suche": "Dead Space 2"
@@ -47,8 +47,14 @@
  "versionen": [
   {
    "id": "ps3",
-   "name": "PS3",
-   "info": "51 Trophäen inkl. Platin + 8 DLC",
+   "name": "PS3 (international)",
+   "info": "51 Trophäen inkl. Platin + 8 DLC (Severed)",
+   "art": "platin"
+  },
+  {
+   "id": "ps3de",
+   "name": "PS3 (deutsche Version)",
+   "info": "Eigene Trophäenliste – 51 Trophäen inkl. Platin, kein DLC",
    "art": "platin"
   },
   {
