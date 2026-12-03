@@ -26,7 +26,7 @@ spiel = {
     'id': 'skyrim', 'titel': 'The Elder Scrolls V: Skyrim', 'kurztitel': 'Skyrim', 'theme': 'skyrim',
     'genre': 'Open-World-Rollenspiel', 'entwickler': 'Bethesda Game Studios · Bethesda Softworks',
     'release': 'Erschienen am 11.11.2011 · Special Edition 2016 · Anniversary Edition 2021',
-    'plattformen': ['PS3', 'PS4', 'PS5', 'Xbox 360', 'Xbox One', 'Xbox Series X|S', 'PC', 'Switch'],
+    'plattformen': ['PS3', 'PS4', 'PS5', 'Xbox 360', 'Xbox One', 'Xbox Series X|S'],
     'dlc': ['Dawnguard', 'Hearthfire', 'Dragonborn'],
     'beschreibung': 'Himmelsrand steht am Rand eines Bürgerkriegs – und die Drachen kehren zurück. Als Drachenblut verschlingst du ihre Seelen, lernst die Schreie der Stimme und stellst dich Alduin, dem Weltenfresser. Dazwischen warten Gefährten, Akademie, Diebesgilde, Dunkle Bruderschaft, Daedra-Fürsten und über 300 Orte. Die Erweiterungen bringen Vampire (Dawnguard), Hausbau (Hearthfire) und die Insel Solstheim (Dragonborn).',
     'kennzahlen_liste': [

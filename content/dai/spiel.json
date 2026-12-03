@@ -10,8 +10,7 @@
   "PS4",
   "PS3",
   "Xbox One",
-  "Xbox 360",
-  "PC"
+  "Xbox 360"
  ],
  "beschreibung": "Ein Riss am Himmel spuckt Dämonen nach Thedas. Als Herold Andrastes gründest du die Inquisition neu, schließt Risse, sammelst Verbündete und stellst dich Corypheus.",
  "kennzahlen_liste": [
@@ -64,12 +63,6 @@
    "id": "xone",
    "name": "Xbox One",
    "info": "Erfolge",
-   "art": "erfolge"
-  },
-  {
-   "id": "pc",
-   "name": "PC",
-   "info": "Erfolge (Steam/EA)",
    "art": "erfolge"
   }
  ],

@@ -232,7 +232,7 @@ json.dump({'spiel': 'fallout3', 'kategorien': LOES}, open(OUT / 'loesung.json', 
 SPIEL = {
     'id': 'fallout3', 'titel': 'Fallout 3', 'kurztitel': 'Fallout 3', 'theme': 'fallout3',
     'genre': 'Rollenspiel (Open World, Endzeit)', 'entwickler': 'Bethesda Game Studios',
-    'release': '28./30.10.2008 · Game of the Year Edition 2009', 'plattformen': ['PS3', 'Xbox 360', 'PC', 'Xbox One/Series (Abwärtskompatibilität)'],
+    'release': '28./30.10.2008 · Game of the Year Edition 2009', 'plattformen': ['PS3', 'Xbox 360', 'Xbox One/Series (Abwärtskompatibilität)'],
     'dlc': ['Operation Anchorage', 'The Pitt', 'Broken Steel', 'Point Lookout', 'Mothership Zeta'],
     'beschreibung': '2277, zweihundert Jahre nach dem Atomkrieg: Dein Vater verlässt Vault 101 – und du folgst ihm hinaus ins Ödland der Hauptstadt. Zwischen Supermutanten, Raidern, Ghulen und der Stählernen Bruderschaft suchst du ihn und stößt auf Projekt Purity, das sauberes Wasser für alle verspricht. Karma, Entscheidungen und fünf Erweiterungen von Alaska bis ins All.',
     'kennzahlen_liste': [['Trophäen', len(haupt), f"{z['platin']} Platin · {z['gold']} Gold · {z['silber']} Silber · {z['bronze']} Bronze"],
@@ -241,8 +241,7 @@ SPIEL = {
     'hinweis': 'Viele Quest- und alle Karma-Trophäen sind verpassbar: Vor jedem Karma-Aufstieg (Stufe 8, 14, 20, 30) speichern. Den Medizin-Wackelkopf in Vault 101 vor der Flucht mitnehmen. Zwei Trophäen sind fehleranfällig (Wissenschaftliche Anstrengungen, Der Nuka Cola-Wettbewerb) – vorher manuell speichern.',
     'cover': {'steam_appid': 22370, 'igdb_suche': 'Fallout 3'}, 'igdb_suche': 'Fallout 3',
     'versionen': [{'id': 'ps3', 'name': 'PS3', 'info': f'Eigene Trophäenliste · {len(haupt)} Trophäen inkl. Platin + {len(TR) - len(haupt)} DLC', 'art': 'platin'},
-                  {'id': 'x360', 'name': 'Xbox 360 / One / Series', 'info': 'Erfolge · 1000 G + DLC (abwärtskompatibel)', 'art': 'erfolge', 'gamerscore': 1000},
-                  {'id': 'pc', 'name': 'PC (Steam/GOG)', 'info': 'Steam-Erfolge', 'art': 'erfolge'}],
+                  {'id': 'x360', 'name': 'Xbox 360 / One / Series', 'info': 'Erfolge · 1000 G + DLC (abwärtskompatibel)', 'art': 'erfolge', 'gamerscore': 1000}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Trophäenleitfaden', 'kicker': 'Leitfaden', 'text': f'Alle {len(TR)} Trophäen (Hauptspiel und fünf DLC) mit Roadmap und Tipps – Fortschritt automatisch aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Sammelobjekte', 'kicker': 'Checkliste', 'text': 'Wackelköpfe, Nuka-Cola Quantum, Fertigkeitsbücher, Spezialwaffen, seltene Gegenstände, Aufnahmen der Entführten und Zähler für die Trophäen.', 'url': 'sammeln.html'},

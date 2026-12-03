@@ -185,14 +185,13 @@ json.dump({'spiel': 'deadspace2', 'kategorien': KAT}, open(OUT / 'sammeln.json',
 nk = sum(len(l) for l in KNOTEN.values())
 SPIEL = {
     'id': 'deadspace2', 'titel': 'Dead Space 2', 'kurztitel': 'Dead Space 2', 'theme': 'deadspace2', 'genre': 'Survival-Horror (Third Person)',
-    'entwickler': 'Visceral Games · Publisher Electronic Arts', 'release': '2011', 'plattformen': ['PS3', 'Xbox 360', 'PC'],
+    'entwickler': 'Visceral Games · Publisher Electronic Arts', 'release': '2011', 'plattformen': ['PS3', 'Xbox 360'],
     'beschreibung': 'Drei Jahre nach der Ishimura erwacht Isaac Clarke auf der Raumstation „Sprawl“ auf Titan – mitten in einem neuen Necromorph-Ausbruch und verfolgt von Visionen von Nicole und dem Marker.',
     'kennzahlen_liste': [['Trophäen', 51, '1 Platin · 3 Gold · 4 Silber · 43 Bronze'], ['Platin', 2, 'INT + DE möglich'], ['DLC-Trophäen', 8, 'Severed (INT)'], ['Kapitel', 15], ['Schaltpläne', 25, '10 für Trophäe']],
     'hinweis': 'Doppel-Platin über die internationale und die deutsche PS3-Version möglich. „Fanatiker“ und „Hardcore“ sind zwei getrennte Trophäen – Hardcore schaltet Fanatiker NICHT mit frei. Auf Hardcore darfst du nur dreimal speichern.',
     'cover': {'steam_appid': 47780, 'igdb_suche': 'Dead Space 2'}, 'igdb_suche': 'Dead Space 2',
     'versionen': [{'id': 'ps3', 'name': 'PS3 (international)', 'info': '51 Trophäen inkl. Platin + 8 DLC (Severed)', 'art': 'platin'},
-                  {'id': 'ps3de', 'name': 'PS3 (deutsche Version)', 'info': 'Eigene Trophäenliste – 51 Trophäen inkl. Platin, kein DLC', 'art': 'platin'}, {'id': 'x360', 'name': 'Xbox 360', 'info': 'Erfolge', 'art': 'erfolge'},
-                  {'id': 'pc', 'name': 'PC', 'info': 'Erfolge (Steam/EA)', 'art': 'erfolge'}],
+                  {'id': 'ps3de', 'name': 'PS3 (deutsche Version)', 'info': 'Eigene Trophäenliste – 51 Trophäen inkl. Platin, kein DLC', 'art': 'platin'}, {'id': 'x360', 'name': 'Xbox 360', 'info': 'Erfolge', 'art': 'erfolge'}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Deutscher Leitfaden mit Roadmap (Fanatiker, Hardcore, NG+) und allen 51 Hauptspiel- plus 8 Severed-Trophäen samt Voraussetzungen – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': f'{nk} Energieknoten, 25 Schaltpläne, Knotenräume, Halbleiter mit Endlos-Glitch, Logs je Kapitel, Verpassbares und 13 Zähler.', 'url': 'sammeln.html'},

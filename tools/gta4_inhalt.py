@@ -270,8 +270,8 @@ json.dump({'spiel': 'gta4', 'psn_suche': 'Grand Theft Auto IV', 'forum_url': FOR
 SPIEL = {
     'id': 'gta4', 'titel': 'Grand Theft Auto IV', 'kurztitel': 'GTA IV', 'theme': 'gta4',
     'genre': 'Action-Adventure (Open World)', 'entwickler': 'Rockstar North · Rockstar Games',
-    'release': '29.04.2008 (PS3/Xbox 360) · PC 02.12.2008 · Episodes from Liberty City 2009/2010',
-    'plattformen': ['PS3', 'Xbox 360', 'PC', 'Xbox One/Series (Abwärtskompatibilität)'],
+    'release': '29.04.2008 (PS3/Xbox 360) · Episodes from Liberty City 2009/2010',
+    'plattformen': ['PS3', 'Xbox 360', 'Xbox One/Series (Abwärtskompatibilität)'],
     'dlc': ['The Lost and Damned', 'The Ballad of Gay Tony'],
     'beschreibung': 'Niko Bellic kommt aus Osteuropa nach Liberty City, um bei seinem Cousin Roman den amerikanischen Traum zu leben – und um einen alten Verrat zu rächen. Statt Villen und Sportwagen warten Schulden, Kredithaie, russische Mafia und irische Gangster. Zwischen Broker, Algonquin und Alderney entscheidet Niko am Ende zwischen Geld und Rache.',
     'kennzahlen_liste': [['Trophäen', len(TR), f"{z['platin']} Platin · {z['gold']} Gold · {z['silber']} Silber · {z['bronze']} Bronze"],
@@ -283,7 +283,6 @@ SPIEL = {
     'versionen': [
         {'id': 'ps3', 'name': 'PS3', 'info': 'Eigene Trophäenliste · 51 Trophäen inkl. Platin', 'art': 'platin'},
         {'id': 'x360', 'name': 'Xbox 360 / Xbox One / Series', 'info': 'Erfolge · 1000 G (abwärtskompatibel)', 'art': 'erfolge', 'gamerscore': 1000},
-        {'id': 'pc', 'name': 'PC (Complete Edition)', 'info': 'Steam-Erfolge', 'art': 'erfolge'},
     ],
     'bildkarten': [{'id': 'liberty_city', 'name': 'Liberty City', 'anleitung': 'Spielkarte von Liberty City mit allen Tauben, Stunt-Sprüngen, Brücken, Autodiebstählen, Zufallsbegegnungen und Möwen.'}],
     'module': [

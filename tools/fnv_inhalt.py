@@ -281,15 +281,14 @@ n = {k['id']: k['anzahl'] for k in ko}
 orte = sum(len(k['orte']) for k in kat.values())
 SPIEL = {
     'id': 'falloutnv', 'titel': 'Fallout: New Vegas', 'kurztitel': 'New Vegas', 'theme': 'falloutnv', 'genre': 'Rollenspiel (Open World, Endzeit)',
-    'entwickler': 'Obsidian Entertainment · Publisher Bethesda Softworks', 'release': '2010', 'plattformen': ['PS3', 'Xbox 360', 'PC'],
+    'entwickler': 'Obsidian Entertainment · Publisher Bethesda Softworks', 'release': '2010', 'plattformen': ['PS3', 'Xbox 360'],
     'beschreibung': 'Mojave-Ödland, 2281: Als angeschossener Kurier suchst du den Mann, der dir den Platin-Chip gestohlen hat – und entscheidest zwischen RNK, Caesars Legion, Mr. House und dir selbst über das Schicksal von New Vegas.',
     'kennzahlen_liste': [['Trophäen', 51, '1 Platin · 1 Gold · 13 Silber · 36 Bronze'], ['DLC-Trophäen', 25, '5 Erweiterungen'], ['Enden', 4, '+ Hardcore'],
                          ['Karte', orte, 'Orte & Fundorte'], ['Kodex', n['waffen'] + n['ruestung'], 'Waffen & Rüstungen']],
     'hinweis': 'Mehrere manuelle Speicherstände anlegen – das Spiel kann Spielstände löschen. Die Schadens- und Heil-Zähler zählen nur innerhalb eines Durchgangs.',
     'cover': {'steam_appid': 22380, 'igdb_suche': 'Fallout: New Vegas'}, 'igdb_suche': 'Fallout: New Vegas',
     'bildkarten': [{'id': KARTE, 'name': 'Mojave-Ödland', 'anleitung': 'Karte des Mojave-Ödlands mit Orten, Quests, Händlern, Fertigkeitsbüchern, Magazinen, Sternkronkorken und Unikaten.'}],
-    'versionen': [{'id': 'ps3', 'name': 'PS3', 'info': '51 Trophäen inkl. Platin + 25 DLC', 'art': 'platin'}, {'id': 'x360', 'name': 'Xbox 360', 'info': 'Erfolge', 'art': 'erfolge'},
-                  {'id': 'pc', 'name': 'PC', 'info': 'Erfolge (Steam)', 'art': 'erfolge'}],
+    'versionen': [{'id': 'ps3', 'name': 'PS3', 'info': '51 Trophäen inkl. Platin + 25 DLC', 'art': 'platin'}, {'id': 'x360', 'name': 'Xbox 360', 'info': 'Erfolge', 'art': 'erfolge'}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Deutscher Leitfaden mit Enden-Roadmap und allen 51 Hauptspiel- plus 25 DLC-Trophäen samt Voraussetzungen – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': 'Gefährten, Schneekugeln, 50 Sternkronkorken-Fundorte, Enden, Tops-Stars, Mod-Händler und alle Zähler inkl. DLC.', 'url': 'sammeln.html'},

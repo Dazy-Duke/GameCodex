@@ -5,11 +5,10 @@
  "theme": "lichdom",
  "genre": "Action-Rollenspiel (Ego-Perspektive, Magie)",
  "entwickler": "Xaviant · PS4/Xbox-Umsetzung Bigmoon Entertainment",
- "release": "PC 2014 · PS4/Xbox One 2016 (Maximum Games)",
+ "release": "PS4/Xbox One 2016 (Maximum Games)",
  "plattformen": [
   "PS4",
-  "Xbox One",
-  "PC"
+  "Xbox One"
  ],
  "beschreibung": "Ein Kampfmagier ohne Mana-Grenzen: Du stellst aus Siegeln, Mustern und Verstärkungen eigene Zauber her, kombinierst Feuer, Eis, Blitz, Nekromantie und mehr zu Synergien und jagst den Kultführer Shax. Nach dem Abspann wartet ein endloses New Game Plus mit Vortex-Portalen und steigender Beute.",
  "kennzahlen_liste": [
@@ -57,12 +56,6 @@
    "info": "Erfolge · 1000 G",
    "art": "erfolge",
    "gamerscore": 1000
-  },
-  {
-   "id": "pc",
-   "name": "PC (Steam/GOG)",
-   "info": "Steam-Erfolge (mehr als auf PS4)",
-   "art": "erfolge"
   }
  ],
  "module": [

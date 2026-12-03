@@ -159,7 +159,7 @@ json.dump({'spiel': 'wanted', 'kategorien': KAT}, open(OUT / 'sammeln.json', 'w'
 
 SPIEL = {
     'id': 'wanted', 'titel': 'Wanted: Weapons of Fate', 'kurztitel': 'Wanted', 'theme': 'wanted', 'genre': 'Third-Person-Shooter (Deckung, Kurvenkugeln)',
-    'entwickler': 'GRIN · Publisher Warner Bros. Interactive', 'release': '2009', 'plattformen': ['PS3', 'Xbox 360', 'PC'],
+    'entwickler': 'GRIN · Publisher Warner Bros. Interactive', 'release': '2009', 'plattformen': ['PS3', 'Xbox 360'],
     'beschreibung': 'Die Fortsetzung zum Kinofilm „Wanted“: Wesley Gibson jagt in neun Akten die Bruderschaft der Killer – mit gekrümmten Kugeln, explosiven Schüssen, '
                     'Deckungssprüngen in Zeitlupe und Rückblenden mit seinem Vater Cross.',
     'kennzahlen_liste': [['Trophäen', len(TR), f"1 Platin · {z['gold']} Gold · {z['silber']} Silber · {z['bronze']} Bronze"], ['Akte', 9],

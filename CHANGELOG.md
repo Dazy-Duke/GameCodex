@@ -1,5 +1,8 @@
 # Änderungen
 
+## 1.24.2 – 03.12.2026
+- PC-Versionen bei allen Spielen entfernt – Infoseiten zeigen nur noch PlayStation- und Xbox-Versionen (auch Plattformliste und Erscheinungsdaten). Die Inhalts-Generatoren erzeugen keine PC-Versionen mehr.
+
 ## 1.24.1 – 03.12.2026
 - Dead Space 2: Doppel-Platin – die internationale und die deutsche PS3-Version stehen als zwei eigene Platin-Versionen auf der Infoseite (DLC „Severed“ nur international).
 

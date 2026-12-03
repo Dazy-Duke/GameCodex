@@ -11,7 +11,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 spiel = {
     'id': 'gothic_remake', 'titel': 'Gothic 1 Remake', 'kurztitel': 'Gothic Remake', 'theme': 'gothic',
     'genre': 'Action-Rollenspiel', 'entwickler': 'Alkimia Interactive · THQ Nordic', 'release': 'Erschienen am 05.06.2026',
-    'plattformen': ['PS5', 'Xbox Series X|S', 'PC'], 'dlc': [],
+    'plattformen': ['PS5', 'Xbox Series X|S'], 'dlc': [],
     'beschreibung': 'Die Neuauflage des Klassikers von 2001: Als namenloser Held wirst du in die Minenkolonie von Khorinis geworfen – gefangen unter einer magischen Barriere. Du schließt dich dem Alten Lager, dem Neuen Lager oder der Bruderschaft im Sumpf an, sammelst die Fokussteine und stellst dich dem Schläfer. Ohne Kompass und Minikarte: Karten musst du dir erst kaufen.',
     'kennzahlen_liste': [
         ['Trophäen', 41, '1 Platin · 2 Gold · 20 Silber · 18 Bronze'],

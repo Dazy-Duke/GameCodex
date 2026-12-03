@@ -152,13 +152,12 @@ json.dump({'spiel': 'deadspace', 'kategorien': KAT}, open(OUT / 'sammeln.json', 
 
 SPIEL = {
     'id': 'deadspace', 'titel': 'Dead Space', 'kurztitel': 'Dead Space', 'theme': 'deadspace', 'genre': 'Survival-Horror (Third Person)',
-    'entwickler': 'EA Redwood Shores · Publisher Electronic Arts', 'release': '2008', 'plattformen': ['PS3', 'Xbox 360', 'PC'],
+    'entwickler': 'EA Redwood Shores · Publisher Electronic Arts', 'release': '2008', 'plattformen': ['PS3', 'Xbox 360'],
     'beschreibung': 'Der Ingenieur Isaac Clarke soll das verstummte Bergbauschiff USG Ishimura reparieren – und findet ein Schiff voller Necromorphs. Gliedmaßen abtrennen ist die einzige Chance.',
     'kennzahlen_liste': [['Trophäen', 49, '1 Platin · 3 Gold · 4 Silber · 41 Bronze'], ['Kapitel', 12], ['Energieknoten', 36, '+10 fürs Durchspielen'], ['Schemata', 15, '8 für Trophäe'], ['Durchgänge', 3, 'inkl. Unmöglich']],
     'hinweis': '„Absolutes Maximum“ braucht über 150 Energieknoten – den zweiten Durchgang als Neues Spiel+ auf DERSELBEN Schwierigkeit spielen.',
     'cover': {'steam_appid': 17470, 'igdb_suche': 'Dead Space (2008)'}, 'igdb_suche': 'Dead Space',
-    'versionen': [{'id': 'ps3', 'name': 'PS3', 'info': '49 Trophäen inkl. Platin', 'art': 'platin'}, {'id': 'x360', 'name': 'Xbox 360', 'info': 'Erfolge', 'art': 'erfolge'},
-                  {'id': 'pc', 'name': 'PC', 'info': 'Erfolge (Steam/EA)', 'art': 'erfolge'}],
+    'versionen': [{'id': 'ps3', 'name': 'PS3', 'info': '49 Trophäen inkl. Platin', 'art': 'platin'}, {'id': 'x360', 'name': 'Xbox 360', 'info': 'Erfolge', 'art': 'erfolge'}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Deutscher Leitfaden mit Roadmap über drei Durchgänge und allen 49 Trophäen samt Voraussetzungen – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': '36 Energieknoten und 15 Schemata mit Fundort je Kapitel, Knotenräume, verpassbare Stellen, Waffen und 18 Zähler.', 'url': 'sammeln.html'},

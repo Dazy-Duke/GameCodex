@@ -189,14 +189,14 @@ ko = json.load(open(OUT / 'kodex' / 'index.json', encoding='utf-8'))['kategorien
 n = {k['id']: k['anzahl'] for k in ko}
 SPIEL = {
     'id': 'dai', 'titel': 'Dragon Age: Inquisition', 'kurztitel': 'Inquisition', 'theme': 'dai', 'genre': 'Action-Rollenspiel (Open World, Dark Fantasy)',
-    'entwickler': 'BioWare · Publisher Electronic Arts', 'release': '2014', 'plattformen': ['PS4', 'PS3', 'Xbox One', 'Xbox 360', 'PC'],
+    'entwickler': 'BioWare · Publisher Electronic Arts', 'release': '2014', 'plattformen': ['PS4', 'PS3', 'Xbox One', 'Xbox 360'],
     'beschreibung': 'Ein Riss am Himmel spuckt Dämonen nach Thedas. Als Herold Andrastes gründest du die Inquisition neu, schließt Risse, sammelst Verbündete und stellst dich Corypheus.',
     'kennzahlen_liste': [['Trophäen', 51, '1 Platin · 2 Gold · 6 Silber · 42 Bronze'], ['DLC-Trophäen', 19, 'Hakkon · Abstieg · Eindringling'], ['Durchgänge', 1, 'auf Alptraum'],
                          ['Verpassbar', 11, '5 verbuggt'], ['Kodex', n['ruestungen'] + n['helme'] + n['waffen'], 'Rüstungen, Helme, Waffen']],
     'hinweis': 'Nie „Auf Standard zurücksetzen“ in den Optionen drücken – das stellt den Schwierigkeitsgrad auf Normal und „Herold“/„Inquisitor“ sind für den Durchgang weg.',
     'cover': {'steam_appid': 1222690, 'igdb_suche': 'Dragon Age: Inquisition'}, 'igdb_suche': 'Dragon Age: Inquisition',
     'versionen': [{'id': 'ps4', 'name': 'PS4', 'info': '51 Trophäen inkl. Platin + 19 DLC', 'art': 'platin'}, {'id': 'ps3', 'name': 'PS3', 'info': '51 Trophäen inkl. Platin + Hakkons Fänge', 'art': 'platin'},
-                  {'id': 'xone', 'name': 'Xbox One', 'info': 'Erfolge', 'art': 'erfolge'}, {'id': 'pc', 'name': 'PC', 'info': 'Erfolge (Steam/EA)', 'art': 'erfolge'}],
+                  {'id': 'xone', 'name': 'Xbox One', 'info': 'Erfolge', 'art': 'erfolge'}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Deutscher Leitfaden mit Roadmap und allen 51 Hauptspiel- plus 19 DLC-Trophäen samt Voraussetzungen – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': 'Gefährten, Romanzen, 10 Hohe Drachen, 114 Scherben, Astrarien, Lager, Festen, Emissäre, Zähler und Wolfsstatuen.', 'url': 'sammeln.html'},

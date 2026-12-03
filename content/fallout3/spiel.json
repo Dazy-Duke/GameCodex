@@ -9,7 +9,6 @@
  "plattformen": [
   "PS3",
   "Xbox 360",
-  "PC",
   "Xbox One/Series (Abwärtskompatibilität)"
  ],
  "dlc": [
@@ -65,12 +64,6 @@
    "info": "Erfolge · 1000 G + DLC (abwärtskompatibel)",
    "art": "erfolge",
    "gamerscore": 1000
-  },
-  {
-   "id": "pc",
-   "name": "PC (Steam/GOG)",
-   "info": "Steam-Erfolge",
-   "art": "erfolge"
   }
  ],
  "module": [

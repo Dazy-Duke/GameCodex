@@ -18,7 +18,7 @@ spiel = {
     'id': 'baldurs_gate', 'titel': "Baldur's Gate: Enhanced Edition", 'kurztitel': "Baldur's Gate", 'theme': 'baldur',
     'genre': 'Rollenspiel (D&D, Echtzeit mit Pause)', 'entwickler': 'Beamdog · BioWare (Original) · Skybound Games',
     'release': 'Original 1998 · Enhanced Edition 2012 · Konsolen 15.10.2019',
-    'plattformen': ['PS4', 'Xbox One', 'Switch', 'PC'],
+    'plattformen': ['PS4', 'Xbox One'],
     'dlc': ['Siege of Dragonspear', 'Legenden der Schwertküste (enthalten)'],
     'beschreibung': 'Als Ziehkind des Magiers Gorion wächst du in der Bibliotheksfestung Kerzenburg auf – bis ein Attentat dich an die Schwertküste treibt. Eine Eisenkrise lähmt die Region, Banditen überfallen Handelszüge, und hinter allem steckt ein Geheimnis um dein eigenes Blut. Die Enhanced Edition bringt neue Begleiter (Neera, Dorn, Rasaad, Baeloth), die Erweiterung „Legenden der Schwertküste“ mit Durlags Turm und – als Fortsetzung – Siege of Dragonspear.',
     'kennzahlen_liste': [

@@ -294,7 +294,7 @@ json.dump({'kategorien': [{'id': 'unique', 'titel': 'Unique-Ausrüstung', 'anzah
 
 SPIEL = {
     'id': 'dao', 'titel': 'Dragon Age: Origins', 'kurztitel': 'Dragon Age', 'theme': 'dao', 'genre': 'Rollenspiel (taktisch, Dark Fantasy)',
-    'entwickler': 'BioWare · Publisher Electronic Arts', 'release': '2009', 'plattformen': ['PS3', 'Xbox 360', 'PC'],
+    'entwickler': 'BioWare · Publisher Electronic Arts', 'release': '2009', 'plattformen': ['PS3', 'Xbox 360'],
     'beschreibung': 'Ferelden steht vor der Verderbnis: Als einer der letzten Grauen Wächter vereinst du Menschen, Elfen und Zwerge gegen die Dunkle Brut und den Erzdämon. '
                     'Sechs Herkünfte, schwere Entscheidungen, Romanzen und viele Erweiterungen.',
     'kennzahlen_liste': [['Trophäen', 51, '1 Platin · 3 Gold · 5 Silber · 42 Bronze'], ['DLC-Trophäen', 26, '8 Erweiterungen'], ['Herkünfte', 6], ['Durchgänge', '3+', 'plus Herkünfte'],
@@ -302,8 +302,7 @@ SPIEL = {
     'hinweis': 'Viele Trophäen sind an Entscheidungen oder an einen Durchgang gebunden (Zähler, Reisender, Söldner). Die Dunkle-Brut-Zähler sind verbuggt – das Spiel immer über „Spiel beenden“ verlassen.',
     'cover': {'steam_appid': 17450, 'igdb_suche': 'Dragon Age: Origins'}, 'igdb_suche': 'Dragon Age: Origins',
     'versionen': [{'id': 'ps3', 'name': 'PS3', 'info': '51 Trophäen inkl. Platin + 26 DLC', 'art': 'platin'},
-                  {'id': 'x360', 'name': 'Xbox 360', 'info': 'Erfolge', 'art': 'erfolge'},
-                  {'id': 'pc', 'name': 'PC', 'info': 'Erfolge (Steam/EA)', 'art': 'erfolge'}],
+                  {'id': 'x360', 'name': 'Xbox 360', 'info': 'Erfolge', 'art': 'erfolge'}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Deutscher Leitfaden mit Roadmap, allen 51 Hauptspiel- und 26 DLC-Trophäen samt Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': f'Herkünfte, Gefährten, Romanzen, Entscheidungen, Reisender-Orte, Zähler, {len(geschenke)} Geschenke mit Symbol, Liebesbriefe, Orte der Macht und Rucksäcke.', 'url': 'sammeln.html'},

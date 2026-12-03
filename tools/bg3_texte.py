@@ -6,8 +6,8 @@ FORUM = 'https://www.trophies.de/forum/thema/192806-troph%C3%A4en-leitfaden-bald
 SPIEL = {
     'id': 'baldurs_gate_3', 'titel': "Baldur's Gate 3", 'kurztitel': "Baldur's Gate 3", 'theme': 'baldur3',
     'genre': 'Rollenspiel (D&D 5. Edition, rundenbasiert)', 'entwickler': 'Larian Studios',
-    'release': 'PC 03.08.2023 · PS5 06.09.2023 · Xbox Series X|S 07.12.2023',
-    'plattformen': ['PS5', 'Xbox Series X|S', 'PC', 'Mac'],
+    'release': 'PS5 06.09.2023 · Xbox Series X|S 07.12.2023',
+    'plattformen': ['PS5', 'Xbox Series X|S'],
     'dlc': ['Patch 7 (Mod-Unterstützung, böse Enden)', 'Patch 8 (12 neue Unterklassen, Fotomodus, Crossplay)'],
     'beschreibung': 'Ein Nautiloid der Gedankenschinder entführt dich und setzt dir eine Kaulquappe ins Auge – eigentlich der sichere Weg zur Zeremorphose. Doch die Verwandlung bleibt aus. Gemeinsam mit anderen Infizierten suchst du an der Schwertküste, im Unterreich, in den schattenverfluchten Landen und schließlich in Baldurs Tor nach Heilung – und stößt auf den Kult des Absoluten und drei Auserwählte toter Götter.',
     'kennzahlen_liste': [
@@ -23,7 +23,6 @@ SPIEL = {
     'versionen': [
         {'id': 'ps5', 'name': 'PS5', 'info': 'Eigene Trophäenliste · 54 Trophäen inkl. Platin', 'art': 'platin'},
         {'id': 'xsx', 'name': 'Xbox Series X|S', 'info': 'Eigene Erfolgsliste · 1000 G (dieselben Erfolge wie PS5, ohne Platin)', 'art': 'erfolge', 'gamerscore': 1000},
-        {'id': 'pc', 'name': 'PC (Steam/GOG)', 'info': 'Steam-Erfolge inkl. „Foehammer“ (Ehrenmodus)', 'art': 'erfolge'},
     ],
     'module': [
         {'id': 'trophaeen', 'titel': 'Trophäenleitfaden', 'kicker': 'Leitfaden', 'text': 'Alle 54 Trophäen mit Roadmap, verpassbaren Momenten und Tipps – Fortschritt automatisch aus deiner PSN API.', 'url': 'trophaeen.html'},

@@ -8,8 +8,7 @@
  "release": "2011",
  "plattformen": [
   "PS3",
-  "Xbox 360",
-  "PC"
+  "Xbox 360"
  ],
  "beschreibung": "Zehn Jahre in Kirkwall: Als Flüchtling vor der Verderbnis steigst du zum Champion der Stadt auf – zwischen Qunari, Templern und Magiern. Varric erzählt die Geschichte in drei Akten.",
  "kennzahlen_liste": [
@@ -55,12 +54,6 @@
    "id": "x360",
    "name": "Xbox 360",
    "info": "Erfolge",
-   "art": "erfolge"
-  },
-  {
-   "id": "pc",
-   "name": "PC",
-   "info": "Erfolge (Steam/EA)",
    "art": "erfolge"
   }
  ],

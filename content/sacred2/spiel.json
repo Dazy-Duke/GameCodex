@@ -8,8 +8,7 @@
  "release": "PS5: 11.11.2025",
  "plattformen": [
   "PS5",
-  "Xbox Series X|S",
-  "PC"
+  "Xbox Series X|S"
  ],
  "beschreibung": "Die Neuauflage des Ascaron-Klassikers: Sieben Helden – vom Tempelwächter bis zum Drachenmagier – ziehen auf Licht- oder Schattenpfad durch das riesige Ancaria, jagen Drachen, sammeln Sets und Runen und steigen bis zum Schwierigkeitsgrad Niob auf.",
  "kennzahlen_liste": [
@@ -54,12 +53,6 @@
    "info": "Erfolge · 1000 G",
    "art": "erfolge",
    "gamerscore": 1000
-  },
-  {
-   "id": "pc",
-   "name": "PC (Steam/GOG)",
-   "info": "48 Erfolge (abweichend)",
-   "art": "erfolge"
   }
  ],
  "module": [

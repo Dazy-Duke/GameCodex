@@ -12,7 +12,7 @@ spiel = {
     'id': 'baldurs_gate_2', 'titel': "Baldur's Gate II: Enhanced Edition", 'kurztitel': "Baldur's Gate II", 'theme': 'baldur',
     'genre': 'Rollenspiel (D&D, Echtzeit mit Pause)', 'entwickler': 'Beamdog · BioWare (Original) · Skybound Games',
     'release': 'Original 2000 · Thron des Bhaal 2001 · Enhanced Edition 2013 · Konsolen 15.10.2019',
-    'plattformen': ['PS4', 'Xbox One', 'Switch', 'PC'],
+    'plattformen': ['PS4', 'Xbox One'],
     'dlc': ['Schatten von Amn', 'Thron des Bhaal (enthalten)'],
     'beschreibung': 'Kurz nach den Ereignissen von Baldurs Tor erwachst du in einem Käfig: Der Magier Jon Irenicus experimentiert mit deinem göttlichen Erbe. Nach der Flucht in die Handelsmetropole Athkatla jagst du ihm hinterher – über die Insel Brynnlaw und die Zauberfeste bis ins Unterreich und nach Suldanessellar. In „Thron des Bhaal“ entscheidet sich schließlich das Schicksal aller Kinder des Bhaal.',
     'kennzahlen_liste': [

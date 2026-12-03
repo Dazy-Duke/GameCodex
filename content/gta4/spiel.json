@@ -5,11 +5,10 @@
  "theme": "gta4",
  "genre": "Action-Adventure (Open World)",
  "entwickler": "Rockstar North · Rockstar Games",
- "release": "29.04.2008 (PS3/Xbox 360) · PC 02.12.2008 · Episodes from Liberty City 2009/2010",
+ "release": "29.04.2008 (PS3/Xbox 360) · Episodes from Liberty City 2009/2010",
  "plattformen": [
   "PS3",
   "Xbox 360",
-  "PC",
   "Xbox One/Series (Abwärtskompatibilität)"
  ],
  "dlc": [
@@ -63,12 +62,6 @@
    "info": "Erfolge · 1000 G (abwärtskompatibel)",
    "art": "erfolge",
    "gamerscore": 1000
-  },
-  {
-   "id": "pc",
-   "name": "PC (Complete Edition)",
-   "info": "Steam-Erfolge",
-   "art": "erfolge"
   }
  ],
  "bildkarten": [

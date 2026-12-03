@@ -185,7 +185,7 @@ json.dump({'spiel': 'lichdom', 'kategorien': KAT}, open(OUT / 'sammeln.json', 'w
 SPIEL = {
     'id': 'lichdom', 'titel': 'Lichdom: Battlemage', 'kurztitel': 'Lichdom', 'theme': 'lichdom',
     'genre': 'Action-Rollenspiel (Ego-Perspektive, Magie)', 'entwickler': 'Xaviant · PS4/Xbox-Umsetzung Bigmoon Entertainment',
-    'release': 'PC 2014 · PS4/Xbox One 2016 (Maximum Games)', 'plattformen': ['PS4', 'Xbox One', 'PC'],
+    'release': 'PS4/Xbox One 2016 (Maximum Games)', 'plattformen': ['PS4', 'Xbox One'],
     'beschreibung': 'Ein Kampfmagier ohne Mana-Grenzen: Du stellst aus Siegeln, Mustern und Verstärkungen eigene Zauber her, kombinierst Feuer, Eis, Blitz, Nekromantie und mehr '
                     'zu Synergien und jagst den Kultführer Shax. Nach dem Abspann wartet ein endloses New Game Plus mit Vortex-Portalen und steigender Beute.',
     'kennzahlen_liste': [['Trophäen', len(TR), f"1 Platin · {z['gold']} Gold · {z['silber']} Silber · {z['bronze']} Bronze"], ['Siegel', 8, 'je auf Stufe 16'],
@@ -194,8 +194,7 @@ SPIEL = {
                'Disc-Version: zuerst Patch 1.01 installieren.',
     'cover': {'steam_appid': 261760, 'igdb_suche': 'Lichdom: Battlemage'}, 'igdb_suche': 'Lichdom: Battlemage',
     'versionen': [{'id': 'ps4', 'name': 'PS4', 'info': f'{len(TR)} Trophäen inkl. Platin', 'art': 'platin'},
-                  {'id': 'xone', 'name': 'Xbox One / Series', 'info': 'Erfolge · 1000 G', 'art': 'erfolge', 'gamerscore': 1000},
-                  {'id': 'pc', 'name': 'PC (Steam/GOG)', 'info': 'Steam-Erfolge (mehr als auf PS4)', 'art': 'erfolge'}],
+                  {'id': 'xone', 'name': 'Xbox One / Series', 'info': 'Erfolge · 1000 G', 'art': 'erfolge', 'gamerscore': 1000}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Eigener 100-%-Leitfaden auf Deutsch: Roadmap, alle 40 Trophäen mit Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': 'Bosse auf Badass, acht Siegel bis Stufe 16, NG+-Portale bis Stufe 20, Crafting und Kleinigkeiten zum Abhaken.', 'url': 'sammeln.html'},

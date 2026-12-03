@@ -143,7 +143,7 @@ json.dump({'spiel': 'sacred2', 'kategorien': KAT}, open(OUT / 'sammeln.json', 'w
 
 SPIEL = {
     'id': 'sacred2', 'titel': 'Sacred 2 Remaster', 'kurztitel': 'Sacred 2', 'theme': 'sacred2', 'genre': 'Action-Rollenspiel (Hack & Slay, Open World)',
-    'entwickler': 'SparklingBit · Publisher THQ Nordic (Original: Ascaron, 2008)', 'release': 'PS5: 11.11.2025', 'plattformen': ['PS5', 'Xbox Series X|S', 'PC'],
+    'entwickler': 'SparklingBit · Publisher THQ Nordic (Original: Ascaron, 2008)', 'release': 'PS5: 11.11.2025', 'plattformen': ['PS5', 'Xbox Series X|S'],
     'beschreibung': 'Die Neuauflage des Ascaron-Klassikers: Sieben Helden – vom Tempelwächter bis zum Drachenmagier – ziehen auf Licht- oder Schattenpfad durch das riesige Ancaria, '
                     'jagen Drachen, sammeln Sets und Runen und steigen bis zum Schwierigkeitsgrad Niob auf.',
     'kennzahlen_liste': [['Trophäen', len(TR), f"1 Platin · {z['gold']} Gold · {z['silber']} Silber · {z['bronze']} Bronze"], ['Helden', 7], ['Städte', 42], ['Tempel', 20],
@@ -151,8 +151,7 @@ SPIEL = {
     'hinweis': '„Überlebenskünstler“, „Zielstrebig“ und „Geizkragen“ gelten nur für einen Durchgang – Bedingungen vor dem Start lesen. Für Gold, Platin und Niob immer denselben Hauptcharakter weiterspielen.',
     'cover': {'igdb_suche': 'Sacred 2 Remaster'}, 'igdb_suche': 'Sacred 2 Remaster',
     'versionen': [{'id': 'ps5', 'name': 'PS5', 'info': f'{len(TR)} Trophäen inkl. Platin', 'art': 'platin'},
-                  {'id': 'xsx', 'name': 'Xbox Series X|S', 'info': 'Erfolge · 1000 G', 'art': 'erfolge', 'gamerscore': 1000},
-                  {'id': 'pc', 'name': 'PC (Steam/GOG)', 'info': '48 Erfolge (abweichend)', 'art': 'erfolge'}],
+                  {'id': 'xsx', 'name': 'Xbox Series X|S', 'info': 'Erfolge · 1000 G', 'art': 'erfolge', 'gamerscore': 1000}],
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Deutscher Leitfaden mit Roadmap und allen 47 Trophäen inkl. Voraussetzungen und Tipps – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'kodex', 'titel': 'Unique-Kodex', 'kicker': 'Kodex', 'text': 'Alle Uniques aus der SacredWiki: für alle Klassen, Klassen-Uniques und Quest-Uniques – mit Bild, Werte-Tooltip, Fundinfos, Suche, Filter und „gesammelt“-Markierung.', 'url': 'kodex.html'},

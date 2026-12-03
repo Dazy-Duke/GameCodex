@@ -8,8 +8,7 @@
  "release": "2009",
  "plattformen": [
   "PS3",
-  "Xbox 360",
-  "PC"
+  "Xbox 360"
  ],
  "beschreibung": "Ferelden steht vor der Verderbnis: Als einer der letzten Grauen Wächter vereinst du Menschen, Elfen und Zwerge gegen die Dunkle Brut und den Erzdämon. Sechs Herkünfte, schwere Entscheidungen, Romanzen und viele Erweiterungen.",
  "kennzahlen_liste": [
@@ -55,12 +54,6 @@
    "id": "x360",
    "name": "Xbox 360",
    "info": "Erfolge",
-   "art": "erfolge"
-  },
-  {
-   "id": "pc",
-   "name": "PC",
-   "info": "Erfolge (Steam/EA)",
    "art": "erfolge"
   }
  ],

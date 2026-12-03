@@ -5,12 +5,10 @@
  "theme": "baldur3",
  "genre": "Rollenspiel (D&D 5. Edition, rundenbasiert)",
  "entwickler": "Larian Studios",
- "release": "PC 03.08.2023 · PS5 06.09.2023 · Xbox Series X|S 07.12.2023",
+ "release": "PS5 06.09.2023 · Xbox Series X|S 07.12.2023",
  "plattformen": [
   "PS5",
-  "Xbox Series X|S",
-  "PC",
-  "Mac"
+  "Xbox Series X|S"
  ],
  "dlc": [
   "Patch 7 (Mod-Unterstützung, böse Enden)",
@@ -63,12 +61,6 @@
    "info": "Eigene Erfolgsliste · 1000 G (dieselben Erfolge wie PS5, ohne Platin)",
    "art": "erfolge",
    "gamerscore": 1000
-  },
-  {
-   "id": "pc",
-   "name": "PC (Steam/GOG)",
-   "info": "Steam-Erfolge inkl. „Foehammer“ (Ehrenmodus)",
-   "art": "erfolge"
   }
  ],
  "module": [

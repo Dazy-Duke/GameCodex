@@ -8,8 +8,7 @@
  "release": "2008",
  "plattformen": [
   "PS3",
-  "Xbox 360",
-  "PC"
+  "Xbox 360"
  ],
  "beschreibung": "Der Ingenieur Isaac Clarke soll das verstummte Bergbauschiff USG Ishimura reparieren – und findet ein Schiff voller Necromorphs. Gliedmaßen abtrennen ist die einzige Chance.",
  "kennzahlen_liste": [
@@ -55,12 +54,6 @@
    "id": "x360",
    "name": "Xbox 360",
    "info": "Erfolge",
-   "art": "erfolge"
-  },
-  {
-   "id": "pc",
-   "name": "PC",
-   "info": "Erfolge (Steam/EA)",
    "art": "erfolge"
   }
  ],
