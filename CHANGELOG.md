@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.22.1 – 03.12.2026
+- Fallout: New Vegas: hochauflösende Karte des Mojave-Ödlands (16.384 px, wand.com-Kacheln Zoom 6) statt Übersichtsbild – wird beim ersten Öffnen automatisch neu gekachelt.
+- tools/fnv_kacheln.ps1 läuft jetzt unter Windows PowerShell 5.1 (ASCII/BOM, Log, Fehleranzeige).
+
 ## 1.22.0 – 03.12.2026
 - Neues Spiel: Fallout: New Vegas (PS3, Xbox 360, PC) – Infoseite im Pip-Boy-Bernstein-Design.
 - Platin-Leitfaden auf Deutsch (trophies.de; Namen und Stufen laut deutschem Fallout-Wiki): Enden-Roadmap mit Speicherständen, alle 51 Hauptspiel- plus 25 DLC-Trophäen (Dead Money, Honest Hearts, Old World Blues, Lonesome Road, Gun Runners’ Arsenal) mit Voraussetzungen und Tipps.

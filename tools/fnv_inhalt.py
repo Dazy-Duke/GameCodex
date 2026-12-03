@@ -293,7 +293,7 @@ SPIEL = {
     'module': [
         {'id': 'trophaeen', 'titel': 'Platin-Leitfaden', 'kicker': 'Leitfaden', 'text': 'Deutscher Leitfaden mit Enden-Roadmap und allen 51 Hauptspiel- plus 25 DLC-Trophäen samt Voraussetzungen – Fortschritt aus deiner PSN API.', 'url': 'trophaeen.html'},
         {'id': 'sammeln', 'titel': 'Platin-Checkliste', 'kicker': 'Checkliste', 'text': 'Gefährten, Schneekugeln, 50 Sternkronkorken-Fundorte, Enden, Tops-Stars, Mod-Händler und alle Zähler inkl. DLC.', 'url': 'sammeln.html'},
-        {'id': 'karte', 'titel': 'Interaktive Karte', 'kicker': 'Karte', 'text': f'Das Mojave-Ödland mit {orte} Markern: Orte, Quests, Händler, Bücher, Magazine, Sternkronkorken und Unikate – abhakbar.', 'url': 'karte.html'},
+        {'id': 'karte', 'titel': 'Interaktive Karte', 'kicker': 'Karte', 'text': f'Das Mojave-Ödland in 16.384 px mit {orte} Markern: Orte, Quests, Händler, Bücher, Magazine, Sternkronkorken und Unikate – abhakbar.', 'url': 'karte.html'},
         {'id': 'kodex', 'titel': 'Waffen & Rüstungen', 'kicker': 'Kodex', 'text': f'{n["waffen"]} Waffen und {n["ruestung"]} Rüstungen/Kleidungsstücke mit Bild und Werten aus dem deutschen Fallout-Wiki.', 'url': 'kodex.html'},
     ],
     'links': [['Trophäen-Leitfaden (trophies.de)', FORUM], ['Fallout-Wiki: Fallout: New Vegas', 'https://fallout.fandom.com/de/wiki/Fallout:_New_Vegas']],
