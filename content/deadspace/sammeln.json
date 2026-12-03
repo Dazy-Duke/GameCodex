@@ -1,0 +1,687 @@
+{
+"spiel": "deadspace",
+"kategorien": [
+{
+"id": "knoten",
+"name": "Energieknoten",
+"kurz": "◈",
+"farbe": "#4fd3ff",
+"trophaee": "Absolutes Maximum",
+"quelle": "cheathappens.com (Dead Space 2008), übersetzt",
+"beschreibung": "36 Knoten in der Welt, dazu 10 für das Durchspielen. Für „Absolutes Maximum“ in mehreren Durchgängen sammeln.",
+"eintraege": [
+{
+"id": "en_01_1",
+"name": "Kapitel 1 – Knoten 1",
+"region": "Kapitel 1",
+"ort": "Bahn-Reparaturraum: rechte Wand auf der Eingangsseite.",
+"hinweis": ""
+},
+{
+"id": "en_01_2",
+"name": "Kapitel 1 – Knoten 2",
+"region": "Kapitel 1",
+"ort": "Wartungs-Kontrollraum (Lager): hintere Wand, nach dem Öffnen der Lagertür mit der Datenplatine.",
+"hinweis": ""
+},
+{
+"id": "en_02_1",
+"name": "Kapitel 2 – Knoten 1",
+"region": "Kapitel 2",
+"ort": "Hauptlabor: im blauen Behälter an der Wand.",
+"hinweis": ""
+},
+{
+"id": "en_02_2",
+"name": "Kapitel 2 – Knoten 2",
+"region": "Kapitel 2",
+"ort": "Bildgebende Diagnostik: verschlossener Raum gegenüber der Rampe im Untergeschoss.",
+"hinweis": ""
+},
+{
+"id": "en_02_3",
+"name": "Kapitel 2 – Knoten 3",
+"region": "Kapitel 2",
+"ort": "Leichenhalle: rechts auf dem Boden im Raum des Kapitäns, nachdem das Glas zerbricht.",
+"hinweis": ""
+},
+{
+"id": "en_03_1",
+"name": "Kapitel 3 – Knoten 1",
+"region": "Kapitel 3",
+"ort": "Betankungskammer: Sackgasse nahe einer Treppe – mit der Gondel erreichbar.",
+"hinweis": ""
+},
+{
+"id": "en_03_2",
+"name": "Kapitel 3 – Knoten 2",
+"region": "Kapitel 3",
+"ort": "Zentrifugen-Gang: linker Abzweig an der Gabelung.",
+"hinweis": ""
+},
+{
+"id": "en_03_3",
+"name": "Kapitel 3 – Knoten 3",
+"region": "Kapitel 3",
+"ort": "Triebwerks-Laufsteg: Vorratsraum rechts.",
+"hinweis": ""
+},
+{
+"id": "en_03_4",
+"name": "Kapitel 3 – Knoten 4",
+"region": "Kapitel 3",
+"ort": "Triebwerksraum: blauer Behälter auf der rechten Seite.",
+"hinweis": ""
+},
+{
+"id": "en_04_1",
+"name": "Kapitel 4 – Knoten 1",
+"region": "Kapitel 4",
+"ort": "Hauptatrium: kleiner Raum rechts, hinter der Tür, die der Brute durchbricht.",
+"hinweis": ""
+},
+{
+"id": "en_04_2",
+"name": "Kapitel 4 – Knoten 2",
+"region": "Kapitel 4",
+"ort": "Schiffssysteme: lässt der Brute fallen, gegen den du hier kämpfst.",
+"hinweis": ""
+},
+{
+"id": "en_04_3",
+"name": "Kapitel 4 – Knoten 3",
+"region": "Kapitel 4",
+"ort": "Computerraum der Bergbauverwaltung: gleich nach dem Betreten.",
+"hinweis": ""
+},
+{
+"id": "en_05_1",
+"name": "Kapitel 5 – Knoten 1",
+"region": "Kapitel 5",
+"ort": "Chemielabor: blauer Behälter zwischen zwei großen Reagenzröhren, linke Wand.",
+"hinweis": ""
+},
+{
+"id": "en_05_2",
+"name": "Kapitel 5 – Knoten 2",
+"region": "Kapitel 5",
+"ort": "Kryolabor: blauer Behälter im Kontrollraum-Bereich.",
+"hinweis": ""
+},
+{
+"id": "en_06_1",
+"name": "Kapitel 6 – Knoten 1",
+"region": "Kapitel 6",
+"ort": "Luftfilterung: Kontrollraum im 2. Stock – durch die Flammen und mit dem Aufzug nach oben.",
+"hinweis": ""
+},
+{
+"id": "en_06_2",
+"name": "Kapitel 6 – Knoten 2",
+"region": "Kapitel 6",
+"ort": "Östliche Zuchtkammer: lässt der Brute nach dem Kampf fallen.",
+"hinweis": ""
+},
+{
+"id": "en_06_3",
+"name": "Kapitel 6 – Knoten 3",
+"region": "Kapitel 6",
+"ort": "Kühlraum, Ostgang: Wand links beim Betreten, nahe einem Speicherpunkt.",
+"hinweis": ""
+},
+{
+"id": "en_07_1",
+"name": "Kapitel 7 – Knoten 1",
+"region": "Kapitel 7",
+"ort": "Bergbau-Gang: blauer Behälter, linke Wand.",
+"hinweis": ""
+},
+{
+"id": "en_07_2",
+"name": "Kapitel 7 – Knoten 2",
+"region": "Kapitel 7",
+"ort": "Gang zum Aufzug: blauer Behälter, rechte Wand.",
+"hinweis": ""
+},
+{
+"id": "en_07_3",
+"name": "Kapitel 7 – Knoten 3",
+"region": "Kapitel 7",
+"ort": "Wartungslager: hintere Wand – der Raum, den Nicole öffnet, während du sie verteidigst.",
+"hinweis": ""
+},
+{
+"id": "en_07_4",
+"name": "Kapitel 7 – Knoten 4",
+"region": "Kapitel 7",
+"ort": "Bergbau-Kontrolle: rechte Wand, nach dem Entriegeln vom Bergbau-Gang aus.",
+"hinweis": ""
+},
+{
+"id": "en_08_1",
+"name": "Kapitel 8 – Knoten 1",
+"region": "Kapitel 8",
+"ort": "Kommunikationsgang: blauer Behälter, linke Wand.",
+"hinweis": ""
+},
+{
+"id": "en_08_2",
+"name": "Kapitel 8 – Knoten 2",
+"region": "Kapitel 8",
+"ort": "Luftschleuse Kommunikations-Array: blauer Behälter vor der schwerelosen Kammer.",
+"hinweis": ""
+},
+{
+"id": "en_08_3",
+"name": "Kapitel 8 – Knoten 3",
+"region": "Kapitel 8",
+"ort": "ADS-Kanone 48: blauer Behälter rechts, bevor du auf den Slug-Boss schießt.",
+"hinweis": ""
+},
+{
+"id": "en_09_1",
+"name": "Kapitel 9 – Knoten 1",
+"region": "Kapitel 9",
+"ort": "Waffenkammer: an der Seite des Raums mit dem Schießstand (Exploder greifen hier an).",
+"hinweis": ""
+},
+{
+"id": "en_09_2",
+"name": "Kapitel 9 – Knoten 2",
+"region": "Kapitel 9",
+"ort": "Waffenkammer: Belohnung für Stufe 5 am Schießstand.",
+"hinweis": ""
+},
+{
+"id": "en_09_3",
+"name": "Kapitel 9 – Knoten 3",
+"region": "Kapitel 9",
+"ort": "Kasernen-Gänge: rechter Gang beim Betreten, nach der Krankenstation mit dem Laserarm.",
+"hinweis": ""
+},
+{
+"id": "en_10_1",
+"name": "Kapitel 10 – Knoten 1",
+"region": "Kapitel 10",
+"ort": "Messe 1. OG: Seitenwand mit dem angewachsenen Torso (greift aus der Nähe an).",
+"hinweis": ""
+},
+{
+"id": "en_10_2",
+"name": "Kapitel 10 – Knoten 2",
+"region": "Kapitel 10",
+"ort": "Schlafblock B: Lagerraum nahe der Stelle, an der der Stase-Slasher von der Decke fällt.",
+"hinweis": ""
+},
+{
+"id": "en_10_3",
+"name": "Kapitel 10 – Knoten 3",
+"region": "Kapitel 10",
+"ort": "Zero-G-Basketball: Belohnung für Level 6 – im Spind des Vorraums.",
+"hinweis": ""
+},
+{
+"id": "en_10_4",
+"name": "Kapitel 10 – Knoten 4",
+"region": "Kapitel 10",
+"ort": "Shuttle-Hangar der Führung: hinterlässt der Regenerator nach Flammenschaden; auf dem Laufsteg beim Hinausgehen aufheben.",
+"hinweis": ""
+},
+{
+"id": "en_11_1",
+"name": "Kapitel 11 – Knoten 1",
+"region": "Kapitel 11",
+"ort": "Frachtraum: rechte Seite, über den Eck-Laufsteg.",
+"hinweis": ""
+},
+{
+"id": "en_11_2",
+"name": "Kapitel 11 – Knoten 2",
+"region": "Kapitel 11",
+"ort": "Kontrollraum B: Raum, in dem Isaac Nicole trifft.",
+"hinweis": ""
+},
+{
+"id": "en_12_1",
+"name": "Kapitel 12 – Knoten 1",
+"region": "Kapitel 12",
+"ort": "Schwerkraftanker-Kern: lässt der Dunkle Brute fallen, der nach der Rückkehr durch die Schwerkraftröhre erscheint.",
+"hinweis": ""
+},
+{
+"id": "en_12_2",
+"name": "Kapitel 12 – Knoten 2",
+"region": "Kapitel 12",
+"ort": "Schwerkraftanker Operationen B: rechte Seite des Raums.",
+"hinweis": ""
+},
+{
+"id": "en_12_3",
+"name": "Kapitel 12 – Knoten 3",
+"region": "Kapitel 12",
+"ort": "Nottunnel: links am Tunnelanfang.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "schemata",
+"name": "Schemata",
+"kurz": "S",
+"farbe": "#ffb347",
+"trophaee": "Händler",
+"quelle": "cheathappens.com, übersetzt",
+"beschreibung": "15 Schemata – 8 reichen für die Trophäe; Waffen-Schemata für „Komplettes Arsenal“.",
+"eintraege": [
+{
+"id": "sc_01",
+"name": "Kapitel 2 – Flammenwerfer",
+"region": "Kapitel 2",
+"ort": "Bahnstation: den Gang gegenüber der Bahn hinunter.",
+"hinweis": ""
+},
+{
+"id": "sc_02",
+"name": "Kapitel 2 – Impulsgewehr-Munition",
+"region": "Kapitel 2",
+"ort": "Bildgebende Diagnostik: links nach der mittleren Rampe.",
+"hinweis": ""
+},
+{
+"id": "sc_03",
+"name": "Kapitel 2 – Linienbetrieb-Munition (Plasmacutter)",
+"region": "Kapitel 2",
+"ort": "Notaufnahme-Gang A: im Knotenraum (Energieknoten nötig).",
+"hinweis": ""
+},
+{
+"id": "sc_04",
+"name": "Kapitel 3 – Flammenwerfer-Treibstoff",
+"region": "Kapitel 3",
+"ort": "Maschinenwerkstatt: verschlossener Raum die Treppe hinunter.",
+"hinweis": ""
+},
+{
+"id": "sc_05",
+"name": "Kapitel 3 – Ripper",
+"region": "Kapitel 3",
+"ort": "Betankungskammer: am Boden nahe einem Speicherpunkt gegenüber der Gondel.",
+"hinweis": ""
+},
+{
+"id": "sc_06",
+"name": "Kapitel 3 – Mittleres Medipack",
+"region": "Kapitel 3",
+"ort": "Triebwerks-Gang: am Boden beim Eingang.",
+"hinweis": ""
+},
+{
+"id": "sc_07",
+"name": "Kapitel 3 – Ripper-Klingen",
+"region": "Kapitel 3",
+"ort": "Triebwerks-Laufsteg: im Knotenraum an der verschlossenen unteren Tür.",
+"hinweis": ""
+},
+{
+"id": "sc_08",
+"name": "Kapitel 4 – Anzug Stufe 3",
+"region": "Kapitel 4",
+"ort": "Hauptatrium: am Boden unter der hinteren Treppe vor der Tür zum Kapitänsdeck.",
+"hinweis": ""
+},
+{
+"id": "sc_09",
+"name": "Kapitel 4 – Laserkanone",
+"region": "Kapitel 4",
+"ort": "Gang zu den Schiffssystemen: hinter dem Speicherpunkt.",
+"hinweis": ""
+},
+{
+"id": "sc_10",
+"name": "Kapitel 4 – Energiekanone",
+"region": "Kapitel 4",
+"ort": "ADS-Untergang: am Boden neben dem Aufzugsausgang.",
+"hinweis": ""
+},
+{
+"id": "sc_11",
+"name": "Kapitel 6 – Energiekanonen-Energie",
+"region": "Kapitel 6",
+"ort": "Setzlingsraum: erster kleiner Raum vom Gang (Hammond kauert vorne).",
+"hinweis": ""
+},
+{
+"id": "sc_12",
+"name": "Kapitel 7 – Anzug Stufe 4",
+"region": "Kapitel 7",
+"ort": "Wartungslager: im selben Raum wie das SOS-Signal.",
+"hinweis": ""
+},
+{
+"id": "sc_13",
+"name": "Kapitel 8 – Mittlerer Luftkanister",
+"region": "Kapitel 8",
+"ort": "Kommunikationskontrolle: linke Raumseite.",
+"hinweis": ""
+},
+{
+"id": "sc_14",
+"name": "Kapitel 9 – Großes Medipack",
+"region": "Kapitel 9",
+"ort": "Krankenstation: links beim Laserarm – mit Stase oder Kinese holen.",
+"hinweis": ""
+},
+{
+"id": "sc_15",
+"name": "Kapitel 10 – Anzug Stufe 5",
+"region": "Kapitel 10",
+"ort": "Umkleide vor dem Zero-G-Basketballfeld: am Boden.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "knotenraeume",
+"name": "Knotenräume",
+"kurz": "▣",
+"farbe": "#9ad0e0",
+"trophaee": null,
+"quelle": "cheathappens.com, übersetzt",
+"beschreibung": "Verschlossene Räume, die einen Energieknoten kosten – lohnen sich vor allem im ersten Durchgang.",
+"eintraege": [
+{
+"id": "kr_1",
+"name": "Kapitel 2 – Bildgebende Diagnostik",
+"region": "Kapitel 2",
+"ort": "Links nach dem Betreten.",
+"hinweis": ""
+},
+{
+"id": "kr_2",
+"name": "Kapitel 2 – Notaufnahme-Gang A",
+"region": "Kapitel 2",
+"ort": "Rechts, kurz nach dem Betreten.",
+"hinweis": ""
+},
+{
+"id": "kr_3",
+"name": "Kapitel 3 – Triebwerks-Laufsteg",
+"region": "Kapitel 3",
+"ort": "Unteres Stockwerk, rechts der zuschlagenden Türen.",
+"hinweis": ""
+},
+{
+"id": "kr_4",
+"name": "Kapitel 6 – Gang zum Ostturm",
+"region": "Kapitel 6",
+"ort": "Neben dem Spawner, rechte Wand im Gang des Erdgeschosses.",
+"hinweis": ""
+},
+{
+"id": "kr_5",
+"name": "Kapitel 7 – Mineralverarbeitung",
+"region": "Kapitel 7",
+"ort": "Rechte Seite im schwerelosen Raum hinter dem Asteroidenloch.",
+"hinweis": ""
+},
+{
+"id": "kr_6",
+"name": "Kapitel 10 – Schlafblock C",
+"region": "Kapitel 10",
+"ort": "Gleich rechts nach dem Betreten.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "verpassbar",
+"name": "Verpassbares",
+"kurz": "!",
+"farbe": "#ff5c5c",
+"trophaee": null,
+"quelle": "trophies.de",
+"beschreibung": "Alles, was nur an einer Stelle geht.",
+"eintraege": [
+{
+"id": "vp_1",
+"name": "Z-Ball Level 6",
+"ort": "Kapitel 10",
+"hinweis": "Trophäe: Z-Baller"
+},
+{
+"id": "vp_2",
+"name": "Schießstand perfekt",
+"ort": "Kapitel 9",
+"hinweis": "Trophäe: Ballermann"
+},
+{
+"id": "vp_3",
+"name": "AA-Kanone mit ≥ 50 % Schild",
+"ort": "Ende Kapitel 4",
+"hinweis": "Trophäe: Nur nicht übermütig werden!"
+},
+{
+"id": "vp_4",
+"name": "Slug-Boss mit ≥ 50 % Schild",
+"ort": "Kapitel 8",
+"hinweis": "Trophäe: Schläger"
+},
+{
+"id": "vp_5",
+"name": "Kapsel mit Kinese fangen",
+"ort": "Kapitel 6 (Leviathan) oder Brute",
+"hinweis": "Trophäe: Fangen spielen"
+},
+{
+"id": "vp_6",
+"name": "Peng-Schatz",
+"ort": "Kapitel 11",
+"hinweis": "Trophäe: Es gibt immer Peng!"
+},
+{
+"id": "vp_7",
+"name": "150 Logs in einem Durchgang",
+"ort": "alle Kapitel",
+"hinweis": "Trophäe: Legendenerzähler"
+},
+{
+"id": "vp_8",
+"name": "Nur Plasmacutter benutzt",
+"ort": "ganzer Durchgang",
+"hinweis": "Trophäe: Eine Waffe"
+}
+]
+},
+{
+"id": "waffen",
+"name": "Waffen kaufen",
+"kurz": "W",
+"farbe": "#c0c8d0",
+"trophaee": "Komplettes Arsenal",
+"quelle": "trophies.de",
+"beschreibung": "Zusammen 55.000 Credits.",
+"eintraege": [
+{
+"id": "wf_1",
+"name": "Plasmacutter",
+"ort": "Startwaffe",
+"hinweis": ""
+},
+{
+"id": "wf_2",
+"name": "Ripper",
+"ort": "Schema Kapitel 3",
+"hinweis": ""
+},
+{
+"id": "wf_3",
+"name": "Impulsgewehr",
+"ort": "Shop",
+"hinweis": ""
+},
+{
+"id": "wf_4",
+"name": "Flammenwerfer",
+"ort": "Schema Kapitel 2",
+"hinweis": ""
+},
+{
+"id": "wf_5",
+"name": "Laserkanone",
+"ort": "Schema Kapitel 4",
+"hinweis": ""
+},
+{
+"id": "wf_6",
+"name": "Energiekanone",
+"ort": "Schema Kapitel 4",
+"hinweis": ""
+},
+{
+"id": "wf_7",
+"name": "Strahlenkanone",
+"ort": "Shop",
+"hinweis": ""
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Zähler",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#95a5a6",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Laufen über Durchgänge weiter (außer Logs).",
+"eintraege": [
+{
+"id": "z_logs",
+"name": "Logs (ein Durchgang)",
+"ziel": 150,
+"ort": "Geschichten- · Legendenerzähler",
+"hinweis": ""
+},
+{
+"id": "z_glied",
+"name": "Abgetrennte Gliedmaßen",
+"ziel": 1000,
+"ort": "Scharfschütze · Chirurg · Schlachter",
+"hinweis": ""
+},
+{
+"id": "z_stase",
+"name": "Stase auf Gegner",
+"ziel": 50,
+"ort": "Keine Bewegung!",
+"hinweis": ""
+},
+{
+"id": "z_kinese",
+"name": "Kinese-Würfe",
+"ziel": 50,
+"ort": "Armstrong",
+"hinweis": ""
+},
+{
+"id": "z_sprung",
+"name": "Zero-G-Sprünge",
+"ziel": 100,
+"ort": "Luftalarm",
+"hinweis": ""
+},
+{
+"id": "z_nah",
+"name": "Nahkampf-Kills",
+"ziel": 30,
+"ort": "Schläger (Nahkampf)",
+"hinweis": ""
+},
+{
+"id": "z_lurker",
+"name": "Lurker abgeschüttelt",
+"ziel": 10,
+"ort": "Gut gekickt",
+"hinweis": ""
+},
+{
+"id": "z_grav",
+"name": "Gegner in Schwerkraftfeldern",
+"ziel": 5,
+"ort": "Schwere Masse",
+"hinweis": ""
+},
+{
+"id": "z_safe",
+"name": "Gegenstände im Safe",
+"ziel": 25,
+"ort": "Hamster",
+"hinweis": ""
+},
+{
+"id": "z_credits",
+"name": "Ausgegebene Credits",
+"ziel": 200000,
+"ort": "Lieblingskunde",
+"hinweis": ""
+},
+{
+"id": "z_schema",
+"name": "Schemata",
+"ziel": 8,
+"ort": "Händler",
+"hinweis": ""
+},
+{
+"id": "w_plasma",
+"name": "Kills Plasmacutter",
+"ziel": 30,
+"ort": "Zeit zum Basteln",
+"hinweis": ""
+},
+{
+"id": "w_ripper",
+"name": "Kills Ripper",
+"ziel": 30,
+"ort": "Schnitter",
+"hinweis": ""
+},
+{
+"id": "w_puls",
+"name": "Kills Impulsgewehr",
+"ziel": 30,
+"ort": "Auto-Feuer",
+"hinweis": ""
+},
+{
+"id": "w_flamme",
+"name": "Kills Flammenwerfer",
+"ziel": 30,
+"ort": "Spiel mit dem Feuer",
+"hinweis": ""
+},
+{
+"id": "w_laser",
+"name": "Kills Laserkanone",
+"ziel": 30,
+"ort": "Körperkontakt",
+"hinweis": ""
+},
+{
+"id": "w_energie",
+"name": "Kills Energiekanone",
+"ziel": 30,
+"ort": "Treiber",
+"hinweis": ""
+},
+{
+"id": "w_strahl",
+"name": "Kills Strahlenkanone",
+"ziel": 30,
+"ort": "Ausweider",
+"hinweis": ""
+}
+]
+}
+]
+}

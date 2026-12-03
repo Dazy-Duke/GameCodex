@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.23.0 – 03.12.2026
+- Neues Spiel: Dead Space (2008; PS3, Xbox 360, PC) – Infoseite im Ishimura-Design (Holo-Blau/Orange, Schrift Orbitron, OFL).
+- Platin-Leitfaden auf Deutsch nach trophies.de: Roadmap über drei Durchgänge (Neues Spiel+ auf gleicher Schwierigkeit, dann Unmöglich nur mit Plasmacutter), alle 49 Trophäen mit Voraussetzungen und Tipps inkl. Cheat-Codes für Energieknoten.
+- Platin-Checkliste: 36 Energieknoten und 15 Schemata mit Fundort je Kapitel (cheathappens.com, übersetzt), 6 Knotenräume, verpassbare Stellen, Waffen und 18 Zähler.
+
 ## 1.22.1 – 03.12.2026
 - Fallout: New Vegas: hochauflösende Karte des Mojave-Ödlands (16.384 px, wand.com-Kacheln Zoom 6) statt Übersichtsbild – wird beim ersten Öffnen automatisch neu gekachelt.
 - tools/fnv_kacheln.ps1 läuft jetzt unter Windows PowerShell 5.1 (ASCII/BOM, Log, Fehleranzeige).

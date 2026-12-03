@@ -25,6 +25,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 | **Dragon Age II** | Infoseite (PS3, Xbox 360, PC) · Platin-Leitfaden (51 + 15 DLC-Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste (Entscheidungen, Arishok, Gefährten, Fundorte, Rohstoffe) |
 | **Dragon Age: Inquisition** | Infoseite (PS4, PS3, Xbox, PC) · Platin-Leitfaden (51 + 19 DLC-Trophäen) · Platin-Checkliste (Drachen, Scherben, Astrarien, Emissäre, Zähler) · Ausrüstungs-Kodex (532 Einträge) |
 | **Fallout: New Vegas** | Infoseite (PS3, Xbox 360, PC) · Platin-Leitfaden (51 + 25 DLC-Trophäen) · Platin-Checkliste · Interaktive Karte (541 Marker) · Kodex (247 Waffen, 311 Rüstungen) |
+| **Dead Space** | Infoseite (PS3, Xbox 360, PC) · Platin-Leitfaden (49 Trophäen) · Platin-Checkliste (36 Energieknoten, 15 Schemata, Zähler) |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.
