@@ -24,6 +24,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 | **Knights Contract** | Infoseite (PS3, Xbox 360) · Platin-Leitfaden (51 Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste (50 Seiten, 9 Ausrüstungen, 12 Hexenkünste, S-Ränge, Zähler) |
 | **Dragon Age II** | Infoseite (PS3, Xbox 360, PC) · Platin-Leitfaden (51 + 15 DLC-Trophäen mit Voraussetzungen und Tipps) · Platin-Checkliste (Entscheidungen, Arishok, Gefährten, Fundorte, Rohstoffe) |
 | **Dragon Age: Inquisition** | Infoseite (PS4, PS3, Xbox, PC) · Platin-Leitfaden (51 + 19 DLC-Trophäen) · Platin-Checkliste (Drachen, Scherben, Astrarien, Emissäre, Zähler) · Ausrüstungs-Kodex (532 Einträge) |
+| **Fallout: New Vegas** | Infoseite (PS3, Xbox 360, PC) · Platin-Leitfaden (51 + 25 DLC-Trophäen) · Platin-Checkliste · Interaktive Karte (541 Marker) · Kodex (247 Waffen, 311 Rüstungen) |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.
