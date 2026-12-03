@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.21.0 – 03.12.2026
+- Neues Spiel: Dragon Age: Inquisition (PS4, PS3, Xbox, PC) – Infoseite im Inquisitions-Design (Dunkelgrün/Gold, Riss-Grün).
+- Platin-Leitfaden auf Deutsch nach trophies.de: Roadmap (Platin in einem Durchgang auf Alptraum), alle 51 Hauptspiel-Trophäen plus 19 DLC-Trophäen (Hakkons Fänge, Der Abstieg, Eindringling inkl. aller Prüfungen) mit Voraussetzungen und Tipps.
+- Platin-Checkliste: 9 Gefährten, Romanzen, 10 Hohe Drachen mit Stufe/Element, Scherben je Gebiet (114), 15 Astrarien, zweites Lager je Wildnisgebiet, Festen, 15 Emissäre, 11 Zähler und die Wolfsstatuen aus „Eindringling“.
+- Ausrüstungs-Kodex aus dem deutschen Dragon-Age-Wiki: 112 Rüstungen und 73 Helme/Vitaar mit Bild, Werten, Einschränkung und Fundort sowie 347 Waffen (Kategorie, Seltenheit, Symbol).
+
 ## 1.20.1 – 02.12.2026
 - Dragon Age II: Rüstungserweiterungen und Geschenke nach dem deutschen Dragon-Age-Wiki – Namen wie in der deutschen Version, Effekt je Erweiterung, dazu Bethany/Carver (je 1), Sebastians vollständige vier Erweiterungen, Varrics Lyriumsplitter für Bianca sowie die Geschenke „Das Buch von Shartan“ (Fenris) und „Talisman von Rivain“ (Isabela).
 

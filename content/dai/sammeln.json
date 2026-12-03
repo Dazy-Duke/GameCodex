@@ -1,0 +1,709 @@
+{
+"spiel": "dai",
+"kategorien": [
+{
+"id": "gefaehrten",
+"name": "Gefährten",
+"kurz": "G",
+"farbe": "#d4a24c",
+"trophaee": "Die Klügsten ihrer Zeit",
+"quelle": "trophies.de, zusammengefasst",
+"beschreibung": "Alle neun – niemanden ablehnen.",
+"eintraege": [
+{
+"id": "gf_01",
+"name": "Cassandra",
+"ort": "Automatisch (Prolog).",
+"hinweis": ""
+},
+{
+"id": "gf_02",
+"name": "Varric",
+"ort": "Automatisch (Prolog).",
+"hinweis": ""
+},
+{
+"id": "gf_03",
+"name": "Solas",
+"ort": "Automatisch (Prolog).",
+"hinweis": ""
+},
+{
+"id": "gf_04",
+"name": "Sera",
+"ort": "Val Royeaux: nach der Zwischensequenz der Pfeil-Spur folgen (Schnitzeljagd).",
+"hinweis": ""
+},
+{
+"id": "gf_05",
+"name": "Vivienne",
+"ort": "Val Royeaux: Einladung zu ihrer Feier annehmen.",
+"hinweis": ""
+},
+{
+"id": "gf_06",
+"name": "Der Eiserne Bulle",
+"ort": "Nach „Die Bedrohung bleibt bestehen“: Sturmbulle vor der Kirche in Haven, dann Sturmküste.",
+"hinweis": ""
+},
+{
+"id": "gf_07",
+"name": "Blackwall",
+"ort": "Hinterlande – vor „Hier wartet der Abgrund“.",
+"hinweis": ""
+},
+{
+"id": "gf_08",
+"name": "Dorian",
+"ort": "Haven – je nach Magier-/Templer-Weg früher oder später.",
+"hinweis": ""
+},
+{
+"id": "gf_09",
+"name": "Cole",
+"ort": "Haven – je nach Magier-/Templer-Weg früher oder später.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "romanzen",
+"name": "Romanzen",
+"kurz": "♥",
+"farbe": "#e74c3c",
+"trophaee": "Geliebt und geschätzt",
+"quelle": "trophies.de",
+"beschreibung": "Eine genügt. Vor „Verderben über die Welt“ beginnen.",
+"eintraege": [
+{
+"id": "ro_01",
+"name": "Cassandra",
+"ort": "Männliche Inquisitoren.",
+"hinweis": ""
+},
+{
+"id": "ro_02",
+"name": "Solas",
+"ort": "Nur weibliche Elfen.",
+"hinweis": ""
+},
+{
+"id": "ro_03",
+"name": "Sera",
+"ort": "Weibliche Inquisitoren.",
+"hinweis": ""
+},
+{
+"id": "ro_04",
+"name": "Der Eiserne Bulle",
+"ort": "Alle.",
+"hinweis": ""
+},
+{
+"id": "ro_05",
+"name": "Blackwall",
+"ort": "Weibliche Inquisitoren.",
+"hinweis": ""
+},
+{
+"id": "ro_06",
+"name": "Dorian",
+"ort": "Männliche Inquisitoren.",
+"hinweis": ""
+},
+{
+"id": "ro_07",
+"name": "Josephine",
+"ort": "Alle.",
+"hinweis": ""
+},
+{
+"id": "ro_08",
+"name": "Cullen",
+"ort": "Weibliche Elfen oder Menschen.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "drachen",
+"name": "Hohe Drachen",
+"kurz": "D",
+"farbe": "#c0392b",
+"trophaee": "Drachentöter · Fluch der Drachen",
+"quelle": "trophies.de",
+"beschreibung": "Element = Immunität. Vor jedem Kampf speichern.",
+"eintraege": [
+{
+"id": "dr_01",
+"name": "Fereldischer Frostrücken",
+"ort": "Hinterlande – Lady Shaynas Tal",
+"hinweis": "Stufe 12 · Feuer"
+},
+{
+"id": "dr_02",
+"name": "Nordjäger",
+"ort": "Kammwald – nach „Stille Wasser“",
+"hinweis": "Stufe 13 · Blitz"
+},
+{
+"id": "dr_03",
+"name": "Abyssischer Hochdrache",
+"ort": "Westgrate – Frederic-Questreihe",
+"hinweis": "Stufe 15 · Feuer"
+},
+{
+"id": "dr_04",
+"name": "Garmordanischer Sturmreiter",
+"ort": "Erhabene Ebenen – Westen",
+"hinweis": "Stufe 15 · Blitz"
+},
+{
+"id": "dr_05",
+"name": "Höherer Mistral",
+"ort": "Smaragdgräber",
+"hinweis": "Stufe 17 · Frost"
+},
+{
+"id": "dr_06",
+"name": "Vinsomer",
+"ort": "Sturmküste",
+"hinweis": "Stufe 19 · Blitz · ⚠ nur vor dem Ende der Hauptstory"
+},
+{
+"id": "dr_07",
+"name": "Sandheuler",
+"ort": "Fauchende Ödnis",
+"hinweis": "Stufe 20 · Feuer"
+},
+{
+"id": "dr_08",
+"name": "Hivernal",
+"ort": "Emprise du Lion – über „Instandsetzung von Judicaels Übergang“",
+"hinweis": "Stufe 19 · Frost"
+},
+{
+"id": "dr_09",
+"name": "Kaltenzahn",
+"ort": "Emprise du Lion",
+"hinweis": "Stufe 21 · Eis"
+},
+{
+"id": "dr_10",
+"name": "Hochland-Wüter",
+"ort": "Emprise du Lion",
+"hinweis": "Stufe 23 · Feuer"
+}
+]
+},
+{
+"id": "scherben",
+"name": "Scherben je Gebiet",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#1abc9c",
+"trophaee": "Schlüsselmeister",
+"quelle": "trophies.de",
+"beschreibung": "114 Scherben für den Solasan-Tempel.",
+"eintraege": [
+{
+"id": "sc_1",
+"name": "Hinterlande",
+"ziel": 22,
+"ort": "Hinterlande",
+"hinweis": ""
+},
+{
+"id": "sc_2",
+"name": "Sturmküste",
+"ziel": 13,
+"ort": "Sturmküste",
+"hinweis": ""
+},
+{
+"id": "sc_3",
+"name": "Smaragdgräber",
+"ziel": 13,
+"ort": "Smaragdgräber",
+"hinweis": ""
+},
+{
+"id": "sc_4",
+"name": "Westgrate",
+"ziel": 14,
+"ort": "Westgrate",
+"hinweis": ""
+},
+{
+"id": "sc_5",
+"name": "Verbotene Oase",
+"ziel": 15,
+"ort": "Verbotene Oase",
+"hinweis": ""
+},
+{
+"id": "sc_6",
+"name": "Erhabene Ebenen",
+"ziel": 16,
+"ort": "Erhabene Ebenen",
+"hinweis": ""
+},
+{
+"id": "sc_7",
+"name": "Emprise du Lion",
+"ziel": 13,
+"ort": "Emprise du Lion",
+"hinweis": ""
+},
+{
+"id": "sc_8",
+"name": "Fauchende Ödnis",
+"ziel": 8,
+"ort": "Fauchende Ödnis",
+"hinweis": ""
+}
+]
+},
+{
+"id": "astrarien",
+"name": "Astrarien",
+"kurz": "★",
+"farbe": "#3498db",
+"trophaee": "Sterngucker",
+"quelle": "trophies.de",
+"beschreibung": "Je drei in fünf Gebieten.",
+"eintraege": [
+{
+"id": "as_kam_1",
+"name": "Kammwald – Astrarium 1",
+"region": "Kammwald",
+"ort": "Kammwald",
+"hinweis": ""
+},
+{
+"id": "as_kam_2",
+"name": "Kammwald – Astrarium 2",
+"region": "Kammwald",
+"ort": "Kammwald",
+"hinweis": ""
+},
+{
+"id": "as_kam_3",
+"name": "Kammwald – Astrarium 3",
+"region": "Kammwald",
+"ort": "Kammwald",
+"hinweis": ""
+},
+{
+"id": "as_stu_1",
+"name": "Sturmküste – Astrarium 1",
+"region": "Sturmküste",
+"ort": "Sturmküste",
+"hinweis": ""
+},
+{
+"id": "as_stu_2",
+"name": "Sturmküste – Astrarium 2",
+"region": "Sturmküste",
+"ort": "Sturmküste",
+"hinweis": ""
+},
+{
+"id": "as_stu_3",
+"name": "Sturmküste – Astrarium 3",
+"region": "Sturmküste",
+"ort": "Sturmküste",
+"hinweis": ""
+},
+{
+"id": "as_wes_1",
+"name": "Westgrate – Astrarium 1",
+"region": "Westgrate",
+"ort": "Westgrate",
+"hinweis": ""
+},
+{
+"id": "as_wes_2",
+"name": "Westgrate – Astrarium 2",
+"region": "Westgrate",
+"ort": "Westgrate",
+"hinweis": ""
+},
+{
+"id": "as_wes_3",
+"name": "Westgrate – Astrarium 3",
+"region": "Westgrate",
+"ort": "Westgrate",
+"hinweis": ""
+},
+{
+"id": "as_hin_1",
+"name": "Hinterlande – Astrarium 1",
+"region": "Hinterlande",
+"ort": "Hinterlande",
+"hinweis": ""
+},
+{
+"id": "as_hin_2",
+"name": "Hinterlande – Astrarium 2",
+"region": "Hinterlande",
+"ort": "Hinterlande",
+"hinweis": ""
+},
+{
+"id": "as_hin_3",
+"name": "Hinterlande – Astrarium 3",
+"region": "Hinterlande",
+"ort": "Hinterlande",
+"hinweis": ""
+},
+{
+"id": "as_sma_1",
+"name": "Smaragdgräber – Astrarium 1",
+"region": "Smaragdgräber",
+"ort": "Smaragdgräber",
+"hinweis": ""
+},
+{
+"id": "as_sma_2",
+"name": "Smaragdgräber – Astrarium 2",
+"region": "Smaragdgräber",
+"ort": "Smaragdgräber",
+"hinweis": ""
+},
+{
+"id": "as_sma_3",
+"name": "Smaragdgräber – Astrarium 3",
+"region": "Smaragdgräber",
+"ort": "Smaragdgräber",
+"hinweis": ""
+}
+]
+},
+{
+"id": "lager",
+"name": "Zweites Lager je Gebiet",
+"kurz": "L",
+"farbe": "#27ae60",
+"trophaee": "Wegfinder",
+"quelle": "trophies.de",
+"beschreibung": "In jedem Wildnisgebiet ein weiteres Lager (das erste zählt nicht).",
+"eintraege": [
+{
+"id": "lg_01",
+"name": "Hinterlande",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+},
+{
+"id": "lg_02",
+"name": "Sturmküste",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+},
+{
+"id": "lg_03",
+"name": "Kammwald",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+},
+{
+"id": "lg_04",
+"name": "Fahlbruch",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+},
+{
+"id": "lg_05",
+"name": "Westgrate",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+},
+{
+"id": "lg_06",
+"name": "Fauchende Ödnis",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+},
+{
+"id": "lg_07",
+"name": "Erhabene Ebenen",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+},
+{
+"id": "lg_08",
+"name": "Smaragdgräber",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+},
+{
+"id": "lg_09",
+"name": "Verbotene Oase",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+},
+{
+"id": "lg_10",
+"name": "Emprise du Lion",
+"ort": "Mindestens zwei Lager.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "festen",
+"name": "Festen",
+"kurz": "F",
+"farbe": "#7f8c8d",
+"trophaee": "Befreier",
+"quelle": "trophies.de",
+"beschreibung": "Drei Festen befreien.",
+"eintraege": [
+{
+"id": "fe_01",
+"name": "Caer Bronach",
+"ort": "Kammwald – „Stille Feste“.",
+"hinweis": ""
+},
+{
+"id": "fe_02",
+"name": "Griffonflügel-Feste",
+"ort": "Westgrate – Nordwesten.",
+"hinweis": ""
+},
+{
+"id": "fe_03",
+"name": "Suledin-Feste",
+"ort": "Emprise du Lion – Rückeroberung.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "emissaere",
+"name": "Emissäre",
+"kurz": "E",
+"farbe": "#8e44ad",
+"trophaee": "Überzeugend",
+"quelle": "trophies.de",
+"beschreibung": "Zehn reichen – die Trophäe kommt manchmal erst später.",
+"eintraege": [
+{
+"id": "em_01",
+"name": "Dennet",
+"ort": "Hinterlande – nach der Hilfe fürs Dorf.",
+"hinweis": ""
+},
+{
+"id": "em_02",
+"name": "Berand",
+"ort": "Nach „Liebe ist geduldig“.",
+"hinweis": ""
+},
+{
+"id": "em_03",
+"name": "Ritts",
+"ort": "Nur als Zwerg oder mit Varric.",
+"hinweis": ""
+},
+{
+"id": "em_04",
+"name": "Clemence",
+"ort": "Redcliffe-Taverne.",
+"hinweis": ""
+},
+{
+"id": "em_05",
+"name": "Anais",
+"ort": "Nach dem Riss im Hof.",
+"hinweis": ""
+},
+{
+"id": "em_06",
+"name": "Ellendra",
+"ort": "Mit Vivienne oder als Magier, nach „Mein liebstes Phylakterium“.",
+"hinweis": ""
+},
+{
+"id": "em_07",
+"name": "Vale",
+"ort": "Nach der Flüchtlingshilfe.",
+"hinweis": ""
+},
+{
+"id": "em_08",
+"name": "Sternenbeobachter",
+"ort": "Fahlbruch – nach dem Riss und dem Avvar-Anführer.",
+"hinweis": ""
+},
+{
+"id": "em_09",
+"name": "Tannar",
+"ort": "Mit Cassandra, Redcliffe.",
+"hinweis": ""
+},
+{
+"id": "em_10",
+"name": "Belle",
+"ort": "Val Royeaux, erster Besuch.",
+"hinweis": ""
+},
+{
+"id": "em_11",
+"name": "Klingen von Hessarian",
+"ort": "Sturmküste – „Hausputz“.",
+"hinweis": ""
+},
+{
+"id": "em_12",
+"name": "Fairbanks",
+"ort": "Smaragdgräber – Beweise übergeben.",
+"hinweis": ""
+},
+{
+"id": "em_13",
+"name": "Frederic",
+"ort": "Westgrate – nach seiner Questreihe.",
+"hinweis": ""
+},
+{
+"id": "em_14",
+"name": "Loranil",
+"ort": "Erhabene Ebenen – nach den Dalish-Quests.",
+"hinweis": ""
+},
+{
+"id": "em_15",
+"name": "Michel",
+"ort": "Emprise du Lion – Imshael töten.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Zähler",
+"kurz": "Σ",
+"typ": "zaehler",
+"farbe": "#95a5a6",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "„In einem Durchgang“ beachten.",
+"eintraege": [
+{
+"id": "z_risse",
+"name": "Geschlossene Risse (ein Durchgang)",
+"ziel": 75,
+"ort": "Zu Großem berufen",
+"hinweis": ""
+},
+{
+"id": "z_karte",
+"name": "Kartentisch-Missionen",
+"ziel": 50,
+"ort": "Oberbefehlshaber",
+"hinweis": ""
+},
+{
+"id": "z_req",
+"name": "Requirierungen (ein Durchgang)",
+"ziel": 20,
+"ort": "Quartiermeister",
+"hinweis": ""
+},
+{
+"id": "z_daemon",
+"name": "Dämonen",
+"ziel": 1000,
+"ort": "Dämonenschlächter",
+"hinweis": ""
+},
+{
+"id": "z_gegner",
+"name": "Gegner",
+"ziel": 2500,
+"ort": "Unbesiegbar",
+"hinweis": ""
+},
+{
+"id": "z_kodex",
+"name": "Kodexeinträge (ein Durchgang)",
+"ziel": 250,
+"ort": "Meister des Wissens",
+"hinweis": ""
+},
+{
+"id": "z_garten",
+"name": "Geerntete Pflanzen (ein Durchgang)",
+"ziel": 50,
+"ort": "Botaniker",
+"hinweis": ""
+},
+{
+"id": "z_alch",
+"name": "Trank-Aufwertungen",
+"ziel": 30,
+"ort": "Meisteralchemist",
+"hinweis": ""
+},
+{
+"id": "z_reit",
+"name": "Reittiere",
+"ziel": 5,
+"ort": "Gesattelt",
+"hinweis": ""
+},
+{
+"id": "z_emi",
+"name": "Emissäre",
+"ziel": 10,
+"ort": "Überzeugend",
+"hinweis": ""
+},
+{
+"id": "z_rang",
+"name": "Inquisitionsrang",
+"ziel": 10,
+"ort": "Unvergleichlich",
+"hinweis": ""
+}
+]
+},
+{
+"id": "wolf",
+"name": "DLC Eindringling: Wolfsstatuen",
+"kurz": "W",
+"farbe": "#2c3e50",
+"trophaee": "Querdenker",
+"quelle": "trophies.de",
+"beschreibung": "Letzter Abschnitt: Schleierfeuer im Blickfeld jeder Statue entzünden, Truhe öffnen.",
+"eintraege": [
+{
+"id": "wo_01",
+"name": "Wolfsstatue 1",
+"ort": "Letzter Abschnitt von „Eindringling“.",
+"hinweis": ""
+},
+{
+"id": "wo_02",
+"name": "Wolfsstatue 2",
+"ort": "Letzter Abschnitt von „Eindringling“.",
+"hinweis": ""
+},
+{
+"id": "wo_03",
+"name": "Wolfsstatue 3",
+"ort": "Letzter Abschnitt von „Eindringling“.",
+"hinweis": ""
+},
+{
+"id": "wo_04",
+"name": "Wolfsstatue 4",
+"ort": "Letzter Abschnitt von „Eindringling“.",
+"hinweis": ""
+}
+]
+}
+]
+}

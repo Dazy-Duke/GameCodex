@@ -1,0 +1,19 @@
+{
+"kategorien": [
+{
+"id": "ruestungen",
+"titel": "Rüstungen",
+"anzahl": 112
+},
+{
+"id": "helme",
+"titel": "Helme & Vitaar",
+"anzahl": 73
+},
+{
+"id": "waffen",
+"titel": "Waffen",
+"anzahl": 347
+}
+]
+}

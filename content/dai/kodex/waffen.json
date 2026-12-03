@@ -1,0 +1,6260 @@
+{
+"titel": "Waffen",
+"gruppen": {
+"einhandwaffen": "Einhandwaffen",
+"zweihandwaffen": "Zweihandwaffen",
+"staebe": "Stäbe",
+"dolche": "Dolche",
+"boegen": "Bögen",
+"schilde": "Schilde"
+},
+"quelle": "Daten: Dragon-Age-Wiki (dragonage.fandom.com/de, CC BY-SA). Werte gelten für die Grundversion des Gegenstands.",
+"eintraege": [
+{
+"id": "w_einschneidige_klinge",
+"name": "Einschneidige Klinge",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_einschneidige_klinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ahnenklinge_von_lydes",
+"name": "Ahnenklinge von Lydes",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ahnenklinge_von_lydes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_die_suesslichen_finger",
+"name": "Die süßlichen Finger",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_die_suesslichen_finger.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fereldisches_hauptmanns_langschwert",
+"name": "Fereldisches Hauptmanns-Langschwert",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fereldisches_hauptmanns_langschwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_rekrutenschwert_der_templer",
+"name": "Rekrutenschwert der Templer",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_rekrutenschwert_der_templer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_die_duellklinge",
+"name": "Die Duellklinge",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_die_duellklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_raeuber_kriegsbeil",
+"name": "Räuber-Kriegsbeil",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_raeuber_kriegsbeil.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gehaerteter_morgenstern",
+"name": "Gehärteter Morgenstern",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gehaerteter_morgenstern.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_raecher",
+"name": "Rächer",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_raecher.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_robuste_breitaxt",
+"name": "Robuste Breitaxt",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_robuste_breitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_raeuberbeil_der_barbaren",
+"name": "Räuberbeil der Barbaren",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_raeuberbeil_der_barbaren.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_axt_der_gruengrenzen",
+"name": "Axt der Grüngrenzen",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_axt_der_gruengrenzen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dornen_streitkolben",
+"name": "Dornen-Streitkolben",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dornen_streitkolben.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gehaerteter_tevinter_streitkolben",
+"name": "Gehärteter Tevinter-Streitkolben",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gehaerteter_tevinter_streitkolben.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schwert_des_verbuendeten_charris",
+"name": "Schwert des verbündeten Charris",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schwert_des_verbuendeten_charris.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_handhammer",
+"name": "Handhammer",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_handhammer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_klinge_der_kaiserlichen_wache",
+"name": "Klinge der kaiserlichen Wache",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_klinge_der_kaiserlichen_wache.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_spalter",
+"name": "Spalter",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_spalter.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gehaertete_breitaxt",
+"name": "Gehärtete Breitaxt",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gehaertete_breitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_entermesser_des_piratenkapitaens",
+"name": "Entermesser des Piratenkapitäns",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_entermesser_des_piratenkapitaens.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_seelenkuesser",
+"name": "Seelenküsser",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_seelenkuesser.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kirkwall_adeligenschwert",
+"name": "Kirkwall-Adeligenschwert",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kirkwall_adeligenschwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_klinge_des_soeldnerlords",
+"name": "Klinge des Söldnerlords",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_klinge_des_soeldnerlords.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_evanura",
+"name": "Evanura",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_evanura.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kriegsbeil_des_soeldnerhauptmanns",
+"name": "Kriegsbeil des Söldnerhauptmanns",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kriegsbeil_des_soeldnerhauptmanns.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schlangenzorn",
+"name": "Schlangenzorn",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schlangenzorn.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_lied_der_marschen",
+"name": "Lied der Marschen",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_lied_der_marschen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gehaerteter_kirkwall_kriegshammer",
+"name": "Gehärteter Kirkwall-Kriegshammer",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gehaerteter_kirkwall_kriegshammer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gezackte_qunari_klinge",
+"name": "Gezackte Qunari-Klinge",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gezackte_qunari_klinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_caliban",
+"name": "Caliban",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_caliban.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_soeldner_kriegsbeil",
+"name": "Söldner-Kriegsbeil",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_soeldner_kriegsbeil.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_scharfe_machete",
+"name": "Scharfe Machete",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_scharfe_machete.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_bitteraxt",
+"name": "Bitteraxt",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_bitteraxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schlangenzungenschwert",
+"name": "Schlangenzungenschwert",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schlangenzungenschwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_klinge_des_champions",
+"name": "Klinge des Champions",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_klinge_des_champions.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_der_jadeschinken",
+"name": "Der Jadeschinken",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_der_jadeschinken.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kantige_klinge",
+"name": "Kantige Klinge",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kantige_klinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_tevinter_streitkolben",
+"name": "Tevinter-Streitkolben",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_tevinter_streitkolben.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ritualbrecher",
+"name": "Ritualbrecher",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ritualbrecher.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gehaerteter_templer_streitkolben",
+"name": "Gehärteter Templer-Streitkolben",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gehaerteter_templer_streitkolben.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_zwergen_langschwert",
+"name": "Zwergen-Langschwert",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_zwergen_langschwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_jagdklinge_des_ritters",
+"name": "Jagdklinge des Ritters",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_jagdklinge_des_ritters.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_geaetzte_axt",
+"name": "Geätzte Axt",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_geaetzte_axt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_zwergischer_malmer",
+"name": "Zwergischer Malmer",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_zwergischer_malmer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hakkons_ehre",
+"name": "Hakkons Ehre",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hakkons_ehre.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_piraten_entermesser",
+"name": "Piraten-Entermesser",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_piraten_entermesser.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_langschwert_des_drachen",
+"name": "Langschwert des Drachen",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_langschwert_des_drachen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_donnerschlag",
+"name": "Donnerschlag",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_donnerschlag.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_langblatt_bartaxt",
+"name": "Langblatt-Bartaxt",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_langblatt_bartaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_der_knochen",
+"name": "Der Knochen",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_der_knochen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schicksalsbiss",
+"name": "Schicksalsbiss",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schicksalsbiss.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_mortalitasi_keule",
+"name": "Mortalitasi-Keule",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_mortalitasi_keule.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_marks_geschundener_streitkolben",
+"name": "Marks geschundener Streitkolben",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_marks_geschundener_streitkolben.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schwere_axt",
+"name": "Schwere Axt",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schwere_axt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_vidathiss",
+"name": "Vidathiss",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_vidathiss.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kirkwall_kriegshammer",
+"name": "Kirkwall-Kriegshammer",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kirkwall_kriegshammer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_klinge_des_raeuberhauptmanns",
+"name": "Klinge des Räuberhauptmanns",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_klinge_des_raeuberhauptmanns.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_turnieraxt",
+"name": "Turnieraxt",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_turnieraxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_raeuberschwert_der_avvar",
+"name": "Räuberschwert der Avvar",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_raeuberschwert_der_avvar.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_nevarranisches_adeligenschwert",
+"name": "Nevarranisches Adeligenschwert",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_nevarranisches_adeligenschwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_qunari_schlitzer",
+"name": "Qunari-Schlitzer",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_qunari_schlitzer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_templer_streitkolben",
+"name": "Templer-Streitkolben",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_templer_streitkolben.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gehaertete_mortalitasi_keule",
+"name": "Gehärtete Mortalitasi-Keule",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gehaertete_mortalitasi_keule.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sten_klinge_der_qunari",
+"name": "Sten-Klinge der Qunari",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sten_klinge_der_qunari.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_langschwert_der_inquisition",
+"name": "Langschwert der Inquisition",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_langschwert_der_inquisition.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_morgenstern",
+"name": "Morgenstern",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_morgenstern.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fereldisches_langschwert",
+"name": "Fereldisches Langschwert",
+"g": "einhandwaffen",
+"k": "Einhandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Einhandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fereldisches_langschwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fereldische_breitaxt",
+"name": "Fereldische Breitaxt",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fereldische_breitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_folterer",
+"name": "Folterer",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_folterer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_geschenk_des_bergvaters",
+"name": "Geschenk des Bergvaters",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_geschenk_des_bergvaters.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_raeuber_grossschwert_der_avvar",
+"name": "Räuber-Großschwert der Avvar",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_raeuber_grossschwert_der_avvar.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_grossschwert_des_kriegsherrn",
+"name": "Großschwert des Kriegsherrn",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_grossschwert_des_kriegsherrn.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_belagerungsbrecher",
+"name": "Belagerungsbrecher",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_belagerungsbrecher.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schartige_streitaxt",
+"name": "Schartige Streitaxt",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schartige_streitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sten_streitaxt",
+"name": "Sten-Streitaxt",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sten_streitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_axt_des_drachenjaegers",
+"name": "Axt des Drachenjägers",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_axt_des_drachenjaegers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_zwergischer_felsbrecher",
+"name": "Zwergischer Felsbrecher",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_zwergischer_felsbrecher.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_grossschwert_des_ritterlichen_verzauberers",
+"name": "Großschwert des Ritterlichen Verzauberers",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_grossschwert_des_ritterlichen_verzauberers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_das_letzte_gefecht",
+"name": "Das letzte Gefecht",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_das_letzte_gefecht.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_qunari_streitaxt",
+"name": "Qunari-Streitaxt",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_qunari_streitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_markels_erster",
+"name": "Markels Erster",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_markels_erster.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_das_geschenk_des_loeffels",
+"name": "Das Geschenk des Löffels",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_das_geschenk_des_loeffels.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_vorschlaghammer",
+"name": "Vorschlaghammer",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_vorschlaghammer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_streitaxt_des_arishok",
+"name": "Streitaxt des Arishok",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_streitaxt_des_arishok.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_rendors_klinge",
+"name": "Rendors Klinge",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_rendors_klinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_barbaren_streitaxt",
+"name": "Barbaren-Streitaxt",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_barbaren_streitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hayders_rasiermesser",
+"name": "Hayders Rasiermesser",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hayders_rasiermesser.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_funkelndes_darmallon",
+"name": "Funkelndes Darmallon",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_funkelndes_darmallon.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kriegshammer",
+"name": "Kriegshammer",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kriegshammer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ehrengarde_schwert",
+"name": "Ehrengarde-Schwert",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ehrengarde_schwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ruege_der_sunderlande",
+"name": "Rüge der Sunderlande",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ruege_der_sunderlande.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_bidenhaender",
+"name": "Bidenhänder",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_bidenhaender.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_der_wal",
+"name": "Der Wal",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_der_wal.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gewissheit",
+"name": "Gewissheit",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gewissheit.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_barbaren_streithammer",
+"name": "Barbaren-Streithammer",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_barbaren_streithammer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_trennung",
+"name": "Trennung",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_trennung.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_mhemets_kriegshammer",
+"name": "Mhemets Kriegshammer",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_mhemets_kriegshammer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_veredeltes_grossschwert",
+"name": "Veredeltes Großschwert",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_veredeltes_grossschwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_grossschwert_des_drachen",
+"name": "Großschwert des Drachen",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_grossschwert_des_drachen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schnelle_grossaxt",
+"name": "Schnelle Großaxt",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schnelle_grossaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausbalancierte_streitaxt",
+"name": "Ausbalancierte Streitaxt",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausbalancierte_streitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_streithammer_des_drachen",
+"name": "Streithammer des Drachen",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_streithammer_des_drachen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_spalter_des_himmelsbeobachters",
+"name": "Spalter des Himmelsbeobachters",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_spalter_des_himmelsbeobachters.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausgezeichneter_zwergischer_felsbrecher",
+"name": "Ausgezeichneter zwergischer Felsbrecher",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausgezeichneter_zwergischer_felsbrecher.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schneide_des_bullen",
+"name": "Schneide des Bullen",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schneide_des_bullen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kriegsstreithammer_der_avvar",
+"name": "Kriegsstreithammer der Avvar",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kriegsstreithammer_der_avvar.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_langstangenklinge",
+"name": "Langstangenklinge",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_langstangenklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_alpha_grossaxt_der_dunklen_brut",
+"name": "Alpha-Großaxt der Dunklen Brut",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_alpha_grossaxt_der_dunklen_brut.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sulevin_klinge",
+"name": "Sulevin-Klinge",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sulevin_klinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_valo_kas_iss",
+"name": "Valo-Kas Iss",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_valo_kas_iss.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_zertruemmerer",
+"name": "Zertrümmerer",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Selten",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_zertruemmerer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_des_daemons_advokat",
+"name": "Des Dämons Advokat",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_des_daemons_advokat.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_brachialer_hammer",
+"name": "Brachialer Hammer",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_brachialer_hammer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gepraegte_streitaxt",
+"name": "Geprägte Streitaxt",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gepraegte_streitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_streithammer_der_legion_der_toten",
+"name": "Streithammer der Legion der Toten",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_streithammer_der_legion_der_toten.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_bassrath_kata",
+"name": "Bassrath-Kata",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_bassrath_kata.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verzierte_streitaxt",
+"name": "Verzierte Streitaxt",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verzierte_streitaxt.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_templer_grossschwert",
+"name": "Templer-Großschwert",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_templer_grossschwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_grossschwert_des_avvar_kriegsherrn",
+"name": "Großschwert des Avvar-Kriegsherrn",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_grossschwert_des_avvar_kriegsherrn.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sata_kas_iss",
+"name": "Sata-Kas Iss",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sata_kas_iss.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_raeuber_grossschwert",
+"name": "Räuber-Großschwert",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_raeuber_grossschwert.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_valo_kas_eva",
+"name": "Valo-Kas Eva",
+"g": "zweihandwaffen",
+"k": "Zweihandwaffen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Zweihandwaffen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_valo_kas_eva.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hueterstab_des_feuers",
+"name": "Hüterstab des Feuers",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hueterstab_des_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_magisterstab_des_feuers",
+"name": "Magisterstab des Feuers",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_magisterstab_des_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_tyrddas_stab",
+"name": "Tyrddas Stab",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_tyrddas_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_feuriger_stab",
+"name": "Feuriger Stab",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_feuriger_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_licht_der_reinheit",
+"name": "Licht der Reinheit",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_licht_der_reinheit.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_des_stillstands",
+"name": "Stab des Stillstands",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_des_stillstands.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_raureifstab",
+"name": "Raureifstab",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_raureifstab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hexenstab_des_feuers",
+"name": "Hexenstab des Feuers",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hexenstab_des_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_lovias_zorn",
+"name": "Lovias' Zorn",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_lovias_zorn.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_juengerstab_des_blitzes",
+"name": "Jüngerstab des Blitzes",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_juengerstab_des_blitzes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_der_aufladung",
+"name": "Stab der Aufladung",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_der_aufladung.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sturmbrecher",
+"name": "Sturmbrecher",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sturmbrecher.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_juengerstab_des_feuers",
+"name": "Jüngerstab des Feuers",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_juengerstab_des_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_lebensraeuber_stab",
+"name": "Lebensräuber-Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_lebensraeuber_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_nichtsklopfer",
+"name": "Nichtsklopfer",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_nichtsklopfer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_juengerstab_des_eises_vivienne",
+"name": "Jüngerstab des Eises (Vivienne)",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_juengerstab_des_eises_vivienne.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_traumweber_stab",
+"name": "Traumweber-Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_traumweber_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_des_verbuendeten_aidahn",
+"name": "Stab des verbündeten Aidahn",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_des_verbuendeten_aidahn.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_juengerstab_des_eises",
+"name": "Jüngerstab des Eises",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_juengerstab_des_eises.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_nichtsschreiter_stab",
+"name": "Nichtsschreiter-Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_nichtsschreiter_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_des_grossverzauberers",
+"name": "Stab des Großverzauberers",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_des_grossverzauberers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_des_eiferers",
+"name": "Stab des Eiferers",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_des_eiferers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_magisterstab_des_eises",
+"name": "Magisterstab des Eises",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_magisterstab_des_eises.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_todwaerts",
+"name": "Todwärts",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_todwaerts.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kampfmagierstab_des_feuers",
+"name": "Kampfmagierstab des Feuers",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kampfmagierstab_des_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_seelenfeuer_stab",
+"name": "Seelenfeuer-Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_seelenfeuer_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sturm",
+"name": "Sturm",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sturm.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_der_zuengelnden_flammen",
+"name": "Stab der züngelnden Flammen",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_der_zuengelnden_flammen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_seelenbrecher_stab",
+"name": "Seelenbrecher-Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_seelenbrecher_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_des_schneesturms_schneise",
+"name": "Des Schneesturms Schneise",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_des_schneesturms_schneise.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verzaubererstab_des_blitzes",
+"name": "Verzaubererstab des Blitzes",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verzaubererstab_des_blitzes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_archonstab_des_feuers",
+"name": "Archonstab des Feuers",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_archonstab_des_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_blutige_welle",
+"name": "Blutige Welle",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_blutige_welle.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verzaubererstab_des_feuers",
+"name": "Verzaubererstab des Feuers",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verzaubererstab_des_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kraeftiger_stab",
+"name": "Kräftiger Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kraeftiger_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_der_leere",
+"name": "Stab der Leere",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_der_leere.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verzaubererstab_des_eises",
+"name": "Verzaubererstab des Eises",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verzaubererstab_des_eises.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_magisterstab_des_blitzes",
+"name": "Magisterstab des Blitzes",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_magisterstab_des_blitzes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_der_verderbtheit",
+"name": "Stab der Verderbtheit",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_der_verderbtheit.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hexenstab_des_blitzes",
+"name": "Hexenstab des Blitzes",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hexenstab_des_blitzes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_zauberstoss_stab",
+"name": "Zauberstoß-Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_zauberstoss_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_razikales_zepter",
+"name": "Razikales Zepter",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_razikales_zepter.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_vulkanischer_stab",
+"name": "Vulkanischer Stab",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_vulkanischer_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ansteckender_stab",
+"name": "Ansteckender Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ansteckender_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_des_anklaegers",
+"name": "Stab des Anklägers",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_des_anklaegers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kampfmagierstab_des_blitzes",
+"name": "Kampfmagierstab des Blitzes",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kampfmagierstab_des_blitzes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_des_feuerdrachen",
+"name": "Stab des Feuerdrachen",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_des_feuerdrachen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hakkons_weisheit",
+"name": "Hakkons Weisheit",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hakkons_weisheit.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_adeptenstab_des_eises",
+"name": "Adeptenstab des Eises",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_adeptenstab_des_eises.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_archonstab_des_blitzes",
+"name": "Archonstab des Blitzes",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_archonstab_des_blitzes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_earnests_unmut",
+"name": "Earnests Unmut",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_earnests_unmut.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hueterstab_des_blitzes",
+"name": "Hüterstab des Blitzes",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hueterstab_des_blitzes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_des_zauberers",
+"name": "Stab des Zauberers",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_des_zauberers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_der_sonnenlose_stab",
+"name": "Der Sonnenlose Stab",
+"g": "staebe",
+"k": "Stäbe · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_der_sonnenlose_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gewundener_stab",
+"name": "Gewundener Stab",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gewundener_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stab_des_drachen",
+"name": "Stab des Drachen",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stab_des_drachen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_frostbeulenstab",
+"name": "Frostbeulenstab",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_frostbeulenstab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hueterstab_des_eises",
+"name": "Hüterstab des Eises",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hueterstab_des_eises.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_akolythenstab_des_blitzes",
+"name": "Akolythenstab des Blitzes",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_akolythenstab_des_blitzes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_seelenegel_stab",
+"name": "Seelenegel-Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_seelenegel_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_akolythenstab_des_eises",
+"name": "Akolythenstab des Eises",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_akolythenstab_des_eises.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_eisiger_stab",
+"name": "Eisiger Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_eisiger_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_akolythenstab_des_feuers",
+"name": "Akolythenstab des Feuers",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_akolythenstab_des_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_frostschauer_stab",
+"name": "Frostschauer-Stab",
+"g": "staebe",
+"k": "Stäbe · Selten",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_frostschauer_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hexenstab_des_eises",
+"name": "Hexenstab des Eises",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hexenstab_des_eises.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_erzmagierstab_des_eises",
+"name": "Erzmagierstab des Eises",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_erzmagierstab_des_eises.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_erzmagierstab_des_blitzes",
+"name": "Erzmagierstab des Blitzes",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_erzmagierstab_des_blitzes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_magnetischer_stab",
+"name": "Magnetischer Stab",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_magnetischer_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_seherstab_des_feuers",
+"name": "Seherstab des Feuers",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_seherstab_des_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_funkelnder_stab",
+"name": "Funkelnder Stab",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_funkelnder_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schockender_stab",
+"name": "Schockender Stab",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schockender_stab.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kampfmagierstab_des_eises",
+"name": "Kampfmagierstab des Eises",
+"g": "staebe",
+"k": "Stäbe · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Stäbe"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kampfmagierstab_des_eises.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kraehenklinge",
+"name": "Krähenklinge",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kraehenklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dolch_des_glaubens",
+"name": "Dolch des Glaubens",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dolch_des_glaubens.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_aderlasser_der_seelen",
+"name": "Aderlasser der Seelen",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_aderlasser_der_seelen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_antivanischer_aderlasser",
+"name": "Antivanischer Aderlasser",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_antivanischer_aderlasser.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_blutige_schwingen",
+"name": "Blutige Schwingen",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_blutige_schwingen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_cordovas_laecheln",
+"name": "Cordovas Lächeln",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_cordovas_laecheln.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schraege_schneide",
+"name": "Schräge Schneide",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schraege_schneide.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schneide_der_vergeltung",
+"name": "Schneide der Vergeltung",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schneide_der_vergeltung.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_seidenpfeil",
+"name": "Seidenpfeil",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_seidenpfeil.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schwerer_dolch",
+"name": "Schwerer Dolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schwerer_dolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fluch_des_bogenschuetzen",
+"name": "Fluch des Bogenschützen",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fluch_des_bogenschuetzen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_klinge_des_verbuendeten_tuhna",
+"name": "Klinge des verbündeten Tuhna",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_klinge_des_verbuendeten_tuhna.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dalish_schnitter",
+"name": "Dalish-Schnitter",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dalish_schnitter.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sichelschlitzer",
+"name": "Sichelschlitzer",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sichelschlitzer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_lady_jocastas_rache",
+"name": "Lady Jocastas Rache",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_lady_jocastas_rache.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_armee_langdolch",
+"name": "Armee-Langdolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_armee_langdolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gewundener_streich",
+"name": "Gewundener Streich",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gewundener_streich.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_wyvernzahn",
+"name": "Wyvernzahn",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_wyvernzahn.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausbalancierter_dolch",
+"name": "Ausbalancierter Dolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausbalancierter_dolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dolch_des_hinterhalts",
+"name": "Dolch des Hinterhalts",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dolch_des_hinterhalts.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_die_wahl_der_kraehe",
+"name": "Die Wahl der Krähe",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_die_wahl_der_kraehe.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_langdolch_des_rekruten",
+"name": "Langdolch des Rekruten",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_langdolch_des_rekruten.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_anbarische_schneide",
+"name": "Anbarische Schneide",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_anbarische_schneide.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_namenlose_klinge",
+"name": "Namenlose Klinge",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_namenlose_klinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verstaerkter_dolch",
+"name": "Verstärkter Dolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verstaerkter_dolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sichel_der_dunklen_brut",
+"name": "Sichel der Dunklen Brut",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sichel_der_dunklen_brut.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_der_wandelnde_tod",
+"name": "Der wandelnde Tod",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_der_wandelnde_tod.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gekerbte_klinge",
+"name": "Gekerbte Klinge",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gekerbte_klinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_antivanische_doppelklinge",
+"name": "Antivanische Doppelklinge",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_antivanische_doppelklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_rittermeuchler",
+"name": "Rittermeuchler",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_rittermeuchler.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_grausamer_dolch",
+"name": "Grausamer Dolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_grausamer_dolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dolch_des_drachen",
+"name": "Dolch des Drachen",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dolch_des_drachen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_messer_des_saboteurs",
+"name": "Messer des Saboteurs",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_messer_des_saboteurs.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_winkelklinge",
+"name": "Winkelklinge",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_winkelklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schlangenklinge",
+"name": "Schlangenklinge",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schlangenklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_grausamer_dorn",
+"name": "Grausamer Dorn",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_grausamer_dorn.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_folterer_der_karta",
+"name": "Folterer der Karta",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_folterer_der_karta.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hakenklinge",
+"name": "Hakenklinge",
+"g": "dolche",
+"k": "Dolche · Selten",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hakenklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hakkons_barmherzigkeit",
+"name": "Hakkons Barmherzigkeit",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hakkons_barmherzigkeit.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_chevalierdolch",
+"name": "Chevalierdolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_chevalierdolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_versprechen_des_sturms",
+"name": "Versprechen des Sturms",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_versprechen_des_sturms.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_reisszahn_der_karta",
+"name": "Reißzahn der Karta",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_reisszahn_der_karta.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_qual",
+"name": "Qual",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_qual.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_eleganter_dolch",
+"name": "Eleganter Dolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_eleganter_dolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_auroras_freiheit",
+"name": "Auroras Freiheit",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_auroras_freiheit.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_durchdringender_dolch",
+"name": "Durchdringender Dolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_durchdringender_dolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verwegenheit",
+"name": "Verwegenheit",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verwegenheit.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_brutaler_dolch_stufe_15",
+"name": "Brutaler Dolch (Stufe 15)",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_brutaler_dolch_stufe_15.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schlangenzunge",
+"name": "Schlangenzunge",
+"g": "dolche",
+"k": "Dolche · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schlangenzunge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_brutaler_dolch_stufe_13",
+"name": "Brutaler Dolch (Stufe 13)",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_brutaler_dolch_stufe_13.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_opferdolch",
+"name": "Opferdolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_opferdolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schnitzmesser",
+"name": "Schnitzmesser",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schnitzmesser.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_angreiferklinge",
+"name": "Angreiferklinge",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_angreiferklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_assassinenklinge",
+"name": "Assassinenklinge",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_assassinenklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_doppelklinge_der_grauen_waechter",
+"name": "Doppelklinge der Grauen Wächter",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_doppelklinge_der_grauen_waechter.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_beutelschneider",
+"name": "Beutelschneider",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_beutelschneider.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_krallen_der_karta",
+"name": "Krallen der Karta",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_krallen_der_karta.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_antivanischer_trenner",
+"name": "Antivanischer Trenner",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_antivanischer_trenner.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_klaue_der_karta",
+"name": "Klaue der Karta",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_klaue_der_karta.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_todestaenzer",
+"name": "Todestänzer",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_todestaenzer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hochland_langdolch",
+"name": "Hochland-Langdolch",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hochland_langdolch.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_diebesklinge",
+"name": "Diebesklinge",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_diebesklinge.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_stilett",
+"name": "Stilett",
+"g": "dolche",
+"k": "Dolche · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Dolche"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_stilett.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_raeuber_langbogen",
+"name": "Räuber-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_raeuber_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_bogen_des_reinigenden_feuers",
+"name": "Bogen des reinigenden Feuers",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_bogen_des_reinigenden_feuers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_rotkreuz_untergang",
+"name": "Rotkreuz' Untergang",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_rotkreuz_untergang.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verstaerkter_langbogen",
+"name": "Verstärkter Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verstaerkter_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kommandanten_langbogen",
+"name": "Kommandanten-Langbogen",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kommandanten_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hieb_des_erbauers",
+"name": "Hieb des Erbauers",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hieb_des_erbauers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_praeziser_langbogen",
+"name": "Präziser Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_praeziser_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausbalancierter_scharfschuetzenbogen",
+"name": "Ausbalancierter Scharfschützenbogen",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausbalancierter_scharfschuetzenbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_tenasarin",
+"name": "Tenasarin",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_tenasarin.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_aggressiver_bogen",
+"name": "Aggressiver Bogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_aggressiver_bogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_bogen_des_lohnenden_risikos",
+"name": "Bogen des lohnenden Risikos",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_bogen_des_lohnenden_risikos.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_grunsmanns_bogen",
+"name": "Grunsmanns Bogen",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_grunsmanns_bogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausbalancierter_jagd_langbogen",
+"name": "Ausbalancierter Jagd-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausbalancierter_jagd_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_langbogen_des_partisanen",
+"name": "Langbogen des Partisanen",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_langbogen_des_partisanen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fernschuss",
+"name": "Fernschuss",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fernschuss.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gehaerteter_jagd_langbogen",
+"name": "Gehärteter Jagd-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gehaerteter_jagd_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verzauberter_sonnenbogen",
+"name": "Verzauberter Sonnenbogen",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verzauberter_sonnenbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_die_vergeltung_des_trepan",
+"name": "Die Vergeltung des Trepan",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_die_vergeltung_des_trepan.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dalish_jagdbogen",
+"name": "Dalish-Jagdbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dalish_jagdbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hochwertiger_dalish_bogen",
+"name": "Hochwertiger Dalish-Bogen",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hochwertiger_dalish_bogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_langbogen_des_griffon",
+"name": "Langbogen des Griffon",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_langbogen_des_griffon.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fereldischer_scharmuetzler_langbogen",
+"name": "Fereldischer Scharmützler-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fereldischer_scharmuetzler_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schattenjaeger_bogen",
+"name": "Schattenjäger-Bogen",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schattenjaeger_bogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dhal_vallasan",
+"name": "Dhal Vallasan",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dhal_vallasan.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_gehaerteter_fluegel_langbogen",
+"name": "Gehärteter Flügel-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_gehaerteter_fluegel_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_elite_scharfschuetzenbogen",
+"name": "Elite-Scharfschützenbogen",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_elite_scharfschuetzenbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hakkons_zorn",
+"name": "Hakkons Zorn",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hakkons_zorn.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_templer_langbogen",
+"name": "Templer-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_templer_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_aeltesten_bogen_der_dalish",
+"name": "Ältesten-Bogen der Dalish",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_aeltesten_bogen_der_dalish.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_herzschlagbogen",
+"name": "Herzschlagbogen",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_herzschlagbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausbalancierter_sonnenbogen",
+"name": "Ausbalancierter Sonnenbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausbalancierter_sonnenbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_truegerischer_eisbogen",
+"name": "Trügerischer Eisbogen",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_truegerischer_eisbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_der_vogelwind",
+"name": "Der Vogelwind",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_der_vogelwind.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fluegel_langbogen",
+"name": "Flügel-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fluegel_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_des_soldaten_verderben",
+"name": "Des Soldaten Verderben",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_des_soldaten_verderben.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_beharrlichkeit",
+"name": "Beharrlichkeit",
+"g": "boegen",
+"k": "Bögen · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_beharrlichkeit.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausbalancierter_fluegel_langbogen",
+"name": "Ausbalancierter Flügel-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausbalancierter_fluegel_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_bogen_des_drachen",
+"name": "Bogen des Drachen",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_bogen_des_drachen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_scharfschuetzenbogen",
+"name": "Scharfschützenbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_scharfschuetzenbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_das_letzte_wort",
+"name": "Das letzte Wort",
+"g": "boegen",
+"k": "Bögen · Selten",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_das_letzte_wort.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_beissender_bogen",
+"name": "Beißender Bogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_beissender_bogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verzierter_langbogen",
+"name": "Verzierter Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verzierter_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_raeuberbogen",
+"name": "Räuberbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_raeuberbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dornen_langbogen",
+"name": "Dornen-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dornen_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausbalancierter_raeuber_langbogen",
+"name": "Ausbalancierter Räuber-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausbalancierter_raeuber_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sonnenbogen",
+"name": "Sonnenbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sonnenbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_jagd_langbogen",
+"name": "Jagd-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_jagd_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fereldischer_armee_langbogen",
+"name": "Fereldischer Armee-Langbogen",
+"g": "boegen",
+"k": "Bögen · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Bögen"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fereldischer_armee_langbogen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_banditen_turmschild",
+"name": "Banditen-Turmschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_banditen_turmschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ahnenschild_von_lydes",
+"name": "Ahnenschild von Lydes",
+"g": "schilde",
+"k": "Schilde · Selten",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ahnenschild_von_lydes.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_magierjaeger",
+"name": "Magierjäger",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_magierjaeger.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_tevinter_turmschild",
+"name": "Tevinter-Turmschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_tevinter_turmschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_sucher_schild",
+"name": "Sucher-Schild",
+"g": "schilde",
+"k": "Schilde · Selten",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_sucher_schild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_estwacht_bollwerk",
+"name": "Estwacht-Bollwerk",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_estwacht_bollwerk.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_templer_schild",
+"name": "Templer-Schild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_templer_schild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_meisterhafter_hitzeschild",
+"name": "Meisterhafter Hitzeschild",
+"g": "schilde",
+"k": "Schilde · Selten",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_meisterhafter_hitzeschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_aegis_der_ordnung",
+"name": "Aegis der Ordnung",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_aegis_der_ordnung.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verstaerkter_schild_blackwall",
+"name": "Verstärkter Schild (Blackwall)",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verstaerkter_schild_blackwall.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_kommandantenschild_der_templer",
+"name": "Kommandantenschild der Templer",
+"g": "schilde",
+"k": "Schilde · Selten",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_kommandantenschild_der_templer.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schild_der_geweihten",
+"name": "Schild der Geweihten",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schild_der_geweihten.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verstaerkter_schild",
+"name": "Verstärkter Schild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verstaerkter_schild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_meisterhafter_orlaisianischer_schild",
+"name": "Meisterhafter orlaisianischer Schild",
+"g": "schilde",
+"k": "Schilde · Selten",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_meisterhafter_orlaisianischer_schild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_marsch_der_immerwaehrenden",
+"name": "Marsch der Immerwährenden",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_marsch_der_immerwaehrenden.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schild_der_dunklen_brut",
+"name": "Schild der Dunklen Brut",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schild_der_dunklen_brut.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schild_des_drachen",
+"name": "Schild des Drachen",
+"g": "schilde",
+"k": "Schilde · Selten",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schild_des_drachen.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_winteratem",
+"name": "Winteratem",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_winteratem.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausbalancierter_orlaisianischer_schild",
+"name": "Ausbalancierter orlaisianischer Schild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausbalancierter_orlaisianischer_schild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_orlaisianischer_loewenschild",
+"name": "Orlaisianischer Löwenschild",
+"g": "schilde",
+"k": "Schilde · Selten",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_orlaisianischer_loewenschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schild_des_kaisers",
+"name": "Schild des Kaisers",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schild_des_kaisers.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_polierter_rundschild",
+"name": "Polierter Rundschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_polierter_rundschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_zwergischer_tornei_schild",
+"name": "Zwergischer Tornei-Schild",
+"g": "schilde",
+"k": "Schilde · Selten",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Selten"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_zwergischer_tornei_schild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dirthamens_weisheit",
+"name": "Dirthamens Weisheit",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dirthamens_weisheit.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_verzierter_rundschild",
+"name": "Verzierter Rundschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_verzierter_rundschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_weg_zum_ruhm",
+"name": "Weg zum Ruhm",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_weg_zum_ruhm.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_ausbalancierter_rundschild",
+"name": "Ausbalancierter Rundschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_ausbalancierter_rundschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_keil_des_schicksals",
+"name": "Keil des Schicksals",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_keil_des_schicksals.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_polierter_schild",
+"name": "Polierter Schild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_polierter_schild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schaefers_wall",
+"name": "Schaefers Wall",
+"g": "schilde",
+"k": "Schilde · Einzigartig",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Einzigartig"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schaefers_wall.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fereldischer_adeligenschild",
+"name": "Fereldischer Adeligenschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fereldischer_adeligenschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schild_des_soeldnerhauptmanns",
+"name": "Schild des Söldnerhauptmanns",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schild_des_soeldnerhauptmanns.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_hitzeschild",
+"name": "Hitzeschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_hitzeschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_dornen_turmschild",
+"name": "Dornen-Turmschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_dornen_turmschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_fereldischer_turmschild",
+"name": "Fereldischer Turmschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_fereldischer_turmschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_spaeherschild_der_grauen_waechter",
+"name": "Späherschild der Grauen Wächter",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_spaeherschild_der_grauen_waechter.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_wachschild_der_grauen_waechter",
+"name": "Wachschild der Grauen Wächter",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_wachschild_der_grauen_waechter.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_formationsschild",
+"name": "Formationsschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_formationsschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_schild_der_inquisition",
+"name": "Schild der Inquisition",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_schild_der_inquisition.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_qunari_faustschild",
+"name": "Qunari-Faustschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_qunari_faustschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_griffon_schild",
+"name": "Griffon-Schild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_griffon_schild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+},
+{
+"id": "w_runder_holzschild",
+"name": "Runder Holzschild",
+"g": "schilde",
+"k": "Schilde · Gewöhnlich",
+"w": [
+[
+"Kategorie",
+"Schilde"
+],
+[
+"Seltenheit",
+"Gewöhnlich"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/w_runder_holzschild.webp",
+"wiki": "https://dragonage.fandom.com/de/wiki/Waffen_(Inquisition)"
+}
+]
+}

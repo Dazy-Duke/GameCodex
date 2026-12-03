@@ -1,0 +1,5099 @@
+{
+"titel": "Rüstungen",
+"gruppen": {
+"leicht": "Leichte Rüstung",
+"mittel": "Mittelschwere Rüstung",
+"schwer": "Schwere Rüstung",
+"sonst": "Sonstige"
+},
+"quelle": "Daten: Dragon-Age-Wiki (dragonage.fandom.com/de, CC BY-SA). Werte gelten für die Grundversion des Gegenstands.",
+"eintraege": [
+{
+"id": "altelfen_robe",
+"name": "Altelfen-Robe",
+"g": "leicht",
+"k": "Einzigartige Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"11"
+],
+[
+"Einschränkung",
+"Nur Magier · Nur Elfen"
+],
+[
+"Voraussetzung",
+"Stufe 8"
+],
+[
+"Gebiet",
+"Die Erhabenen Ebenen - Schrein von Sylaise"
+],
+[
+"Rüstung",
+"117 - 119"
+],
+[
+"Werte",
+"+16 Magie · +3% Resistenz gegen Geistschaden · +2% Verteidigung gegen Magie · +10% Fokusgewinn"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/altelfen_robe.webp",
+"n": [
+"Beute von einer Leiche im Schrein von Sylaise in den Erhabenen Ebenen im Zuge der Quest Etwas zu beweisen."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Altelfen-Robe"
+},
+{
+"id": "avvar_ruestung",
+"name": "Avvar-Rüstung",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"7"
+],
+[
+"Einschränkung",
+"Keine"
+],
+[
+"Voraussetzung",
+"Stufe 3"
+],
+[
+"Gebiet",
+"Haven"
+],
+[
+"Rüstung",
+"86"
+],
+[
+"Werte",
+"+21% Resistenz gegen Kälte"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/avvar_ruestung.webp",
+"n": [
+"Beute aus der Truhe für Sonderlieferungen in Haven."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Avvar-Rüstung"
+},
+{
+"id": "elite_soeldner_harnisch",
+"name": "Elite-Söldner-Harnisch",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"9"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 6"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"99 - 103"
+],
+[
+"Werte",
+"+13 Klugheit · +2% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/elite_soeldner_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Elite-Söldner-Harnisch"
+},
+{
+"id": "gesellschaftskleidung",
+"name": "Gesellschaftskleidung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"1"
+],
+[
+"Einschränkung",
+"Keine"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Der Winterpalast"
+],
+[
+"Rüstung",
+"38 - 39"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/gesellschaftskleidung.webp",
+"n": [
+"Erhalt bei der Ankunft im Winterpalast zu Beginn der Hauptmission Böse Augen und böse Herzen (je 1 pro Gruppenmitglied)."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Gesellschaftskleidung"
+},
+{
+"id": "gewand_des_drachenjaegers",
+"name": "Gewand des Drachenjägers",
+"g": "leicht",
+"k": "Einzigartige Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"24"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 21"
+],
+[
+"Gebiet",
+"Die Frostgipfelsenke - Alter Tempel"
+],
+[
+"Rüstung",
+"244 - 252"
+],
+[
+"Werte",
+"+55% Verteidigung gegen Magie · 5-%-Chance, bei einem Treffer \"Angst\" zu wirken · (oder) · +24% Verteidigung gegen Magie · 5-%-Chance, bei einem Treffer \"Angst\" zu wirken · (mit Eindringling)"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/gewand_des_drachenjaegers.webp",
+"n": [
+"Erhalt im Alten Tempel in der Frostgipfelsenke am Ende der Quest Ameridans Ende, wenn der Inquisitor ein Magier ist."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Gewand_des_Drachenjägers"
+},
+{
+"id": "hochwertige_jaeger_panzerung",
+"name": "Hochwertige Jäger-Panzerung",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"121 - 126"
+],
+[
+"Werte",
+"+6% Verteidigung gegen Magie · +9 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_jaeger_panzerung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Jäger-Panzerung"
+},
+{
+"id": "hochwertige_jaeger_ruestung",
+"name": "Hochwertige Jäger-Rüstung",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux · Kammwald - Caer Bronach"
+],
+[
+"Rüstung",
+"157 - 164"
+],
+[
+"Werte",
+"+14% Verteidigung im Fernkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_jaeger_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Havel in Val Royeaux",
+"Handelsgut des teuren Händlers von Val Royeaux (gegenüber Havel)",
+"Mögliches Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Jäger-Rüstung"
+},
+{
+"id": "hochwertige_kundschafter_panzerung",
+"name": "Hochwertige Kundschafter-Panzerung",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"18"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 15"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis · Val Royeaux"
+],
+[
+"Rüstung",
+"175 - 184"
+],
+[
+"Werte",
+"+7% Verteidigung gegen Magie · +4 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_kundschafter_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Mögliches Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus.",
+"Mögliches Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Kundschafter-Panzerung"
+},
+{
+"id": "hochwertige_kundschafter_ruestung",
+"name": "Hochwertige Kundschafter-Rüstung",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"22"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 19"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"215 - 220"
+],
+[
+"Werte",
+"+22% Verteidigung im Fernkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_kundschafter_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Kundschafter-Rüstung"
+},
+{
+"id": "hochwertige_schlachtenmeister_ruestung",
+"name": "Hochwertige Schlachtenmeister-Rüstung",
+"g": "schwer",
+"k": "Seltene Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"22"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 19"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"229 - 238"
+],
+[
+"Werte",
+"+11% Verteidigung im Fernkampf · +11% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_schlachtenmeister_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Schlachtenmeister-Rüstung"
+},
+{
+"id": "hochwertige_verzauberer_panzerung",
+"name": "Hochwertige Verzauberer-Panzerung",
+"g": "leicht",
+"k": "Seltene Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"115 - 119"
+],
+[
+"Werte",
+"+7% Resistenz gegen Feuer · +6 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_verzauberer_panzerung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Verzauberer-Panzerung"
+},
+{
+"id": "hochwertige_verzauberer_ruestung",
+"name": "Hochwertige Verzauberer-Rüstung",
+"g": "leicht",
+"k": "Seltene Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux · Kammwald - Caer Bronach"
+],
+[
+"Rüstung",
+"146 – 153"
+],
+[
+"Werte",
+"+8% Resistenz gegen Kälte · +7% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_verzauberer_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Havel in Val Royeaux",
+"Handelsgut des teuren Händlers von Val Royeaux (gegenüber Havel)",
+"Mögliches Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Verzauberer-Rüstung"
+},
+{
+"id": "hochwertige_vorreiter_ruestung",
+"name": "Hochwertige Vorreiter-Rüstung",
+"g": "schwer",
+"k": "Seltene Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Val Royeaux · Kammwald - Caer Bronach"
+],
+[
+"Rüstung",
+"167 - 175"
+],
+[
+"Werte",
+"+7% Verteidigung im Fernkampf · +7% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_vorreiter_ruestung.webp",
+"n": [
+"Handelsgut von Havel in Val Royeaux",
+"Handelsgut des teuren Händlers von Val Royeaux (gegenüber Havel)",
+"Mögliches Handelsgut von Saphi in Val Royeaux",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Vorreiter-Rüstung"
+},
+{
+"id": "hochwertiger_jaeger_harnisch",
+"name": "Hochwertiger Jäger-Harnisch",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig · Die Hinterlande - Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"108 - 109"
+],
+[
+"Werte",
+"+3 Klugheit · +2% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertiger_jaeger_harnisch.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertiger_Jäger-Harnisch"
+},
+{
+"id": "hochwertiger_kampfmagier_harnisch",
+"name": "Hochwertiger Kampfmagier-Harnisch",
+"g": "leicht",
+"k": "Seltene Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"18"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 15"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"169"
+],
+[
+"Werte",
+"+8% Resistenz gegen Elektrizität · +14% Resistenz gegen Geistschaden · +16% Resistenz gegen Kälte"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertiger_kampfmagier_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertiger_Kampfmagier-Harnisch"
+},
+{
+"id": "hochwertiger_schlachtenmeister_harnisch",
+"name": "Hochwertiger Schlachtenmeister-Harnisch",
+"g": "schwer",
+"k": "Seltene Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"18"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 15"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"187 - 188"
+],
+[
+"Werte",
+"+25% Heilungsbonus · +7 Konstitution"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertiger_schlachtenmeister_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertiger_Schlachtenmeister-Harnisch"
+},
+{
+"id": "hochwertiger_verzauberer_harnisch",
+"name": "Hochwertiger Verzauberer-Harnisch",
+"g": "leicht",
+"k": "Seltene Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"97 – 103"
+],
+[
+"Werte",
+"+4% Resistenz gegen Elektrizität · +6% Resistenz gegen Geistschaden"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertiger_verzauberer_harnisch.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Händlers Pierre-Marie in Val Royeaux",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertiger_Verzauberer-Harnisch"
+},
+{
+"id": "hochwertiger_vorreiter_harnisch",
+"name": "Hochwertiger Vorreiter-Harnisch",
+"g": "schwer",
+"k": "Seltene Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig · Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"112 - 118"
+],
+[
+"Werte",
+"+3% Heilungsbonus · +3 Konstitution"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertiger_vorreiter_harnisch.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertiger_Vorreiter-Harnisch"
+},
+{
+"id": "infanterie_ruestung_der_inquisition",
+"name": "Infanterie-Rüstung der Inquisition",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"6"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 2"
+],
+[
+"Gebiet",
+"Haven · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"71"
+],
+[
+"Werte",
+"+6 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/infanterie_ruestung_der_inquisition.webp",
+"n": [
+"Handelsgut von Seggrit in Haven",
+"Handelsgut des Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Infanterie-Rüstung_der_Inquisition"
+},
+{
+"id": "jaeger_harnisch_sera",
+"name": "Jäger-Harnisch (Sera)",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"4"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Rüstung",
+"55 - 58"
+],
+[
+"Gebiet",
+"Val Royeaux - Abgeschiedener Hof"
+],
+[
+"Werte",
+"+2 Klugheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/jaeger_harnisch_sera.webp",
+"n": [
+"Standard-Startausrüstung von Sera."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Jäger-Harnisch"
+},
+{
+"id": "jaeger_harnisch_cole",
+"name": "Jäger-Harnisch (Cole)",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"7"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Rüstung",
+"76"
+],
+[
+"Gebiet",
+"Therinfals Schanze und/oder Haven"
+],
+[
+"Werte",
+"+2 Klugheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/jaeger_harnisch_cole.webp",
+"n": [
+"Standard-Startausrüstung von Cole."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Jäger-Harnisch_(Cole)"
+},
+{
+"id": "jaeger_harnisch",
+"name": "Jäger-Harnisch",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"92 - 99"
+],
+[
+"Werte",
+"+3 Klugheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/jaeger_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Jäger-Harnisch_02"
+},
+{
+"id": "jaeger_panzerung",
+"name": "Jäger-Panzerung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"11"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 8"
+],
+[
+"Gebiet",
+"Zufällig · Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"102 - 105"
+],
+[
+"Werte",
+"+3% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/jaeger_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Jäger-Panzerung"
+},
+{
+"id": "jaeger_ruestung",
+"name": "Jäger-Rüstung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig · Kammwald - Caer Bronach · Val Royeaux"
+],
+[
+"Rüstung",
+"107 - 114"
+],
+[
+"Werte",
+"+6% Verteidigung im Fernkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/jaeger_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut der Händlerin von Caer Bronach in Kammwald",
+"Handelsgut von Havel in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Jäger-Rüstung"
+},
+{
+"id": "kampfmagier_harnisch",
+"name": "Kampfmagier-Harnisch",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"17"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 14"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"140 - 143"
+],
+[
+"Werte",
+"+14% Resistenz gegen Geistschaden"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kampfmagier_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kampfmagier-Harnisch"
+},
+{
+"id": "kampfmagier_panzerung",
+"name": "Kampfmagier-Panzerung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"18"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 15"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis · Val Royeaux"
+],
+[
+"Rüstung",
+"146 – 150"
+],
+[
+"Werte",
+"+7 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kampfmagier_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kampfmagier-Panzerung"
+},
+{
+"id": "kampfmagier_ruestung",
+"name": "Kampfmagier-Rüstung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis · Val Royeaux"
+],
+[
+"Rüstung",
+"153 - 160"
+],
+[
+"Werte",
+"+7% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kampfmagier_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kampfmagier-Rüstung"
+},
+{
+"id": "kampfmagier_ruestung_der_freischaerler",
+"name": "Kampfmagier-Rüstung der Freischärler",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Magier · Nur Menschen"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"87 - 92"
+],
+[
+"Werte",
+"+9 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kampfmagier_ruestung_der_freischaerler.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kampfmagier-Rüstung_der_Freischärler"
+},
+{
+"id": "kampfmagier_ruestung_der_inquisition",
+"name": "Kampfmagier-Rüstung der Inquisition",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"6"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 2"
+],
+[
+"Gebiet",
+"Haven · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"64"
+],
+[
+"Werte",
+"+6 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kampfmagier_ruestung_der_inquisition.webp",
+"n": [
+"Handelsgut von Seggrit in Haven",
+"Handelsgut des Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kampfmagier-Rüstung_der_Inquisition"
+},
+{
+"id": "kampfmagier_ruestung_der_waechter",
+"name": "Kampfmagier-Rüstung der Wächter",
+"g": "leicht",
+"k": "Seltene Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"11"
+],
+[
+"Einschränkung",
+"Nur Magier · Nur Elf oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 8"
+],
+[
+"Gebiet",
+"Zufällig · Der Fahlbruch"
+],
+[
+"Rüstung",
+"105 – 112"
+],
+[
+"Werte",
+"+8 Maximale Gesundheit · +13% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kampfmagier_ruestung_der_waechter.webp",
+"n": [
+"Zufällige Beute.",
+"Beute von Widris im Fahlbruch im Zuge der Quest Diese Dämonen sind raffiniert."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kampfmagier-Rüstung_der_Wächter"
+},
+{
+"id": "kampfmagier_ruestung_der_orlaisianischen_armee",
+"name": "Kampfmagier-Rüstung der orlaisianischen Armee",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"13"
+],
+[
+"Einschränkung",
+"Nur Magier · Nur Menschen"
+],
+[
+"Voraussetzung",
+"Stufe 10"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"109 – 112"
+],
+[
+"Werte",
+"+15 Klugheit"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kampfmagier_ruestung_der_orlaisianischen_armee.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kampfmagier-Rüstung_der_orlaisianischen_Armee"
+},
+{
+"id": "karta_attentaeter_ruestung",
+"name": "Karta-Attentäter-Rüstung",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Schurke · Nur Zwerge"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"144"
+],
+[
+"Werte",
+"+3 Klugheit · +20% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/karta_attentaeter_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Karta-Attentäter-Rüstung"
+},
+{
+"id": "karta_harnisch",
+"name": "Karta-Harnisch",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Schurke · Nur Zwerge"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig · Die Hinterlande"
+],
+[
+"Rüstung",
+"89 - 95"
+],
+[
+"Werte",
+"+2 Klugheit · +13% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/karta_harnisch.webp",
+"n": [
+"Zufällige Beute.",
+"Beute aus dem Paket in den Hinterlanden am Ende der Quest Nicht zugestellt."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Karta-Harnisch"
+},
+{
+"id": "kommandanten_ruestung_der_templer",
+"name": "Kommandanten-Rüstung der Templer",
+"g": "schwer",
+"k": "Seltene Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"13"
+],
+[
+"Einschränkung",
+"Nur Krieger · Nur Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 10"
+],
+[
+"Gebiet",
+"Die Westgrate · Der Kartentisch"
+],
+[
+"Rüstung",
+"142 - 146"
+],
+[
+"Werte",
+"+5% Resistenz gegen Geistschaden · +20% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kommandanten_ruestung_der_templer.webp",
+"n": [
+"Beute aus der Höhle in den Westgraten am Ende der Quest Auf den Spuren der Kirche.",
+"Belohnung für den Abschluss des Kartentisch-Einsatzes Den Brander der Venatori aufhalten."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kommandanten-Rüstung_der_Templer"
+},
+{
+"id": "kundschafter_harnisch",
+"name": "Kundschafter-Harnisch",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"17"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 14"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"148 – 152"
+],
+[
+"Werte",
+"+7 Klugheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kundschafter_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kundschafter-Harnisch"
+},
+{
+"id": "kundschafter_panzerung",
+"name": "Kundschafter-Panzerung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"18"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 15"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis · Val Royeaux"
+],
+[
+"Rüstung",
+"156 – 163"
+],
+[
+"Werte",
+"+7% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kundschafter_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kundschafter-Panzerung"
+},
+{
+"id": "kundschafter_ruestung",
+"name": "Kundschafter-Rüstung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis · Val Royeaux"
+],
+[
+"Rüstung",
+"165 – 171"
+],
+[
+"Werte",
+"+7% Verteidigung im Fernkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kundschafter_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kundschafter-Rüstung"
+},
+{
+"id": "leichte_abenteurer_ruestung",
+"name": "Leichte Abenteurer-Rüstung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"6"
+],
+[
+"Einschränkung",
+"Nur Magier · Nur Menschen"
+],
+[
+"Voraussetzung",
+"Stufe 2"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"61 - 66"
+],
+[
+"Werte",
+"+6 Konstitution"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leichte_abenteurer_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leichte_Abenteurer-Rüstung"
+},
+{
+"id": "leichte_ruestung_des_drachen",
+"name": "Leichte Rüstung des Drachen",
+"g": "sonst",
+"k": "Seltene leichte Rüstung",
+"w": [
+[
+"Typ",
+"Seltene leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"5"
+],
+[
+"Einschränkung",
+"Nur Inquisitor · Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Haven"
+],
+[
+"Rüstung",
+"67 - 73"
+],
+[
+"Werte",
+"+21% Resistenz gegen Feuer"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leichte_ruestung_des_drachen.webp",
+"n": [
+"Beute aus der Truhe mit Sonderlieferungen während der Quest Die Bedrohung bleibt bestehen in Haven, falls Ihr einen Magier spielt."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leichte_Rüstung_des_Drachen"
+},
+{
+"id": "meisterhafte_kampfmagier_panzerung",
+"name": "Meisterhafte Kampfmagier-Panzerung",
+"g": "leicht",
+"k": "Einzigartige Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Val Royeaux"
+],
+[
+"Rüstung",
+"191 – 199"
+],
+[
+"Werte",
+"+7% Resistenz gegen Feuer · +11 Willenskraft · +7,5% zusätzlicher Fokus für jeden Gegner im Umkreis von 8 Metern"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_kampfmagier_panzerung.webp",
+"n": [
+"Mögliches Handelsgut des Händlers für Baupläne in Val Royeaux",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Kampfmagier-Panzerung"
+},
+{
+"id": "meisterhafte_kampfmagier_ruestung",
+"name": "Meisterhafte Kampfmagier-Rüstung",
+"g": "leicht",
+"k": "Einzigartige Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"22"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 19"
+],
+[
+"Gebiet",
+"Emprise du Lion"
+],
+[
+"Rüstung",
+"223 - 230"
+],
+[
+"Werte",
+"+6 Magie · +17% Verteidigung gegen Magie · Fähigkeiten kosten 7,5% weniger Mana/Ausdauer"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_kampfmagier_ruestung.webp",
+"n": [
+"Beute vom Hochlandwüter, einem der Hohen Drachen in Emprise du Lion."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Kampfmagier-Rüstung"
+},
+{
+"id": "meisterhafte_kundschafter_panzerung",
+"name": "Meisterhafte Kundschafter-Panzerung",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Kammwald - Caer Bronach"
+],
+[
+"Rüstung",
+"185"
+],
+[
+"Werte",
+"+7% Verteidigung gegen Magie · +4 Willenskraft · Erhöht die maximale Ausdauer um 15"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_kundschafter_panzerung.webp",
+"n": [
+"Mögliches Handelsgut der Händlerin von Caer Bronach in Kammwald",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Kundschafter-Panzerung"
+},
+{
+"id": "meisterhafte_kundschafter_ruestung",
+"name": "Meisterhafte Kundschafter-Rüstung",
+"g": "mittel",
+"k": "Einzigartige Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"22"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 19"
+],
+[
+"Gebiet",
+"Emprise du Lion"
+],
+[
+"Rüstung",
+"238 – 246"
+],
+[
+"Werte",
+"+6 Geschicklichkeit · +6% Trennung bei erlittenem Treffer · +11% Verteidigung im Fernkampf · Fähigkeiten kosten 20% weniger Mana/Ausdauer, wenn 5 Sekunden lang kein Treffer erlitten wurde"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_kundschafter_ruestung.webp",
+"n": [
+"Beute vom Kaltenzahn, einem der Hohen Drachen in Emprise du Lion."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Kundschafter-Rüstung"
+},
+{
+"id": "meisterhafte_schlachtenmeister_panzerung",
+"name": "Meisterhafte Schlachtenmeister-Panzerung",
+"g": "schwer",
+"k": "Einzigartige Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"219 – 229"
+],
+[
+"Werte",
+"+48 Maximale Gesundheit · +4% Verteidigung gegen Magie · +4% Verteidigung im Nahkampf · Bei erzieltem Treffer: +3 Block"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer : Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_schlachtenmeister_panzerung.webp",
+"n": [
+"Mögliches Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus.",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Schlachtenmeister-Panzerung"
+},
+{
+"id": "meisterhafte_schlachtenmeister_ruestung",
+"name": "Meisterhafte Schlachtenmeister-Rüstung",
+"g": "schwer",
+"k": "Einzigartige Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"22"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 19"
+],
+[
+"Gebiet",
+"Emprise du Lion"
+],
+[
+"Rüstung",
+"254 – 264"
+],
+[
+"Werte",
+"+9% Heilungsbonus · +11% Verteidigung im Fernkampf · +11% Verteidigung im Nahkampf · Erhöht die maximale Ausdauer um 15"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_schlachtenmeister_ruestung.webp",
+"n": [
+"Beute vom Hivernal, einem der Hohen Drachen in Emprise du Lion."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Schlachtenmeister-Rüstung"
+},
+{
+"id": "meisterhafte_spaeher_ruestung",
+"name": "Meisterhafte Späher-Rüstung",
+"g": "mittel",
+"k": "Einzigartige Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"11"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 8"
+],
+[
+"Gebiet",
+"Die Erhabenen Ebenen · Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"125 – 133"
+],
+[
+"Werte",
+"+2 Geschicklichkeit · +2% Trennung bei erlittenem Treffer · +3% Verteidigung im Fernkampf · Fähigkeiten kosten 10% weniger Mana/Ausdauer, wenn 5 Sekunden lang kein Treffer erlitten wurde"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_spaeher_ruestung.webp",
+"n": [
+"Belohnung am Abschluss der Quest Skizze des Enavuris in den Erhabenen Ebenen.",
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Späher-Rüstung"
+},
+{
+"id": "meisterhafte_verzauberer_panzerung",
+"name": "Meisterhafte Verzauberer-Panzerung",
+"g": "leicht",
+"k": "Einzigartige Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Die Westgrate"
+],
+[
+"Rüstung",
+"128 - 133"
+],
+[
+"Werte",
+"+3 Magie · +9% Resistenz gegen Feuer · +8% Verteidigung gegen Magie · +6 Willenskraft · +5% zusätzlicher Fokus für jeden Gegner im Umkreis von 8 Metern"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_verzauberer_panzerung.webp",
+"n": [
+"Beute aus der durch die Quest Astrarien in den Graten aufgedeckten Höhle in den Westgraten."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Verzauberer-Panzerung"
+},
+{
+"id": "meisterhafte_vorreiter_panzerung",
+"name": "Meisterhafte Vorreiter-Panzerung",
+"g": "schwer",
+"k": "Einzigartige Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"13"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 10"
+],
+[
+"Gebiet",
+"Die Westgrate"
+],
+[
+"Rüstung",
+"156 - 157"
+],
+[
+"Werte",
+"+40 Maximale Gesundheit · +3% Verteidigung gegen Magie · +3% Verteidigung im Nahkampf · Bei erzieltem Treffer: +2 Block"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_vorreiter_panzerung.webp",
+"n": [
+"Beute aus einer Truhe in der Schimmersteinmine in den Westgraten, wo sich auch eines der Bücher für die Gefährtenquest Gefallen für die Erste Verzauberin befindet."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Vorreiter-Panzerung"
+},
+{
+"id": "meisterhafte_vorreiter_ruestung",
+"name": "Meisterhafte Vorreiter-Rüstung",
+"g": "schwer",
+"k": "Einzigartige Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"11"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 8"
+],
+[
+"Gebiet",
+"Die Hinterlande"
+],
+[
+"Rüstung",
+"133 – 142"
+],
+[
+"Werte",
+"+3% Heilungsbonus · +3% Verteidigung im Fernkampf · +3% Verteidigung im Nahkampf · Erhöht die maximale Ausdauer um 10"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer : Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafte_vorreiter_ruestung.webp",
+"n": [
+"Beute vom Söldneranführer in den Hinterlanden im Zuge der Quest Die Söldnerfestung."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafte_Vorreiter-Rüstung"
+},
+{
+"id": "meisterhafter_spaeher_harnisch",
+"name": "Meisterhafter Späher-Harnisch",
+"g": "mittel",
+"k": "Einzigartige Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Val Royeaux"
+],
+[
+"Rüstung",
+"125 – 133"
+],
+[
+"Werte",
+"+6 Klugheit · +3% Verteidigung im Fernkampf · +3% Verteidigung im Nahkampf · +25% Bewegungsgeschwindigkeit bei aktiver Verstohlenheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafter_spaeher_harnisch.webp",
+"n": [
+"Mögliches Handelsgut von Havel in Val Royeaux",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafter_Späher-Harnisch"
+},
+{
+"id": "meisterhafter_vorreiter_harnisch",
+"name": "Meisterhafter Vorreiter-Harnisch",
+"g": "schwer",
+"k": "Einzigartige Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Val Royeaux · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"164 - 173"
+],
+[
+"Werte",
+"+10% Heilungsbonus · +6 Konstitution · Innerhalb von 10 Sekunden werden 15% des erlittenen Schadens geheilt"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/meisterhafter_vorreiter_harnisch.webp",
+"n": [
+"Mögliches Handelsgut von Havel in Val Royeaux",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus.",
+"Mögliches Handelsgut des Unsichtbaren Händlers der Himmelsfeste",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Meisterhafter_Vorreiter-Harnisch"
+},
+{
+"id": "mittelschwere_abenteurer_ruestung",
+"name": "Mittelschwere Abenteurer-Rüstung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"5"
+],
+[
+"Einschränkung",
+"Nur Schurke · Nur Menschen"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"63 – 65"
+],
+[
+"Werte",
+"+6 Konstitution"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/mittelschwere_abenteurer_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mittelschwere_Abenteurer-Rüstung"
+},
+{
+"id": "mittelschwere_freischaerler_ruestung",
+"name": "Mittelschwere Freischärler-Rüstung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Schurke · Nur Menschen"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"92 – 99"
+],
+[
+"Werte",
+"+9 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/mittelschwere_freischaerler_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mittelschwere_Freischärler-Rüstung"
+},
+{
+"id": "mittelschwere_ruestung_des_drachen",
+"name": "Mittelschwere Rüstung des Drachen",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"5"
+],
+[
+"Einschränkung",
+"Nur Inquisitor · Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Haven"
+],
+[
+"Rüstung",
+"67 - 73"
+],
+[
+"Werte",
+"+21% Resistenz gegen Feuer"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/mittelschwere_ruestung_des_drachen.webp",
+"n": [
+"Beute aus der Truhe für Sonderlieferungen in Haven zu Beginn der Hauptmission Die Bedrohung bleibt bestehen, wenn Ihr einen Schurken spielt."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mittelschwere_Rüstung_des_Drachen"
+},
+{
+"id": "mittelschwere_orlaisianische_armee_ruestung",
+"name": "Mittelschwere orlaisianische Armee-Rüstung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"13"
+],
+[
+"Einschränkung",
+"Nur Schurke · Nur Menschen"
+],
+[
+"Voraussetzung",
+"Stufe 10"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"115 - 122"
+],
+[
+"Werte",
+"+15 Klugheit"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/mittelschwere_orlaisianische_armee_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mittelschwere_orlaisianische_Armee-Rüstung"
+},
+{
+"id": "opferbereit_im_tode",
+"name": "Opferbereit im Tode",
+"g": "mittel",
+"k": "Einzigartige Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Schurke · Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Kammwald"
+],
+[
+"Rüstung",
+"156 - 162"
+],
+[
+"Werte",
+"+15 Maximale Gesundheit · +3% Straucheln bei Treffer · +25% Verteidigung im Nahkampf · Im Sterben: 5-%-Chance, dass die Hälfte der Gesundheit wiederhergestellt wird"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/opferbereit_im_tode.webp",
+"n": [
+"Beute vom Nordjäger, dem Hohen Drachen in Kammwald."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Opferbereit_im_Tode"
+},
+{
+"id": "robe_des_hohen_hueters",
+"name": "Robe des Hohen Hüters",
+"g": "leicht",
+"k": "Einzigartige Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Magier · Nur Elfen"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Die Fauchende Ödnis · Die Erhabenen Ebenen - Dalish-Lager · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"192 - 199"
+],
+[
+"Werte",
+"+6 Magie · +29% Verteidigung im Fernkampf · +7,5% zusätzlicher Fokus für jeden Gegner im Umkreis von 8 Metern"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/robe_des_hohen_hueters.webp",
+"n": [
+"Beute vom Sandheuler, dem Hohen Drachen in der Fauchenden Ödnis.",
+"Handelsgut von Meister Taniel, der Händlerin im Dalish-Lager der Erhabenen Ebenen",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Robe_des_Hohen_Hüters"
+},
+{
+"id": "robe_des_hueters",
+"name": "Robe des Hüters",
+"g": "leicht",
+"k": "Seltene Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Magier · Nur Elfen"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Die Smaragdgräber - Din'an Hanin"
+],
+[
+"Rüstung",
+"136"
+],
+[
+"Werte",
+"+3 Magie · +20% Verteidigung im Fernkampf"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/robe_des_hueters.webp",
+"n": [
+"Zufällige Beute in Din'an Hanin in den Smaragdgräbern."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Robe_des_Hüters"
+},
+{
+"id": "ruestung_des_gottesritters",
+"name": "Rüstung des Gottesritters",
+"g": "schwer",
+"k": "Einzigartige Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Krieger · Nur Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Die Fauchende Ödnis"
+],
+[
+"Rüstung",
+"219 - 229"
+],
+[
+"Werte",
+"+18 Maximale Gesundheit · +6% Resistenz gegen Geistschaden · +29% Verteidigung gegen Magie · Fähigkeiten kosten 7,5% weniger Mana/Ausdauer"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/ruestung_des_gottesritters.webp",
+"n": [
+"Beute vom Sandheuler, dem Hohen Drachen in der Fauchenden Ödnis."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Rüstung_des_Gottesritters"
+},
+{
+"id": "schlachtenmeister_harnisch",
+"name": "Schlachtenmeister-Harnisch",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"17"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 14"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"158 - 165"
+],
+[
+"Werte",
+"+7 Konstitution"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schlachtenmeister_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schlachtenmeister-Harnisch"
+},
+{
+"id": "schlachtenmeister_panzerung",
+"name": "Schlachtenmeister-Panzerung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"18"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 15"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis · Val Royeaux"
+],
+[
+"Rüstung",
+"167 - 174"
+],
+[
+"Werte",
+"+48 Maximale Gesundheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schlachtenmeister_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schlachtenmeister-Panzerung"
+},
+{
+"id": "schlachtenmeister_ruestung",
+"name": "Schlachtenmeister-Rüstung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis"
+],
+[
+"Rüstung",
+"175 – 183"
+],
+[
+"Werte",
+"+7% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schlachtenmeister_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schlachtenmeister-Rüstung"
+},
+{
+"id": "schwere_abenteurer_ruestung",
+"name": "Schwere Abenteurer-Rüstung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"5"
+],
+[
+"Einschränkung",
+"Nur Krieger · Nur Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"64 - 69"
+],
+[
+"Werte",
+"+6 Konstitution"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schwere_abenteurer_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schwere_Abenteurer-Rüstung"
+},
+{
+"id": "schwere_freischaerler_ruestung",
+"name": "Schwere Freischärler-Rüstung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Krieger · Nur Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"99 - 105"
+],
+[
+"Werte",
+"+9 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schwere_freischaerler_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schwere_Freischärler-Rüstung"
+},
+{
+"id": "schwere_ruestung_des_drachen",
+"name": "Schwere Rüstung des Drachen",
+"g": "schwer",
+"k": "Seltene Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"5"
+],
+[
+"Einschränkung",
+"Nur Inquisitor · Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Haven"
+],
+[
+"Rüstung",
+"74"
+],
+[
+"Werte",
+"+21% Resistenz gegen Feuer"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schwere_ruestung_des_drachen.webp",
+"n": [
+"Beute aus der Truhe für Sonderlieferungen in Haven zu Beginn der Hauptmission Die Bedrohung bleibt bestehen, wenn Ihr einen Krieger spielt."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schwere_Rüstung_des_Drachen"
+},
+{
+"id": "schwere_waechter_ruestung",
+"name": "Schwere Wächter-Rüstung",
+"g": "schwer",
+"k": "Seltene Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Krieger · Nur Elf, Zwerg, oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"111 – 119"
+],
+[
+"Werte",
+"+8 Maximale Gesundheit · +13% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schwere_waechter_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schwere_Wächter-Rüstung"
+},
+{
+"id": "schwere_orlaisianische_armee_ruestung",
+"name": "Schwere orlaisianische Armee-Rüstung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"13"
+],
+[
+"Einschränkung",
+"Nur Krieger · Nur Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 10"
+],
+[
+"Gebiet",
+"Zufällig · Der Kartentisch"
+],
+[
+"Rüstung",
+"123 – 129"
+],
+[
+"Werte",
+"+15 Klugheit"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schwere_orlaisianische_armee_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Belohnung für den Abschluss des Kartentisch-Einsatzes Spione in Val Royeaux aufspüren."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schwere_orlaisianische_Armee-Rüstung"
+},
+{
+"id": "schueler_harnisch",
+"name": "Schüler-Harnisch",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"3"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Rüstung",
+"46 – 49"
+],
+[
+"Gebiet",
+"Haven"
+],
+[
+"Werte",
+"+5% Resistenz gegen Geistschaden"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schueler_harnisch.webp",
+"n": [
+"Standard-Startausrüstung eines Magier-Inquisitors in Haven nach dem Prolog Des Himmels Zorn."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schüler-Harnisch"
+},
+{
+"id": "schueler_harnisch_solas",
+"name": "Schüler-Harnisch (Solas)",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"2"
+],
+[
+"Einschränkung",
+"Nur Solas · Nur Magier"
+],
+[
+"Rüstung",
+"41 – 44"
+],
+[
+"Gebiet",
+"Frostgipfel-Gebirge"
+],
+[
+"Werte",
+"+5% Resistenz gegen Geistschaden"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schueler_harnisch_solas.webp",
+"n": [
+"Standard-Startausrüstung von Solas."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schüler-Harnisch_(Solas)"
+},
+{
+"id": "schueler_panzerung",
+"name": "Schüler-Panzerung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"7"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 3"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"68 - 71"
+],
+[
+"Werte",
+"+2 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schueler_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Händlers Pierre-Marie in Val Royeaux",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schüler-Panzerung"
+},
+{
+"id": "schueler_ruestung",
+"name": "Schüler-Rüstung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"74 - 78"
+],
+[
+"Werte",
+"+3% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schueler_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schüler-Rüstung"
+},
+{
+"id": "siegreich_im_krieg",
+"name": "Siegreich im Krieg",
+"g": "leicht",
+"k": "Einzigartige Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Magier · Nur Elf oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Die Smaragdgräber"
+],
+[
+"Rüstung",
+"145 - 151"
+],
+[
+"Werte",
+"+15 Maximale Gesundheit · +3% Straucheln bei Treffer · +25% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/siegreich_im_krieg.webp",
+"n": [
+"Beute vom Höheren Mistral, dem Hohen Drachen in den Smaragdgräbern."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Siegreich_im_Krieg"
+},
+{
+"id": "spaeher_harnisch",
+"name": "Späher-Harnisch",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"3"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Haven"
+],
+[
+"Rüstung",
+"49 – 52"
+],
+[
+"Werte",
+"+2 Klugheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/spaeher_harnisch.webp",
+"n": [
+"Zufällige Beute.",
+"Standardrüstung eines Schurken-Inquisitors in Haven nach dem Prolog Des Himmels Zorn."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Späher-Harnisch"
+},
+{
+"id": "spaeher_harnisch_varric",
+"name": "Späher-Harnisch (Varric)",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"3"
+],
+[
+"Einschränkung",
+"Nur Varric · Nur Schurke"
+],
+[
+"Rüstung",
+"49 – 52"
+],
+[
+"Gebiet",
+"Frostgipfel-Gebirge"
+],
+[
+"Werte",
+"+2 Klugheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/spaeher_harnisch_varric.webp",
+"n": [
+"Standard-Startausrüstung von Varric."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Späher-Harnisch_(Varric)"
+},
+{
+"id": "spaeher_panzerung",
+"name": "Späher-Panzerung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"7"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 3"
+],
+[
+"Gebiet",
+"Zufällig · Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"72 – 78"
+],
+[
+"Werte",
+"+2% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/spaeher_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Späher-Panzerung"
+},
+{
+"id": "spaeher_ruestung",
+"name": "Späher-Rüstung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"80 - 84"
+],
+[
+"Werte",
+"+3% Verteidigung im Fernkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/spaeher_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Späher-Rüstung"
+},
+{
+"id": "spaeher_ruestung_der_inquisition",
+"name": "Späher-Rüstung der Inquisition",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"6"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 2"
+],
+[
+"Gebiet",
+"Haven · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"69"
+],
+[
+"Werte",
+"+6 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/spaeher_ruestung_der_inquisition.webp",
+"n": [
+"Handelsgut von Seggrit in Haven",
+"Handelsgut des Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Späher-Rüstung_der_Inquisition"
+},
+{
+"id": "steinbaeren_ruestung",
+"name": "Steinbären-Rüstung",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"7"
+],
+[
+"Einschränkung",
+"Keine"
+],
+[
+"Voraussetzung",
+"Stufe 3"
+],
+[
+"Gebiet",
+"Haven"
+],
+[
+"Rüstung",
+"82 - 83"
+],
+[
+"Werte",
+"+9% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/steinbaeren_ruestung.webp",
+"n": [
+"Beute aus der Truhe für Sonderlieferungen in Haven."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Steinbären-Rüstung"
+},
+{
+"id": "soeldner_harnisch",
+"name": "Söldner-Harnisch",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"1"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Frostgipfel-Gebirge"
+],
+[
+"Rüstung",
+"38 - 40"
+],
+[
+"Werte",
+"+6% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/soeldner_harnisch.webp",
+"n": [
+"Zufällige Beute.",
+"Standard-Startausrüstung eines Magier-Inquisitors im Frostgipfel-Gebirge während des Prologs Des Himmels Zorn."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Söldner-Harnisch_(leicht)"
+},
+{
+"id": "soeldner_harnisch_stufe_8",
+"name": "Söldner-Harnisch (Stufe 8)",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"79 - 84"
+],
+[
+"Werte",
+"+9 Klugheit"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/soeldner_harnisch_stufe_8.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Söldner-Harnisch_(mittelschw.)"
+},
+{
+"id": "soeldner_harnisch_2",
+"name": "Söldner-Harnisch",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"1"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Frostgipfel-Gebirge"
+],
+[
+"Rüstung",
+"44 - 46"
+],
+[
+"Werte",
+"+6% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/soeldner_harnisch_2.webp",
+"n": [
+"Zufällige Beute.",
+"Standard-Startausrüstung eines Krieger-Inquisitors während des Prologs Des Himmels Zorn."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Söldner-Harnisch_(schwer)"
+},
+{
+"id": "versengte_bronzeruestung",
+"name": "Versengte Bronzerüstung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"1"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Die Hinterlande"
+],
+[
+"Rüstung",
+"44 - 46"
+],
+[
+"Werte",
+"-50% Resistenz gegen Feuer"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/versengte_bronzeruestung.webp",
+"n": [
+"Beute von einer Leiche in Lady Shaynas Tal, dem Hort des Fereldischen Frostrückens in den Hinterlanden."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Versengte_Bronzerüstung"
+},
+{
+"id": "verstaerkte_kampfmagier_panzerung",
+"name": "Verstärkte Kampfmagier-Panzerung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"20"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 17"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"164"
+],
+[
+"Werte",
+"+11 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_kampfmagier_panzerung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Kampfmagier-Panzerung"
+},
+{
+"id": "verstaerkte_kampfmagier_ruestung",
+"name": "Verstärkte Kampfmagier-Rüstung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"21"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 18"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"171 - 175"
+],
+[
+"Werte",
+"+11% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_kampfmagier_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Kampfmagier-Rüstung"
+},
+{
+"id": "verstaerkte_kundschafter_panzerung",
+"name": "Verstärkte Kundschafter-Panzerung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"20"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 17"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"173 - 180"
+],
+[
+"Werte",
+"+11% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_kundschafter_panzerung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Kundschafter-Panzerung"
+},
+{
+"id": "verstaerkte_kundschafter_ruestung",
+"name": "Verstärkte Kundschafter-Rüstung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"21"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 18"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"184 - 186"
+],
+[
+"Werte",
+"+11% Verteidigung im Fernkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_kundschafter_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Kundschafter-Rüstung"
+},
+{
+"id": "verstaerkte_schlachtenmeister_panzerung",
+"name": "Verstärkte Schlachtenmeister-Panzerung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"20"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 17"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"184 - 192"
+],
+[
+"Werte",
+"+72 Maximale Gesundheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer : Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_schlachtenmeister_panzerung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Schlachtenmeister-Panzerung"
+},
+{
+"id": "verstaerkte_schlachtenmeister_ruestung",
+"name": "Verstärkte Schlachtenmeister-Rüstung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"21"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 18"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"194 - 200"
+],
+[
+"Werte",
+"+11% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_schlachtenmeister_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Schlachtenmeister-Rüstung"
+},
+{
+"id": "verstaerkte_schueler_ruestung",
+"name": "Verstärkte Schüler-Rüstung",
+"g": "leicht",
+"k": "Seltene Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"9"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 6"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"94 - 95"
+],
+[
+"Werte",
+"+4% Resistenz gegen Geistschaden · +6% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_schueler_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Schüler-Rüstung"
+},
+{
+"id": "verstaerkte_spaeher_panzerung",
+"name": "Verstärkte Späher-Panzerung",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"15"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 12"
+],
+[
+"Gebiet",
+"Zufällig · Kammwald - Caer Bronach · Val Royeaux"
+],
+[
+"Rüstung",
+"134 - 137"
+],
+[
+"Werte",
+"+6% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_spaeher_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut der Händlerin von Caer Bronach in Kammwald",
+"Handelsgut von Havel in Val Royeaux",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Späher-Panzerung"
+},
+{
+"id": "verstaerkte_spaeher_ruestung",
+"name": "Verstärkte Späher-Rüstung",
+"g": "mittel",
+"k": "Seltene Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"9"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 6"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"97 - 101"
+],
+[
+"Werte",
+"+3% Verteidigung im Fernkampf · +2% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_spaeher_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Späher-Rüstung"
+},
+{
+"id": "verstaerkte_verteidiger_ruestung",
+"name": "Verstärkte Verteidiger-Rüstung",
+"g": "schwer",
+"k": "Seltene Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Seltene Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"9"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 6"
+],
+[
+"Gebiet",
+"Zufällig · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"103 - 109"
+],
+[
+"Werte",
+"+3% Verteidigung im Fernkampf  ·  +3% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_verteidiger_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Gesandter Farris in der Himmelsfeste",
+"247 (10 Stück)."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Verteidiger-Rüstung"
+},
+{
+"id": "verstaerkte_verteidiger_ruestung_bulle",
+"name": "Verstärkte Verteidiger-Rüstung (Bulle)",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"4"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Rüstung",
+"58 – 63"
+],
+[
+"Gebiet",
+"Die Sturmküste"
+],
+[
+"Werte",
+"+2% Verteidigung im Fernkampf · +2% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_verteidiger_ruestung_bulle.webp",
+"n": [
+"Standard-Startausrüstung von Der Eiserne Ohyyr."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Verteidiger-Rüstung_(Bulle)"
+},
+{
+"id": "verstaerkte_verzauberer_panzerung",
+"name": "Verstärkte Verzauberer-Panzerung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"15"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 12"
+],
+[
+"Gebiet",
+"Zufällig · Kammwald - Caer Bronach · Val Royeaux"
+],
+[
+"Rüstung",
+"124 - 129"
+],
+[
+"Werte",
+"+6 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_verzauberer_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut der Händlerin von Caer Bronach in Kammwald",
+"Handelsgut von Havel in Val Royeaux",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Verzauberer-Panzerung"
+},
+{
+"id": "verstaerkte_verzauberer_ruestung",
+"name": "Verstärkte Verzauberer-Rüstung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"133 - 136"
+],
+[
+"Werte",
+"+7% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_verzauberer_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Verzauberer-Rüstung"
+},
+{
+"id": "verstaerkte_vorreiter_panzerung",
+"name": "Verstärkte Vorreiter-Panzerung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"15"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 12"
+],
+[
+"Gebiet",
+"Zufällig · Kammwald - Caer Bronach · Val Royeaux"
+],
+[
+"Rüstung",
+"139 - 146"
+],
+[
+"Werte",
+"+40 Maximale Gesundheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_vorreiter_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut der Händlerin von Caer Bronach in Kammwald",
+"Handelsgut von Havel in Val Royeaux",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Vorreiter-Panzerung"
+},
+{
+"id": "verstaerkte_vorreiter_ruestung",
+"name": "Verstärkte Vorreiter-Rüstung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"150 - 154"
+],
+[
+"Werte",
+"+7% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkte_vorreiter_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkte_Vorreiter-Rüstung"
+},
+{
+"id": "verstaerkter_spaeher_harnisch",
+"name": "Verstärkter Späher-Harnisch",
+"g": "mittel",
+"k": "Gewöhnl. Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Schurke"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"123 - 126"
+],
+[
+"Werte",
+"+6 Klugheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Mittelschwerer Armschutz · Leer: Mittelschwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkter_spaeher_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkter_Späher-Harnisch"
+},
+{
+"id": "verstaerkter_vorreiter_harnisch",
+"name": "Verstärkter Vorreiter-Harnisch",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"131 - 138"
+],
+[
+"Werte",
+"+6 Konstitution"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verstaerkter_vorreiter_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verstärkter_Vorreiter-Harnisch"
+},
+{
+"id": "verteidiger_harnisch",
+"name": "Verteidiger-Harnisch",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"3"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Haven"
+],
+[
+"Rüstung",
+"51 - 55"
+],
+[
+"Werte",
+"+2 Konstitution"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verteidiger_harnisch.webp",
+"n": [
+"Zufällige Beute.",
+"Standardrüstung eines Krieger-Inquisitors in Haven nach dem Prolog Des Himmels Zorn."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verteidiger-Harnisch"
+},
+{
+"id": "verteidiger_harnisch_cassandra",
+"name": "Verteidiger-Harnisch (Cassandra)",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"2"
+],
+[
+"Einschränkung",
+"Nur Cassandra · Nur Krieger"
+],
+[
+"Rüstung",
+"47 - 50"
+],
+[
+"Gebiet",
+"Frostgipfel-Gebirge"
+],
+[
+"Werte",
+"+2 Konstitution"
+],
+[
+"Upgrade-Slot",
+"Verteidiger-Harnisch - Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verteidiger_harnisch_cassandra.webp",
+"n": [
+"Standard-Startausrüstung von Cassandra."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verteidiger-Harnisch_(Cassandra)"
+},
+{
+"id": "verteidiger_panzerung",
+"name": "Verteidiger-Panzerung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"7"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 3"
+],
+[
+"Gebiet",
+"Zufällig · Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"77 - 80"
+],
+[
+"Werte",
+"+16 Maximale Gesundheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verteidiger_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verteidiger-Panzerung"
+},
+{
+"id": "verteidiger_ruestung",
+"name": "Verteidiger-Rüstung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"84 - 90"
+],
+[
+"Werte",
+"+3% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verteidiger_ruestung.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verteidiger-Rüstung"
+},
+{
+"id": "verzauberer_harnisch",
+"name": "Verzauberer-Harnisch",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"87 - 92"
+],
+[
+"Werte",
+"+6% Resistenz gegen Geistschaden"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verzauberer_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verzauberer-Harnisch"
+},
+{
+"id": "verzauberer_harnisch_vivienne",
+"name": "Verzauberer-Harnisch (Vivienne)",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"4"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Rüstung",
+"52"
+],
+[
+"Gebiet",
+"Ghislain-Anwesen"
+],
+[
+"Werte",
+"+5% Resistenz gegen Geistschaden"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verzauberer_harnisch_vivienne.webp",
+"n": [
+"Standard-Startausrüstung von Vivienne."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verzauberer-Harnisch_(Vivienne)"
+},
+{
+"id": "verzauberer_panzerung",
+"name": "Verzauberer-Panzerung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"11"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 8"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"93 - 99"
+],
+[
+"Werte",
+"+3 Willenskraft"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verzauberer_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Händlers Pierre-Marie in Val Royeaux",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verzauberer-Panzerung"
+},
+{
+"id": "verzauberer_ruestung",
+"name": "Verzauberer-Rüstung",
+"g": "leicht",
+"k": "Gewöhnl. Leichte Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Leichte Rüstung"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Magier"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux · Kammwald - Caer Bronach"
+],
+[
+"Rüstung",
+"101 - 106"
+],
+[
+"Werte",
+"+6% Verteidigung gegen Magie"
+],
+[
+"Upgrade-Slot",
+"Leer: Leichter Armschutz · Leer: Leichter Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verzauberer_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Havel in Val Royeaux",
+"Handelsgut der Händlerin von Caer Bronach in Kammwald"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verzauberer-Rüstung"
+},
+{
+"id": "vir_banal_ras",
+"name": "Vir Banal'ras",
+"g": "mittel",
+"k": "Einzigartige Mittelschw. Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Mittelschw. Rüstung"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Schurke · Nur Elfen (außer Sera)"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Tempel von Mythal"
+],
+[
+"Rüstung",
+"207 - 211"
+],
+[
+"Werte",
+"+29 Geschicklichkeit · +3 Klugheit · +3% Verteidigung im Fernkampf · Beim Tod des Gegners: 35 Ausdauer-Gewinn"
+],
+[
+"Upgrade-Slot",
+"ja"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/vir_banal_ras.webp",
+"n": [
+"Beute aus einer Truhe in den Alten Grüften des Tempels von Mythal im Zuge der Hauptmission Die Folgen des Hochmuts.",
+"Hinweis: Ihr könnt diese Rüstung nur erhalten, wenn Ihr die elfischen Rituale missachtet und stattdessen direkt Calpernia/Samson folgt."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Vir_Banal'ras"
+},
+{
+"id": "vorreiter_harnisch",
+"name": "Vorreiter-Harnisch",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"10"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 7"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"100 - 105"
+],
+[
+"Werte",
+"+3 Konstitution"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/vorreiter_harnisch.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Vorreiter-Harnisch"
+},
+{
+"id": "vorreiter_panzerung",
+"name": "Vorreiter-Panzerung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"11"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 8"
+],
+[
+"Gebiet",
+"Zufällig · Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"107 - 114"
+],
+[
+"Werte",
+"+20 Maximale Gesundheit"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/vorreiter_panzerung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Vorreiter-Panzerung"
+},
+{
+"id": "vorreiter_ruestung",
+"name": "Vorreiter-Rüstung",
+"g": "schwer",
+"k": "Gewöhnl. Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Gewöhnl. Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Krieger"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig · Kammwald - Caer Bronach · Val Royeaux"
+],
+[
+"Rüstung",
+"115 - 122"
+],
+[
+"Werte",
+"+6% Verteidigung im Nahkampf"
+],
+[
+"Upgrade-Slot",
+"Leer: Schwerer Armschutz · Leer: Schwerer Beinschutz · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/vorreiter_ruestung.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut der Händlerin von Caer Bronach in Kammwald",
+"Handelsgut von Havel in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Vorreiter-Rüstung"
+},
+{
+"id": "wachsam_in_friedenszeiten",
+"name": "Wachsam in Friedenszeiten",
+"g": "schwer",
+"k": "Einzigartige Schwere Rüstung",
+"w": [
+[
+"Typ",
+"Einzigartige Schwere Rüstung"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Krieger · Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Die Sturmküste"
+],
+[
+"Rüstung",
+"189 - 195"
+],
+[
+"Werte",
+"+18 Maximale Gesundheit · +3% Straucheln bei Treffer · +29% Verteidigung im Nahkampf · Im Sterben: 5-%-Chance, dass die Hälfte der Gesundheit wiederhergestellt wird"
+],
+[
+"Upgrade-Slot",
+"ja · Leer: Siegel"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/wachsam_in_friedenszeiten.webp",
+"n": [
+"Beute von Vinsomer, dem Hohen Drachen an der Sturmküste."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Wachsam_in_Friedenszeiten"
+}
+]
+}

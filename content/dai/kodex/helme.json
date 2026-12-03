@@ -1,0 +1,3019 @@
+{
+"titel": "Helme & Vitaar",
+"gruppen": {
+"helme": "Helme",
+"vitaar": "Vitaar"
+},
+"quelle": "Daten: Dragon-Age-Wiki (dragonage.fandom.com/de, CC BY-SA). Werte gelten für die Grundversion des Gegenstands.",
+"eintraege": [
+{
+"id": "abenteurerhaube",
+"name": "Abenteurerhaube",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"5"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Haven"
+],
+[
+"Rüstung",
+"11"
+],
+[
+"Werte",
+"+18 Maximale Gesundheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/abenteurerhaube.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Seggrit in Haven"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Abenteurerhaube"
+},
+{
+"id": "assassinenhaube",
+"name": "Assassinenhaube",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Cole"
+],
+[
+"Rüstung",
+"24"
+],
+[
+"Gebiet",
+"Die Himmelsfeste"
+],
+[
+"Werte",
+"+5 Klugheit · +5% Straucheln bei Treffer"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/assassinenhaube.webp",
+"n": [
+"In einer Truhe neben Cole zu finden, nach dem Gespräch im obersten Stock der Taverne der Himmelsfeste, für das Ihr zunächst [Cole suchen] müsst.",
+"(Zuneigung +35 erforderlich, siehe Cole / Zuneigung)"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Assassinenhaube"
+},
+{
+"id": "brennende_bluete",
+"name": "Brennende Blüte",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"22"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 19"
+],
+[
+"Gebiet",
+"Emprise du Lion"
+],
+[
+"Rüstung",
+"39 - 41"
+],
+[
+"Werte",
+"+24% Trennung bei erlittenem Treffer"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/brennende_bluete.webp",
+"n": [
+"Beute aus einer Truhe unter der Suledin-Feste in Emprise du Lion. Die Truhe erscheint erst nach Abschluss der versteckten Nebenquest Die winzigste Höhle in den Smaragdgräbern."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Brennende_Blüte"
+},
+{
+"id": "coles_hut",
+"name": "Coles Hut",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"6"
+],
+[
+"Einschränkung",
+"Nur Cole"
+],
+[
+"Rüstung",
+"13 — 14"
+],
+[
+"Gebiet",
+"Die Himmelsfeste"
+],
+[
+"Werte",
+"+3% Straucheln bei Treffer · +3 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/coles_hut.webp",
+"n": [
+"Standard-Startausrüstung von Cole."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Coles_Hut"
+},
+{
+"id": "coquin_maske",
+"name": "Coquin-Maske",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Der Winterpalast"
+],
+[
+"Rüstung",
+"23"
+],
+[
+"Werte",
+"+9% Bonus auf kritischen Schaden · +5 Klugheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/coquin_maske.webp",
+"n": [
+"Erhalt nach Abschluss der Hauptmission Böse Augen und böse Herzen im Winterpalast, falls Briala hinter Gaspard oder gemeinsam mit Celene regiert."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Coquin-Maske"
+},
+{
+"id": "die_maehne_des_herzogs",
+"name": "Die Mähne des Herzogs",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"22"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 19"
+],
+[
+"Gebiet",
+"Emprise du Lion"
+],
+[
+"Rüstung",
+"45 - 46"
+],
+[
+"Werte",
+"+14% Heilungsbonus · +8 Stärke · +8% Verteidigung im Nahkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/die_maehne_des_herzogs.webp",
+"n": [
+"Beute vom Hochlandwüter, einem der Hohen Drachen in Emprise du Lion."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Die_Mähne_des_Herzogs"
+},
+{
+"id": "elfenkapuze",
+"name": "Elfenkapuze",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"5"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Haven · Val Royeaux · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"10 - 11"
+],
+[
+"Werte",
+"+3% Verteidigung im Fernkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/elfenkapuze.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Seggrit in Haven",
+"Handelsgut von Pierre-Marie in Val Royeaux",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Elfenkapuze"
+},
+{
+"id": "elfenschlangen_vitaar",
+"name": "Elfenschlangen-Vitaar",
+"g": "vitaar",
+"k": "Seltenes Vitaar",
+"w": [
+[
+"Typ",
+"Seltenes Vitaar"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Zufällig · Der Kartentisch"
+],
+[
+"Schaden",
+"11"
+],
+[
+"Werte",
+"+5% Angriff · +3 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/elfenschlangen_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Belohnung für den Abschluss des Kartentisch-Einsatzes Die Venatori-Spionin identifizieren mit Leliana."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Elfenschlangen-Vitaar"
+},
+{
+"id": "felandaris_vitaar",
+"name": "Felandaris-Vitaar",
+"g": "vitaar",
+"k": "Seltenes Vitaar",
+"w": [
+[
+"Typ",
+"Seltenes Vitaar"
+],
+[
+"Gegenstandsstufe",
+"20"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 17"
+],
+[
+"Gebiet",
+"Zufällig · Die Himmelsfeste"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Werte",
+"+8% Angriff · +5 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/felandaris_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Mögliches Handelsgut von Bonny Sims in der Himmelsfeste",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Felandaris-Vitaar"
+},
+{
+"id": "fereldische_spaeherhaube",
+"name": "Fereldische Späherhaube",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"21 - 22"
+],
+[
+"Werte",
+"+10 Geschicklichkeit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/fereldische_spaeherhaube.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Fereldische_Späherhaube"
+},
+{
+"id": "fereldischer_soldatenhelm",
+"name": "Fereldischer Soldatenhelm",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"15"
+],
+[
+"Werte",
+"+4% Verteidigung im Nahkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/fereldischer_soldatenhelm.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Fereldischer_Soldatenhelm"
+},
+{
+"id": "flechtreben_vitaar",
+"name": "Flechtreben-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"3"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Frostgipfel-Gebirge"
+],
+[
+"Schaden",
+"5"
+],
+[
+"Werte",
+"+3% Angriff"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/flechtreben_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Beute von der ersten Leiche während des Prologs Des Himmels Zorn im Frostgipfel-Gebirge, wenn der Inquisitor ein Qunari ist."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Flechtreben-Vitaar"
+},
+{
+"id": "fluch_der_morracs",
+"name": "Fluch der Morracs",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"17"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 14"
+],
+[
+"Gebiet",
+"Emprise du Lion"
+],
+[
+"Rüstung",
+"27 - 28"
+],
+[
+"Werte",
+"+6 Geschicklichkeit · +6 Klugheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/fluch_der_morracs.webp",
+"n": [
+"Beute aus einer Kiste auf der Spitze des Turms im Elfenblut-Fluss in Emprise du Lion.",
+"Hinweis: Benötigt den Geschickte Hände, gute Werkzeuge-Inquisitionsbonus."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Fluch_der_Morracs"
+},
+{
+"id": "giftspinnen_vitaar",
+"name": "Giftspinnen-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"20"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 17"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"14"
+],
+[
+"Werte",
+"+8% Angriff"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/giftspinnen_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Giftspinnen-Vitaar"
+},
+{
+"id": "gladiatorenhelm",
+"name": "Gladiatorenhelm",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"20"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 17"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"37 - 38"
+],
+[
+"Werte",
+"+8% Verteidigung im Fernkampf · +8% Verteidigung im Nahkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/gladiatorenhelm.webp",
+"n": [
+"Zufällige seltene Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Gladiatorenhelm"
+},
+{
+"id": "griffon_helm",
+"name": "Griffon-Helm",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"4"
+],
+[
+"Einschränkung",
+"Nur Blackwall"
+],
+[
+"Rüstung",
+"12"
+],
+[
+"Gebiet",
+"Die Hinterlande"
+],
+[
+"Werte",
+"+18 Maximale Gesundheit · +3% Verteidigung im Nahkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/griffon_helm.webp",
+"n": [
+"Standard-Startausrüstung von Blackwall."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Griffon-Helm"
+},
+{
+"id": "gurgut_vitaar",
+"name": "Gurgut-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"17"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 14"
+],
+[
+"Gebiet",
+"Zufällig · Die Himmelsfeste"
+],
+[
+"Schaden",
+"11"
+],
+[
+"Werte",
+"+6% Angriff"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/gurgut_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Bonny Sims in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Gurgut-Vitaar"
+},
+{
+"id": "haube_der_erhabenheit",
+"name": "Haube der Erhabenheit",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Vivienne"
+],
+[
+"Rüstung",
+"23"
+],
+[
+"Gebiet",
+"Die Himmelsfeste"
+],
+[
+"Werte",
+"+5 Klugheit · +10% Resistenz gegen Geistschaden"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/haube_der_erhabenheit.webp",
+"n": [
+"Belohnung für den Abschluss von Viviennes Gefährtenquest Bring mir Schneewittchens Herz."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Haube_der_Erhabenheit"
+},
+{
+"id": "haube_des_inquisitors",
+"name": "Haube des Inquisitors",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"13"
+],
+[
+"Werte",
+"+4 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/haube_des_inquisitors.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Haube_des_Inquisitors"
+},
+{
+"id": "helm_der_drasca",
+"name": "Helm der Drasca",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"22"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 19"
+],
+[
+"Gebiet",
+"Die Fauchende Ödnis"
+],
+[
+"Rüstung",
+"42 - 44"
+],
+[
+"Werte",
+"+8 Geschicklichkeit · +8% Verteidigung gegen Magie · +8% Verteidigung im Fernkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/helm_der_drasca.webp",
+"n": [
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Helm_der_Drasca"
+},
+{
+"id": "helm_der_freien_marschen",
+"name": "Helm der Freien Marschen",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"5"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"12"
+],
+[
+"Werte",
+"+3 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/helm_der_freien_marschen.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Seggrit in Haven",
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Helm_der_Freien_Marschen"
+},
+{
+"id": "helm_der_waechter",
+"name": "Helm der Wächter",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"20 - 21"
+],
+[
+"Werte",
+"+6% Verteidigung im Nahkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/helm_der_waechter.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Helm_der_Wächter"
+},
+{
+"id": "helm_des_drachenjaegers",
+"name": "Helm des Drachenjägers",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"24"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 21"
+],
+[
+"Gebiet",
+"Die Frostgipfelsenke"
+],
+[
+"Rüstung",
+"49 - 51"
+],
+[
+"Werte",
+"+32% Heilungsbonus · +9 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/helm_des_drachenjaegers.webp",
+"n": [
+"Beute von der Nox Morta in der Frostgipfelsenke im Zuge der Quest Die Nox Morta, nur wenn der Inquisitor ein Elf, Zwerg oder Mensch ist."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Helm_des_Drachenjägers"
+},
+{
+"id": "helm_des_inquisitors",
+"name": "Helm des Inquisitors",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"15"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 12"
+],
+[
+"Gebiet",
+"Die Smaragdgräber"
+],
+[
+"Rüstung",
+"31 - 32"
+],
+[
+"Werte",
+"+9% Heilungsbonus · +34 Maximale Gesundheit · +6% Verteidigung im Nahkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/helm_des_inquisitors.webp",
+"n": [
+"Beute vom Höheren Mistral, dem Hohen Drachen in den Smaragdgräbern."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Helm_des_Inquisitors"
+},
+{
+"id": "hochwertige_kampfmagierkapuze",
+"name": "Hochwertige Kampfmagierkapuze",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"23 - 24"
+],
+[
+"Werte",
+"+5 Klugheit · +5 Magie"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_kampfmagierkapuze.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Kampfmagierkapuze"
+},
+{
+"id": "hochwertige_kapuze_des_sehers",
+"name": "Hochwertige Kapuze des Sehers",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"20"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 17"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"32 - 33"
+],
+[
+"Werte",
+"+8 Klugheit · +8% Verteidigung im Fernkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_kapuze_des_sehers.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Kapuze_des_Sehers"
+},
+{
+"id": "hochwertige_spaeherhaube_der_inquisition",
+"name": "Hochwertige Späherhaube der Inquisition",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"28"
+],
+[
+"Werte",
+"+6% Verteidigung gegen Magie · +6 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/hochwertige_spaeherhaube_der_inquisition.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Hochwertige_Späherhaube_der_Inquisition"
+},
+{
+"id": "kampfmagierkapuze",
+"name": "Kampfmagierkapuze",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"18 – 19"
+],
+[
+"Werte",
+"+6% Verteidigung gegen Magie"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kampfmagierkapuze.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kampfmagierkapuze"
+},
+{
+"id": "kapuze_der_feuerresistenz",
+"name": "Kapuze der Feuerresistenz",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"9"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 6"
+],
+[
+"Gebiet",
+"Frostgipfel-Gebirge"
+],
+[
+"Rüstung",
+"16 - 17"
+],
+[
+"Werte",
+"+14% Resistenz gegen Feuer"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kapuze_der_feuerresistenz.webp",
+"n": [
+"Beute aus einer Geldbörse im Frostgipfel-Gebirge während des Prologs Des Himmels Zorn, unmittelbar nach dem Schließen eines Risses auf jedem gewählten Weg, nachdem man sich mit Leliana und Kanzler Roderick unterhalten hat."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kapuze_der_Feuerresistenz"
+},
+{
+"id": "kapuze_des_aufsehers",
+"name": "Kapuze des Aufsehers",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"11"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 8"
+],
+[
+"Gebiet",
+"Die Westgrate - Griffonflügel-Feste"
+],
+[
+"Rüstung",
+"21"
+],
+[
+"Werte",
+"+7% Resistenz gegen Feuer · +7% Resistenz gegen Kälte · +4% Verteidigung gegen Magie"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kapuze_des_aufsehers.webp",
+"n": [
+"Beute von Macrinus in den Westgraten im Zuge der Quest Angriff auf die Griffonflügel-Feste."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kapuze_des_Aufsehers"
+},
+{
+"id": "kapuze_des_sehers",
+"name": "Kapuze des Sehers",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"18"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 15"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis"
+],
+[
+"Rüstung",
+"26 - 27"
+],
+[
+"Werte",
+"+6 Klugheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/kapuze_des_sehers.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Kapuze_des_Sehers"
+},
+{
+"id": "karta_haube",
+"name": "Karta-Haube",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"25 - 26"
+],
+[
+"Werte",
+"+6% Verteidigung im Fernkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/karta_haube.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Karta-Haube"
+},
+{
+"id": "leuchtendes_elfenschlangen_vitaar",
+"name": "Leuchtendes Elfenschlangen-Vitaar",
+"g": "vitaar",
+"k": "Seltenes Vitaar",
+"w": [
+[
+"Typ",
+"Seltenes Vitaar"
+],
+[
+"Gegenstandsstufe",
+"15"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 12"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"11 - 12"
+],
+[
+"Werte",
+"+3 Klugheit · +5% kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leuchtendes_elfenschlangen_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leuchtendes_Elfenschlangen-Vitaar"
+},
+{
+"id": "leuchtendes_felandaris_vitaar",
+"name": "Leuchtendes Felandaris-Vitaar",
+"g": "vitaar",
+"k": "Seltenes Vitaar",
+"w": [
+[
+"Typ",
+"Seltenes Vitaar"
+],
+[
+"Gegenstandsstufe",
+"21"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 18"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"16"
+],
+[
+"Werte",
+"+5 Klugheit · +8% kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leuchtendes_felandaris_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leuchtendes_Felandaris-Vitaar"
+},
+{
+"id": "leuchtendes_flechtreben_vitaar",
+"name": "Leuchtendes Flechtreben-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"4"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"5"
+],
+[
+"Werte",
+"+3% kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leuchtendes_flechtreben_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leuchtendes_Flechtreben-Vitaar"
+},
+{
+"id": "leuchtendes_giftspinnen_vitaar",
+"name": "Leuchtendes Giftspinnen-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"21"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 18"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"14"
+],
+[
+"Werte",
+"+8% Kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leuchtendes_giftspinnen_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leuchtendes_Giftspinnen-Vitaar"
+},
+{
+"id": "leuchtendes_tiefenlauerer_vitaar",
+"name": "Leuchtendes Tiefenlauerer-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnl. Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnl. Vitaar"
+],
+[
+"Gegenstandsstufe",
+"13"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 10"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"9"
+],
+[
+"Werte",
+"+6% Kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leuchtendes_tiefenlauerer_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leuchtendes_Tiefenlauerer-Vitaar"
+},
+{
+"id": "leuchtendes_todeswurzel_vitaar",
+"name": "Leuchtendes Todeswurzel-Vitaar",
+"g": "vitaar",
+"k": "Seltenes Vitaar",
+"w": [
+[
+"Typ",
+"Seltenes Vitaar"
+],
+[
+"Gegenstandsstufe",
+"7"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 3"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Werte",
+"+2 Klugheit · +3% kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leuchtendes_todeswurzel_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leuchtendes_Todeswurzel-Vitaar"
+},
+{
+"id": "leuchtendes_verderbniswespen_vitaar",
+"name": "Leuchtendes Verderbniswespen-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Werte",
+"+3% kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leuchtendes_verderbniswespen_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leuchtendes_Verderbniswespen-Vitaar"
+},
+{
+"id": "leuchtendes_wyvern_vitaar",
+"name": "Leuchtendes Wyvern-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"15"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 12"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Werte",
+"+6% Kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/leuchtendes_wyvern_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Leuchtendes_Wyvern-Vitaar"
+},
+{
+"id": "maske_der_botschafterin",
+"name": "Maske der Botschafterin",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"15"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 12"
+],
+[
+"Gebiet",
+"Der Winterpalast"
+],
+[
+"Rüstung",
+"27"
+],
+[
+"Werte",
+"+9% Bonus auf kritischen Schaden · +6 Klugheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maske_der_botschafterin.webp",
+"n": [
+"Erhalt nach Abschluss der Hauptmission Böse Augen und böse Herzen im Winterpalast, falls Celene getötet wurde und Briala hinter Gaspard regiert."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Maske_der_Botschafterin"
+},
+{
+"id": "maske_der_chalons",
+"name": "Maske der Chalons",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Der Winterpalast"
+],
+[
+"Rüstung",
+"23 - 24"
+],
+[
+"Werte",
+"+5 Klugheit · +5% Kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maske_der_chalons.webp",
+"n": [
+"Erhalt nach Abschluss der Hauptmission Böse Augen und böse Herzen im Winterpalast, falls Florianne de Chalons durch den Inquisitor öffentlich bloßgestellt wurde."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Maske_der_Chalons"
+},
+{
+"id": "maske_der_grossherzogin",
+"name": "Maske der Großherzogin",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Rüstung",
+"25 - 27"
+],
+[
+"Werte",
+"+6 Klugheit · +12% Kritische Trefferchance"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maske_der_grossherzogin.webp",
+"n": [
+"Erhalt nach Abschluss der Hauptmission Böse Augen und böse Herzen im Winterpalast, falls Florianne de Chalons durch den Inquisitor öffentlich bloßgestellt wurde."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Maske_der_Großherzogin"
+},
+{
+"id": "maske_der_kaiserin",
+"name": "Maske der Kaiserin",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Der Winterpalast"
+],
+[
+"Rüstung",
+"26"
+],
+[
+"Werte",
+"+18% Bonus auf Barriereschaden · +6 Klugheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maske_der_kaiserin.webp",
+"n": [
+"Erhalt nach Abschluss der Hauptmission Böse Augen und böse Herzen im Winterpalast, falls Celene allein regiert und Gaspard nicht hingerichtet wurde."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Maske_der_Kaiserin"
+},
+{
+"id": "maske_der_valmonts",
+"name": "Maske der Valmonts",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Der Winterpalast"
+],
+[
+"Rüstung",
+"23 - 24"
+],
+[
+"Werte",
+"+9% Bonus auf Barriereschaden · +5 Klugheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maske_der_valmonts.webp",
+"n": [
+"Erhalt nach Abschluss der Hauptmission Böse Augen und böse Herzen im Winterpalast, falls Celene überlebt hat und entweder alleine oder gemeinsam mit Briala regiert."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Maske_der_Valmonts"
+},
+{
+"id": "maske_des_grossherzogs",
+"name": "Maske des Großherzogs",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Der Winterpalast"
+],
+[
+"Rüstung",
+"26"
+],
+[
+"Werte",
+"+6 Klugheit · +68 Maximale Gesundheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maske_des_grossherzogs.webp",
+"n": [
+"Erhalt nach Abschluss der Hauptmission Böse Augen und böse Herzen im Winterpalast, falls Gaspard allein regiert."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Maske_des_Großherzogs"
+},
+{
+"id": "maechtiges_elfenschlangen_vitaar",
+"name": "Mächtiges Elfenschlangen-Vitaar",
+"g": "vitaar",
+"k": "Seltenes Vitaar",
+"w": [
+[
+"Typ",
+"Seltenes Vitaar"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Werte",
+"+10% Bonus auf kritischen Schaden · +4 Konstitution · +4 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maechtiges_elfenschlangen_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Havel in Val Royeaux",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mächtiges_Elfenschlangen-Vitaar"
+},
+{
+"id": "maechtiges_felandaris_vitaar",
+"name": "Mächtiges Felandaris-Vitaar",
+"g": "vitaar",
+"k": "Seltenes Vitaar",
+"w": [
+[
+"Typ",
+"Seltenes Vitaar"
+],
+[
+"Gegenstandsstufe",
+"23"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 20"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis · Val Royeaux · Der Winterpalast"
+],
+[
+"Schaden",
+"17"
+],
+[
+"Werte",
+"+14% Bonus auf kritischen Schaden · +5 Konstitution"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maechtiges_felandaris_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis",
+"Handelsgut von Saphi in Val Royeaux",
+"Handelsgut der Händlerin des Winterpalasts"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mächtiges_Felandaris-Vitaar"
+},
+{
+"id": "maechtiges_flechtreben_vitaar",
+"name": "Mächtiges Flechtreben-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"5"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Haven · Val Royeaux · Die Himmelsfeste"
+],
+[
+"Schaden",
+"5"
+],
+[
+"Werte",
+"+5% Bonus auf kritischen Schaden"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maechtiges_flechtreben_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Seggrit in Haven",
+"Handelsgut von Pierre-Marie in Val Royeaux",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mächtiges_Flechtreben-Vitaar"
+},
+{
+"id": "maechtiges_giftspinnen_vitaar",
+"name": "Mächtiges Giftspinnen-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"23"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 20"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Werte",
+"+14% Bonus auf kritischen Schaden"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maechtiges_giftspinnen_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mächtiges_Giftspinnen-Vitaar"
+},
+{
+"id": "maechtiges_gurgut_vitaar",
+"name": "Mächtiges Gurgut-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"19"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 16"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux"
+],
+[
+"Schaden",
+"13"
+],
+[
+"Werte",
+"+11% Bonus auf kritischen Schaden"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maechtiges_gurgut_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Havel in Val Royeaux",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mächtiges_Gurgut-Vitaar"
+},
+{
+"id": "maechtiges_tiefenlauerer_vitaar",
+"name": "Mächtiges Tiefenlauerer-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnl. Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnl. Vitaar"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Werte",
+"+9% Bonus auf kritischen Schaden"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maechtiges_tiefenlauerer_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mächtiges_Tiefenlauerer-Vitaar"
+},
+{
+"id": "maechtiges_todeswurzel_vitaar",
+"name": "Mächtiges Todeswurzel-Vitaar",
+"g": "vitaar",
+"k": "Seltenes Vitaar",
+"w": [
+[
+"Typ",
+"Seltenes Vitaar"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux · Die Himmelsfeste"
+],
+[
+"Schaden",
+"7"
+],
+[
+"Werte",
+"+6% Bonus auf kritischen Schaden · +2 Konstitution"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maechtiges_todeswurzel_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Mögliches Handelsgut von Pierre-Marie in Val Royeaux",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus.",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mächtiges_Todeswurzel-Vitaar"
+},
+{
+"id": "maechtiges_verderbniswespen_vitaar",
+"name": "Mächtiges Verderbniswespen-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"8"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 4"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux · Die Himmelsfeste"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Werte",
+"+6% Bonus auf kritischen Schaden"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maechtiges_verderbniswespen_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Pierre-Marie in Val Royeaux",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mächtiges_Verderbniswespen-Vitaar"
+},
+{
+"id": "maechtiges_wyvern_vitaar",
+"name": "Mächtiges Wyvern-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Zufällig · Val Royeaux"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Werte",
+"+11% Bonus auf kritischen Schaden"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/maechtiges_wyvern_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Havel in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Mächtiges_Wyvern-Vitaar"
+},
+{
+"id": "orlaisianische_magierhaube",
+"name": "Orlaisianische Magierhaube",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"16"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 13"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Rüstung",
+"23 - 24"
+],
+[
+"Werte",
+"+6% Verteidigung gegen Magie"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/orlaisianische_magierhaube.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Orlaisianische_Magierhaube"
+},
+{
+"id": "orlaisianische_maske",
+"name": "Orlaisianische Maske",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig · Der Winterpalast"
+],
+[
+"Rüstung",
+"19"
+],
+[
+"Werte",
+"+6 Klugheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/orlaisianische_maske.webp",
+"n": [
+"Zufällige Beute.",
+"Automatischer Erhalt bei Ankunft am Winterpalast zu Beginn der Hauptmission Böse Augen und böse Herzen."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Orlaisianische_Maske_(Inquisition)"
+},
+{
+"id": "orlaisianischer_hennin",
+"name": "Orlaisianischer Hennin",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"4"
+],
+[
+"Einschränkung",
+"Nur Vivienne"
+],
+[
+"Rüstung",
+"10"
+],
+[
+"Gebiet",
+"Ghislain-Anwesen"
+],
+[
+"Werte",
+"+3 Klugheit · +6% Resistenz gegen Geistschaden"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/orlaisianischer_hennin.webp",
+"n": [
+"Standard-Startausrüstung von Vivienne."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Orlaisianischer_Hennin"
+},
+{
+"id": "robuste_karta_haube",
+"name": "Robuste Karta-Haube",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"18"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 15"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis"
+],
+[
+"Rüstung",
+"27 - 29"
+],
+[
+"Werte",
+"+6% Verteidigung im Fernkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/robuste_karta_haube.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Robuste_Karta-Haube"
+},
+{
+"id": "scharmuetzlerhaube",
+"name": "Scharmützlerhaube",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"20"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 17"
+],
+[
+"Gebiet",
+"Die Fauchende Ödnis · Val Royeaux"
+],
+[
+"Rüstung",
+"35 — 36"
+],
+[
+"Werte",
+"+8% Verteidigung gegen Magie · +8% Verteidigung gegen Fernkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/scharmuetzlerhaube.webp",
+"n": [
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis",
+"Mögliches Handelsgut von Saphi in Val Royeaux",
+"Hinweis: Benötigt den Bevorzugte Kundschaft-Inquisitionsbonus."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Scharmützlerhaube"
+},
+{
+"id": "schrecken",
+"name": "Schrecken",
+"g": "helme",
+"k": "Einzigartiger Helm",
+"w": [
+[
+"Typ",
+"Einzigartiger Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Der Eiserne Bulle"
+],
+[
+"Rüstung",
+"30"
+],
+[
+"Gebiet",
+"Die Sturmküste"
+],
+[
+"Werte",
+"+6 Stärke · +12% Trennung bei erlittenem Treffer"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/schrecken.webp",
+"n": [
+"Beute aus einer Truhe an der Sturmküste im Verlauf von Bulles Gefährtenquest Anforderungen des Qun."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Schrecken_(Helm)"
+},
+{
+"id": "spaeherhaube",
+"name": "Späherhaube",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"1"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Frostgipfel-Gebirge"
+],
+[
+"Rüstung",
+"7"
+],
+[
+"Werte",
+"+3 Geschicklichkeit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/spaeherhaube.webp",
+"n": [
+"Zufällige Beute.",
+"Beute von der ersten Leiche im Frostgipfel-Gebirge während des Prologs Des Himmels Zorn, wenn der Inquisitor ein Schurke ist."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Späherhaube"
+},
+{
+"id": "spaeherhaube_der_inquisition",
+"name": "Späherhaube der Inquisition",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Zufällig · Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"22 – 23"
+],
+[
+"Werte",
+"+6 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/spaeherhaube_der_inquisition.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Späherhaube_der_Inquisition"
+},
+{
+"id": "templerhelm",
+"name": "Templerhelm",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"1"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 1"
+],
+[
+"Gebiet",
+"Zufällig · Frostgipfel-Gebirge"
+],
+[
+"Rüstung",
+"8"
+],
+[
+"Werte",
+"+3% Verteidigung im Nahkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/templerhelm.webp",
+"n": [
+"Zufällige Beute.",
+"Beute von der ersten Leiche im Frostgipfel-Gebirge während des Prologs Des Himmels Zorn, wenn der Inquisitor ein Krieger ist."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Templerhelm"
+},
+{
+"id": "tiefenlauerer_vitaar",
+"name": "Tiefenlauerer-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnl. Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnl. Vitaar"
+],
+[
+"Gegenstandsstufe",
+"12"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 9"
+],
+[
+"Gebiet",
+"Zufällig · Die Himmelsfeste"
+],
+[
+"Schaden",
+"8"
+],
+[
+"Werte",
+"+6% Angriff"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/tiefenlauerer_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Bonny Sims in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Tiefenlauerer-Vitaar"
+},
+{
+"id": "todeswurzel_vitaar",
+"name": "Todeswurzel-Vitaar",
+"g": "vitaar",
+"k": "Seltenes Vitaar",
+"w": [
+[
+"Typ",
+"Seltenes Vitaar"
+],
+[
+"Gegenstandsstufe",
+"6"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 2"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Werte",
+"+3% Angriff · +2 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/todeswurzel_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Todeswurzel-Vitaar"
+},
+{
+"id": "traditionelle_maske_der_chalons",
+"name": "Traditionelle Maske der Chalons",
+"g": "helme",
+"k": "Seltener Helm",
+"w": [
+[
+"Typ",
+"Seltener Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Der Winterpalast"
+],
+[
+"Rüstung",
+"23"
+],
+[
+"Werte",
+"+5 Klugheit · +33 Maximale Gesundheit"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/traditionelle_maske_der_chalons.webp",
+"n": [
+"Erhalt nach Abschluss der Hauptmission Böse Augen und böse Herzen im Winterpalast, falls Gaspard allein regiert."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Traditionelle_Maske_der_Chalons"
+},
+{
+"id": "venatori_helm",
+"name": "Venatori-Helm",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"18"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 15"
+],
+[
+"Gebiet",
+"Zufällig · Die Fauchende Ödnis · Val Royeaux"
+],
+[
+"Rüstung",
+"29 - 31"
+],
+[
+"Werte",
+"+6% Verteidigung im Nahkampf"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/venatori_helm.webp",
+"n": [
+"Zufällige Beute.",
+"Handelsgut von Betyars Schluchtmarkt in der Fauchenden Ödnis",
+"Handelsgut von Saphi in Val Royeaux"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Venatori-Helm"
+},
+{
+"id": "verderbniswespen_vitaar",
+"name": "Verderbniswespen-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"6"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 2"
+],
+[
+"Gebiet",
+"Zufällig · Der Kartentisch"
+],
+[
+"Schaden",
+"6"
+],
+[
+"Werte",
+"+3% Angriff"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/verderbniswespen_vitaar.webp",
+"n": [
+"Zufällige Beute.",
+"Belohnung für den Abschluss des Kartentisch-Einsatzes Ein Auftrag für die Valo-Kas-Söldner."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Verderbniswespen-Vitaar"
+},
+{
+"id": "vitaar_des_arishok",
+"name": "Vitaar des Arishok",
+"g": "vitaar",
+"k": "Einzigartiges Vitaar",
+"w": [
+[
+"Typ",
+"Einzigartiges Vitaar"
+],
+[
+"Gegenstandsstufe",
+"23"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 20"
+],
+[
+"Gebiet",
+"Die verbotene Oase - Solasan-Tempel"
+],
+[
+"Schaden",
+"19"
+],
+[
+"Werte",
+"+8% Angriff · +4% kritische Trefferchance · +4 Willenskraft"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/vitaar_des_arishok.webp",
+"n": [
+"Beute aus dem Sarkophag in der Zentralkammer des Solasan-Tempels in der verbotenen Oase, bei Abschluss der Quest Ein stolzer Ort."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Vitaar_des_Arishok"
+},
+{
+"id": "vitaar_des_drachenjaegers",
+"name": "Vitaar des Drachenjägers",
+"g": "vitaar",
+"k": "Einzigartiges Vitaar",
+"w": [
+[
+"Typ",
+"Einzigartiges Vitaar"
+],
+[
+"Gegenstandsstufe",
+"24"
+],
+[
+"Einschränkung",
+"Nur Inquisitor · Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 21"
+],
+[
+"Gebiet",
+"Die Frostgipfelsenke"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Werte",
+"+5% Angriff · +8% Bonus auf kritischen Schaden · +9 Stärke"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/vitaar_des_drachenjaegers.webp",
+"n": [
+"Beute von der Nox Morta in der Frostgipfelsenke im Zuge der Quest Die Nox Morta, wenn der Inquisitor ein Qunari ist."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Vitaar_des_Drachenjägers"
+},
+{
+"id": "wyvern_vitaar",
+"name": "Wyvern-Vitaar",
+"g": "vitaar",
+"k": "Gewöhnliches Vitaar",
+"w": [
+[
+"Typ",
+"Gewöhnliches Vitaar"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Qunari"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Zufällig"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Werte",
+"+6% Angriff"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/wyvern_vitaar.webp",
+"n": [
+"Zufällige Beute."
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Wyvern-Vitaar"
+},
+{
+"id": "zwergenhelm",
+"name": "Zwergenhelm",
+"g": "helme",
+"k": "Gewöhnlicher Helm",
+"w": [
+[
+"Typ",
+"Gewöhnlicher Helm"
+],
+[
+"Gegenstandsstufe",
+"14"
+],
+[
+"Einschränkung",
+"Nur Elf, Zwerg oder Mensch"
+],
+[
+"Voraussetzung",
+"Stufe 11"
+],
+[
+"Gebiet",
+"Die Hinterlande - Dorf Redcliffe · Die Himmelsfeste"
+],
+[
+"Rüstung",
+"24"
+],
+[
+"Werte",
+"+6 Konstitution"
+]
+],
+"b": "/inhalt/dai/kodex/bilder/zwergenhelm.webp",
+"n": [
+"Handelsgut des Rüstungs- und Aufwertungshändlers von Redcliffe in den Hinterlanden",
+"Mögliches Handelsgut des unsichtbaren Händlers in der Himmelsfeste"
+],
+"wiki": "https://dragonage.fandom.com/de/wiki/Zwergenhelm_(Inquisition)"
+}
+]
+}
