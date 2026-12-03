@@ -1,0 +1,17256 @@
+{
+"titel": "Waffen",
+"gruppen": {
+"pistolen": "Pistolen",
+"gewehre": "Gewehre",
+"maschinenpistolen": "Maschinenpistolen",
+"schrotflinten": "Schrotflinten",
+"schwere-waffen": "Schwere Waffen",
+"energiepistolen": "Energiepistolen",
+"energiegewehre": "Energiegewehre",
+"schwere-energiewaffen": "Schwere Energiewaffen",
+"projektilwaffen": "Projektilwaffen",
+"sprengstoff-wurfwaffen": "Sprengstoff Wurfwaffen",
+"aufstellbar-und-minen": "Aufstellbar und Minen",
+"mit-schneide": "mit Schneide",
+"stumpfe-waffen": "Stumpfe Waffen",
+"wurfwaffen": "Wurfwaffen",
+"unbewaffnet": "Unbewaffnet",
+"sonstige": "Sonstige"
+},
+"quelle": "Daten und Bilder: Fallout-Wiki (fallout.fandom.com/de, CC BY-SA). Bilder © Bethesda Softworks.",
+"eintraege": [
+{
+"id": "357-magnum-revolver",
+"name": ".357-Magnum-Revolver",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"26"
+],
+[
+"Schaden/Sek.",
+"45.5"
+],
+[
+"Feuerrate",
+"1.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"26"
+],
+[
+"Aktionspunkte Kosten",
+"26"
+],
+[
+"Schaden/AP",
+"1.0"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+".357 Magnum"
+],
+[
+"Magazin Kapazität",
+"6"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"110"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"55"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_357-magnum-revolver.webp"
+},
+{
+"id": "gluecksgriff",
+"name": "Glücksgriff",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"82.5"
+],
+[
+"Feuerrate",
+"2.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x2.5"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.76"
+],
+[
+"Streuung",
+"0.3"
+],
+[
+"Verwendete Munition",
+".357 Magnum"
+],
+[
+"Magazin Kapazität",
+"6"
+],
+[
+"Haltbarkeit in Schuss",
+"1120"
+],
+[
+"Gewicht",
+"2.5"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"600"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_gluecksgriff.webp"
+},
+{
+"id": "44-magnum-revolver",
+"name": ".44-Magnum-Revolver",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"36"
+],
+[
+"Schaden/Sek.",
+"67.5"
+],
+[
+"Feuerrate",
+"1.88"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"36"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"1.44"
+],
+[
+"Streuung",
+"0.7"
+],
+[
+"Verwendete Munition",
+".44 Magnum"
+],
+[
+"Magazin Kapazität",
+"6"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"3.5"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"714.3"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+]
+},
+{
+"id": "mysterioese-magnum",
+"name": "Mysteriöse Magnum",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"42"
+],
+[
+"Schaden/Sek.",
+"102.4"
+],
+[
+"Feuerrate",
+"2.44"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"42"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"1.91"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+".44 Magnum"
+],
+[
+"Magazin Kapazität",
+"6"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"3200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"800"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_mysterioese-magnum.webp"
+},
+{
+"id": "automatische-45-pistole",
+"name": "Automatische.45-Pistole",
+"g": "pistolen",
+"k": "Pistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"29"
+],
+[
+"Schaden/Sek.",
+"79.8"
+],
+[
+"Feuerrate",
+"2.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"29"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.7"
+],
+[
+"Streuung",
+"0.8"
+],
+[
+"Verwendete Munition",
+".45 Auto"
+],
+[
+"Magazin Kapazität",
+"7"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"1.5"
+],
+[
+"Wert (Kronkorken)",
+"1750"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1166.7"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_automatische-45-pistole.webp",
+"dlc": 1
+},
+{
+"id": "ein-licht-im-dunkeln",
+"name": "Ein Licht im Dunkeln",
+"g": "pistolen",
+"k": "Pistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"33"
+],
+[
+"Schaden/Sek.",
+"144.4"
+],
+[
+"Feuerrate",
+"4.38"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"33"
+],
+[
+"Aktionspunkte Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"2.2"
+],
+[
+"Streuung",
+"0.55"
+],
+[
+"Verwendete Munition",
+".45 Auto"
+],
+[
+"Magazin Kapazität",
+"6"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"1.2"
+],
+[
+"Wert (Kronkorken)",
+"4500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"3750"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_ein-licht-im-dunkeln.webp",
+"dlc": 1
+},
+{
+"id": "5-56-mm-pistole",
+"name": "5,56-mm-Pistole",
+"g": "pistolen",
+"k": "Pistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"28"
+],
+[
+"Schaden/Sek.",
+"77"
+],
+[
+"Feuerrate",
+"2.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"28"
+],
+[
+"Aktionspunkte Kosten",
+"21"
+],
+[
+"Schaden/AP",
+"1.33"
+],
+[
+"Streuung",
+"0.6"
+],
+[
+"Verwendete Munition",
+"5,56 mm"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"870"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"1200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"240"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_5-56-mm-pistole.webp",
+"dlc": 1
+},
+{
+"id": "die-knarre",
+"name": "Die Knarre",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"90"
+],
+[
+"Feuerrate",
+"3.0"
+],
+[
+"Kritische Chance Multiplikator",
+"x2.5"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"1.58"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"5,56 mm"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"1120"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"1750"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"350"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_die-knarre.webp"
+},
+{
+"id": "9-mm-pistole",
+"name": "9-mm-Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"16"
+],
+[
+"Schaden/Sek.",
+"50"
+],
+[
+"Feuerrate",
+"3.13"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"16"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.94"
+],
+[
+"Streuung",
+"0.7"
+],
+[
+"Verwendete Munition",
+"9 mm"
+],
+[
+"Magazin Kapazität",
+"13"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"1.5"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"66.7"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_9-mm-pistole.webp"
+},
+{
+"id": "maria",
+"name": "Maria",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"75"
+],
+[
+"Feuerrate",
+"3.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"20"
+],
+[
+"Aktionspunkte Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"1.3"
+],
+[
+"Streuung",
+"0.2"
+],
+[
+"Verwendete Munition",
+"9 mm"
+],
+[
+"Magazin Kapazität",
+"13"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"1.5"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"666.7"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_maria.webp"
+},
+{
+"id": "10-mm-pistole",
+"name": "10-mm-Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"22"
+],
+[
+"Schaden/Sek.",
+"60.5"
+],
+[
+"Feuerrate",
+"2.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"22"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.29"
+],
+[
+"Streuung",
+"0.8"
+],
+[
+"Verwendete Munition",
+"10 mm"
+],
+[
+"Magazin Kapazität",
+"12"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"750"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"250"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+]
+},
+{
+"id": "verwitterte-10-mm-pistole",
+"name": "Verwitterte 10-mm-Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"24"
+],
+[
+"Schaden/Sek.",
+"66"
+],
+[
+"Feuerrate",
+"2.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"24"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.41"
+],
+[
+"Streuung",
+"0.8"
+],
+[
+"Verwendete Munition",
+"10 mm"
+],
+[
+"Magazin Kapazität",
+"12"
+],
+[
+"Haltbarkeit in Schuss",
+"545"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"400"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_verwitterte-10-mm-pistole.webp"
+},
+{
+"id": "12-7-mm-pistole",
+"name": "12,7-mm-Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"40"
+],
+[
+"Schaden/Sek.",
+"110"
+],
+[
+"Feuerrate",
+"2.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"40"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"2.35"
+],
+[
+"Streuung",
+"1.1"
+],
+[
+"Verwendete Munition",
+"12,7 mm"
+],
+[
+"Magazin Kapazität",
+"7"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"3.5"
+],
+[
+"Wert (Kronkorken)",
+"4000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1142.9"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+]
+},
+{
+"id": "kleiner-teufel",
+"name": "Kleiner Teufel",
+"g": "pistolen",
+"k": "Pistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"45"
+],
+[
+"Schaden/Sek.",
+"146.3"
+],
+[
+"Feuerrate",
+"3.25"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"45"
+],
+[
+"Aktionspunkte Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"3.0"
+],
+[
+"Streuung",
+"0.9"
+],
+[
+"Verwendete Munition",
+"12,7 mm"
+],
+[
+"Magazin Kapazität",
+"7"
+],
+[
+"Haltbarkeit in Schuss",
+"595"
+],
+[
+"Gewicht",
+"3.2"
+],
+[
+"Wert (Kronkorken)",
+"16000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"5000"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"dlc": 1
+},
+{
+"id": "jagdrevolver-adw",
+"name": "Jagdrevolver ADW",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"58"
+],
+[
+"Schaden/Sek.",
+"87"
+],
+[
+"Feuerrate",
+"1.5"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"58"
+],
+[
+"Aktionspunkte Kosten",
+"31"
+],
+[
+"Schaden/AP",
+"1.87"
+],
+[
+"Streuung",
+"0.35"
+],
+[
+"Verwendete Munition",
+".45-70 Gov't"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"545"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"875"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_jagdrevolver-adw.webp"
+},
+{
+"id": "ranger-sequoia",
+"name": "Ranger Sequoia",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"62"
+],
+[
+"Schaden/Sek.",
+"104.6"
+],
+[
+"Feuerrate",
+"1. **"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"62"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"2.07"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+".45-70 Gov't"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"1200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"300"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_ranger-sequoia.webp"
+},
+{
+"id": "polizeipistole",
+"name": "Polizeipistole",
+"g": "pistolen",
+"k": "Pistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"60"
+],
+[
+"Feuerrate",
+"2.0"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"45"
+],
+[
+"Aktionspunkte Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"1.58"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+".357 Magnum"
+],
+[
+"Magazin Kapazität",
+"6"
+],
+[
+"Haltbarkeit in Schuss",
+"1120"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"333.3"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_polizeipistole.webp",
+"dlc": 1
+},
+{
+"id": "schallged-22-pistole",
+"name": "Schallged..22-Pistole",
+"g": "pistolen",
+"k": "Pistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"9"
+],
+[
+"Schaden/Sek.",
+"31.5"
+],
+[
+"Feuerrate",
+"3.5"
+],
+[
+"Kritische Chance Multiplikator",
+"x3"
+],
+[
+"Kritischer Schaden",
+"18"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.53"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+".22 LR"
+],
+[
+"Magazin Kapazität",
+"16"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"80"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"26.6"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schallged-22-pistole.webp"
+},
+{
+"id": "panzerbuechse-adw",
+"name": "Panzerbüchse  (ADW)",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"110"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"49"
+],
+[
+"Schaden/Sek.",
+"49.3"
+],
+[
+"Feuerrate",
+".45"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"110"
+],
+[
+"Aktionspunkte Kosten",
+"55/ 65"
+],
+[
+"Schaden/AP",
+"2/ 1. **"
+],
+[
+"Streuung",
+".015"
+],
+[
+"Verwendete Munition",
+".50 MG"
+],
+[
+"Magazin Kapazität",
+"8"
+],
+[
+"Haltbarkeit in Schuss",
+"470"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"5600"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"280"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_panzerbuechse-adw.webp"
+},
+{
+"id": "sturmkarabiner-awd",
+"name": "Sturmkarabiner (AWD)",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"13"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"156"
+],
+[
+"Schaden/Sek.",
+"156"
+],
+[
+"Feuerrate",
+"12"
+],
+[
+"Kritische Chance Multiplikator",
+"x.06"
+],
+[
+"Kritischer Schaden",
+"13"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"3.25"
+],
+[
+"Streuung",
+"1.2"
+],
+[
+"Verwendete Munition",
+"5 mm"
+],
+[
+"Magazin Kapazität",
+"24"
+],
+[
+"Haltbarkeit in Schuss",
+"3745"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"3950"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"658"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_sturmkarabiner-awd.webp"
+},
+{
+"id": "automatisches-gewehr",
+"name": "Automatisches Gewehr",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"40"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"240"
+],
+[
+"Schaden/Sek.",
+"240"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Kritische Chance Multiplikator",
+"x.18"
+],
+[
+"Kritischer Schaden",
+"40"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.28"
+],
+[
+"Streuung",
+"2.5"
+],
+[
+"Verwendete Munition",
+".308"
+],
+[
+"Magazin Kapazität",
+"20"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"16"
+],
+[
+"Wert (Kronkorken)",
+"4500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"281"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_automatisches-gewehr.webp",
+"dlc": 1
+},
+{
+"id": "kampfgewehr",
+"name": "Kampfgewehr",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"48"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"93"
+],
+[
+"Schaden/Sek.",
+"92.6"
+],
+[
+"Feuerrate",
+"1.93"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"48"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"1.92"
+],
+[
+"Streuung",
+".55"
+],
+[
+"Verwendete Munition",
+".308"
+],
+[
+"Magazin Kapazität",
+"8"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"9.5"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"158"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_kampfgewehr.webp",
+"dlc": 1
+},
+{
+"id": "diese-maschine",
+"name": "Diese Maschine",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"55"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"118"
+],
+[
+"Schaden/Sek.",
+"117.9"
+],
+[
+"Feuerrate",
+"2.14"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"55"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"2.5"
+],
+[
+"Streuung",
+".5"
+],
+[
+"Verwendete Munition",
+".308"
+],
+[
+"Magazin Kapazität",
+"8"
+],
+[
+"Haltbarkeit in Schuss",
+"2995"
+],
+[
+"Gewicht",
+"9.5"
+],
+[
+"Wert (Kronkorken)",
+"2800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"295"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_diese-maschine.webp"
+},
+{
+"id": "luftgewehr",
+"name": "Luftgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"4"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"6"
+],
+[
+"Schaden/Sek.",
+"6.2"
+],
+[
+"Feuerrate",
+"1.54"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"4"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+".14"
+],
+[
+"Streuung",
+".5"
+],
+[
+"Verwendete Munition",
+"LGM"
+],
+[
+"Magazin Kapazität",
+"100"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"36"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"18"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_luftgewehr.webp"
+},
+{
+"id": "abilene-kid-spez-luftgew",
+"name": "Abilene-Kid-Spez.-Luftgew.",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"4"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"6"
+],
+[
+"Schaden/Sek.",
+"6.2"
+],
+[
+"Feuerrate",
+"1.54"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"70"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+".14"
+],
+[
+"Streuung",
+".5"
+],
+[
+"Verwendete Munition",
+"LGM"
+],
+[
+"Magazin Kapazität",
+"100"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"250"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_abilene-kid-spez-luftgew.webp"
+},
+{
+"id": "buschbuechse",
+"name": "Buschbüchse",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"75"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"92"
+],
+[
+"Schaden/Sek.",
+"92.3"
+],
+[
+"Feuerrate",
+"1.23"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"75"
+],
+[
+"Aktionspunkte Kosten",
+"33"
+],
+[
+"Schaden/AP",
+"2.27"
+],
+[
+"Streuung",
+".06"
+],
+[
+"Verwendete Munition",
+".45-70"
+],
+[
+"Magazin Kapazität",
+"6"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"4900"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"980"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_buschbuechse.webp"
+},
+{
+"id": "medizinstick",
+"name": "Medizinstick",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"78"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"108"
+],
+[
+"Schaden/Sek.",
+"108"
+],
+[
+"Feuerrate",
+"1.38"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"78"
+],
+[
+"Aktionspunkte Kosten",
+"31"
+],
+[
+"Schaden/AP",
+"2.52"
+],
+[
+"Streuung",
+".06"
+],
+[
+"Verwendete Munition",
+".45-70"
+],
+[
+"Magazin Kapazität",
+"8"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"5.5"
+],
+[
+"Wert (Kronkorken)",
+"20000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"3636"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_medizinstick.webp",
+"dlc": 1
+},
+{
+"id": "cowboy-repetierer",
+"name": "Cowboy-Repetierer",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"32"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"54"
+],
+[
+"Schaden/Sek.",
+"54.2"
+],
+[
+"Feuerrate",
+"1. **"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.25"
+],
+[
+"Kritischer Schaden",
+"32"
+],
+[
+"Aktionspunkte Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"1.19"
+],
+[
+"Streuung",
+".06"
+],
+[
+"Verwendete Munition",
+".357 Magnum"
+],
+[
+"Magazin Kapazität",
+"7"
+],
+[
+"Haltbarkeit in Schuss",
+"595"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"160"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_cowboy-repetierer.webp"
+},
+{
+"id": "la-longue-carabine",
+"name": "La Longue Carabine",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"35"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"75"
+],
+[
+"Schaden/Sek.",
+"75.4"
+],
+[
+"Feuerrate",
+"2.15"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"35"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"1.46"
+],
+[
+"Streuung",
+".05"
+],
+[
+"Verwendete Munition",
+".357 Magnum"
+],
+[
+"Magazin Kapazität",
+"11"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"300"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_la-longue-carabine.webp"
+},
+{
+"id": "jagdgewehr",
+"name": "Jagdgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"52"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"49"
+],
+[
+"Schaden/Sek.",
+"49.3"
+],
+[
+"Feuerrate",
+".95"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"52"
+],
+[
+"Aktionspunkte Kosten",
+"40"
+],
+[
+"Schaden/AP",
+"1.3"
+],
+[
+"Streuung",
+".01"
+],
+[
+"Verwendete Munition",
+".308"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"2200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"366"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_jagdgewehr.webp"
+},
+{
+"id": "paciencia",
+"name": "Paciencia",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"55"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"65"
+],
+[
+"Schaden/Sek.",
+"65.1"
+],
+[
+"Feuerrate",
+"1.18"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"110"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"1.57"
+],
+[
+"Streuung",
+".01"
+],
+[
+"Verwendete Munition",
+".308"
+],
+[
+"Magazin Kapazität",
+"3"
+],
+[
+"Haltbarkeit in Schuss",
+"1745"
+],
+[
+"Gewicht",
+"6.2"
+],
+[
+"Wert (Kronkorken)",
+"12000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1936"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_paciencia.webp",
+"dlc": 1
+},
+{
+"id": "leichtes-mg",
+"name": "Leichtes MG",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"21"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"252"
+],
+[
+"Schaden/Sek.",
+"252"
+],
+[
+"Feuerrate",
+"12"
+],
+[
+"Kritische Chance Multiplikator",
+"x.06"
+],
+[
+"Kritischer Schaden",
+"21"
+],
+[
+"Aktionspunkte Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"5.83"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Verwendete Munition",
+"5,56 mm"
+],
+[
+"Magazin Kapazität",
+"90"
+],
+[
+"Haltbarkeit in Schuss",
+"3995"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"5200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"347"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_leichtes-mg.webp"
+},
+{
+"id": "bozar",
+"name": "Bozar",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"19"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"285"
+],
+[
+"Schaden/Sek.",
+"285"
+],
+[
+"Feuerrate",
+"15.01"
+],
+[
+"Kritische Chance Multiplikator",
+"x.05"
+],
+[
+"Kritischer Schaden",
+"19"
+],
+[
+"Aktionspunkte Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"4.22"
+],
+[
+"Streuung",
+".75"
+],
+[
+"Verwendete Munition",
+"5,56 mm"
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"3995"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"20000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1333"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_bozar.webp",
+"dlc": 1
+},
+{
+"id": "scharfschuetzenkarabiner",
+"name": "Scharfschützenkarabiner",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"24"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"137"
+],
+[
+"Schaden/Sek.",
+"136.8"
+],
+[
+"Feuerrate",
+"5.7"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"24"
+],
+[
+"Aktionspunkte Kosten",
+"14"
+],
+[
+"Schaden/AP",
+"1.71"
+],
+[
+"Streuung",
+".04"
+],
+[
+"Verwendete Munition",
+"5,56 mm"
+],
+[
+"Magazin Kapazität",
+"20"
+],
+[
+"Haltbarkeit in Schuss",
+"1995"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"5200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"867"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_scharfschuetzenkarabiner.webp"
+},
+{
+"id": "der-gute-amerikaner",
+"name": "Der Gute Amerikaner",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"26"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"156"
+],
+[
+"Schaden/Sek.",
+"156"
+],
+[
+"Feuerrate",
+"6"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"26"
+],
+[
+"Aktionspunkte Kosten",
+"13"
+],
+[
+"Schaden/AP",
+"2.0"
+],
+[
+"Streuung",
+".035"
+],
+[
+"Verwendete Munition",
+"5,56 mm"
+],
+[
+"Magazin Kapazität",
+"24"
+],
+[
+"Haltbarkeit in Schuss",
+"1995"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"5900"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"983"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_der-gute-amerikaner.webp"
+},
+{
+"id": "dienstgewehr",
+"name": "Dienstgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"18"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"76"
+],
+[
+"Schaden/Sek.",
+"75.6"
+],
+[
+"Feuerrate",
+"4.2"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"18"
+],
+[
+"Aktionspunkte Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"1.2"
+],
+[
+"Streuung",
+".55"
+],
+[
+"Verwendete Munition",
+"5,56 mm"
+],
+[
+"Magazin Kapazität",
+"20"
+],
+[
+"Haltbarkeit in Schuss",
+"1995"
+],
+[
+"Gewicht",
+"8.5"
+],
+[
+"Wert (Kronkorken)",
+"540"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"64"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_dienstgewehr.webp"
+},
+{
+"id": "gewehr-des-ueberlebenskuenstlers",
+"name": "Gewehr des Überlebenskünstlers",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"48"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"187"
+],
+[
+"Schaden/Sek.",
+"187.2"
+],
+[
+"Feuerrate",
+"3.9"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"48"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"2.4"
+],
+[
+"Streuung",
+".08"
+],
+[
+"Verwendete Munition",
+"12,7 mm"
+],
+[
+"Magazin Kapazität",
+"10"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"8.5"
+],
+[
+"Wert (Kronkorken)",
+"5400"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"635"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"dlc": 1
+},
+{
+"id": "praezisionsgewehr",
+"name": "Präzisionsgewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"45"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"87"
+],
+[
+"Schaden/Sek.",
+"86.8"
+],
+[
+"Feuerrate",
+"1.93"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"45"
+],
+[
+"Aktionspunkte Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"1.66"
+],
+[
+"Streuung",
+".02"
+],
+[
+"Verwendete Munition",
+".308"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"4100"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"513"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_praezisionsgewehr.webp"
+},
+{
+"id": "christines-cos-schalldaempfergewehr",
+"name": "Christines COS-Schalldämpfergewehr",
+"g": "gewehre",
+"k": "Gewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"62"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"100"
+],
+[
+"Schaden/Sek.",
+"99.6"
+],
+[
+"Feuerrate",
+"1.61"
+],
+[
+"Kritische Chance Multiplikator",
+"x2.5"
+],
+[
+"Kritischer Schaden",
+"62"
+],
+[
+"Aktionspunkte Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"1.63"
+],
+[
+"Streuung",
+".02"
+],
+[
+"Verwendete Munition",
+".308"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"420"
+],
+[
+"Gewicht",
+"5.5"
+],
+[
+"Wert (Kronkorken)",
+"6100"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1109"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_christines-cos-schalldaempfergewehr.webp",
+"dlc": 1
+},
+{
+"id": "gobi-kampagne-spaehergewehr",
+"name": "Gobi-Kampagne-Spähergewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"48"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"103"
+],
+[
+"Schaden/Sek.",
+"102.9"
+],
+[
+"Feuerrate",
+"2.14"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"80"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"2.0"
+],
+[
+"Streuung",
+".018"
+],
+[
+"Verwendete Munition",
+".308"
+],
+[
+"Magazin Kapazität",
+"6"
+],
+[
+"Haltbarkeit in Schuss",
+"795"
+],
+[
+"Gewicht",
+"4.5"
+],
+[
+"Wert (Kronkorken)",
+"6200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1378"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_gobi-kampagne-spaehergewehr.webp"
+},
+{
+"id": "trapperbuechse",
+"name": "Trapperbüchse",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"48"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"74"
+],
+[
+"Schaden/Sek.",
+"73.8"
+],
+[
+"Feuerrate",
+"1.5"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"48"
+],
+[
+"Aktionspunkte Kosten",
+"29"
+],
+[
+"Schaden/AP",
+"1.65"
+],
+[
+"Streuung",
+".06"
+],
+[
+"Verwendete Munition",
+".44 Magnum"
+],
+[
+"Magazin Kapazität",
+"8"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"5.5"
+],
+[
+"Wert (Kronkorken)",
+"3900"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"709"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_trapperbuechse.webp"
+},
+{
+"id": "kleinkalibergewehr",
+"name": "Kleinkalibergewehr",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"18"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"22"
+],
+[
+"Schaden/Sek.",
+"21.9"
+],
+[
+"Feuerrate",
+"1.22"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"18"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+".51"
+],
+[
+"Streuung",
+".024"
+],
+[
+"Verwendete Munition",
+"5,56 mm"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"595"
+],
+[
+"Gewicht",
+"5.5"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"14"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_kleinkalibergewehr.webp"
+},
+{
+"id": "rattentoeter",
+"name": "Rattentöter",
+"g": "gewehre",
+"k": "Gewehre",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"23"
+],
+[
+"Schaden pro Sekunde (gerundet)",
+"30"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Feuerrate",
+"1.3"
+],
+[
+"Kritische Chance Multiplikator",
+"x5"
+],
+[
+"Kritischer Schaden",
+"23"
+],
+[
+"Aktionspunkte Kosten",
+"33"
+],
+[
+"Schaden/AP",
+".7"
+],
+[
+"Streuung",
+".0225"
+],
+[
+"Verwendete Munition",
+"5,56 mm"
+],
+[
+"Magazin Kapazität",
+"8"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"4.5"
+],
+[
+"Wert (Kronkorken)",
+"2000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"444"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_rattentoeter.webp"
+},
+{
+"id": "automatische-45-maschinenpistole",
+"name": "Automatische.45-Maschinenpistole",
+"g": "maschinenpistolen",
+"k": "Maschinenpistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"26"
+],
+[
+"Schaden/Sek.",
+"286"
+],
+[
+"Feuerrate",
+"11"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.06"
+],
+[
+"Kritischer Schaden",
+"26"
+],
+[
+"Aktionspunkte Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"5.47"
+],
+[
+"Streuung",
+"2.3"
+],
+[
+"Verwendete Munition",
+".45 Auto"
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"2995"
+],
+[
+"Gewicht",
+"11"
+],
+[
+"Wert (Kronkorken)",
+"3750"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"341"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_automatische-45-maschinenpistole.webp",
+"dlc": 1
+},
+{
+"id": "9-mm-maschinenpistole",
+"name": "9-mm-Maschinenpistole",
+"g": "maschinenpistolen",
+"k": "Maschinenpistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"14"
+],
+[
+"Schaden/Sek.",
+"154"
+],
+[
+"Feuerrate",
+"11"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.06"
+],
+[
+"Kritischer Schaden",
+"14"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"2.8"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Verwendete Munition",
+"9 mm"
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"2745"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"850"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"213"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+]
+},
+{
+"id": "vances-9-mm-maschinenpistole",
+"name": "Vances 9-mm-Maschinenpistole",
+"g": "maschinenpistolen",
+"k": "Maschinenpistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"17"
+],
+[
+"Schaden/Sek.",
+"221"
+],
+[
+"Feuerrate",
+"13"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.05"
+],
+[
+"Kritischer Schaden",
+"17"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"4.25"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Verwendete Munition",
+"9 mm"
+],
+[
+"Magazin Kapazität",
+"60"
+],
+[
+"Haltbarkeit in Schuss",
+"3745"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"375"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+]
+},
+{
+"id": "10-mm-maschinenpistole",
+"name": "10-mm-Maschinenpistole",
+"g": "maschinenpistolen",
+"k": "Maschinenpistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"19"
+],
+[
+"Schaden/Sek.",
+"171"
+],
+[
+"Feuerrate",
+"9"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.08"
+],
+[
+"Kritischer Schaden",
+"19"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"2.59"
+],
+[
+"Streuung",
+"2.2"
+],
+[
+"Verwendete Munition",
+"10 mm"
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"2370"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"474"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_10-mm-maschinenpistole.webp"
+},
+{
+"id": "zeit-fuers-schlaefchen",
+"name": "Zeit-fürs-Schläfchen",
+"g": "maschinenpistolen",
+"k": "Maschinenpistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"22"
+],
+[
+"Schaden/Sek.",
+"220"
+],
+[
+"Feuerrate",
+"10"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.1"
+],
+[
+"Kritischer Schaden",
+"22"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"4.0"
+],
+[
+"Streuung",
+"1.7"
+],
+[
+"Verwendete Munition",
+"10 mm"
+],
+[
+"Magazin Kapazität",
+"40"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"8250"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1650"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_zeit-fuers-schlaefchen.webp",
+"dlc": 1
+},
+{
+"id": "12-7-mm-maschinenpistole-adw",
+"name": "12,7-mm-Maschinenpistole (ADW)",
+"g": "maschinenpistolen",
+"k": "Maschinenpistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"36"
+],
+[
+"Schaden/Sek.",
+"324"
+],
+[
+"Feuerrate",
+"9"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.08"
+],
+[
+"Kritischer Schaden",
+"36"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"4.5"
+],
+[
+"Streuung",
+"2.0"
+],
+[
+"Verwendete Munition",
+"12,7 mm"
+],
+[
+"Magazin Kapazität",
+"21"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"5100"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1020"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_12-7-mm-maschinenpistole-adw.webp"
+},
+{
+"id": "h-h-tools-nagelgewehr",
+"name": "H&H Tools Nagelgewehr",
+"g": "maschinenpistolen",
+"k": "Maschinenpistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"9"
+],
+[
+"Schaden/Sek.",
+"126"
+],
+[
+"Feuerrate",
+"14"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.12"
+],
+[
+"Kritischer Schaden",
+"9"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"2.7"
+],
+[
+"Streuung",
+"1.4"
+],
+[
+"Verwendete Munition",
+"Nägel"
+],
+[
+"Magazin Kapazität",
+"90"
+],
+[
+"Haltbarkeit in Schuss",
+"2745"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"5000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1250"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "schallgedaempfte-22-mp",
+"name": "Schallgedämpfte.22-MP",
+"g": "maschinenpistolen",
+"k": "Maschinenpistolen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"110"
+],
+[
+"Feuerrate",
+"11"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.23"
+],
+[
+"Kritischer Schaden",
+"20"
+],
+[
+"Aktionspunkte Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"2.1"
+],
+[
+"Streuung",
+"2.0"
+],
+[
+"Verwendete Munition",
+".22 LR"
+],
+[
+"Magazin Kapazität",
+"180"
+],
+[
+"Haltbarkeit in Schuss",
+"4995"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"1850"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"231"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schallgedaempfte-22-mp.webp"
+},
+{
+"id": "karawanenschrotflinte",
+"name": "Karawanenschrotflinte",
+"g": "schrotflinten",
+"k": "Schrotflinten",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"0 45 (6.4 x7)"
+],
+[
+"Schaden/Sek.",
+"144.6"
+],
+[
+"Feuerrate",
+"3.21"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"6"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"2.25"
+],
+[
+"Streuung",
+"2.2"
+],
+[
+"Verwendete Munition",
+"Kal. 20"
+],
+[
+"Magazin Kapazität",
+"2"
+],
+[
+"Haltbarkeit in Schuss",
+"695"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"675"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"225"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_karawanenschrotflinte.webp"
+},
+{
+"id": "robuste-karawanenschrotflinte",
+"name": "Robuste Karawanenschrotflinte",
+"g": "schrotflinten",
+"k": "Schrotflinten",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"0 50 (7.1 x7)"
+],
+[
+"Schaden/Sek.",
+"160.7"
+],
+[
+"Feuerrate",
+"3.21"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"7"
+],
+[
+"Aktionspunkte Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"1.85"
+],
+[
+"Streuung",
+"4"
+],
+[
+"Verwendete Munition",
+"Kal. 20"
+],
+[
+"Magazin Kapazität",
+"2"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"875"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"292"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_robuste-karawanenschrotflinte.webp"
+},
+{
+"id": "jagdschrotflinte",
+"name": "Jagdschrotflinte",
+"g": "schrotflinten",
+"k": "Schrotflinten",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"0 70 (10 x7)"
+],
+[
+"Schaden/Sek.",
+"116.7"
+],
+[
+"Feuerrate",
+"1.67"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"10"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"2.5"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Verwendete Munition",
+"Kal. 12"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"7.5"
+],
+[
+"Wert (Kronkorken)",
+"3800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"507"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_jagdschrotflinte.webp"
+},
+{
+"id": "essensglocke",
+"name": "Essensglocke",
+"g": "schrotflinten",
+"k": "Schrotflinten",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"0 75 (10.7 x7)"
+],
+[
+"Schaden/Sek.",
+"125"
+],
+[
+"Feuerrate",
+"1.67"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"11"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"2.67"
+],
+[
+"Streuung",
+"1.2"
+],
+[
+"Verwendete Munition",
+"Kal. 12"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"7.5"
+],
+[
+"Wert (Kronkorken)",
+"4800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"640"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_essensglocke.webp"
+},
+{
+"id": "repetierschrotflinte",
+"name": "Repetierschrotflinte",
+"g": "schrotflinten",
+"k": "Schrotflinten",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"0 48 (6.9 x7)"
+],
+[
+"Schaden/Sek.",
+"84.9"
+],
+[
+"Feuerrate",
+"1.8"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"7"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"1.92"
+],
+[
+"Streuung",
+"1.9"
+],
+[
+"Verwendete Munition",
+"Kal. 20"
+],
+[
+"Magazin Kapazität",
+"5"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"2000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"667"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_repetierschrotflinte.webp"
+},
+{
+"id": "polizeischrotflinte",
+"name": "Polizeischrotflinte",
+"g": "schrotflinten",
+"k": "Schrotflinten",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"0 67 (9.5 x7)"
+],
+[
+"Schaden/Sek.",
+"268"
+],
+[
+"Feuerrate",
+"4.0"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"10"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"3.94"
+],
+[
+"Streuung",
+"2.5"
+],
+[
+"Verwendete Munition",
+"Kal. 12"
+],
+[
+"Magazin Kapazität",
+"12"
+],
+[
+"Haltbarkeit in Schuss",
+"870"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"5500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1100"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_polizeischrotflinte.webp"
+},
+{
+"id": "abgesaegte-schrotflinte",
+"name": "Abgesägte Schrotflinte",
+"g": "schrotflinten",
+"k": "Schrotflinten",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"100 (7.1 x14)"
+],
+[
+"Schaden/Sek.",
+"28.2"
+],
+[
+"Feuerrate",
+"2.34"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"7"
+],
+[
+"Aktionspunkte Kosten",
+"37"
+],
+[
+"Schaden/AP",
+"2.7"
+],
+[
+"Streuung",
+"4.0"
+],
+[
+"Verwendete Munition",
+"Kal. 12"
+],
+[
+"Magazin Kapazität",
+"2(1)"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"1950"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"488"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_abgesaegte-schrotflinte.webp"
+},
+{
+"id": "riesen-rumser",
+"name": "Riesen-Rumser",
+"g": "schrotflinten",
+"k": "Schrotflinten",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"120 (8.6 x14)"
+],
+[
+"Schaden/Sek.",
+"34.2"
+],
+[
+"Feuerrate",
+"2.58"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"9"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"3.43"
+],
+[
+"Streuung",
+"3.5"
+],
+[
+"Verwendete Munition",
+"Kal. 12"
+],
+[
+"Magazin Kapazität",
+"2(1)"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"625"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_riesen-rumser.webp"
+},
+{
+"id": "ein-schuss-flinte",
+"name": "Ein-Schuss-Flinte",
+"g": "schrotflinten",
+"k": "Schrotflinten",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"0 50 (7.1 x7)"
+],
+[
+"Schaden/Sek.",
+"20.9"
+],
+[
+"Feuerrate",
+"2.6"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"7"
+],
+[
+"Aktionspunkte Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"1.0"
+],
+[
+"Streuung",
+"1.4"
+],
+[
+"Verwendete Munition",
+"Kal. 20"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"175"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"25"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_ein-schuss-flinte.webp"
+},
+{
+"id": "k9000-cyberhund-pistole",
+"name": "K9000-Cyberhund-Pistole",
+"g": "schwere-waffen",
+"k": "Schwere Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"26"
+],
+[
+"Schaden/Sek.",
+"182"
+],
+[
+"Feuerrate",
+"7"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.5"
+],
+[
+"Kritischer Schaden",
+"13"
+],
+[
+"Aktionspunkte Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"2.9"
+],
+[
+"Streuung",
+"1.35"
+],
+[
+"Verwendete Munition",
+".357 Magnum"
+],
+[
+"Magazin Kapazität",
+"50"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"27"
+],
+[
+"Wert (Kronkorken)",
+"7500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"278"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_k9000-cyberhund-pistole.webp",
+"dlc": 1
+},
+{
+"id": "fido",
+"name": "FIDO",
+"g": "schwere-waffen",
+"k": "Schwere Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"36"
+],
+[
+"Schaden/Sek.",
+"252"
+],
+[
+"Feuerrate",
+"7"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.5"
+],
+[
+"Kritischer Schaden",
+"18"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"3.9"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Verwendete Munition",
+".44 Magnum"
+],
+[
+"Magazin Kapazität",
+"50"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"27"
+],
+[
+"Wert (Kronkorken)",
+"9500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"352"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"85"
+],
+[
+"Benötigte Stärke",
+"9"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_fido.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "minigun",
+"name": "Minigun",
+"g": "schwere-waffen",
+"k": "Schwere Waffen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"240"
+],
+[
+"Feuerrate",
+"20"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.5"
+],
+[
+"Kritischer Schaden",
+"12"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"3.2"
+],
+[
+"Streuung",
+"1.0"
+],
+[
+"Verwendete Munition",
+"5 mm"
+],
+[
+"Magazin Kapazität",
+"240"
+],
+[
+"Haltbarkeit in Schuss",
+"5995"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"5500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"220"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_minigun.webp"
+},
+{
+"id": "cz57-avenger",
+"name": "CZ57-Avenger",
+"g": "schwere-waffen",
+"k": "Schwere Waffen",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"13"
+],
+[
+"Schaden/Sek.",
+"390"
+],
+[
+"Feuerrate",
+"30"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.5"
+],
+[
+"Kritischer Schaden",
+"13"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"6.24"
+],
+[
+"Streuung",
+"0.55"
+],
+[
+"Verwendete Munition",
+"5 mm"
+],
+[
+"Magazin Kapazität",
+"120"
+],
+[
+"Haltbarkeit in Schuss",
+"7995"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"8500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"340"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_cz57-avenger.webp"
+},
+{
+"id": "maschinengewehr-fuer-schultermontage",
+"name": "Maschinengewehr für Schultermontage",
+"g": "schwere-waffen",
+"k": "Schwere Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Schusswaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"210"
+],
+[
+"Feuerrate",
+"7"
+],
+[
+"Kritische Chance Multiplikator",
+"x0"
+],
+[
+"Kritischer Schaden",
+"20"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"3.0"
+],
+[
+"Streuung",
+"0.9"
+],
+[
+"Verwendete Munition",
+"10 mm"
+],
+[
+"Magazin Kapazität",
+"60"
+],
+[
+"Haltbarkeit in Schuss",
+"3995"
+],
+[
+"Gewicht",
+"17"
+],
+[
+"Wert (Kronkorken)",
+"7500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"442"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_maschinengewehr-fuer-schultermontage.webp",
+"dlc": 1
+},
+{
+"id": "alien-blaster",
+"name": "Alien-Blaster",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"75"
+],
+[
+"Schaden/Sek.",
+"131.3"
+],
+[
+"Feuerrate",
+"1.8"
+],
+[
+"Kritische Chance Multiplikator",
+"x100"
+],
+[
+"Kritischer Schaden",
+"50"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"3.75"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Verwendete Munition",
+"Alien Energie Zelle"
+],
+[
+"Magazin Kapazität",
+"10"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"4000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"2000"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_alien-blaster.webp"
+},
+{
+"id": "euclids-c-detektor",
+"name": "Euclids C-Detektor",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"0 +150"
+],
+[
+"Schaden/Sek.",
+"20.6"
+],
+[
+"Feuerrate",
+"0.2"
+],
+[
+"Kritische Chance Multiplikator",
+"x50"
+],
+[
+"Kritischer Schaden",
+"0"
+],
+[
+"Aktionspunkte Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"3"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"ARCHII Charge"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"3995"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"1"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"0.07"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+]
+},
+{
+"id": "signalpistole",
+"name": "Signalpistole",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"10 +1 /10s"
+],
+[
+"Schaden/Sek.",
+"3.4"
+],
+[
+"Feuerrate",
+"1.8"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"10"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"0.67"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"Flamm- brennst."
+],
+[
+"Magazin Kapazität",
+"10"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"250"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_signalpistole.webp",
+"dlc": 1
+},
+{
+"id": "laserpistole-adw",
+"name": "Laserpistole  (ADW)",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"45"
+],
+[
+"Feuerrate",
+"3.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"12"
+],
+[
+"Aktionspunkte Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"0.8"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"175"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"58.3"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+]
+},
+{
+"id": "gefuegigkeits-regulator",
+"name": "Gefügigkeits-Regulator",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"8"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Feuerrate",
+"3.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"12"
+],
+[
+"Aktionspunkte Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"0.53"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"175"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"58.3"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_gefuegigkeits-regulator.webp",
+"dlc": 1
+},
+{
+"id": "fehlende-laserpistole",
+"name": "Fehlende Laserpistole",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"11"
+],
+[
+"Schaden/Sek.",
+"41.3"
+],
+[
+"Feuerrate",
+"3.8"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"11"
+],
+[
+"Aktionspunkte Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"0.73"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"175"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"58.3"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+]
+},
+{
+"id": "piu-piu",
+"name": "Piu Piu",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"75"
+],
+[
+"Schaden/Sek.",
+"150"
+],
+[
+"Feuerrate",
+"2.0"
+],
+[
+"Kritische Chance Multiplikator",
+"x2.5"
+],
+[
+"Kritischer Schaden",
+"50"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.14"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"10(2)"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"2498"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"832.6"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_piu-piu.webp"
+},
+{
+"id": "plasma-defender-adw",
+"name": "Plasma-Defender (ADW)",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"38"
+],
+[
+"Schaden/Sek.",
+"95"
+],
+[
+"Feuerrate",
+"2.5"
+],
+[
+"Kritische Chance Multiplikator",
+"x 1"
+],
+[
+"Kritischer Schaden",
+"38"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.9"
+],
+[
+"Streuung",
+"0.3"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"32(16)"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"3000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1500"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_plasma-defender-adw.webp"
+},
+{
+"id": "plasmapistole-adw",
+"name": "Plasmapistole  (ADW)",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"33"
+],
+[
+"Schaden/Sek.",
+"57.8"
+],
+[
+"Feuerrate",
+"1.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"33"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"32(16)"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"66.6"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_plasmapistole-adw.webp"
+},
+{
+"id": "impulswaffe",
+"name": "Impulswaffe",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"5 +250 / +110 ⁴"
+],
+[
+"Schaden/Sek.",
+"5.17"
+],
+[
+"Feuerrate",
+"1"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"5"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"0.25"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"25(5)"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"1800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"900"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_impulswaffe.webp"
+},
+{
+"id": "akkupistole",
+"name": "Akkupistole",
+"g": "energiepistolen",
+"k": "Energiepistolen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"18"
+],
+[
+"Schaden/Sek.",
+"90"
+],
+[
+"Feuerrate",
+"5"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.2"
+],
+[
+"Kritischer Schaden",
+"18"
+],
+[
+"Aktionspunkte Kosten",
+"13"
+],
+[
+"Schaden/AP",
+"1.38"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"MFB"
+],
+[
+"Magazin Kapazität",
+"20"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"2700"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"385.7"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_akkupistole.webp"
+},
+{
+"id": "mf-hyperzuechter-alpha",
+"name": "MF-Hyperzüchter Alpha",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"175"
+],
+[
+"Feuerrate",
+"7"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"25"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.25"
+],
+[
+"Streuung",
+"1.0"
+],
+[
+"Verwendete Munition",
+"MFB"
+],
+[
+"Magazin Kapazität",
+"10"
+],
+[
+"Haltbarkeit in Schuss",
+"3995"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"8900"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1271.4"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_mf-hyperzuechter-alpha.webp",
+"dlc": 1
+},
+{
+"id": "schallemitter-gabriels-bellen",
+"name": "Schallemitter - Gabriels Bellen",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"55 +20 ⁴"
+],
+[
+"Schaden/Sek.",
+"56.9"
+],
+[
+"Feuerrate",
+"1.03"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"25"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.83"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"24(12)"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1750"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schallemitter-gabriels-bellen.webp",
+"dlc": 1
+},
+{
+"id": "schallemitter-opernsaenger",
+"name": "Schallemitter - Opernsänger",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"55 +20 ⁴"
+],
+[
+"Schaden/Sek.",
+"56.9"
+],
+[
+"Feuerrate",
+"1.03"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"25"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.83"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"24"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1750"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schallemitter-opernsaenger.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "schallemitter-offenbarung",
+"name": "Schallemitter - Offenbarung",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"31 +20 ⁴"
+],
+[
+"Schaden/Sek.",
+"32.1"
+],
+[
+"Feuerrate",
+"1.03"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"18"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.03"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"24"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1750"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schallemitter-offenbarung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "schallemitter-robo-skorpion",
+"name": "Schallemitter - Robo-Skorpion",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"65 +20 ⁴"
+],
+[
+"Schaden/Sek.",
+"67.2"
+],
+[
+"Feuerrate",
+"1.03"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"2.16"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"24(8)"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1750"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schallemitter-robo-skorpion.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "schallemitter-tarantel",
+"name": "Schallemitter - Tarantel",
+"g": "energiepistolen",
+"k": "Energiepistolen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"60 +20 ⁴"
+],
+[
+"Schaden/Sek.",
+"62.1"
+],
+[
+"Feuerrate",
+"1.03"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"2.0"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"EZ"
+],
+[
+"Magazin Kapazität",
+"24(8)"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1750"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schallemitter-tarantel.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "gaussgewehr",
+"name": "Gaußgewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"120"
+],
+[
+"Schaden/Sek.",
+"45"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"60"
+],
+[
+"Aktionspunkte Kosten",
+"40"
+],
+[
+"Schaden/AP",
+"3"
+],
+[
+"Streuung",
+"0.03"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"5 (1)"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"3000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"429"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_gaussgewehr.webp"
+},
+{
+"id": "ycs-186",
+"name": "YCS/186",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"140"
+],
+[
+"Schaden/Sek.",
+"52.5"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"70"
+],
+[
+"Aktionspunkte Kosten",
+"40"
+],
+[
+"Schaden/AP",
+"3.5"
+],
+[
+"Streuung",
+"0.0275"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"4 (1)"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"3000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"375"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_ycs-186.webp"
+},
+{
+"id": "holo-gewehr",
+"name": "Holo-Gewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"80"
+],
+[
+"Schaden/Sek.",
+"88.9"
+],
+[
+"Feuerrate",
+"1.11"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"80"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"2.67"
+],
+[
+"Streuung",
+"0.4"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"4"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"3000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"375"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_holo-gewehr.webp",
+"dlc": 1
+},
+{
+"id": "lueg",
+"name": "LUEG",
+"g": "energiegewehre",
+"k": "Energiegewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"65"
+],
+[
+"Schaden/Sek.",
+"162.5"
+],
+[
+"Feuerrate",
+"2.5"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"32"
+],
+[
+"Schaden/AP",
+"2"
+],
+[
+"Streuung",
+"0.08"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"20"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"8000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"2000"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_lueg.webp",
+"dlc": 1
+},
+{
+"id": "elijahs-erweitertes-lueg",
+"name": "Elijahs erweitertes LUEG",
+"g": "energiegewehre",
+"k": "Energiegewehre · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"65"
+],
+[
+"Schaden/Sek.",
+"178.8"
+],
+[
+"Feuerrate",
+"2.75"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"32"
+],
+[
+"Schaden/AP",
+"2"
+],
+[
+"Streuung",
+"0.08"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"15"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"8500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"2125"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_elijahs-erweitertes-lueg.webp",
+"dlc": 1
+},
+{
+"id": "rcw-laser",
+"name": "RCW-Laser",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Schaden/Sek.",
+"135"
+],
+[
+"Feuerrate",
+"9"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.5"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"2.25"
+],
+[
+"Streuung",
+"0.08"
+],
+[
+"Verwendete Munition",
+"E-Akku"
+],
+[
+"Magazin Kapazität",
+"60"
+],
+[
+"Haltbarkeit in Schuss",
+"1995"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"2150"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"537"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_rcw-laser.webp"
+},
+{
+"id": "lasergewehr",
+"name": "Lasergewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"22"
+],
+[
+"Schaden/Sek.",
+"67.8"
+],
+[
+"Feuerrate",
+"3.08"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"23"
+],
+[
+"Aktionspunkte Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"1.22"
+],
+[
+"Streuung",
+"0.025"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"24"
+],
+[
+"Haltbarkeit in Schuss",
+"620"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"100"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_lasergewehr.webp"
+},
+{
+"id": "aer14-prototyp",
+"name": "AER14-Prototyp",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"35"
+],
+[
+"Schaden/Sek.",
+"105"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"35"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.75"
+],
+[
+"Streuung",
+"0.0225"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"24 (12)"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"8.5"
+],
+[
+"Wert (Kronkorken)",
+"2200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"259"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_aer14-prototyp.webp"
+},
+{
+"id": "lasergewehr-van-graff",
+"name": "Lasergewehr (Van Graff)",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Schaden/Sek.",
+"46.2"
+],
+[
+"Feuerrate",
+"3.08"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"0.83"
+],
+[
+"Streuung",
+"0.025"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"24"
+],
+[
+"Haltbarkeit in Schuss",
+"270"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"100"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_lasergewehr-van-graff.webp"
+},
+{
+"id": "multi-plasmagewehr",
+"name": "Multi-Plasmagewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"105 (35x3)"
+],
+[
+"Schaden/Sek.",
+"105"
+],
+[
+"Feuerrate",
+"1"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"34"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"3"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"30 (10)"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"357"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_multi-plasmagewehr.webp"
+},
+{
+"id": "plasmagewehr",
+"name": "Plasmagewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"47"
+],
+[
+"Schaden/Sek.",
+"65.8"
+],
+[
+"Feuerrate",
+"1.4"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"47"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.57"
+],
+[
+"Streuung",
+"0.2"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"24 (12)"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"1300"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"163"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_plasmagewehr.webp"
+},
+{
+"id": "plasmagewehr-van-graff",
+"name": "Plasmagewehr (Van Graff)",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"32"
+],
+[
+"Schaden/Sek.",
+"44.8"
+],
+[
+"Feuerrate",
+"1.4"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"32"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"1.06"
+],
+[
+"Streuung",
+"0.2"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"24 (12)"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"1300"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"163"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_plasmagewehr-van-graff.webp"
+},
+{
+"id": "q-35-materiemodulator",
+"name": "Q-35 Materiemodulator",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"40"
+],
+[
+"Schaden/Sek.",
+"96"
+],
+[
+"Feuerrate",
+"2.4"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"62"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"1.43"
+],
+[
+"Streuung",
+"0.2"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"12"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"3000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"429"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_q-35-materiemodulator.webp"
+},
+{
+"id": "akkugewehr",
+"name": "Akkugewehr",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"51.1"
+],
+[
+"Feuerrate",
+"4.3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"12"
+],
+[
+"Aktionspunkte Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"0.63"
+],
+[
+"Streuung",
+"0.02"
+],
+[
+"Verwendete Munition",
+"MFB"
+],
+[
+"Magazin Kapazität",
+"7"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"17"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_akkugewehr.webp"
+},
+{
+"id": "dreistrahliges-lasergewehr-adw",
+"name": "Dreistrahliges Lasergewehr (ADW)",
+"g": "energiegewehre",
+"k": "Energiegewehre",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"66 (22x3)"
+],
+[
+"Schaden/Sek.",
+"180"
+],
+[
+"Feuerrate",
+"2.73"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"22"
+],
+[
+"Aktionspunkte Kosten",
+"23"
+],
+[
+"Schaden/AP",
+"2.87"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"24 (8)"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"9"
+],
+[
+"Wert (Kronkorken)",
+"4800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"533"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_dreistrahliges-lasergewehr-adw.webp"
+},
+{
+"id": "bogenschweissgeraet",
+"name": "Bogenschweißgerät",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"9 +8/+4 ¹"
+],
+[
+"Schaden/Sek.",
+"72"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Kritische Chance Multiplikator",
+"x4"
+],
+[
+"Kritischer Schaden",
+"1"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"0.9"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"E-Akku"
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"3700"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"247"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_bogenschweissgeraet.webp",
+"dlc": 1
+},
+{
+"id": "flammenwerfer",
+"name": "Flammenwerfer",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"16 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"130"
+],
+[
+"Feuerrate",
+"8"
+],
+[
+"Kritische Chance Multiplikator",
+"x4"
+],
+[
+"Kritischer Schaden",
+"1"
+],
+[
+"Aktionspunkte Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"1.6"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"Flamm- brennst."
+],
+[
+"Magazin Kapazität",
+"60"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"2350"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"157"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_flammenwerfer.webp"
+},
+{
+"id": "reinigende-flamme",
+"name": "Reinigende Flamme",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"15 +10 /6s"
+],
+[
+"Schaden/Sek.",
+"115"
+],
+[
+"Feuerrate",
+"7"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"1"
+],
+[
+"Aktionspunkte Kosten",
+"55"
+],
+[
+"Schaden/AP",
+"4.1"
+],
+[
+"Streuung",
+"1.5"
+],
+[
+"Verwendete Munition",
+"Flamm- brennst."
+],
+[
+"Magazin Kapazität",
+"100"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"22"
+],
+[
+"Wert (Kronkorken)",
+"9500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"432"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_reinigende-flamme.webp",
+"dlc": 1
+},
+{
+"id": "gatling-laser",
+"name": "Gatling-Laser",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"300"
+],
+[
+"Feuerrate",
+"30"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"10"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"4"
+],
+[
+"Streuung",
+"0.6"
+],
+[
+"Verwendete Munition",
+"E-Akku"
+],
+[
+"Magazin Kapazität",
+"240"
+],
+[
+"Haltbarkeit in Schuss",
+"7495"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"6800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"378"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_gatling-laser.webp"
+},
+{
+"id": "sprtel-holz-9700",
+"name": "Sprtel-Holz 9700",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"16"
+],
+[
+"Schaden/Sek.",
+"320"
+],
+[
+"Feuerrate",
+"20"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"16"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"4.3"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"E-Akku"
+],
+[
+"Magazin Kapazität",
+"90"
+],
+[
+"Haltbarkeit in Schuss",
+"4995"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"20000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1333"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_sprtel-holz-9700.webp",
+"dlc": 1
+},
+{
+"id": "flammenpatronenwerfer",
+"name": "Flammenpatronenwerfer",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"15 +20 +8 /5s"
+],
+[
+"Schaden/Sek.",
+"148"
+],
+[
+"Feuerrate",
+"4"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.83"
+],
+[
+"Kritischer Schaden",
+"5"
+],
+[
+"Aktionspunkte Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"Flamm- brennst."
+],
+[
+"Magazin Kapazität",
+"24"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"7200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"480"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_flammenpatronenwerfer.webp"
+},
+{
+"id": "flammenpatronenwaffe",
+"name": "Flammenpatronenwaffe",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"1 +20 +4 /8s"
+],
+[
+"Schaden/Sek.",
+"46"
+],
+[
+"Feuerrate",
+"2"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.67"
+],
+[
+"Kritischer Schaden",
+"1"
+],
+[
+"Aktionspunkte Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"Flamm- brennst."
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"1300"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"108"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_flammenpatronenwaffe.webp"
+},
+{
+"id": "plasmawerfer",
+"name": "Plasmawerfer",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"65"
+],
+[
+"Schaden/Sek.",
+"195"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"65"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"2.6"
+],
+[
+"Streuung",
+"0.7"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"10"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"7000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"350"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_plasmawerfer.webp"
+},
+{
+"id": "der-spezialschmied",
+"name": "Der Spezialschmied",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"35"
+],
+[
+"Schaden/Sek.",
+"245"
+],
+[
+"Feuerrate",
+"7"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.1"
+],
+[
+"Kritischer Schaden",
+"35"
+],
+[
+"Aktionspunkte Kosten",
+"30"
+],
+[
+"Schaden/AP",
+"3.5"
+],
+[
+"Streuung",
+"1.3"
+],
+[
+"Verwendete Munition",
+"MFZ"
+],
+[
+"Magazin Kapazität",
+"20"
+],
+[
+"Haltbarkeit in Schuss",
+"1095"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"20000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1000"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_der-spezialschmied.webp",
+"dlc": 1
+},
+{
+"id": "teslakanone",
+"name": "Teslakanone",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"80 +20 /2s"
+],
+[
+"Schaden/Sek.",
+"127.4"
+],
+[
+"Feuerrate",
+"1.34"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"40"
+],
+[
+"Aktionspunkte Kosten",
+"37"
+],
+[
+"Schaden/AP",
+"3.2"
+],
+[
+"Streuung",
+"0.1"
+],
+[
+"Verwendete Munition",
+"E-Akku"
+],
+[
+"Magazin Kapazität",
+"20 (4)"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"8700"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1088"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_teslakanone.webp"
+},
+{
+"id": "elijahs-zusammengeflickte-teslakanone",
+"name": "Elijahs zusammengeflickte Teslakanone",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"85 +20 /2s"
+],
+[
+"Schaden/Sek.",
+"154.2"
+],
+[
+"Feuerrate",
+"1.58"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"45"
+],
+[
+"Aktionspunkte Kosten",
+"37"
+],
+[
+"Schaden/AP",
+"3.4"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Verwendete Munition",
+"E-Akku"
+],
+[
+"Magazin Kapazität",
+"30 (6)"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"13500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1688"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_elijahs-zusammengeflickte-teslakanone.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "tesla-beaton-prototyp",
+"name": "Tesla-Beaton-Prototyp",
+"g": "schwere-energiewaffen",
+"k": "Schwere Energiewaffen",
+"w": [
+[
+"Fertigkeit",
+"Energiewaffen"
+],
+[
+"Schaden",
+"90 +25 /2s"
+],
+[
+"Schaden/Sek.",
+"145.8"
+],
+[
+"Feuerrate",
+"1.34"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"45"
+],
+[
+"Aktionspunkte Kosten",
+"37"
+],
+[
+"Schaden/AP",
+"3.8"
+],
+[
+"Streuung",
+"0.08"
+],
+[
+"Verwendete Munition",
+"E-Akku"
+],
+[
+"Magazin Kapazität",
+"24 (4)"
+],
+[
+"Haltbarkeit in Schuss",
+"195"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"12525"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1566"
+],
+[
+"Benötigte Fertigkeit (Energiewaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_tesla-beaton-prototyp.webp"
+},
+{
+"id": "25-mm-granaten-apw",
+"name": "25-mm-Granaten-APW",
+"g": "projektilwaffen",
+"k": "Projektilwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"2 +50"
+],
+[
+"Wirkungsbereich",
+"550"
+],
+[
+"Schaden/Sek.",
+"130"
+],
+[
+"Feuerrate",
+"2.5"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"2.1"
+],
+[
+"Streuung",
+"0.7"
+],
+[
+"Verwendete Munition",
+"25 mm"
+],
+[
+"Magazin Kapazität",
+"6"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"4200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"525"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_25-mm-granaten-apw.webp",
+"dlc": 1
+},
+{
+"id": "fatman-adw",
+"name": "Fatman (ADW)",
+"g": "projektilwaffen",
+"k": "Projektilwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"400 +600"
+],
+[
+"Wirkungsbereich",
+"1700"
+],
+[
+"Schaden/Sek.",
+"275.2"
+],
+[
+"Feuerrate",
+"1.58"
+],
+[
+"Aktionspunkte Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"15.4"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"Mini Atombombe"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Wert (Kronkorken)",
+"6000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"200"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_fatman-adw.webp"
+},
+{
+"id": "esther",
+"name": "Esther",
+"g": "projektilwaffen",
+"k": "Projektilwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"475 +600"
+],
+[
+"Wirkungsbereich",
+"1700"
+],
+[
+"Schaden/Sek.",
+"304.7"
+],
+[
+"Feuerrate",
+"1.89"
+],
+[
+"Aktionspunkte Kosten",
+"55"
+],
+[
+"Schaden/AP",
+"19.5"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"Mini Atombombe"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"620"
+],
+[
+"Gewicht",
+"40"
+],
+[
+"Wert (Kronkorken)",
+"18000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"450"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_esther.webp",
+"dlc": 1
+},
+{
+"id": "granaten-mg",
+"name": "Granaten-MG",
+"g": "projektilwaffen",
+"k": "Projektilwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"0 +50"
+],
+[
+"Wirkungsbereich",
+"550"
+],
+[
+"Schaden/Sek.",
+"150"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Aktionspunkte Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"1.0"
+],
+[
+"Streuung",
+"1"
+],
+[
+"Verwendete Munition",
+"25 mm"
+],
+[
+"Magazin Kapazität",
+"30"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"5200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"347"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_granaten-mg.webp"
+},
+{
+"id": "gnade",
+"name": "Gnade",
+"g": "projektilwaffen",
+"k": "Projektilwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"5 +100"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"325.5"
+],
+[
+"Feuerrate",
+"3.1"
+],
+[
+"Aktionspunkte Kosten",
+"50"
+],
+[
+"Schaden/AP",
+"2.1"
+],
+[
+"Streuung",
+"1"
+],
+[
+"Verwendete Munition",
+"40 mm"
+],
+[
+"Magazin Kapazität",
+"18"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"5200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"347"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_gnade.webp"
+},
+{
+"id": "granatenwerfer",
+"name": "Granatenwerfer",
+"g": "projektilwaffen",
+"k": "Projektilwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"30 +100"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"57.4"
+],
+[
+"Feuerrate",
+"0.6"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"3.71"
+],
+[
+"Streuung",
+"0.7"
+],
+[
+"Verwendete Munition",
+"40 mm"
+],
+[
+"Magazin Kapazität",
+"4"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"4200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"350"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_granatenwerfer.webp"
+},
+{
+"id": "granatengewehr",
+"name": "Granatengewehr",
+"g": "projektilwaffen",
+"k": "Projektilwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"2 +100"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"41.4"
+],
+[
+"Feuerrate",
+"2.14"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.9"
+],
+[
+"Streuung",
+"1"
+],
+[
+"Verwendete Munition",
+"40 mm"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"50"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_granatengewehr.webp"
+},
+{
+"id": "grosser-baer-granatengewehr",
+"name": "Großer-Bär-Granatengewehr",
+"g": "projektilwaffen",
+"k": "Projektilwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"15 +100"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"46.6"
+],
+[
+"Feuerrate",
+"2.14"
+],
+[
+"Aktionspunkte Kosten",
+"32"
+],
+[
+"Schaden/AP",
+"3.6"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"40 mm"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"950"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"190"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_grosser-baer-granatengewehr.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "soeldner-granatengewehr",
+"name": "Söldner Granatengewehr",
+"g": "projektilwaffen",
+"k": "Projektilwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"2 +100"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"41.4"
+],
+[
+"Feuerrate",
+"2.14"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.9"
+],
+[
+"Streuung",
+"1"
+],
+[
+"Verwendete Munition",
+"40 mm"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"5.5"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"55"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_soeldner-granatengewehr.webp"
+},
+{
+"id": "roter-sieg-granatengewehr",
+"name": "Roter Sieg - Granatengewehr",
+"g": "projektilwaffen",
+"k": "Projektilwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"2 +100"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"44.1"
+],
+[
+"Feuerrate",
+"3.21"
+],
+[
+"Aktionspunkte Kosten",
+"29"
+],
+[
+"Schaden/AP",
+"3.5"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"40 mm"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"620"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"950"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"238"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_roter-sieg-granatengewehr.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "rums-bums",
+"name": "Rums-Bums",
+"g": "projektilwaffen",
+"k": "Projektilwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"2 +100"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"43.2"
+],
+[
+"Feuerrate",
+"2.79"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.9"
+],
+[
+"Streuung",
+"0.8"
+],
+[
+"Verwendete Munition",
+"40 mm"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"620"
+],
+[
+"Gewicht",
+"5.5"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"145"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_rums-bums.webp"
+},
+{
+"id": "raketenwerfer",
+"name": "Raketenwerfer",
+"g": "projektilwaffen",
+"k": "Projektilwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"125 +200"
+],
+[
+"Wirkungsbereich",
+"1000"
+],
+[
+"Schaden/Sek.",
+"70.1"
+],
+[
+"Feuerrate",
+"1.58"
+],
+[
+"Aktionspunkte Kosten",
+"55"
+],
+[
+"Schaden/AP",
+"5.9"
+],
+[
+"Streuung",
+"0.3"
+],
+[
+"Verwendete Munition",
+"Rakete"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"3900"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"195"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_raketenwerfer.webp"
+},
+{
+"id": "annabelle",
+"name": "Annabelle",
+"g": "projektilwaffen",
+"k": "Projektilwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"150 +200"
+],
+[
+"Wirkungsbereich",
+"1000"
+],
+[
+"Schaden/Sek.",
+"77.3"
+],
+[
+"Feuerrate",
+"1.89"
+],
+[
+"Aktionspunkte Kosten",
+"47"
+],
+[
+"Schaden/AP",
+"7.4"
+],
+[
+"Streuung",
+"0.02"
+],
+[
+"Verwendete Munition",
+"Rakete"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"5200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"347"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_annabelle.webp"
+},
+{
+"id": "roter-schein",
+"name": "Roter Schein",
+"g": "projektilwaffen",
+"k": "Projektilwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"20 +40"
+],
+[
+"Wirkungsbereich",
+"500"
+],
+[
+"Schaden/Sek.",
+"240"
+],
+[
+"Feuerrate",
+"4"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"2.4"
+],
+[
+"Streuung",
+"0.5"
+],
+[
+"Verwendete Munition",
+"Rakete"
+],
+[
+"Magazin Kapazität",
+"13"
+],
+[
+"Haltbarkeit in Schuss",
+"2245"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"15000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"750"
+],
+[
+"Benötigte Fertigkeit (Schusswaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_roter-schein.webp",
+"dlc": 1
+},
+{
+"id": "dynamit",
+"name": "Dynamit",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +75"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Feuerrate",
+"0.4"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"3.17"
+],
+[
+"Gewicht",
+"0.3"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"83"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+]
+},
+{
+"id": "feuerbombe",
+"name": "Feuerbombe",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +20 +4 /8s"
+],
+[
+"Wirkungsbereich",
+"212"
+],
+[
+"Schaden/Sek.",
+"12.5"
+],
+[
+"Feuerrate",
+"0.4"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"2.2"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"400"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_feuerbombe.webp",
+"dlc": 1
+},
+{
+"id": "blendgranate",
+"name": "Blendgranate",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +0"
+],
+[
+"Wirkungsbereich",
+"768"
+],
+[
+"Schaden/Sek.",
+"0.65"
+],
+[
+"Feuerrate",
+"0.65"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"0.04"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"100"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_blendgranate.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "splittergranate",
+"name": "Splittergranate",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +125"
+],
+[
+"Wirkungsbereich",
+"900"
+],
+[
+"Schaden/Sek.",
+"82.2"
+],
+[
+"Feuerrate",
+"0.65"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"5.3"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"300"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_splittergranate.webp"
+},
+{
+"id": "heilige-splittergranate",
+"name": "Heilige Splittergranate",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +800"
+],
+[
+"Wirkungsbereich",
+"1500"
+],
+[
+"Schaden/Sek.",
+"522.4"
+],
+[
+"Feuerrate",
+"0.65"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"33.4"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1000"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"0"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_heilige-splittergranate.webp"
+},
+{
+"id": "brandgranate",
+"name": "Brandgranate",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +50 +6 /15s"
+],
+[
+"Wirkungsbereich",
+"450"
+],
+[
+"Schaden/Sek.",
+"39.3"
+],
+[
+"Feuerrate",
+"0.65"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"5.87"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"400"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_brandgranate.webp"
+},
+{
+"id": "dynamit-mit-langer-lunte",
+"name": "Dynamit mit langer Lunte",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +75"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"30.8"
+],
+[
+"Feuerrate",
+"0.4"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"3.17"
+],
+[
+"Gewicht",
+"0.3"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"83"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_dynamit-mit-langer-lunte.webp"
+},
+{
+"id": "mfz-granate",
+"name": "MFZ-Granate",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +75"
+],
+[
+"Wirkungsbereich",
+"600"
+],
+[
+"Schaden/Sek.",
+"49.6"
+],
+[
+"Feuerrate",
+".65"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.17"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"15"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"30"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_mfz-granate.webp",
+"dlc": 1
+},
+{
+"id": "nuka-granate",
+"name": "Nuka-Granate",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +350 +2 /5s"
+],
+[
+"Wirkungsbereich",
+"450"
+],
+[
+"Schaden/Sek.",
+"230.9"
+],
+[
+"Feuerrate",
+"0.65"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"15.04"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"100"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"100"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_nuka-granate.webp",
+"dlc": 1
+},
+{
+"id": "plasmagranate",
+"name": "Plasmagranate",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +225"
+],
+[
+"Wirkungsbereich",
+"450"
+],
+[
+"Schaden/Sek.",
+"147.4"
+],
+[
+"Feuerrate",
+"0.65"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"9.4"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"600"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"75"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_plasmagranate.webp"
+},
+{
+"id": "impulsgranate",
+"name": "Impulsgranate",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +10 +200/+80 ⁴"
+],
+[
+"Wirkungsbereich",
+"750"
+],
+[
+"Schaden/Sek.",
+"7.2"
+],
+[
+"Feuerrate",
+"0.65"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+".45"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"80"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_impulsgranate.webp"
+},
+{
+"id": "blechgranate",
+"name": "Blechgranate",
+"g": "sprengstoff-wurfwaffen",
+"k": "Sprengstoff Wurfwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +100"
+],
+[
+"Wirkungsbereich",
+"768"
+],
+[
+"Schaden/Sek.",
+"65.8"
+],
+[
+"Feuerrate",
+"0.65"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.89"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"50"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"0"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_blechgranate.webp",
+"dlc": 1
+},
+{
+"id": "kronkorkenmine",
+"name": "Kronkorkenmine",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +200"
+],
+[
+"Wirkungsbereich",
+"256"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"5.74"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"300"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_kronkorkenmine.webp"
+},
+{
+"id": "c-4-plastiksprengstoff",
+"name": "C-4-Plastiksprengstoff",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +250"
+],
+[
+"Wirkungsbereich",
+"512"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"10.45"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"2000"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_c-4-plastiksprengstoff.webp"
+},
+{
+"id": "abbruchladung",
+"name": "Abbruchladung",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"2 +100"
+],
+[
+"Wirkungsbereich",
+"192"
+],
+[
+"Aktionspunkte Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"2.68"
+],
+[
+"Gewicht",
+"1.5"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"50"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_abbruchladung.webp",
+"dlc": 1
+},
+{
+"id": "zuender",
+"name": "Zünder",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"N/A"
+],
+[
+"Wirkungsbereich",
+"N/A"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"50"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"0"
+],
+[
+"Benötigte Stärke",
+"0"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_zuender.webp"
+},
+{
+"id": "fatmine",
+"name": "Fatmine",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"5 +450"
+],
+[
+"Wirkungsbereich",
+"1400"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"13"
+],
+[
+"Gewicht",
+"3.25"
+],
+[
+"Wert (Kronkorken)",
+"275"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"84.62"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_fatmine.webp",
+"dlc": 1
+},
+{
+"id": "splittermine",
+"name": "Splittermine",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +100"
+],
+[
+"Wirkungsbereich",
+"192"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.88"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"150"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"25"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_splittermine.webp"
+},
+{
+"id": "gasbombe",
+"name": "Gasbombe",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +80"
+],
+[
+"Wirkungsbereich",
+"600"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"5.2"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"20"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_gasbombe.webp",
+"dlc": 1
+},
+{
+"id": "mfz-cluster",
+"name": "MFZ-Cluster",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +(75x6)"
+],
+[
+"Wirkungsbereich",
+"600"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"12.9"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"110"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"220"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_mfz-cluster.webp",
+"dlc": 1
+},
+{
+"id": "plasmamine",
+"name": "Plasmamine",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +150"
+],
+[
+"Wirkungsbereich",
+"192"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"4.31"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"600"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"75"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_plasmamine.webp"
+},
+{
+"id": "pulverladung",
+"name": "Pulverladung",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +75"
+],
+[
+"Wirkungsbereich",
+"192"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.17"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"50"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_pulverladung.webp"
+},
+{
+"id": "impulsmine",
+"name": "Impulsmine",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +10 +200/+80 ³"
+],
+[
+"Wirkungsbereich",
+"450"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"0.31"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"80"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_impulsmine.webp"
+},
+{
+"id": "tornisterladung",
+"name": "Tornisterladung",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +250"
+],
+[
+"Wirkungsbereich",
+"384"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"7.17"
+],
+[
+"Gewicht",
+"0.75"
+],
+[
+"Wert (Kronkorken)",
+"125"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"166.66"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_tornisterladung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "zeitbombe",
+"name": "Zeitbombe",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +150"
+],
+[
+"Wirkungsbereich",
+"1024"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"6.29"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"750"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1500"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_zeitbombe.webp"
+},
+{
+"id": "zeitbombe-hoher-ertrag",
+"name": "Zeitbombe, hoher Ertrag",
+"g": "aufstellbar-und-minen",
+"k": "Aufstellbar und Minen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Sprengstoff"
+],
+[
+"Schaden",
+"1 +400"
+],
+[
+"Wirkungsbereich",
+"1536"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"16.71"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"750"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1500"
+],
+[
+"Benötigte Fertigkeit (Sprengstoff)",
+"50"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_zeitbombe-hoher-ertrag.webp",
+"dlc": 1
+},
+{
+"id": "bowiemesser",
+"name": "Bowiemesser",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"23"
+],
+[
+"Schaden/Sek.",
+"79.6"
+],
+[
+"Feuerrate",
+"3.46"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"35"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"2.3"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1000"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_bowiemesser.webp",
+"dlc": 1
+},
+{
+"id": "blutige-ruhe",
+"name": "Blutige Ruhe",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"110.8"
+],
+[
+"Feuerrate",
+"3. **"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"45"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"3.5"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"2000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"2000"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_blutige-ruhe.webp",
+"dlc": 1
+},
+{
+"id": "stossstangenschwert",
+"name": "Stoßstangenschwert",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"32"
+],
+[
+"Schaden/Sek.",
+"45.5"
+],
+[
+"Feuerrate",
+"1.42"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"32"
+],
+[
+"Aktionspunkte Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"1.68"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"208"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_stossstangenschwert.webp"
+},
+{
+"id": "klinge-des-ostens",
+"name": "Klinge des Ostens",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"65 +2 /10s"
+],
+[
+"Schaden/Sek.",
+"104.6"
+],
+[
+"Feuerrate",
+"1.58"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"4.3"
+],
+[
+"Haltbarkeit in Schuss",
+"3995"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"45"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"3.8"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"9"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_klinge-des-ostens.webp"
+},
+{
+"id": "klinge-des-westens",
+"name": "Klinge des Westens",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"60"
+],
+[
+"Schaden/Sek.",
+"127.9"
+],
+[
+"Feuerrate",
+"2.13"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"29"
+],
+[
+"Schaden/AP",
+"4.1"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"5700"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"475"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"9"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_klinge-des-westens.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "kettensaege-adw",
+"name": "Kettensäge  ADW",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"80"
+],
+[
+"Schaden/Sek.",
+"80"
+],
+[
+"Feuerrate",
+"1"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"8"
+],
+[
+"Aktionspunkte Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"2.5"
+],
+[
+"Haltbarkeit in Schuss",
+"7995"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"2800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"140"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_kettensaege-adw.webp"
+},
+{
+"id": "hackebeil",
+"name": "Hackebeil",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"7"
+],
+[
+"Schaden/Sek.",
+"17.8"
+],
+[
+"Feuerrate",
+"2.54"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"7"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"0.6"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"10"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_hackebeil.webp"
+},
+{
+"id": "metzger",
+"name": "Metzger",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"14"
+],
+[
+"Schaden/Sek.",
+"54.9"
+],
+[
+"Feuerrate",
+"3.92"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"14"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"1.3"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"400"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_metzger.webp"
+},
+{
+"id": "kampfmesser",
+"name": "Kampfmesser",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Schaden/Sek.",
+"48.5"
+],
+[
+"Feuerrate",
+"3.23"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.8"
+],
+[
+"Haltbarkeit in Schuss",
+"445"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"500"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_kampfmesser.webp"
+},
+{
+"id": "messers-schneide",
+"name": "Messers Schneide",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"22"
+],
+[
+"Schaden/Sek.",
+"91.4"
+],
+[
+"Feuerrate",
+"4.15"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"22"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"2.6"
+],
+[
+"Haltbarkeit in Schuss",
+"445"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"900"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"900"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_messers-schneide.webp"
+},
+{
+"id": "kosmisches-messer",
+"name": "Kosmisches Messer",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"36"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"12"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.2"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"35"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_kosmisches-messer.webp",
+"dlc": 1
+},
+{
+"id": "kosmisches-messer-sauber",
+"name": "Kosmisches Messer Sauber",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Schaden/Sek.",
+"45"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.2"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"50"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_kosmisches-messer-sauber.webp",
+"dlc": 1
+},
+{
+"id": "supererhitztes-kosmisches-messer",
+"name": "Supererhitztes Kosmisches Messer",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"14"
+],
+[
+"Schaden/Sek.",
+"42"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x5"
+],
+[
+"Kritischer Schaden",
+"14"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.4"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"50"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_supererhitztes-kosmisches-messer.webp",
+"dlc": 1
+},
+{
+"id": "feuerwehraxt",
+"name": "Feuerwehraxt",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"55"
+],
+[
+"Schaden/Sek.",
+"86.8"
+],
+[
+"Feuerrate",
+"1.58"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"27"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"5.0"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"313"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_feuerwehraxt.webp"
+},
+{
+"id": "klopf-klopf",
+"name": "Klopf Klopf",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"66"
+],
+[
+"Schaden/Sek.",
+"118.8"
+],
+[
+"Feuerrate",
+"1.8"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"33"
+],
+[
+"Aktionspunkte Kosten",
+"21"
+],
+[
+"Schaden/AP",
+"6.3"
+],
+[
+"Haltbarkeit in Schuss",
+"545"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"3200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"400"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_klopf-klopf.webp"
+},
+{
+"id": "beil",
+"name": "Beil",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"16"
+],
+[
+"Schaden/Sek.",
+"40.6"
+],
+[
+"Feuerrate",
+"2.54"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"16"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"37.5"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_beil.webp"
+},
+{
+"id": "katana",
+"name": "Katana",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"22"
+],
+[
+"Schaden/Sek.",
+"71.1"
+],
+[
+"Feuerrate",
+"3.23"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"22"
+],
+[
+"Aktionspunkte Kosten",
+"21"
+],
+[
+"Schaden/AP",
+"2.1"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"833"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_katana.webp",
+"dlc": 1
+},
+{
+"id": "messer",
+"name": "Messer",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"8"
+],
+[
+"Schaden/Sek.",
+"24"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"8"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"0.8"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"20"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_messer.webp"
+},
+{
+"id": "messerspeer",
+"name": "Messerspeer",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"37.9"
+],
+[
+"Feuerrate",
+"1.89"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"20"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Haltbarkeit in Schuss",
+"1995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"55"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"18.3"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_messerspeer.webp",
+"dlc": 1
+},
+{
+"id": "messerspeer-sauber",
+"name": "Messerspeer Sauber",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"47.4"
+],
+[
+"Feuerrate",
+"1.89"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.2"
+],
+[
+"Kritischer Schaden",
+"25"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"1.4"
+],
+[
+"Haltbarkeit in Schuss",
+"1995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"55"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"18.3"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_messerspeer-sauber.webp",
+"dlc": 1
+},
+{
+"id": "machete",
+"name": "Machete",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"11"
+],
+[
+"Schaden/Sek.",
+"33"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"11"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"25"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_machete.webp"
+},
+{
+"id": "weite-machete",
+"name": "Weite Machete",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Schaden/Sek.",
+"48.5"
+],
+[
+"Feuerrate",
+"3.23"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"1.8"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"75"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_weite-machete.webp"
+},
+{
+"id": "befreier",
+"name": "Befreier",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"18"
+],
+[
+"Schaden/Sek.",
+"62.3"
+],
+[
+"Feuerrate",
+"3.46"
+],
+[
+"Kritische Chance Multiplikator",
+"x3"
+],
+[
+"Kritischer Schaden",
+"18"
+],
+[
+"Aktionspunkte Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"2.0"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"500"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_befreier.webp"
+},
+{
+"id": "machetengladius",
+"name": "Machetengladius",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"28"
+],
+[
+"Schaden/Sek.",
+"84"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"28"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"2.8"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"500"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_machetengladius.webp"
+},
+{
+"id": "protonen-axt",
+"name": "Protonen Axt",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"50 +50/+20 ⁵"
+],
+[
+"Schaden/Sek.",
+"90.8"
+],
+[
+"Feuerrate",
+"1.82"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"25"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"4.5"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"437.5"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_protonen-axt.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "protonische-inversal-axt",
+"name": "Protonische Inversal-Axt",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"58 +50/+20 ⁵"
+],
+[
+"Schaden/Sek.",
+"105.3"
+],
+[
+"Feuerrate",
+"1.82"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"45"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"4.6"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"4000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"500"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"55"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_protonische-inversal-axt.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "trennmesser-adw",
+"name": "Trennmesser  (ADW)",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"50"
+],
+[
+"Feuerrate",
+"1"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"5"
+],
+[
+"Aktionspunkte Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Haltbarkeit in Schuss",
+"5995"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"1200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"200"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_trennmesser-adw.webp"
+},
+{
+"id": "roesti",
+"name": "Rösti",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"40 +2 /5s"
+],
+[
+"Schaden/Sek.",
+"94.3"
+],
+[
+"Feuerrate",
+"2.31"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"20"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"3.2"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"833.3"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_roesti.webp"
+},
+{
+"id": "gehenna",
+"name": "Gehenna",
+"g": "mit-schneide",
+"k": "mit Schneide · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"42 +5 /5s"
+],
+[
+"Schaden/Sek.",
+"121.3"
+],
+[
+"Feuerrate",
+"2.77"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"21"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"4.4"
+],
+[
+"Haltbarkeit in Schuss",
+"1995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"12000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"4000"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_gehenna.webp",
+"dlc": 1
+},
+{
+"id": "rasiermesser",
+"name": "Rasiermesser",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"5"
+],
+[
+"Schaden/Sek.",
+"18.5"
+],
+[
+"Feuerrate",
+"3. **"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"10"
+],
+[
+"Aktionspunkte Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"0.6"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"35"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_rasiermesser.webp"
+},
+{
+"id": "figaro",
+"name": "Figaro",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"8"
+],
+[
+"Schaden/Sek.",
+"33.2"
+],
+[
+"Feuerrate",
+"4.15"
+],
+[
+"Kritische Chance Multiplikator",
+"x4"
+],
+[
+"Kritischer Schaden",
+"16"
+],
+[
+"Aktionspunkte Kosten",
+"17"
+],
+[
+"Schaden/AP",
+"0.9"
+],
+[
+"Haltbarkeit in Schuss",
+"445"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"400"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"400"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_figaro.webp"
+},
+{
+"id": "springmesser",
+"name": "Springmesser",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"7"
+],
+[
+"Schaden/Sek.",
+"14"
+],
+[
+"Feuerrate",
+"2"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"11"
+],
+[
+"Aktionspunkte Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"0.8"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"35"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_springmesser.webp"
+},
+{
+"id": "thermische-lanze",
+"name": "Thermische Lanze",
+"g": "mit-schneide",
+"k": "mit Schneide",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"100"
+],
+[
+"Schaden/Sek.",
+"100"
+],
+[
+"Feuerrate",
+"1"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"10"
+],
+[
+"Aktionspunkte Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"3.1"
+],
+[
+"Haltbarkeit in Schuss",
+"9995"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"5500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"275"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_thermische-lanze.webp"
+},
+{
+"id": "9er-eisen",
+"name": "9er-Eisen",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"17"
+],
+[
+"Schaden/Sek.",
+"40.3"
+],
+[
+"Feuerrate",
+"2.37"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"17"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Haltbarkeit in Schuss",
+"295"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"55"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"18"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_9er-eisen.webp"
+},
+{
+"id": "nephi-s-golf-driver",
+"name": "Nephi's Golf Driver",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"71.1"
+],
+[
+"Feuerrate",
+"2.37"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.2"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"21"
+],
+[
+"Schaden/AP",
+"2.9"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"500"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+]
+},
+{
+"id": "baseballschlaeger-adw",
+"name": "Baseballschläger (ADW)",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"22"
+],
+[
+"Schaden/Sek.",
+"36.3"
+],
+[
+"Feuerrate",
+"1.65"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"22"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"1.8"
+],
+[
+"Haltbarkeit in Schuss",
+"1995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"83.3"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_baseballschlaeger-adw.webp"
+},
+{
+"id": "viehtreibestab",
+"name": "Viehtreibestab",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"5"
+],
+[
+"Schaden/Sek.",
+"11.5"
+],
+[
+"Feuerrate",
+"2.3"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"5"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"0.36"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"450"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"150"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_viehtreibestab.webp"
+},
+{
+"id": "gehstock",
+"name": "Gehstock",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"22"
+],
+[
+"Schaden/Sek.",
+"50.8"
+],
+[
+"Feuerrate",
+"2.3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"35"
+],
+[
+"Aktionspunkte Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"1.63"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"13.3"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_gehstock.webp"
+},
+{
+"id": "bleirohr",
+"name": "Bleirohr",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"22"
+],
+[
+"Schaden/Sek.",
+"55.8"
+],
+[
+"Feuerrate",
+"2.54"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"22"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"1.8"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"25"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_bleirohr.webp"
+},
+{
+"id": "der-gemeine-totschlaeger",
+"name": "Der gemeine Totschläger",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"26"
+],
+[
+"Schaden/Sek.",
+"72"
+],
+[
+"Feuerrate",
+"2.77"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"26"
+],
+[
+"Aktionspunkte Kosten",
+"21"
+],
+[
+"Schaden/AP",
+"2.5"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"350"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"116.7"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_der-gemeine-totschlaeger.webp"
+},
+{
+"id": "nagelbrett",
+"name": "Nagelbrett",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"35.5"
+],
+[
+"Feuerrate",
+"1.4"
+],
+[
+"Kritische Chance Multiplikator",
+"x0"
+],
+[
+"Kritischer Schaden",
+"25"
+],
+[
+"Aktionspunkte Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"1.85"
+],
+[
+"Haltbarkeit in Schuss",
+"295"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"62.5"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_nagelbrett.webp"
+},
+{
+"id": "alter-ruhm",
+"name": "Alter Ruhm",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"45"
+],
+[
+"Schaden/Sek.",
+"85.3"
+],
+[
+"Feuerrate",
+"1.89"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"80"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"4.1"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"312.5"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_alter-ruhm.webp",
+"dlc": 1
+},
+{
+"id": "billardqueue",
+"name": "Billardqueue",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Schaden/Sek.",
+"22.5"
+],
+[
+"Feuerrate",
+"1.5"
+],
+[
+"Kritische Chance Multiplikator",
+"x0"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"15"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"15"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_billardqueue.webp"
+},
+{
+"id": "polizeiknueppel",
+"name": "Polizeiknüppel",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"10"
+],
+[
+"Schaden/Sek.",
+"27.7"
+],
+[
+"Feuerrate",
+"2.8"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"10"
+],
+[
+"Aktionspunkte Kosten",
+"23"
+],
+[
+"Schaden/AP",
+"0.87"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"25"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_polizeiknueppel.webp"
+},
+{
+"id": "betonstahlkeule",
+"name": "Betonstahlkeule",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"42"
+],
+[
+"Schaden/Sek.",
+"50.4"
+],
+[
+"Feuerrate",
+"1.2"
+],
+[
+"Kritische Chance Multiplikator",
+"x0.5"
+],
+[
+"Kritischer Schaden",
+"24"
+],
+[
+"Aktionspunkte Kosten",
+"40"
+],
+[
+"Schaden/AP",
+"2.1"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"9"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"56"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"9"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_betonstahlkeule.webp"
+},
+{
+"id": "nuka-brecher",
+"name": "Nuka-Brecher",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"75.8"
+],
+[
+"Feuerrate",
+"1.52"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"50"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"2.86"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"7800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"975"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"9"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_nuka-brecher.webp",
+"dlc": 1
+},
+{
+"id": "nudelholz",
+"name": "Nudelholz",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"3"
+],
+[
+"Schaden/Sek.",
+"5.2"
+],
+[
+"Feuerrate",
+"1.7"
+],
+[
+"Kritische Chance Multiplikator",
+"x0"
+],
+[
+"Kritischer Schaden",
+"8"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"0.25"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"10"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_nudelholz.webp"
+},
+{
+"id": "schaufel",
+"name": "Schaufel",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"12"
+],
+[
+"Schaden/Sek.",
+"20.8"
+],
+[
+"Feuerrate",
+"1.7"
+],
+[
+"Kritische Chance Multiplikator",
+"x3"
+],
+[
+"Kritischer Schaden",
+"20"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"0.86"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"55"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"18"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schaufel.webp"
+},
+{
+"id": "vorschlaghammer",
+"name": "Vorschlaghammer",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"24"
+],
+[
+"Schaden/Sek.",
+"45.5"
+],
+[
+"Feuerrate",
+"1.9"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"24"
+],
+[
+"Aktionspunkte Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"1.26"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"130"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"11"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_vorschlaghammer.webp"
+},
+{
+"id": "superhammer",
+"name": "Superhammer",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"70"
+],
+[
+"Schaden/Sek.",
+"105"
+],
+[
+"Feuerrate",
+"1.5"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"35"
+],
+[
+"Aktionspunkte Kosten",
+"38"
+],
+[
+"Schaden/AP",
+"3.68"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"5800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"290"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_superhammer.webp"
+},
+{
+"id": "oh-baby",
+"name": "Oh, Baby!",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"80"
+],
+[
+"Schaden/Sek.",
+"138.9"
+],
+[
+"Feuerrate",
+"1.74"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"40"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"4.57"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"6200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"310"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"100"
+],
+[
+"Benötigte Stärke",
+"8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_oh-baby.webp"
+},
+{
+"id": "kreuzschluessel",
+"name": "Kreuzschlüssel",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Schaden/Sek.",
+"34.6"
+],
+[
+"Feuerrate",
+"2.3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"27"
+],
+[
+"Schaden/AP",
+"1.11"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"13"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_kreuzschluessel.webp"
+},
+{
+"id": "kriegskeule",
+"name": "Kriegskeule",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"19"
+],
+[
+"Schaden/Sek.",
+"57"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"19"
+],
+[
+"Aktionspunkte Kosten",
+"21"
+],
+[
+"Schaden/AP",
+"1.81"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"25"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_kriegskeule.webp",
+"dlc": 1
+},
+{
+"id": "x-2-antenne",
+"name": "X-2-Antenne",
+"g": "stumpfe-waffen",
+"k": "Stumpfe Waffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"65 +50/+20 ³"
+],
+[
+"Schaden/Sek.",
+"70.4"
+],
+[
+"Feuerrate",
+"1.1"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"23"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"5.91"
+],
+[
+"Haltbarkeit in Schuss",
+"620"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"6000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"400"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"75"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_x-2-antenne.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "protonen-wurfaxt",
+"name": "Protonen-Wurfaxt",
+"g": "wurfwaffen",
+"k": "Wurfwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"40 +50/+20 ²"
+],
+[
+"Schaden/Sek.",
+"32.2"
+],
+[
+"Feuerrate",
+"0.8"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"29"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"5.5"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"100"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_protonen-wurfaxt.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "protonische-inversal-wurfaxt",
+"name": "Protonische Inversal-Wurfaxt",
+"g": "wurfwaffen",
+"k": "Wurfwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"60 +50/+20 ²"
+],
+[
+"Schaden/Sek.",
+"52.7"
+],
+[
+"Feuerrate",
+".88"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"29"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"5.5"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"200"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_protonische-inversal-wurfaxt.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "wurfaxt",
+"name": "Wurfaxt",
+"g": "wurfwaffen",
+"k": "Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"17.6"
+],
+[
+"Feuerrate",
+"0.88"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"20"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"1.8"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"10"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_wurfaxt.webp"
+},
+{
+"id": "wurfmesser",
+"name": "Wurfmesser",
+"g": "wurfwaffen",
+"k": "Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"15"
+],
+[
+"Schaden/Sek.",
+"48.2"
+],
+[
+"Feuerrate",
+"3.2"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"15"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"40"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_wurfmesser.webp"
+},
+{
+"id": "wurfmesserspeer",
+"name": "Wurfmesserspeer",
+"g": "wurfwaffen",
+"k": "Wurfwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"42"
+],
+[
+"Schaden/Sek.",
+"20.2"
+],
+[
+"Feuerrate",
+"0.48"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"42"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"3.0"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Gewicht",
+"0.65"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"38.5"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_wurfmesserspeer.webp",
+"dlc": 1
+},
+{
+"id": "wurfspeer",
+"name": "Wurfspeer",
+"g": "wurfwaffen",
+"k": "Wurfwaffen",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"30"
+],
+[
+"Feuerrate",
+"0.6"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"50"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"4.2"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"50"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"25"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_wurfspeer.webp"
+},
+{
+"id": "tomahawk",
+"name": "Tomahawk",
+"g": "wurfwaffen",
+"k": "Wurfwaffen · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Nahkampfwaffen"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"19.8"
+],
+[
+"Feuerrate",
+"0.66"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"23"
+],
+[
+"Schaden/AP",
+"2.6"
+],
+[
+"Streuung",
+"0"
+],
+[
+"Gewicht",
+"0.5"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"37.5"
+],
+[
+"Benötigte Fertigkeit (Nahkampfwaffen)",
+"50"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_tomahawk.webp",
+"dlc": 1
+},
+{
+"id": "ballistische-faust",
+"name": "Ballistische Faust",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"80"
+],
+[
+"Schaden/Sek.",
+"87.3"
+],
+[
+"Feuerrate",
+"1.09"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"80"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"5.7"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"7800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1300"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"100"
+],
+[
+"Benötigte Stärke",
+"9"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_ballistische-faust.webp"
+},
+{
+"id": "zwei-phasen-auf-wiedersehen",
+"name": "Zwei-Phasen-Auf-Wiedersehen",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"70"
+],
+[
+"Schaden/Sek.",
+"76.4"
+],
+[
+"Feuerrate",
+"1.09"
+],
+[
+"Kritische Chance Multiplikator",
+"x4"
+],
+[
+"Kritischer Schaden",
+"10 +175"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"5.0"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"20000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"3333"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"100"
+],
+[
+"Benötigte Stärke",
+"9"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_zwei-phasen-auf-wiedersehen.webp",
+"dlc": 1
+},
+{
+"id": "baerenfallenfaust",
+"name": "Bärenfallenfaust",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"27"
+],
+[
+"Schaden/Sek.",
+"29.5"
+],
+[
+"Feuerrate",
+"1.09"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"27"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"1.9"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"150"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"50"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_baerenfallenfaust.webp",
+"dlc": 1
+},
+{
+"id": "klingenhandschuh",
+"name": "Klingenhandschuh",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"39.1"
+],
+[
+"Feuerrate",
+"1.57"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"40"
+],
+[
+"Aktionspunkte Kosten",
+"26"
+],
+[
+"Schaden/AP",
+"1.9"
+],
+[
+"Haltbarkeit in Schuss",
+"295"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"20"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"25"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_klingenhandschuh.webp"
+},
+{
+"id": "klingenhandschuh-unikat",
+"name": "Klingenhandschuh, unikat",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"28"
+],
+[
+"Schaden/Sek.",
+"47.5"
+],
+[
+"Feuerrate",
+"1.7"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"44"
+],
+[
+"Aktionspunkte Kosten",
+"26"
+],
+[
+"Schaden/AP",
+"2.2"
+],
+[
+"Haltbarkeit in Schuss",
+"370"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"80"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"25"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_klingenhandschuh-unikat.webp"
+},
+{
+"id": "boxhandschuhe",
+"name": "Boxhandschuhe",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"1"
+],
+[
+"Schaden/Sek.",
+"1.3"
+],
+[
+"Feuerrate",
+"1.26"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"1"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"0.1"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"16.7"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_boxhandschuhe.webp"
+},
+{
+"id": "goldene-boxhandschuhe",
+"name": "Goldene Boxhandschuhe",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"1"
+],
+[
+"Schaden/Sek.",
+"1.3"
+],
+[
+"Feuerrate",
+"1.26"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"1"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"0.1"
+],
+[
+"Haltbarkeit in Schuss",
+"1245"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"16.7"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_goldene-boxhandschuhe.webp"
+},
+{
+"id": "boxbandage",
+"name": "Boxbandage",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"4"
+],
+[
+"Schaden/Sek.",
+"5.1"
+],
+[
+"Feuerrate",
+"1.26"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"4"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"0.3"
+],
+[
+"Haltbarkeit in Schuss",
+"2495"
+],
+[
+"Gewicht",
+"0.25"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"400"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_boxbandage.webp"
+},
+{
+"id": "schlagring",
+"name": "Schlagring",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"18"
+],
+[
+"Schaden/Sek.",
+"36.9"
+],
+[
+"Feuerrate",
+"2.05"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"18"
+],
+[
+"Aktionspunkte Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"2.0"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"120"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schlagring.webp"
+},
+{
+"id": "verdraengerfaust",
+"name": "Verdrängerfaust",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"68.2"
+],
+[
+"Feuerrate",
+"1.36"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"50"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"3.6"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"583.3"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"100"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_verdraengerfaust.webp"
+},
+{
+"id": "draengler",
+"name": "Drängler",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"60"
+],
+[
+"Schaden/Sek.",
+"88.4"
+],
+[
+"Feuerrate",
+"1.47"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"60"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"4.3"
+],
+[
+"Haltbarkeit in Schuss",
+"595"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"4200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"700"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"100"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_draengler.webp"
+},
+{
+"id": "erkennungsmarken-faust",
+"name": "Erkennungsmarken-Faust",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"31.6"
+],
+[
+"Feuerrate",
+"1.58"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"20"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"1.1"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"16.7"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_erkennungsmarken-faust.webp"
+},
+{
+"id": "vergeltung-der-gefallenen",
+"name": "Vergeltung der Gefallenen",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"47.4"
+],
+[
+"Feuerrate",
+"1.89"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"25"
+],
+[
+"Aktionspunkte Kosten",
+"35"
+],
+[
+"Schaden/AP",
+"1.4"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"83.3"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"0"
+],
+[
+"Benötigte Stärke",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_vergeltung-der-gefallenen.webp"
+},
+{
+"id": "faust-des-rawr-faust-des-nord-rawr",
+"name": "Faust des Rawr Faust des Nord-Rawr",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"97.8"
+],
+[
+"Feuerrate",
+"1.96"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"75"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Schaden/AP",
+"4.17"
+],
+[
+"Haltbarkeit in Schuss",
+"445"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"6200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"620"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"100"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_faust-des-rawr-faust-des-nord-rawr.webp",
+"dlc": 1
+},
+{
+"id": "industriehelfer",
+"name": "Industriehelfer",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"50"
+],
+[
+"Schaden/Sek.",
+"160"
+],
+[
+"Feuerrate",
+"3.2"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"40"
+],
+[
+"Aktionspunkte Kosten",
+"65"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Haltbarkeit in Schuss",
+"7995"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"250"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"75"
+],
+[
+"Benötigte Stärke",
+"7"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_industriehelfer.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "schreckenhandschuh",
+"name": "Schreckenhandschuh",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"60.7"
+],
+[
+"Feuerrate",
+"2.02"
+],
+[
+"Kritische Chance Multiplikator",
+"x3"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"2.7"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"750"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"75"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schreckenhandschuh.webp"
+},
+{
+"id": "umarmung-des-schreckenkoenigs",
+"name": "Umarmung des Schreckenkönigs!",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"42"
+],
+[
+"Schaden/Sek.",
+"65.7"
+],
+[
+"Feuerrate",
+"1.57"
+],
+[
+"Kritische Chance Multiplikator",
+"x3"
+],
+[
+"Kritischer Schaden",
+"64"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"3.4"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"8500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"708.3"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"dlc": 1
+},
+{
+"id": "powerfaust-adw",
+"name": "Powerfaust  ADW",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"40"
+],
+[
+"Schaden/Sek.",
+"43.6"
+],
+[
+"Feuerrate",
+"1.09"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"40"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"2.9"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"133.3"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"50"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_powerfaust-adw.webp"
+},
+{
+"id": "saturnit-faust",
+"name": "Saturnit-Faust",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"35"
+],
+[
+"Schaden/Sek.",
+"63"
+],
+[
+"Feuerrate",
+"1.8"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"35"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"2.8"
+],
+[
+"Haltbarkeit in Schuss",
+"795"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"1600"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"400"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"45"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_saturnit-faust.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "supererhitzte-saturnit-faust",
+"name": "Supererhitzte Saturnit-Faust",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"55"
+],
+[
+"Schaden/Sek.",
+"90.8"
+],
+[
+"Feuerrate",
+"1.65"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"55 +2 /5s"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"4.4"
+],
+[
+"Haltbarkeit in Schuss",
+"595"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"2400"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"600"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"55"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_supererhitzte-saturnit-faust.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "geoelter-blitz-adw",
+"name": "Geölter Blitz (ADW)",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"32"
+],
+[
+"Schaden/Sek.",
+"96"
+],
+[
+"Feuerrate",
+"3"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"32"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"2.3"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"15000"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"2500"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"50"
+],
+[
+"Benötigte Stärke",
+"5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_geoelter-blitz-adw.webp",
+"dlc": 1
+},
+{
+"id": "salz-in-der-wundes-powerfaust",
+"name": "Salz-in-der-Wundes Powerfaust",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"45 +3 /10s"
+],
+[
+"Schaden/Sek.",
+"64.4"
+],
+[
+"Feuerrate",
+"1.36"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"45"
+],
+[
+"Aktionspunkte Kosten",
+"25"
+],
+[
+"Schaden/AP",
+"4.8"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"416.6"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"50"
+],
+[
+"Benötigte Stärke",
+"6"
+]
+],
+"dlc": 1
+},
+{
+"id": "wissenschaftler-handschuh",
+"name": "Wissenschaftler-Handschuh",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"21"
+],
+[
+"Schaden/Sek.",
+"28.6"
+],
+[
+"Feuerrate",
+"1.36"
+],
+[
+"Kritische Chance Multiplikator",
+"x1.5"
+],
+[
+"Kritischer Schaden",
+"5"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Haltbarkeit in Schuss",
+"245"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"250"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"25"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_wissenschaftler-handschuh.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "aetzhandschuh",
+"name": "Ätzhandschuh",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"21"
+],
+[
+"Schaden/Sek.",
+"22.9"
+],
+[
+"Feuerrate",
+"1.09"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"5 +2 /10s"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Haltbarkeit in Schuss",
+"745"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"375"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"55"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_aetzhandschuh.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "sterilisierhandschuh",
+"name": "Sterilisierhandschuh",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"21"
+],
+[
+"Schaden/Sek.",
+"28.6"
+],
+[
+"Feuerrate",
+"1.36"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"5 +2 /5s"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"1.5"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"500"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"55"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_sterilisierhandschuh.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "dr-kleins-handschuh",
+"name": "Dr. Kleins Handschuh",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"34 -5 EW /30s -2 STÄ /30s"
+],
+[
+"Schaden/Sek.",
+"46.4"
+],
+[
+"Feuerrate",
+"1.36"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"5 -1 STÄ /30s -1 SW /60s"
+],
+[
+"Aktionspunkte Kosten",
+"18"
+],
+[
+"Schaden/AP",
+"3.8"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"625"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"45"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_dr-kleins-handschuh.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "dr-moebius-handschuh",
+"name": "Dr. Möbius' Handschuh",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"28 -5 EW /30s -2 STÄ /30s"
+],
+[
+"Schaden/Sek.",
+"38.2"
+],
+[
+"Feuerrate",
+"1.36"
+],
+[
+"Kritische Chance Multiplikator",
+"x2"
+],
+[
+"Kritischer Schaden",
+"5 Knockback Frenzy"
+],
+[
+"Aktionspunkte Kosten",
+"15"
+],
+[
+"Schaden/AP",
+"3.7"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1166"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"35"
+],
+[
+"Benötigte Stärke",
+"2"
+]
+],
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "stachelschlagring",
+"name": "Stachelschlagring",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"59.2"
+],
+[
+"Feuerrate",
+"2.37"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"25"
+],
+[
+"Aktionspunkte Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"2.6"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"500"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"50"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_stachelschlagring.webp"
+},
+{
+"id": "love-und-hate",
+"name": "Love und Hate",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"30"
+],
+[
+"Schaden/Sek.",
+"75.8"
+],
+[
+"Feuerrate",
+"2.53"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"19"
+],
+[
+"Schaden/AP",
+"3.2"
+],
+[
+"Haltbarkeit in Schuss",
+"1495"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"750"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"750"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"50"
+],
+[
+"Benötigte Stärke",
+"3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_love-und-hate.webp"
+},
+{
+"id": "yao-guai-handschuh",
+"name": "Yao Guai-Handschuh",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"20"
+],
+[
+"Schaden/Sek.",
+"32.6"
+],
+[
+"Feuerrate",
+"1.63"
+],
+[
+"Kritische Chance Multiplikator",
+"x2.5"
+],
+[
+"Kritischer Schaden",
+"30"
+],
+[
+"Aktionspunkte Kosten",
+"22"
+],
+[
+"Schaden/AP",
+"1.8"
+],
+[
+"Haltbarkeit in Schuss",
+"2995"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"15"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_yao-guai-handschuh.webp",
+"dlc": 1
+},
+{
+"id": "sies-umarmung",
+"name": "Sies Umarmung",
+"g": "unbewaffnet",
+"k": "Unbewaffnet · Add-On",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"25"
+],
+[
+"Schaden/Sek.",
+"44"
+],
+[
+"Feuerrate",
+"1.76"
+],
+[
+"Kritische Chance Multiplikator",
+"x3"
+],
+[
+"Kritischer Schaden",
+"37"
+],
+[
+"Aktionspunkte Kosten",
+"20"
+],
+[
+"Schaden/AP",
+"2.5"
+],
+[
+"Haltbarkeit in Schuss",
+"4495"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"420"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"42"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"50"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_sies-umarmung.webp",
+"dlc": 1
+},
+{
+"id": "schockhandschuh",
+"name": "Schockhandschuh",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"35 +50/+20 ⁴"
+],
+[
+"Schaden/Sek.",
+"57.3"
+],
+[
+"Feuerrate",
+"1.64"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"35"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"2.5"
+],
+[
+"Haltbarkeit in Schuss",
+"495"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"5200"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"866.7"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_schockhandschuh.webp"
+},
+{
+"id": "paladin-grill",
+"name": "Paladin-Grill",
+"g": "unbewaffnet",
+"k": "Unbewaffnet",
+"w": [
+[
+"Fertigkeit",
+"Waffenlos"
+],
+[
+"Schaden",
+"41 +50/+20 ⁴"
+],
+[
+"Schaden/Sek.",
+"67.1"
+],
+[
+"Feuerrate",
+"1.64"
+],
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Kritischer Schaden",
+"41"
+],
+[
+"Aktionspunkte Kosten",
+"28"
+],
+[
+"Schaden/AP",
+"2.9"
+],
+[
+"Haltbarkeit in Schuss",
+"395"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"6800"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"1133.3"
+],
+[
+"Benötigte Fertigkeit (Unbewaffnet)",
+"75"
+],
+[
+"Benötigte Stärke",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_paladin-grill.webp"
+},
+{
+"id": "big-mountain-transportalponder",
+"name": "Big Mountain-Transportalponder!",
+"g": "sonstige",
+"k": "Sonstige · Add-On",
+"w": [
+[
+"Kritische Chance Multiplikator",
+"x1"
+],
+[
+"Aktionspunkte Kosten",
+"24"
+],
+[
+"Haltbarkeit in Schuss",
+"995"
+],
+[
+"Benötigte Fertigkeit",
+"0"
+],
+[
+"Benötigte Stärke",
+"0"
+]
+],
+"dlc": 1
+},
+{
+"id": "fernglas",
+"name": "Fernglas",
+"g": "sonstige",
+"k": "Sonstige",
+"w": [
+[
+"Gewicht",
+"1.5"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"33.3"
+],
+[
+"Benötigte Fertigkeit",
+"0"
+],
+[
+"Benötigte Stärke",
+"0"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_fernglas.webp"
+},
+{
+"id": "codac-r9000",
+"name": "Codac R9000",
+"g": "sonstige",
+"k": "Sonstige",
+"w": [
+[
+"Feuerrate",
+"2.5"
+],
+[
+"Kritische Chance Multiplikator",
+"x0"
+],
+[
+"Kritischer Schaden",
+"65"
+],
+[
+"Aktionspunkte Kosten",
+"1000"
+],
+[
+"Streuung",
+"0.3"
+],
+[
+"Verwendete Munition",
+"Kamerafilm"
+],
+[
+"Magazin Kapazität",
+"24"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"Wert zu Gewicht Verhältnis",
+"∞"
+],
+[
+"Benötigte Fertigkeit",
+"0"
+],
+[
+"Benötigte Stärke",
+"0"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_codac-r9000.webp"
+},
+{
+"id": "laserzuender",
+"name": "Laserzünder",
+"g": "sonstige",
+"k": "Sonstige · Add-On",
+"w": [
+[
+"Feuerrate",
+"0.1"
+],
+[
+"Verwendete Munition",
+"MFB"
+],
+[
+"Magazin Kapazität",
+"1"
+],
+[
+"Haltbarkeit in Schuss",
+"49995"
+],
+[
+"Benötigte Fertigkeit",
+"0"
+],
+[
+"Benötigte Stärke",
+"0"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/w_laserzuender.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+}
+]
+}

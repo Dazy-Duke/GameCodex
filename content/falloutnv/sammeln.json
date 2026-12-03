@@ -1,0 +1,783 @@
+{
+"spiel": "falloutnv",
+"kategorien": [
+{
+"id": "gefaehrten",
+"name": "Gefährten",
+"kurz": "G",
+"farbe": "#ffb642",
+"trophaee": "Die ganze Rasselbande ist da",
+"quelle": "trophies.de, zusammengefasst",
+"beschreibung": "Alle acht einmal rekrutieren.",
+"eintraege": [
+{
+"id": "gf_1",
+"name": "Craig Boone",
+"ort": "Novac",
+"hinweis": "Quest um seine verschwundene Frau: den Schuldigen nennen; Beweise im Safe der Motelrezeption."
+},
+{
+"id": "gf_2",
+"name": "ED-E",
+"ort": "Primm, Nash-Haus",
+"hinweis": "Reparieren: Wissenschaft 55 + Reparieren 35 oder Reparieren 65 (alternativ Bauteile)."
+},
+{
+"id": "gf_3",
+"name": "Lily",
+"ort": "Jacobstown",
+"hinweis": "Quest „Nachtpirscher, ick hör dir trapsen“ erledigen."
+},
+{
+"id": "gf_4",
+"name": "Veronica",
+"ort": "188. Handelsposten",
+"hinweis": "Direkt rekrutierbar."
+},
+{
+"id": "gf_5",
+"name": "Arcade Gannon",
+"ort": "Old Mormon Fort",
+"hinweis": "Quest „Hoch-Zeit“ für Julie Farkas – oder viel Sprache bzw. Intelligenz höchstens 3."
+},
+{
+"id": "gf_6",
+"name": "Rose of Sharon Cassidy",
+"ort": "Mojave-Außenposten",
+"hinweis": "Karawanen-Auftrag der Crimson Caravan bis zu ihr abschließen, dann ansprechen."
+},
+{
+"id": "gf_7",
+"name": "Raul",
+"ort": "Black Mountain",
+"hinweis": "Mit Wissenschaft 100 befreien oder Tabithas Schlüssel stehlen/abnehmen."
+},
+{
+"id": "gf_8",
+"name": "Rex",
+"ort": "Freeside",
+"hinweis": "Vom King geliehen, um ein Heilmittel zu finden."
+}
+]
+},
+{
+"id": "kugeln",
+"name": "Schneekugeln",
+"kurz": "❄",
+"farbe": "#9fd8ff",
+"trophaee": "Schneekönig",
+"quelle": "trophies.de",
+"beschreibung": "Sieben Schneekugeln des Hauptspiels; bei Jane für je 2.000 Kronkorken abgeben.",
+"eintraege": [
+{
+"id": "sk_1",
+"name": "Schneekugel Goodsprings",
+"ort": "Friedhof, am Grab.",
+"hinweis": ""
+},
+{
+"id": "sk_2",
+"name": "Schneekugel Old Mormon Fort",
+"ort": "Julies Turm im Westen, auf einem Regal.",
+"hinweis": ""
+},
+{
+"id": "sk_3",
+"name": "Schneekugel Jacobstown",
+"ort": "Lodge, auf dem Tresen beim Betreten.",
+"hinweis": ""
+},
+{
+"id": "sk_4",
+"name": "Schneekugel Lucky 38",
+"ort": "Cocktail-Lounge (nach Gespräch mit Mr. House offen), Barbereich hinter einer Kasse.",
+"hinweis": ""
+},
+{
+"id": "sk_5",
+"name": "Schneekugel Vault 21",
+"ort": "Hinter einer verschlossenen Tür nördlich des Aufenthaltsraums.",
+"hinweis": ""
+},
+{
+"id": "sk_6",
+"name": "Schneekugel Nellis-Luftwaffenbasis",
+"ort": "Boomer-Museum, auf einem Tisch.",
+"hinweis": ""
+},
+{
+"id": "sk_7",
+"name": "Schneekugel Hoover-Staudamm",
+"ort": "Besucherzentrum, Westseite, auf dem Empfangstresen.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "sterne",
+"name": "Sternkronkorken-Fundorte",
+"kurz": "✪",
+"farbe": "#ff8a3d",
+"trophaee": "Die Legende des Sterns",
+"quelle": "wand.com (übersetzt)",
+"beschreibung": "50 Fundorte (manche mit mehreren Kronkorken) – auch auf der interaktiven Karte. Kronkorken gibt es zudem zufällig in Sarsaparilla-Flaschen.",
+"eintraege": [
+{
+"id": "w_iGh0tsHadN",
+"name": "Sternkronkorken ×1 – Fundort 1",
+"ort": "Wo man es findet. Ort: Brooks Tumbleweed Ranch. Im Tumbleweed Ranch-Haus begib dich in den südwestlichen Bereich, um die Küche zu finden. Es befindet sich am Fuß der Regale, neben einer leeren Flasche auf dem Boden, und es muss gestohlen werden.",
+"hinweis": ""
+},
+{
+"id": "w_ZdXunlxMH5",
+"name": "Sternkronkorken ×1 – Fundort 2",
+"ort": "Wo man es findet. Ort: Horowitz-Gehöft. Beim Horowitz-Gehöft betrete die Scheune, wo die Viper-Gang ihr Lager aufgeschlagen hat. Du findest eine Sunset Sarsaparilla-Kiste mit dem Gegenstand darauf.",
+"hinweis": ""
+},
+{
+"id": "w_ZXPZgu8v2X",
+"name": "Sternkronkorken ×1 – Fundort 3",
+"ort": "Wo man es findet. Ort: Field's Hütte. In Field's Hütte befindet es sich oben auf dem Kühlschrank zusammen mit einigen leeren Flaschen.",
+"hinweis": ""
+},
+{
+"id": "w_9wPdsaGS54",
+"name": "Sternkronkorken ×1 – Fundort 4",
+"ort": "Wo man es findet. Ort: Silver Peak Mine. Wenn du die Silver Peak Mine Hütte betrittst, findest du es auf dem Tisch neben einigen leeren Flaschen.",
+"hinweis": ""
+},
+{
+"id": "w_45rSgLfOmh",
+"name": "Sternkronkorken ×1 – Fundort 5",
+"ort": "Wo man es findet. Ort: Crimson Caravan Company. Im Crimson Caravan Hauptbüro findest du es in der nordwestlichen Ecke, auf einem Radio auf einem Schreibtisch.",
+"hinweis": ""
+},
+{
+"id": "w_YYhELfHuvw",
+"name": "Sternkronkorken ×1 – Fundort 6",
+"ort": "Wo man es findet. Ort: Cerulean Robotics. In Cerulean Robotics gehen Sie zum südöstlichen Raum. Sie finden es auf dem Tisch neben einer leeren Flasche.",
+"hinweis": ""
+},
+{
+"id": "w_6YOhxvmwPS",
+"name": "Sternkronkorken ×1 – Fundort 7",
+"ort": "Wo man es findet. Ort: Gun Runners. Innerhalb des Gun Runners Hauptquartiers befindet es sich in einer Milchkiste an der westlichen Wand des ersten Raums.",
+"hinweis": ""
+},
+{
+"id": "w_vTlwXglyNt",
+"name": "Sternkronkorken ×1 – Fundort 8",
+"ort": "Wo du es findest. Standort: Jacobstown. Du findest es im Jacobstown Bungalow in Jacobstown, auf dem Rand des Tisches neben einer leeren Flasche.",
+"hinweis": ""
+},
+{
+"id": "w_1PEDq5UgOz",
+"name": "Sternkronkorken ×1 – Fundort 9",
+"ort": "Wo man es findet. Ort: Brewer's Beer Bootlegging. In Brewer's Beer Bootlegging findest du es in der südwestlichen Ecke auf einem Bücherregal, zusammen mit einigen Kronkorken.",
+"hinweis": ""
+},
+{
+"id": "w_k2sJncFm7r",
+"name": "Sternkronkorken ×1 – Fundort 10",
+"ort": "Wo man es findet. Ort: NKR Pachtbauernhöfe. Innerhalb der Pachtbauern-Baracken liegt es auf dem zweiten Schreibtisch vom Eingangstor.",
+"hinweis": ""
+},
+{
+"id": "w_F0F18ltlNI",
+"name": "Sternkronkorken ×2 – Fundort 11",
+"ort": "Wo man es findet. Ort: Bitter Springs Erholungsgebiet - Im Bitter Springs Erholungsbüro. Es liegt auf der Theke im ersten Raum, neben einigen Kronkorken und leeren Flaschen.",
+"hinweis": ""
+},
+{
+"id": "w_APHiwiH86y",
+"name": "Sternkronkorken ×3 – Fundort 12",
+"ort": "Wo man es findet. Ort: Cap-Fälscherhütte. Auf einem Tisch mit verstreuten Stern-Kronkorken liegend, befinden sich zwei Gegenstände nahe beieinander in der Mitte neben einigen Kronkorken, Flaschen und einer Lampe. Der andere befindet sich am Rand des südwestlichen Teils des Tisches.",
+"hinweis": ""
+},
+{
+"id": "w_oGRBoMtCUH",
+"name": "Sternkronkorken ×1 – Fundort 13",
+"ort": "Wo man es findet. Ort: El Rey Motel. Im linken Zimmer im obersten Stockwerk ist die Tür verschlossen (Einfach), und der Kronkorken liegt oben auf der Kommode an der linken Wand.",
+"hinweis": ""
+},
+{
+"id": "w_tc5G8bXQnl",
+"name": "Sternkronkorken ×1 – Fundort 14",
+"ort": "Wo man es findet. Ort: Callville Bay - Innerhalb von Captain Dean Bootsverleih. Es liegt am Rand der Theke neben der Kasse.",
+"hinweis": ""
+},
+{
+"id": "w_M8pn6me43Y",
+"name": "Sternkronkorken ×1 – Fundort 15",
+"ort": "Wo man es findet. Ort: Fisherman's Pride Shack. In der Fisherman's Pride Shack, auf dem Tisch zusammen mit einigen Kronkorken, Salisbury-Steak und einem Toaster.",
+"hinweis": ""
+},
+{
+"id": "w_1dLWxVzKn6",
+"name": "Sternkronkorken ×1 – Fundort 16",
+"ort": "Wo man es findet. Standort: Grub n' Gulp Rastplatz. Es liegt auf einer Metallplatte auf einem Picknicktisch am Grub n' Gulp Rastplatz.",
+"hinweis": ""
+},
+{
+"id": "w_zgt2uVnUhB",
+"name": "Sternkronkorken ×1 – Fundort 17",
+"ort": "Wo man es findet. Ort: Plünderer-Plattform. Auf dem Ostseiten-Floß der Plünderer-Plattform, oben auf einem Metallregal.",
+"hinweis": ""
+},
+{
+"id": "w_5auUwTD6hY",
+"name": "Sternkronkorken ×2 – Fundort 18",
+"ort": "Allied-Technologies-Büros, östlichster Raum: auf einem Eckschreibtisch neben leeren Flaschen.",
+"hinweis": ""
+},
+{
+"id": "w_8hQPlLxjBR",
+"name": "Sternkronkorken ×2 – Fundort 19",
+"ort": "Wo man es findet. Ort: Jäger-Farm. Innerhalb des Jäger-Farmhauses liegt es auf der Küchentheke zusammen mit einigen Kronkorken.",
+"hinweis": ""
+},
+{
+"id": "w_anInTX7xXp",
+"name": "Sternkronkorken ×1 – Fundort 20",
+"ort": "188. Handelsposten: auf der Theke beim Händler Samuel.",
+"hinweis": ""
+},
+{
+"id": "w_XzcjOGZA69",
+"name": "Sternkronkorken ×1 – Fundort 21",
+"ort": "Wo man es findet. Ort: Boulder City. Im Big Horn Saloon in Boulder City. Es liegt auf dem runden Tisch links vom Eingang, neben einer leeren Flasche.",
+"hinweis": ""
+},
+{
+"id": "w_jvugV1dZRc",
+"name": "Sternkronkorken ×1 – Fundort 22",
+"ort": "Wo man es findet. Ort: Goodsprings. Im Goodsprings Home in Goodsprings. Geh ins Schlafzimmer—es liegt auf dem Tisch neben einem Schachbrett und einer leeren Flasche.",
+"hinweis": ""
+},
+{
+"id": "w_u9ccSTisP0",
+"name": "Sternkronkorken ×1 – Fundort 23",
+"ort": "Wo es zu finden ist. Ort: El Dorado Gas & Services. Innerhalb von El Dorado Gas & Services, oben auf der Theke hinter der Kasse, zusammen mit einigen Kappen.",
+"hinweis": ""
+},
+{
+"id": "w_yIGdsbSfWl",
+"name": "Sternkronkorken ×1 – Fundort 24",
+"ort": "Wo du es findest. Ort: Skorpion-Schlucht. In der Skorpion-Schlucht gehe zum Zentrum und finde es an der Leiche eines Ödlandwanderers.",
+"hinweis": ""
+},
+{
+"id": "w_wO4DRlRAj2",
+"name": "Sternkronkorken ×1 – Fundort 25",
+"ort": "Wo man es findet. Ort: Camp Forlorn Hope. Im Camp Forlorn Hope Mess Hall bei Camp Forlorn Hope. Es liegt auf dem Tisch nahe dem Eingang, neben einer leeren Flasche.",
+"hinweis": ""
+},
+{
+"id": "w_mp2NxHhpfA",
+"name": "Sternkronkorken ×1 – Fundort 26",
+"ort": "Jean Sky Diving, Raummitte-Ost: auf dem Schreibtisch neben einer leeren Flasche und dem Spindschlüssel.",
+"hinweis": ""
+},
+{
+"id": "w_uCnH4OOlNF",
+"name": "Sternkronkorken ×1 – Fundort 27",
+"ort": "Wo man es findet. Ort: Gibson Schrottplatz. In der Gibson Garage am Gibson Schrottplatz. Es befindet sich auf einem Metallregal hinter den gebrauchten Reifen.",
+"hinweis": ""
+},
+{
+"id": "w_9l3xU4Arf0",
+"name": "Sternkronkorken ×1 – Fundort 28",
+"ort": "Wo man es findet. Standort: Besucherzentrum - 1. Raum in der Nähe der Eingangstür. Liegt auf der hölzernen Bogentheke neben einer leeren Flasche.",
+"hinweis": ""
+},
+{
+"id": "w_mZdl9lrknB",
+"name": "Sternkronkorken ×1 – Fundort 29",
+"ort": "Wo man es findet. Ort: Novac. Im Novac-Haus in Novac liegt es auf einem runden Tisch neben einer leeren Flasche.",
+"hinweis": ""
+},
+{
+"id": "w_spTD8EQbju",
+"name": "Sternkronkorken ×1 – Fundort 30",
+"ort": "Wo es zu finden ist. Ort: Novac. Im Motelzimmer, dem letzten Zimmer im 2. Stock auf der Nordseite von Novac. Der Gegenstand liegt auf einem Tisch neben einer leeren Flasche und muss gestohlen werden.",
+"hinweis": ""
+},
+{
+"id": "w_wvSTKV9sDL",
+"name": "Sternkronkorken ×1 – Fundort 31",
+"ort": "Wo man es findet. Standort: Highway 95 Viper's Encampment. Liegt auf einem provisorischen Bett im Highway 95 Viper's Encampment.",
+"hinweis": ""
+},
+{
+"id": "w_thnH0sjyly",
+"name": "Sternkronkorken ×1 – Fundort 32",
+"ort": "Harpers Hütte, hinterer Raum: auf dem Tisch mit dem Ventilator.",
+"hinweis": ""
+},
+{
+"id": "w_LnUeXaVa3e",
+"name": "Sternkronkorken ×1 – Fundort 33",
+"ort": "Wo man es findet. Ort: Notdienst-Güterbahnhof. Es liegt auf einem Bett im Notdienst-Güterbahnhof (Südseite), neben einigen Kronkorken und leeren Flaschen.",
+"hinweis": ""
+},
+{
+"id": "w_jULjyZlalH",
+"name": "Sternkronkorken ×1 – Fundort 34",
+"ort": "Wo man es findet. Ort: Verunglückter Highwayman. Es befindet sich im Kofferraum des Verunglückten Highwayman.",
+"hinweis": ""
+},
+{
+"id": "w_m4VitR8Fjv",
+"name": "Sternkronkorken ×1 – Fundort 35",
+"ort": "Wo man es findet. Ort: Mesquite Mountains Krater. Im Hell's Motel am Mesquite Mountains Krater liegt es auf dem Tisch neben einer leeren Flasche.",
+"hinweis": ""
+},
+{
+"id": "w_SCNlmBKzoa",
+"name": "Sternkronkorken ×1 – Fundort 36",
+"ort": "Wo man es findet. Ort: Die Schürferhöhle. In Der Schürferhöhle liegt es oben auf dem Schachbrett.",
+"hinweis": ""
+},
+{
+"id": "w_7Dr5Wu62XL",
+"name": "Sternkronkorken ×1 – Fundort 37",
+"ort": "Wo man es findet. Ort: Snyder Prospector Camp. Liegt auf einem kleinen zerstörten Buch neben der Schlafrolle und einer leeren Flasche im Snyder Prospector Camp.",
+"hinweis": ""
+},
+{
+"id": "w_3z6hDe7pX9",
+"name": "Sternkronkorken ×1 – Fundort 38",
+"ort": "Wo man es findet. Ort: Nevada Highway Patrol Station. In der Nevada Highway Patrol Station befindet es sich in der Gefängniszelle neben dem toten Goldsucher.",
+"hinweis": ""
+},
+{
+"id": "w_7OSKb4Lt2P",
+"name": "Sternkronkorken ×1 – Fundort 39",
+"ort": "Wo man es findet. Ort: Coyote-Minen. In der Coyote-Minen-Hütte bei den Coyote-Minen. Es liegt auf einem Tisch mit einigen leeren Flaschen.",
+"hinweis": ""
+},
+{
+"id": "w_UDIyVk7Ii1",
+"name": "Sternkronkorken ×1 – Fundort 40",
+"ort": "Wo man es findet. Ort: Mesquite Mountains Campingplatz. Am Mesquite Mountains Campingplatz, in einem Zelt, auf einer Metallkiste.",
+"hinweis": ""
+},
+{
+"id": "w_SBOjjAjbCW",
+"name": "Sternkronkorken ×1 – Fundort 41",
+"ort": "Wo man es findet. Ort: Nipton Road Rastplatz. Im Nipton Road General Store am Nipton Road Rastplatz liegt es auf der Theke hinter der Kasse, zusammen mit einigen Kronkorken.",
+"hinweis": ""
+},
+{
+"id": "w_Y655Ab8N9v",
+"name": "Sternkronkorken ×1 – Fundort 42",
+"ort": "Wo man es findet. Ort: Searchlight North Goldmine. Liegt auf einer Sunset Sarsaparilla Kiste in der Searchlight North Goldmine.",
+"hinweis": ""
+},
+{
+"id": "w_YKEoSkpGdX",
+"name": "Sternkronkorken ×1 – Fundort 43",
+"ort": "Scharfschützennest: oben auf der mittleren Bank.",
+"hinweis": ""
+},
+{
+"id": "w_LMZC0K4cS0",
+"name": "Sternkronkorken ×1 – Fundort 44",
+"ort": "Wo du es findest. Ort: Überfallene Gehöftschaft. Gehe in die Überfallene Gehöftschaft. Es ist auf dem Kühlschrank zusammen mit einigen Kronkorken und leeren Flaschen.",
+"hinweis": ""
+},
+{
+"id": "w_0PItdXcnWE",
+"name": "Sternkronkorken ×1 – Fundort 45",
+"ort": "Wo es zu finden ist. Ort: Mojave-Wüstenstraße. Hinter dem umgestürzten Sattelschlepper, auf einer Sunset Sarsaparilla-Kiste.",
+"hinweis": ""
+},
+{
+"id": "w_FBUJJn9Yvu",
+"name": "Sternkronkorken ×1 – Fundort 46",
+"ort": "Wo man es findet. Standort: Camp Searchlight - Searchlight Feuerwache. Im Inneren der Searchlight Feuerwache in Camp Searchlight: Nach dem Besiegen der Radscorpion-Königin gehe in den 2. Stock des Gebäudes und betrete dann den Pausenraum. Auf der östlichen Seite des Raumes befindet sich der Gegenstand auf einem Tisch zusammen mit einigen leeren Flaschen. Vorsicht: Die Strahlungswerte in der Gegend liegen zwischen 10 und 20 Rad pro Sekunde. Verwende Rad-X, RadAway oder Schutzausrüstung.",
+"hinweis": ""
+},
+{
+"id": "w_Y4ybXN147C",
+"name": "Sternkronkorken ×1 – Fundort 47",
+"ort": "Wo man es findet. Ort: Mojave-Außenposten. In der Kaserne im Mojave-Außenposten liegt es oben auf der Bartheke neben einer leeren Flasche.",
+"hinweis": ""
+},
+{
+"id": "w_TWYVfFZewS",
+"name": "Sternkronkorken ×1 – Fundort 48",
+"ort": "Wo man es findet. Ort: Matthews Viehzuchtfarm. Gehe nach oben zur Westseite der Scheune in der Matthews Viehzuchtfarm. Es liegt auf einer Sunset Sarsaparilla-Kiste zusammen mit einigen leeren Flaschen.",
+"hinweis": ""
+},
+{
+"id": "w_uO18U9fNX2",
+"name": "Sternkronkorken ×1 – Fundort 49",
+"ort": "Wo man es findet. Ort: Bradleys Hütte. In Bradleys Hütte liegt es auf dem Boden gegenüber den Sandsäcken in der Nähe des Bettes, zusammen mit einigen Kronkorken.",
+"hinweis": ""
+},
+{
+"id": "w_aumvI1HsVq",
+"name": "Sternkronkorken ×1 – Fundort 50",
+"ort": "Altes Atomtestgelände, in der Test-Hütte: auf dem Schreibtisch bei den Chemie-Kolben.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "enden",
+"name": "Fraktionen & Enden",
+"kurz": "E",
+"farbe": "#ff5c5c",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Je Fraktion den Weg und die Schlacht am Damm.",
+"eintraege": [
+{
+"id": "en_1",
+"name": "Mr. House",
+"ort": "Der House gewinnt immer · Alles oder Nichts",
+"hinweis": ""
+},
+{
+"id": "en_2",
+"name": "RNK",
+"ort": "Für die Republik, Teil 2 · Heureka!",
+"hinweis": ""
+},
+{
+"id": "en_3",
+"name": "Caesars Legion",
+"ort": "Gebt Caesar, was des Caesars ist · Veni, Vidi, Vici",
+"hinweis": ""
+},
+{
+"id": "en_4",
+"name": "Yes-Man (Wild Card)",
+"ort": "Wild Card · Freiheit zu, Freiheit von",
+"hinweis": ""
+},
+{
+"id": "en_5",
+"name": "Hardcore-Durchgang",
+"ort": "Hardcore",
+"hinweis": ""
+}
+]
+},
+{
+"id": "tops",
+"name": "Tops-Stars: Künstler",
+"kurz": "♪",
+"farbe": "#e6b8ff",
+"trophaee": "Tops-Stars",
+"quelle": "trophies.de",
+"beschreibung": "Vier Künstler für Tommy Torini.",
+"eintraege": [
+{
+"id": "tp_1",
+"name": "Künstler 1",
+"ort": "Direkt am Tor Richtung Gomorrah.",
+"hinweis": ""
+},
+{
+"id": "tp_2",
+"name": "Künstler 2",
+"ort": "Atomic Wrangler (Freeside) – nach Vertragsauflösung.",
+"hinweis": ""
+},
+{
+"id": "tp_3",
+"name": "Künstler 3",
+"ort": "Novac, Dino-Dee-lite, Zimmer im Obergeschoss.",
+"hinweis": ""
+},
+{
+"id": "tp_4",
+"name": "Künstler 4",
+"ort": "Mojave östlich des Eldorado-Trockensees, westlich von Boulder City.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "mods",
+"name": "Waffenmod-Händler",
+"kurz": "⚙",
+"farbe": "#c9a46a",
+"trophaee": "Mods sind in Mode",
+"quelle": "trophies.de",
+"beschreibung": "Anzahl der angebotenen Mods je Händler.",
+"eintraege": [
+{
+"id": "md_1",
+"name": "Chet (Goodsprings)",
+"ort": "2 Mods",
+"hinweis": ""
+},
+{
+"id": "md_2",
+"name": "Cliff (Novac)",
+"ort": "4 Mods",
+"hinweis": ""
+},
+{
+"id": "md_3",
+"name": "Schrottplatz",
+"ort": "1 Mods",
+"hinweis": ""
+},
+{
+"id": "md_4",
+"name": "Waffenhändler (188. Handelsposten)",
+"ort": "2 Mods",
+"hinweis": ""
+},
+{
+"id": "md_5",
+"name": "Alexander (188. Handelsposten)",
+"ort": "6 – ab Schusswaffen 40 Mods",
+"hinweis": ""
+},
+{
+"id": "md_6",
+"name": "Gloria Van Graff (Freeside)",
+"ort": "3 Mods",
+"hinweis": ""
+},
+{
+"id": "md_7",
+"name": "Waffenschieber",
+"ort": "8 Mods",
+"hinweis": ""
+},
+{
+"id": "md_8",
+"name": "Blake (Crimson Caravan)",
+"ort": "6 Mods",
+"hinweis": ""
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Zähler (ein Durchgang)",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#95a5a6",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Stand im Pip-Boy unter Daten → Sonstiges.",
+"eintraege": [
+{
+"id": "z_orte",
+"name": "Entdeckte Orte",
+"ziel": 125,
+"ort": "Wanderer · Meister der Mojave",
+"hinweis": ""
+},
+{
+"id": "z_handw",
+"name": "Hergestellte Gegenstände",
+"ziel": 20,
+"ort": "Goldenes Handwerk",
+"hinweis": ""
+},
+{
+"id": "z_mods",
+"name": "Installierte Waffenmods",
+"ziel": 20,
+"ort": "Mods sind in Mode",
+"hinweis": ""
+},
+{
+"id": "z_verk",
+"name": "Verkaufte Waren (Kronkorken)",
+"ziel": 10000,
+"ort": "Weg mit dem Ramsch",
+"hinweis": ""
+},
+{
+"id": "z_energie",
+"name": "Schaden Energiewaffen",
+"ziel": 10000,
+"ort": "Blaster-Master",
+"hinweis": ""
+},
+{
+"id": "z_spreng",
+"name": "Schaden Sprengstoff",
+"ziel": 10000,
+"ort": "Bomben-Liebhaber",
+"hinweis": ""
+},
+{
+"id": "z_schuss",
+"name": "Schaden Schusswaffen",
+"ziel": 10000,
+"ort": "Blei-Säer",
+"hinweis": ""
+},
+{
+"id": "z_nah",
+"name": "Schaden Nahkampf",
+"ziel": 10000,
+"ort": "New-Vegas-Samurai",
+"hinweis": ""
+},
+{
+"id": "z_faust",
+"name": "Schaden waffenlos",
+"ziel": 10000,
+"ort": "Boxer der Alten Schule",
+"hinweis": ""
+},
+{
+"id": "z_stim",
+"name": "Heilung Stimpaks",
+"ziel": 10000,
+"ort": "Stim-Ungsmacher",
+"hinweis": ""
+},
+{
+"id": "z_essen",
+"name": "Heilung Nahrung",
+"ziel": 10000,
+"ort": "Das große Fressen",
+"hinweis": ""
+},
+{
+"id": "z_rep",
+"name": "Reparaturen",
+"ziel": 30,
+"ort": "Metallener Daumen",
+"hinweis": ""
+},
+{
+"id": "z_schloss",
+"name": "Geknackte Schlösser",
+"ziel": 25,
+"ort": "Dietrich von Vegas",
+"hinweis": ""
+},
+{
+"id": "z_hack",
+"name": "Gehackte Terminals",
+"ziel": 25,
+"ort": "Mojave-Computer-Club",
+"hinweis": ""
+},
+{
+"id": "z_dieb",
+"name": "Taschendiebstähle",
+"ziel": 50,
+"ort": "König der Beutelschneider",
+"hinweis": ""
+},
+{
+"id": "z_sprache",
+"name": "Sprachherausforderungen",
+"ziel": 50,
+"ort": "Mitreißender Redner",
+"hinweis": ""
+},
+{
+"id": "z_kara",
+"name": "Karawane-Siege",
+"ziel": 30,
+"ort": "Karawanenführer",
+"hinweis": ""
+},
+{
+"id": "z_auto",
+"name": "Spielautomat-Runden",
+"ziel": 10,
+"ort": "Einarmiger Bandit",
+"hinweis": ""
+},
+{
+"id": "z_roul",
+"name": "Roulette-Runden",
+"ziel": 10,
+"ort": "Nichts geht mehr",
+"hinweis": ""
+},
+{
+"id": "z_bj",
+"name": "Blackjack-Runden",
+"ziel": 10,
+"ort": "Einundzwanzig",
+"hinweis": ""
+},
+{
+"id": "z_sterne",
+"name": "Sternkronkorken",
+"ziel": 50,
+"ort": "Die Legende des Sterns",
+"hinweis": ""
+}
+]
+},
+{
+"id": "dlc",
+"name": "DLC-Sammeln",
+"kurz": "D",
+"typ": "zaehler",
+"farbe": "#4fa3ff",
+"trophaee": null,
+"quelle": "trophies.de",
+"beschreibung": "Zähler aus den Erweiterungen.",
+"eintraege": [
+{
+"id": "d_chips",
+"name": "Sierra-Madre-Chips (Dead Money)",
+"ziel": 500,
+"ort": "Sierra-Madre-Souvenirliebhaber – vor dem Verlassen!",
+"hinweis": ""
+},
+{
+"id": "d_ede",
+"name": "ED-E-Upgrades (Lonesome Road)",
+"ziel": 5,
+"ort": "ED-Experte",
+"hinweis": ""
+},
+{
+"id": "d_kopf",
+"name": "Gezündete Sprengköpfe (Lonesome Road)",
+"ziel": 30,
+"ort": "Sprengkommando",
+"hinweis": ""
+},
+{
+"id": "d_mods",
+"name": "Roter-Schein-Mods",
+"ziel": 3,
+"ort": "Der rote Schein der Rakete",
+"hinweis": ""
+},
+{
+"id": "d_wsa1",
+"name": "WSA-Herausforderungen ★",
+"ziel": 3,
+"ort": "Der Herausforderung gewachsen",
+"hinweis": ""
+},
+{
+"id": "d_wsa2",
+"name": "WSA-Herausforderungen ★★",
+"ziel": 3,
+"ort": "Kampf-Veteran",
+"hinweis": ""
+},
+{
+"id": "d_wsa3",
+"name": "WSA-Herausforderungen ★★★",
+"ziel": 3,
+"ort": "Nur für Profis",
+"hinweis": ""
+}
+]
+}
+]
+}

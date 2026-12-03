@@ -1,0 +1,11995 @@
+{
+"titel": "Rüstung & Kleidung",
+"gruppen": {
+"kleidung": "Kleidung",
+"leicht": "Leicht",
+"mittelschwer": "Mittelschwer",
+"schwer": "Schwer",
+"brillen": "Brillen",
+"huete": "Hüte",
+"helme": "Helme",
+"sonstiges": "Sonstiges"
+},
+"quelle": "Daten und Bilder: Fallout-Wiki (fallout.fandom.com/de, CC BY-SA). Bilder © Bethesda Softworks.",
+"eintraege": [
+{
+"id": "botschafter-crockers-anzug",
+"name": "Botschafter Crockers Anzug",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_botschafter-crockers-anzug.webp",
+"f": "Der Anzug kann einzig und allein in der RNK-Botschaft am New Vegas Strip gefunden werden. Er wird von Botschafter Crocker getragen und kann nur erhalten werden, wenn man ihn tötet, oder man Crocker bestiehlt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Botschafter_Crockers_Anzug"
+},
+{
+"id": "arcades-laborkittel",
+"name": "Arcades Laborkittel",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Wissenschaft +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_arcades-laborkittel.webp",
+"f": "Der Kittel wird von Arcade Gannon getragen. Er kann auch nach seinem Tod nicht genommen werden und kann daher nur mit Hilfe von Konsolenkommandos erhalten werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Arcades_Laborkittel"
+},
+{
+"id": "bennys-anzug",
+"name": "Bennys Anzug",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"390"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Feilschen +5, Sprache +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_bennys-anzug.webp",
+"f": "Der Azzug wird von Benny getragen und kann ihm entweder gestohlen, oder seiner Leiche entnommen werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Bennys_Anzug"
+},
+{
+"id": "rumser-pilotenoverall",
+"name": "Rumser-Pilotenoverall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"10+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rumser-pilotenoverall.webp",
+"f": "Man bekommt den Overall zusammen mit einem Rumserhelm von Pearl nachdem man Volare! abgeschlossen hat.",
+"wiki": "https://fallout.fandom.com/de/wiki/Rumser-Pilotenoverall"
+},
+{
+"id": "rumser-overall",
+"name": "Rumser-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"10+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rumser-overall.webp",
+"f": "Mehrere Rumser in den Hangars der Nellis Air Force Base tragen den Overall. Zwei tote Rumser, denen der Overall dadurch einfach abgenommen werden kann, befinden sich im ersten Raum der Generator Station während der Quest...tanzen die Ameisen auf dem Tisch.",
+"wiki": "https://fallout.fandom.com/de/wiki/Rumser-Overall"
+},
+{
+"id": "kopfgeldjaeger-ledermantel",
+"name": "Kopfgeldjäger-Ledermantel",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"3"
+],
+[
+"Effekt",
+"CHA +1, Schusswaffen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kopfgeldjaeger-ledermantel.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Kopfgeldj%C3%A4ger-Ledermantel"
+},
+{
+"id": "brahmin-haut-outfit",
+"name": "Brahmin-Haut-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1, AUS +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_brahmin-haut-outfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/%C3%96dland-Outfit_(Fallout__New_Vegas)"
+},
+{
+"id": "bright-bruderschaftsrobe",
+"name": "Bright-Bruderschaftsrobe",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"10+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_bright-bruderschaftsrobe.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Bright-Bruderschaftsrobe"
+},
+{
+"id": "bruderschaft-aeltestenrobe",
+"name": "Bruderschaft-Ältestenrobe",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/Bruderschaft-%C3%84ltestenrobe"
+},
+{
+"id": "gelehrtenrobe-der-bruderschaft",
+"name": "Gelehrtenrobe der Bruderschaft",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"5+"
+],
+[
+"Fraktion",
+"Stählerne Bruderschaft"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_gelehrtenrobe-der-bruderschaft.webp",
+"f": "Im Hidden Valley Bunker, getragen von mehreren Gelehrten.",
+"wiki": "https://fallout.fandom.com/de/wiki/Gelehrtenrobe_der_Bruderschaft_(Fallout__New_Vegas)"
+},
+{
+"id": "karawanistenoutfit",
+"name": "Karawanistenoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"1.5"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_karawanistenoutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Karawanistenoutfit"
+},
+{
+"id": "prostituiertenoutfit-mit-ketten",
+"name": "Prostituiertenoutfit (mit Ketten)",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"390"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_prostituiertenoutfit-mit-ketten.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Prostituiertenoutfit"
+},
+{
+"id": "ingenieursoverall",
+"name": "Ingenieursoverall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"3+"
+],
+[
+"Effekt",
+"Reparieren +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_ingenieursoverall.webp",
+"f": "Hoover Dam - Dort gibt es zufällig auftauchende Ingenieure, die diesen Overall tragen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Ingenieursoverall"
+},
+{
+"id": "daniels-outfit",
+"name": "Daniels Outfit",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"700"
+],
+[
+"TP",
+"80"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Feilschen +5, Medizin +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_daniels-outfit.webp",
+"t": "Daniels Outfit ist ein einzigartiges Set von Kleidung aus dem Fallout: New Vegas Add-On Honest Hearts.",
+"f": "Das Outfit wird von Daniel, der sich normalerweise im Lager des Tränenvolkes aufhält, getragen. Es kann in der Truhe vor dem Ausgang aus dem Zion-Tal, welche erscheint, wenn man das Add-On Honest Hearts abgeschlossen hat, gefunden werden.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Daniels_Outfit"
+},
+{
+"id": "spieleranzug-elegant",
+"name": "Spieleranzug (elegant)",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_spieleranzug-elegant.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Spieleranzug"
+},
+{
+"id": "dead-money-overall",
+"name": "Dead Money-Overall",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"4"
+],
+[
+"Effekt",
+"Reparieren +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_dead-money-overall.webp",
+"t": "Dead Money ist das erste Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Dead_Money"
+},
+{
+"id": "deans-smoking",
+"name": "Deans Smoking",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Sprache +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_deans-smoking.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Dead_Money"
+},
+{
+"id": "schmutzige-vorkriegs-businesskleidung",
+"name": "Schmutzige Vorkriegs-Businesskleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Sprache +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schmutzige-vorkriegs-businesskleidung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Schmutzige_Vorkriegs-Businesskleidung_(Fallout__New_Vegas)"
+},
+{
+"id": "schmutzige-vorkriegs-freizeitkleidung",
+"name": "Schmutzige Vorkriegs-Freizeitkleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schmutzige-vorkriegs-freizeitkleidung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Schmutzige_Vorkriegs-Freizeitkleidung_(Fallout__New_Vegas)"
+},
+{
+"id": "schmutziges-vorkriegs-spaziergaengeroutfit",
+"name": "Schmutziges Vorkriegs-Spaziergängeroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"5"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schmutziges-vorkriegs-spaziergaengeroutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Schmutziges_Vorkriegs-Spazierg%C3%A4ngeroutfit_(Fallout__New_Vegas)"
+},
+{
+"id": "schmutzige-legere-vorkriegskleidung",
+"name": "Schmutzige legere Vorkriegskleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schmutzige-legere-vorkriegskleidung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Schmutzige_legere_Vorkriegskleidung_(Fallout__New_Vegas)"
+},
+{
+"id": "schmutziges-vorkriegs-fruehlingsoutfit",
+"name": "Schmutziges Vorkriegs-Frühlingsoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"5"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schmutziges-vorkriegs-fruehlingsoutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Schmutziges_Vorkriegs-Fr%C3%BChlingsoutfit_(Fallout__New_Vegas)"
+},
+{
+"id": "dr-kleins-op-klamotten",
+"name": "Dr. Kleins OP-Klamotten",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"6000"
+],
+[
+"TP",
+"350"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"INT +2, Wissenschaft +10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_dr-kleins-op-klamotten.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "dr-kleins-brille",
+"name": "Dr. Kleins Brille",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"0.25"
+],
+[
+"Wert (Kronkorken)",
+"1199"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"INT +1, Reparieren +10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_dr-kleins-brille.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "dr-moebius-op-klamotten",
+"name": "Dr. Möbius' OP-Klamotten",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"7500"
+],
+[
+"TP",
+"450"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"CHA +1, INT +2, Wissenschaft +15"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_dr-moebius-op-klamotten.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "dr-moebius-brille",
+"name": "Dr. Möbius' Brille",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"0.25"
+],
+[
+"Wert (Kronkorken)",
+"1499"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"INT +5, Sprengstoff +10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_dr-moebius-brille.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "offiziersuniform-der-enklave",
+"name": "Offiziersuniform der Enklave",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Energiewaffen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_offiziersuniform-der-enklave.webp",
+"f": "Judah Kreger trägt diese Uniform, wenn er an der zweiten Schlacht am Hoover Damm teilnimmt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Offiziersuniform_der_Enklave_(Fallout__New_Vegas)"
+},
+{
+"id": "prostituiertenoutfit-freizuegig",
+"name": "Prostituiertenoutfit (freizügig)",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"390"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_prostituiertenoutfit-freizuegig.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Prostituiertenoutfit"
+},
+{
+"id": "spieleranzug-fantasievoll",
+"name": "Spieleranzug (fantasievoll)",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_spieleranzug-fantasievoll.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Spieleranzug"
+},
+{
+"id": "vater-elijahs-gewaender",
+"name": "Vater Elijahs Gewänder",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"2"
+],
+[
+"Fraktion",
+"Stählerne Bruderschaft"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vater-elijahs-gewaender.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Dead_Money"
+},
+{
+"id": "feldarbeiteroutfit",
+"name": "Feldarbeiteroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"1.5"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_feldarbeiteroutfit.webp",
+"f": "Ameisenhügel - an einem toten Ödländer Boulder City - Ike trägt eins. Gelände der Karminroten Karawane - Blake trägt eins. Goodsprings - Easy Pete, Doc Mitchell und einige Siedler tragen welche. Nipton - An einer Leiche im Trailer Park Das Fort - Dale Barton trägt eins. Westside - Saint James trägt eins. Stammesdorf - Einige der Leichen tragen es. Raststätte Grub n' Gulp - Fitz trägt eins.",
+"wiki": "https://fallout.fandom.com/de/wiki/Feldarbeiteroutfit"
+},
+{
+"id": "anhaenger-arztkittel",
+"name": "Anhänger-Arztkittel",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"3+"
+],
+[
+"Effekt",
+"Wissenschaft +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_anhaenger-arztkittel.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Anh%C3%A4nger-Arztkittel"
+},
+{
+"id": "anhaenger-laborkittel",
+"name": "Anhänger-Laborkittel",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"16"
+],
+[
+"TP",
+"95"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Medizin +10, Wissenschaft +10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_anhaenger-laborkittel.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Anh%C3%A4nger-Laborkittel"
+},
+{
+"id": "foermliche-kleidung",
+"name": "Förmliche Kleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"TP",
+"25"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_foermliche-kleidung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/F%C3%B6rmliche_Kleidung_(Fallout__New_Vegas)"
+},
+{
+"id": "general-olivers-uniform",
+"name": "General Olivers Uniform",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"0"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"CHA +2, AP +20"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_general-olivers-uniform.webp",
+"f": "Diese Uniform kann der Leiche von General Oliver am Hoover Damm oder im Lager des Legaten entnommen werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/General_Olivers_Uniform"
+},
+{
+"id": "schmutzige-vorkriegs-businesskleidung-2",
+"name": "Schmutzige Vorkriegs-Businesskleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Sprache +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schmutzige-vorkriegs-businesskleidung-2.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Schmutzige_Vorkriegs-Businesskleidung_(Fallout__New_Vegas)"
+},
+{
+"id": "handwerker-overall",
+"name": "Handwerker-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"3"
+],
+[
+"Effekt",
+"Reparieren +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_handwerker-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Handwerker-Overall"
+},
+{
+"id": "jailhouse-rocker",
+"name": "Jailhouse-Rocker",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"10+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_jailhouse-rocker.webp",
+"t": "Jailhouse-Rocker ist eine Kleidung in Fallout: New Vegas und dort die Standardkleidung der Mitglieder der Kings.",
+"wiki": "https://fallout.fandom.com/de/wiki/Jailhouse-Rocker"
+},
+{
+"id": "jason-bright-outfit",
+"name": "Jason-Bright-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Strahlungsresistenz + 40"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_jason-bright-outfit.webp",
+"f": "Der Anzug wird von Jason Bright im REPCONN-Testgelände getragen und muss entweder gestohlen oder von seiner Leiche entnommen werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Jason-Bright-Outfit"
+},
+{
+"id": "kings-outfit",
+"name": "Kings-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"6+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kings-outfit.webp",
+"f": "Schule der Verkörperung des Kings in Freeside : Es gibt einen Raum, mit eine Anzahl dieser Outfits. Müssen gestohlen werden. Kann den Leichen von Kings entnommen werden. Kann erhalten werden, indem der Spieler Mitglied der Kings wird.",
+"wiki": "https://fallout.fandom.com/de/wiki/Kings-Outfit"
+},
+{
+"id": "labortechnikeroutfit",
+"name": "Labortechnikeroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"4?"
+],
+[
+"Effekt",
+"Wissenschaft +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_labortechnikeroutfit.webp",
+"f": "Wird getragen von Dr. Kemp im Camp McCarran. Es muss entweder gestohlen oder von seiner Leiche entnommen werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Labortechnikeroutfit"
+},
+{
+"id": "lobotomisierten-overall",
+"name": "Lobotomisierten-Overall",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"125"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"STÄ +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_lobotomisierten-overall.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "verrueckter-wissenschaftler-op-klamotten",
+"name": "Verrückter-Wissenschaftler-OP-Klamotten",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"850"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"2"
+],
+[
+"Effekt",
+"INT +1, Wissenschaft +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_verrueckter-wissenschaftler-op-klamotten.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "memphis-kid-outfit",
+"name": "Memphis-Kid-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_memphis-kid-outfit.webp",
+"f": "Wird von Sergio in der Schule der Verkörperung des Kings getragen Wird manchmal von Mitgliedern der Kings getragen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Memphis-Kid-Outfit"
+},
+{
+"id": "neckisches-nachtgewand",
+"name": "Neckisches Nachtgewand",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Sprache +10, GLÜ +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_neckisches-nachtgewand.webp",
+"f": "Es kann ausschließlich von Mick in seinem Laden Mick & Ralph's bezogen werden. Es befindet sich im \"Spezialangebot\".",
+"wiki": "https://fallout.fandom.com/de/wiki/Neckisches_Nachtgewand_(Fallout__New_Vegas)"
+},
+{
+"id": "rnk-ingenieursoverall",
+"name": "RNK-Ingenieursoverall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Reparieren +5"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rnk-ingenieursoverall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Handwerker-Overall"
+},
+{
+"id": "patientenkittel",
+"name": "Patientenkittel",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_patientenkittel.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "schlichtes-pulverbanditen-outfit",
+"name": "Schlichtes Pulverbanditen-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"15"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Pulverbanditen"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schlichtes-pulverbanditen-outfit.webp",
+"f": "Viele Pulverbanditen tragen sie. Meyers trägt eine.",
+"wiki": "https://fallout.fandom.com/de/wiki/Schlichtes_Pulverbanditen-Outfit"
+},
+{
+"id": "einfaches-pulverbanditen-outfit",
+"name": "Einfaches Pulverbanditen-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"15"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Pulverbanditen"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_einfaches-pulverbanditen-outfit.webp",
+"f": "Wird von Pulverbanditen in verschiedenen Pulverbanditen Lokationen getragen. Meist tragen ein oder zwei der Angreifer auf Goodsprings unter Führung von Joe Cobb diese Kleidung.",
+"wiki": "https://fallout.fandom.com/de/wiki/Einfaches_Pulverbanditen-Outfit"
+},
+{
+"id": "pulverbanditen-soldatenoutfit",
+"name": "Pulverbanditen-Soldatenoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"15"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Pulverbanditen"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_pulverbanditen-soldatenoutfit.webp",
+"f": "Nur wenige Pulverbanditen tragen dieses Outfit, es ist daher schwierig zu finden. Bei Boxcars und Oliver Swanick besteht eine gewisse Wahrscheinlichkeit, dass sie es tragen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Pulverbanditen-Soldatenoutfit"
+},
+{
+"id": "vorkriegs-freizeitkleidung",
+"name": "Vorkriegs-Freizeitkleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vorkriegs-freizeitkleidung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vorkriegs-Freizeitkleidung_(Fallout__New_Vegas)"
+},
+{
+"id": "vorkriegs-spaziergaengeroutfit",
+"name": "Vorkriegs-Spaziergängeroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vorkriegs-spaziergaengeroutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vorkriegs-Spazierg%C3%A4ngeroutfit_(Fallout__New_Vegas)"
+},
+{
+"id": "legere-vorkriegskleidung",
+"name": "Legere Vorkriegskleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_legere-vorkriegskleidung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Legere_Vorkriegskleidung_(Fallout__New_Vegas)"
+},
+{
+"id": "vorkriegs-fruehlingsoutfit",
+"name": "Vorkriegs-Frühlingsoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vorkriegs-fruehlingsoutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vorkriegs-Fr%C3%BChlingsoutfit_(Fallout__New_Vegas)"
+},
+{
+"id": "praesident-kimballs-anzug",
+"name": "Präsident Kimballs Anzug",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Sprache +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_praesident-kimballs-anzug.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Pr%C3%A4sident_Kimballs_Anzug"
+},
+{
+"id": "prospektorenoutfit",
+"name": "Prospektorenoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"1.5"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_prospektorenoutfit.webp",
+"f": "Goodsprings-Gemischtwarenladen - Chet trägt eins. Johnson Nash in Primm trägt eins. Rathaus von Nipton - eine der Leichen trägt eins. Sloan - die Steinbrucharbeiter und Chomps Lewis tragen es. Stammesdorf - einige der Leichen tragen es. Eins befindet sich in dem Bahntunnel, östlich der Nellis Air Force Base. Jed Masterson trägt das Outfit.",
+"wiki": "https://fallout.fandom.com/de/wiki/Prospektorenoutfit"
+},
+{
+"id": "prostituiertenoutfit",
+"name": "Prostituiertenoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"390"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_prostituiertenoutfit.webp",
+"f": "Im und vor dem Gomorrah Freeside - Atomic Wrangler Schreier Im und vor dem Gomorrah Im und vor dem Gomorrah Joana trägt ein solches Outfit.",
+"wiki": "https://fallout.fandom.com/de/wiki/Prostituiertenoutfit"
+},
+{
+"id": "laessiges-rangeroutfit",
+"name": "Lässiges Rangeroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_laessiges-rangeroutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/L%C3%A4ssiges_Rangeroutfit"
+},
+{
+"id": "roter-schal-rangeroutfit",
+"name": "Roter-Schal-Rangeroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_roter-schal-rangeroutfit.webp",
+"f": "RNK-Ranger in den Ranget Stationen und Camps tragen es. Ranger Jackson im Mojave Outpost trägt es.",
+"wiki": "https://fallout.fandom.com/de/wiki/Roter-Schal-Rangeroutfit"
+},
+{
+"id": "westen-rangeroutfit",
+"name": "Westen-Rangeroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_westen-rangeroutfit.webp",
+"f": "RNK-Ranger in den Ranget Stationen und Camps tragen es. Wird von Ranger Ghost am Mojave Outpost getragen Auch Chief Hanlon trägt es.",
+"wiki": "https://fallout.fandom.com/de/wiki/Westen-Rangeroutfit"
+},
+{
+"id": "repcon-overall",
+"name": "REPCON-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Reparieren +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_repcon-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Handwerker-Overall"
+},
+{
+"id": "robco-overall",
+"name": "RobCo-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Reparieren +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_robco-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Handwerker-Overall"
+},
+{
+"id": "wanderhaendleroutfit",
+"name": "Wanderhändleroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Feilschen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_wanderhaendleroutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Wanderh%C3%A4ndleroutfit_(Fallout__New_Vegas)"
+},
+{
+"id": "siedleroutfit",
+"name": "Siedleroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"1.5"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_siedleroutfit.webp",
+"f": "Ruby Nash in Primm trägt es. Daisy Whitman aus Novac trägt es auch. Zwei können in den Karawanistenbaracken der Kraminroten Karawane gestohlen werden. Im Rathaus von Nipton an einigen Leichen. Manche Reisende am New Vegas Strip tragen es.",
+"wiki": "https://fallout.fandom.com/de/wiki/Siedleroutfit"
+},
+{
+"id": "negligee",
+"name": "Negligee",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"CHA +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_negligee.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Negligee_(Fallout__New_Vegas)"
+},
+{
+"id": "spieleranzug-schaebig",
+"name": "Spieleranzug (schäbig)",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_spieleranzug-schaebig.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Spieleranzug"
+},
+{
+"id": "sheriff-ledermantel",
+"name": "Sheriff-Ledermantel",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"CHA +1, Schusswaffen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sheriff-ledermantel.webp",
+"f": "Im Sheriffsbüro von Primm. Hin und wieder trägt einer der Freeside Schläger einen.#",
+"wiki": "https://fallout.fandom.com/de/wiki/Sheriff-Ledermantel_(Fallout__New_Vegas)"
+},
+{
+"id": "wissenschaftleroutfit",
+"name": "Wissenschaftleroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Wissenschaft +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_wissenschaftleroutfit.webp",
+"f": "HELIOS One : Fantastic und Ignacio Rivas tragen ein solches Outfit. Jacobstown : Calamity trägt es. Camp McCarran : Dr. Hildern und Angela Williams tragen es. REPCONN-Testgelände : Chris Haversam trägt es.",
+"wiki": "https://fallout.fandom.com/de/wiki/Wissenschaftleroutfit_(Fallout__New_Vegas)"
+},
+{
+"id": "wissenschaftler-op-klamotten",
+"name": "Wissenschaftler-OP-Klamotten",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"600"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"INT +1, Wissenschaft +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_wissenschaftler-op-klamotten.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "sklavenlumpen",
+"name": "Sklavenlumpen",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sklavenlumpen.webp",
+"f": "Überall wo Legionssklaven auftauchen, zum Beispiel im Fort.",
+"wiki": "https://fallout.fandom.com/de/wiki/Sklavenlumpen"
+},
+{
+"id": "nachtwaesche",
+"name": "Nachtwäsche",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"CHA +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_nachtwaesche.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Nachtw%C3%A4sche_(Fallout__New_Vegas)"
+},
+{
+"id": "trenchcoat",
+"name": "Trenchcoat",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"SR +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_trenchcoat.webp",
+"f": "Jay Barnes im Ultra-Luxe trägt einen solchen Trenchcoat.",
+"wiki": "https://fallout.fandom.com/de/wiki/Trenchcoat"
+},
+{
+"id": "allgemeine-us-army-ausruestung",
+"name": "Allgemeine US-Army-Ausrüstung",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Sprache +10, Schusswaffen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_allgemeine-us-army-ausruestung.webp",
+"t": "Lonesome Road ist das vierte Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks. Eigentlich sollte es im Juli 2011 erscheinen, [ 2 ] doch die Veröffentlichung wurde auf August verschoben. [ 3 ] Dann wurde bekanntgegeben, dass die Veröffentlichung sich ein zweites Mal verzögert. [ 4 ] Schließlich wurde Lonesome Road am 20. September 2012 für alle Plattformen gleichzeitig released. [ 5 ].",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "vault-laboruniform",
+"name": "Vault-Laboruniform",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1+"
+],
+[
+"Effekt",
+"Wissenschaft +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-laboruniform.webp",
+"f": "Sie kann einzig und allein bei Sarah Weintraub im Vault 21 Souvenir-Shop gekauft werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-Laboruniform_(Fallout__New_Vegas)"
+},
+{
+"id": "vault-11-overall",
+"name": "Vault-11-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"4+"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Sprache +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-11-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-Overall_(Fallout__New_Vegas)"
+},
+{
+"id": "vault-19-overall",
+"name": "Vault-19-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"4+"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Sprache +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-19-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-Overall_(Fallout__New_Vegas)"
+},
+{
+"id": "vault-21-overall",
+"name": "Vault-21-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Sprache +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-21-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-Overall_(Fallout__New_Vegas)"
+},
+{
+"id": "vault-22-overall",
+"name": "Vault-22-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"4+"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Sprache +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-22-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-Overall_(Fallout__New_Vegas)"
+},
+{
+"id": "vault-24-overall",
+"name": "Vault-24-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Sprache +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-24-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-Overall_(Fallout__New_Vegas)"
+},
+{
+"id": "vault-3-overall",
+"name": "Vault-3-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"4+"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Sprache +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-3-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-Overall_(Fallout__New_Vegas)"
+},
+{
+"id": "vault-3-servicearbeiter-overall",
+"name": "Vault-3-Servicearbeiter-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1+"
+],
+[
+"Effekt",
+"Reparieren +5, Dietrich +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-3-servicearbeiter-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-3-Servicearbeiter-Overall"
+},
+{
+"id": "vault-34-overall",
+"name": "Vault-34-Overall",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"8+"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Sprache +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-34-overall.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-Overall_(Fallout__New_Vegas)"
+},
+{
+"id": "veras-kleid",
+"name": "Veras Kleid",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"2"
+],
+[
+"Effekt",
+"Feilschen +5, Sprache +5, CHA +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_veras-kleid.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Dead_Money"
+},
+{
+"id": "viva-las-vegas",
+"name": "Viva Las Vegas",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_viva-las-vegas.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Viva_Las_Vegas"
+},
+{
+"id": "oedlandarzt-arbeitsanzug",
+"name": "Ödlandarzt-Arbeitsanzug",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Medizin +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_oedlandarzt-arbeitsanzug.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/%C3%96dlandarzt-Outfit_(Fallout__New_Vegas)"
+},
+{
+"id": "oedlandlegenden-outfit",
+"name": "Ödlandlegenden-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1, AUS +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_oedlandlegenden-outfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/%C3%96dland-Outfit_(Fallout__New_Vegas)"
+},
+{
+"id": "oedlandspaeheruniform",
+"name": "Ödlandspäheruniform",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_oedlandspaeheruniform.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/%C3%96dlandsp%C3%A4heruniform_(Fallout__New_Vegas)"
+},
+{
+"id": "oedlandsiedleroutfit",
+"name": "Ödlandsiedleroutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1, AUS +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_oedlandsiedleroutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/%C3%96dland-Outfit_(Fallout__New_Vegas)"
+},
+{
+"id": "oedland-chirurgenoutfit",
+"name": "Ödland-Chirurgenoutfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Medizin +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_oedland-chirurgenoutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/%C3%96dlandarzt-Outfit_(Fallout__New_Vegas)"
+},
+{
+"id": "umherziehender-im-oedland-outfit",
+"name": "Umherziehender im Ödland-Outfit",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1, AUS +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_umherziehender-im-oedland-outfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/%C3%96dland-Outfit_(Fallout__New_Vegas)"
+},
+{
+"id": "spieleranzug-betuchter-spieler",
+"name": "Spieleranzug (betuchter Spieler)",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_spieleranzug-betuchter-spieler.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Spieleranzug"
+},
+{
+"id": "feinschmecker-gesellschaftskleidung",
+"name": "Feinschmecker-Gesellschaftskleidung",
+"g": "kleidung",
+"k": "Kleidung",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"TP",
+"25"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Feinschmecker *"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_feinschmecker-gesellschaftskleidung.webp",
+"f": "Die Mitgleider der Feinschmecker Gesellschaft im Ultra-Luxe tragen diese Kleidung, abgesehen von denen, die die Förmliche Kleidung tragen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Feinschmecker-Gesellschaftskleidung"
+},
+{
+"id": "yangtze-lager-overall",
+"name": "Yangtze-Lager-Overall",
+"g": "kleidung",
+"k": "Kleidung · Add-On",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"5+"
+],
+[
+"Effekt",
+"Reparieren +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_yangtze-lager-overall.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "hochleistungsstrahlenanzug",
+"name": "Hochleistungsstrahlenanzug",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"25"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Strahlungsresistenz +40"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_hochleistungsstrahlenanzug.webp",
+"t": "Der Hochleistungstrahlenanzug ist ein Ganzkörperanzug, der speziell dem Schutz vor radioaktiver Strahlung dient. Seine Schutzwirkung gegenüber Angriffen und seine Haltbarkeit sind dagegen recht gering. Der Anzug deckt den ganzen Körper ab, was es unmöglich macht, eine Kopfbedeckung oder eine Brille zu tragen. Er hat dasselbe Aussehen wie der normale Strahlenschutzanzug, aber durchweg bessere Werte: Strahlungsresistenz +33%, Haltbarkeit +33% und Schadensschwelle +50%.",
+"f": "Cottonwood Cove - Lucullus wird einen tragen, wenn die radioaktiven Fässer eingesetzt wurden. Geländer der Karminroten Karawane - Blake verkauft sie ab und an. Anhänger-Unterschlupf - liegt auf einem Bett. Zentralkanalisation - In dem Raum mit dem Zugangsterminal. Östlicher Crescent Canyon - In der Nähe eines umgekippten Trucks. Großkhan-Waffenkammer wird dort ab und zu verkauft. Bardon am Hoover Damm verkauft ihn.",
+"wiki": "https://fallout.fandom.com/de/wiki/Hochleistungsstrahlenanzug_(Fallout__New_Vegas)"
+},
+{
+"id": "allround-forscheranzug",
+"name": "Allround-Forscheranzug",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"13"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"1400"
+],
+[
+"TP",
+"200"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Wissenschaft +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_allround-forscheranzug.webp",
+"f": "Es liegt auf einem Bett im Anhänger-Unterschlupf.",
+"wiki": "https://fallout.fandom.com/de/wiki/Allround-Forscheranzug"
+},
+{
+"id": "gepanzerter-vaullt-13-overall",
+"name": "Gepanzerter Vaullt-13-Overall",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"8"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_gepanzerter-vaullt-13-overall.webp",
+"t": "Gepanzerter Vault-13-Overall ist eine einzigartige Rüstung in Fallout: New Vegas. Er kann entweder über den Pre-Order Classic Pack oder über das Add-On Courier's Stash erhalten werden, welches alle Pre-Order Packs enthält.",
+"f": "Er kann entweder über den Pre-Order Classic Pack oder über das Add-On Courier's Stash erhalten werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Gepanzerter_Vault-13-Overall"
+},
+{
+"id": "gepanzerter-vaullt-21-overall",
+"name": "Gepanzerter Vaullt-21-Overall",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"8"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Energiewaffen +5 Schusswaffen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_gepanzerter-vaullt-21-overall.webp",
+"t": "Gepanzerter Vaullt-21-Overall ist eine Rüstung in Fallout: New Vegas, der aus der fertigen Version des Spiels entfernt wurde.",
+"f": "Die Rüstung wurde aus dem fertigen Spiel entfernt und kann am PC nur über Konsolenkommandos bezogen werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Gepanzerter_Vaullt-21-Overall"
+},
+{
+"id": "killeranzug",
+"name": "Killeranzug",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"14"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"7500"
+],
+[
+"TP",
+"500"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Schleichen +10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_killeranzug.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Dead_Money"
+},
+{
+"id": "caesars-ruestung",
+"name": "Caesars Rüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"TP",
+"450"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Überleben +5, Sprache +5"
+],
+[
+"Fraktion",
+"Legion"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_caesars-ruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Caesars_R%C3%BCstung"
+},
+{
+"id": "chinesische-tarnruestung",
+"name": "Chinesische Tarnrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"12"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"2"
+],
+[
+"Effekt",
+"Schleichen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_chinesische-tarnruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Chinesische_Tarnr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "kurier-staubmantel-blackjack",
+"name": "Kurier Staubmantel (Blackjack)",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"13"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1700"
+],
+[
+"TP",
+"800"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"GLÜ +1 Giftresistenz +30"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kurier-staubmantel-blackjack.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Kurier-Staubmantel"
+},
+{
+"id": "kurier-staubmantel-fighting-chance",
+"name": "Kurier Staubmantel (Fighting Chance)",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"13"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1700"
+],
+[
+"TP",
+"800"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"STÄ +1 AP +15"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kurier-staubmantel-fighting-chance.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Kurier-Staubmantel"
+},
+{
+"id": "kurier-staubmantel-the-great-bear",
+"name": "Kurier Staubmantel (The Great Bear)",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"13"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1700"
+],
+[
+"TP",
+"800"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"AUS +1 Gewichtslimit +25"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kurier-staubmantel-the-great-bear.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Kurier-Staubmantel"
+},
+{
+"id": "kurier-staubmantel-old-world-justice",
+"name": "Kurier Staubmantel (Old World Justice)",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"13"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1700"
+],
+[
+"TP",
+"800"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"BEW +1 Strahlungsresistenz +30"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kurier-staubmantel-old-world-justice.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Kurier-Staubmantel"
+},
+{
+"id": "wuestenpferde-pirscherruestung",
+"name": "Wüstenpferde-Pirscherrüstung",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Schleichen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_wuestenpferde-pirscherruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/W%C3%BCstenpferde-Pirscherr%C3%BCstung"
+},
+{
+"id": "entdeckerausruestung",
+"name": "Entdeckerausrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"8"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Schusswaffen +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_entdeckerausruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Entdeckerausr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "geckobeschlagene-lederruestung",
+"name": "Geckobeschlagene Lederrüstung",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"TP",
+"200"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Feuerresistenz +15 Giftresistenz +15 Strahlungsresistenz +15"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_geckobeschlagene-lederruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Geckobeschlagene_Lederr%C3%BCstung"
+},
+{
+"id": "geckobeschlagene-lederruestung-verstaerkt",
+"name": "Geckobeschlagene Lederrüstung, verstärkt",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"15"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"2000"
+],
+[
+"TP",
+"325"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Feuerresistenz +15 Giftresistenz +15 Strahlungsresistenz +15"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_geckobeschlagene-lederruestung-verstaerkt.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Geckobeschlagene_Lederr%C3%BCstung%2C_verst%C3%A4rkt"
+},
+{
+"id": "gladiatorenruestung",
+"name": "Gladiatorenrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"12"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"160"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_gladiatorenruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Gladiatorenr%C3%BCstung"
+},
+{
+"id": "grosskhan-panzerleder",
+"name": "Großkhan-Panzerleder",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"8"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Großkhane"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_grosskhan-panzerleder.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Gro%C3%9Fkhan-Panzerleder"
+},
+{
+"id": "einfache-grosskhan-ruestung",
+"name": "Einfache Großkhan-Rüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Großkhane"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_einfache-grosskhan-ruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Einfache_Gro%C3%9Fkhan-R%C3%BCstung"
+},
+{
+"id": "grosskhan-soldatenruestung",
+"name": "Großkhan-Soldatenrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Großkhane"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_grosskhan-soldatenruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Gro%C3%9Fkhan-Soldatenr%C3%BCstung"
+},
+{
+"id": "grosskhan-anzugruestung",
+"name": "Großkhan-Anzugrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Großkhane"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_grosskhan-anzugruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Gro%C3%9Fkhan-Anzugr%C3%BCstung"
+},
+{
+"id": "abc-anzug",
+"name": "ABC-Anzug",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"11"
+],
+[
+"Gewicht",
+"18"
+],
+[
+"Wert (Kronkorken)",
+"1200"
+],
+[
+"TP",
+"250"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Giftresistenz +85"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_abc-anzug.webp",
+"f": "Der Anzug kann während des Addons Old World Blues in einem eingestürzten Haus im ABC-Testgebiet gefunden werden. Er befindet sich in einem Energiefeld, welches mithilfe des Schallemitters deaktiviert werden kann wenn dieser bereits während der Quest X-8: Highschool-Horror! aufgerüstet wurde. Alternativ kann im Z-43 - Innovative-Gifte-Werk ein Code gefunden werden, der das öffnen des Behälters ermöglicht.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/ABC-Anzug"
+},
+{
+"id": "joshua-grahams-ruestung",
+"name": "Joshua Grahams Rüstung",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"15"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"2000"
+],
+[
+"TP",
+"200"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Kritische Chance +3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_joshua-grahams-ruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Joshua_Grahams_R%C3%BCstung"
+},
+{
+"id": "legionskundschafterruestung",
+"name": "Legionskundschafterrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Legion"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_legionskundschafterruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Legionskundschafterr%C3%BCstung"
+},
+{
+"id": "legionspraetorianerruestung",
+"name": "Legionsprätorianerrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"12"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Legion"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_legionspraetorianerruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Legionspr%C3%A4torianerr%C3%BCstung"
+},
+{
+"id": "legionsprimusruestung",
+"name": "Legionsprimusrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"8"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"220"
+],
+[
+"TP",
+"200"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Legion"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_legionsprimusruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Legionsprimusr%C3%BCstung"
+},
+{
+"id": "legionsrekrutenruestung",
+"name": "Legionsrekrutenrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"12"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"TP",
+"180"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Legion"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_legionsrekrutenruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Legionsrekrutenr%C3%BCstung"
+},
+{
+"id": "legionsveteranenruestung",
+"name": "Legionsveteranenrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"16"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"250"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Legion"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_legionsveteranenruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Legionsveteranenr%C3%BCstung"
+},
+{
+"id": "lederruestung",
+"name": "Lederrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"160"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_lederruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Lederr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "lederruestung-verstaerkt",
+"name": "Lederrüstung, verstärkt",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"1200"
+],
+[
+"TP",
+"250"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_lederruestung-verstaerkt.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Lederr%C3%BCstung%2C_verst%C3%A4rkt"
+},
+{
+"id": "leichte-leder-ruestung",
+"name": "Leichte Leder-Rüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"8"
+],
+[
+"Gewicht",
+"10"
+],
+[
+"Wert (Kronkorken)",
+"160"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_leichte-leder-ruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Leichte_Leder-R%C3%BCstung"
+},
+{
+"id": "ruestung-des-gezeichneten-spaehers",
+"name": "Rüstung des gezeichneten Spähers",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Schleichen +2, BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_ruestung-des-gezeichneten-spaehers.webp",
+"t": "Lonesome Road ist das vierte Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks. Eigentlich sollte es im Juli 2011 erscheinen, [ 2 ] doch die Veröffentlichung wurde auf August verschoben. [ 3 ] Dann wurde bekanntgegeben, dass die Veröffentlichung sich ein zweites Mal verzögert. [ 4 ] Schließlich wurde Lonesome Road am 20. September 2012 für alle Plattformen gleichzeitig released. [ 5 ].",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "soeldner-abenteurer-outfit",
+"name": "Söldner-Abenteurer-Outfit",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Schusswaffen +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_soeldner-abenteurer-outfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/S%C3%B6ldner-Abenteurer-Outfit_(Fallout__New_Vegas)"
+},
+{
+"id": "soeldner-charmeur-outfit",
+"name": "Söldner-Charmeur-Outfit",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Schusswaffen +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_soeldner-charmeur-outfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/S%C3%B6ldner-Charmeur-Outfit_(Fallout__New_Vegas)"
+},
+{
+"id": "soeldner-einsatzoutfit",
+"name": "Söldner-Einsatzoutfit",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Schusswaffen +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_soeldner-einsatzoutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/S%C3%B6ldner-Einsatzoutfit_(Fallout__New_Vegas)"
+},
+{
+"id": "soeldner-feldoutfit",
+"name": "Söldner-Feldoutfit",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Schusswaffen +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_soeldner-feldoutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/S%C3%B6ldner-Feldoutfit_(Fallout__New_Vegas)"
+},
+{
+"id": "soeldner-unruhestifter-outfit",
+"name": "Söldner-Unruhestifter-Outfit",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Schusswaffen +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_soeldner-unruhestifter-outfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/S%C3%B6ldner-Unruhestifter-Outfit_(Fallout__New_Vegas)"
+},
+{
+"id": "soeldner-veteranenoutfit",
+"name": "Söldner-Veteranenoutfit",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, Schusswaffen +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_soeldner-veteranenoutfit.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/S%C3%B6ldner-Veteranenoutfit_(Fallout__New_Vegas)"
+},
+{
+"id": "rnk-tarnuniform",
+"name": "RNK-Tarnuniform",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"26"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rnk-tarnuniform.webp",
+"f": "Viele der RNK Truppen am New Vegas Strip tragen diese Rüstung. Camp Guardian Höhlen, bei einem toten Brahmin. Primm, der Soldat im RNK Zelt trägt diese Rüstung. Sergeant Kilborn im Mojave Outpost trägt sie. Die gekreuzigten RNK Soldaten in Nelson tragen sie. Private Renolds, nördlich der Techatticup-Mine, trägt sie.",
+"wiki": "https://fallout.fandom.com/de/wiki/RNK-Tarnuniform"
+},
+{
+"id": "papa-khans-ruestung",
+"name": "Papa Khans Rüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"8"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Großkhane"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_papa-khans-ruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Papa_Khans_R%C3%BCstung"
+},
+{
+"id": "pulverbanditen-wachoutfit",
+"name": "Pulverbanditen-Wachoutfit",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"8"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Pulverbanditen"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_pulverbanditen-wachoutfit.webp",
+"f": "Pulverbanditen tragen sie oft. Die Wachturmbesatzungen der RNK-Justizvollzugsanstalt tragen sie. Joe Cobb in Goodsprings trägt sie.",
+"wiki": "https://fallout.fandom.com/de/wiki/Pulverbanditen-Wachenoutfit"
+},
+{
+"id": "strahlenschutzanzug",
+"name": "Strahlenschutzanzug",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"60"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Strahlungsresistenz +30"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_strahlenschutzanzug.webp",
+"f": "Versteckte Vorratshöhle Broc-Blumen-Höhle Clark Field",
+"wiki": "https://fallout.fandom.com/de/wiki/Strahlenschutzanzug_(Fallout__New_Vegas)"
+},
+{
+"id": "raider-steppenruestung",
+"name": "Raider-Steppenrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_raider-steppenruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Raider-Steppenr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "raider-blastmeisterruestung",
+"name": "Raider-Blastmeisterrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_raider-blastmeisterruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Raider-Blastmeisterr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "raider-painstachelruestung",
+"name": "Raider-Painstachelrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_raider-painstachelruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Raider-Painstachelr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "raider-sadistenruestung",
+"name": "Raider-Sadistenrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_raider-sadistenruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Raider-Sadistenr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "regulatoren-staubmantel",
+"name": "Regulatoren-Staubmantel",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"CHA +1, Schusswaffen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_regulatoren-staubmantel.webp",
+"f": "Der Einsame Fremde nördlich der Eldorado-Tankstelle trägt den Mantel.",
+"wiki": "https://fallout.fandom.com/de/wiki/Regulatoren-Staubmantel_(Fallout__New_Vegas)"
+},
+{
+"id": "sierra-madre-ruestung",
+"name": "Sierra Madre-Rüstung",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"16"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"400"
+],
+[
+"TP",
+"300"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sierra-madre-ruestung.webp",
+"t": "Dead Money ist das erste Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Dead_Money"
+},
+{
+"id": "sierra-madre-ruestung-verstaerkt",
+"name": "Sierra Madre-Rüstung, verstärkt",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"18"
+],
+[
+"Gewicht",
+"17"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"TP",
+"500"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"2+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sierra-madre-ruestung-verstaerkt.webp",
+"t": "Dead Money ist das erste Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Dead_Money"
+},
+{
+"id": "verziertes-traenenvolk-outfit",
+"name": "Verziertes Tränenvolk-Outfit",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Überleben +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_verziertes-traenenvolk-outfit.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Verziertes_Tr%C3%A4nenvolk-Outfit"
+},
+{
+"id": "traenenvolk-outfit",
+"name": "Tränenvolk-Outfit",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"75"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Überleben +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_traenenvolk-outfit.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Tr%C3%A4nenvolk-Outfit"
+},
+{
+"id": "weltraumanzug",
+"name": "Weltraumanzug",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"6"
+],
+[
+"Effekt",
+"Strahlungsresistenz + 40"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_weltraumanzug.webp",
+"f": "Dieser Anzug, nebst Helm kann im REPCONN-Testgelände während der Quest Flieger, grüß mir die Sonne gefunden werden. Er befindet sich im Keller der Anlage. Der Anzug und der dazugehörige Raumanzugshelm befinden sich in einem Regal links neben der Tür.",
+"wiki": "https://fallout.fandom.com/de/wiki/Weltraumanzug_(Fallout__New_Vegas)"
+},
+{
+"id": "stammes-ueberfall-ruestung",
+"name": "Stammes Überfall-Rüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"180"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_stammes-ueberfall-ruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Stammes_%C3%9Cberfall-R%C3%BCstung"
+},
+{
+"id": "ulysses-staubmantel",
+"name": "Ulysses' Staubmantel",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"13"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1700"
+],
+[
+"TP",
+"800"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Kritische Chance +5% CHA +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_ulysses-staubmantel.webp",
+"t": "Lonesome Road ist das vierte Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks. Eigentlich sollte es im Juli 2011 erscheinen, [ 2 ] doch die Veröffentlichung wurde auf August verschoben. [ 3 ] Dann wurde bekanntgegeben, dass die Veröffentlichung sich ein zweites Mal verzögert. [ 4 ] Schließlich wurde Lonesome Road am 20. September 2012 für alle Plattformen gleichzeitig released. [ 5 ].",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "vault-34-sicherheitsruestung",
+"name": "Vault-34-Sicherheitsrüstung",
+"g": "leicht",
+"k": "Leicht",
+"w": [
+[
+"SW",
+"16"
+],
+[
+"Gewicht",
+"15"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"2+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-34-sicherheitsruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vault-34-Sicherheitsr%C3%BCstung"
+},
+{
+"id": "tierhautruestung-der-weissbeine",
+"name": "Tierhautrüstung der Weißbeine",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"7"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"175"
+],
+[
+"TP",
+"80"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Feuerresistenz +15"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_tierhautruestung-der-weissbeine.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Tierhautr%C3%BCstung_der_Wei%C3%9Fbeine"
+},
+{
+"id": "weissbeine-outfit",
+"name": "Weißbeine-Outfit",
+"g": "leicht",
+"k": "Leicht · Add-On",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"TP",
+"80"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Feuerresistenz +15"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_weissbeine-outfit.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Wei%C3%9Fbeine-Outfit"
+},
+{
+"id": "erweiterte-aufstandsausruestung",
+"name": "Erweiterte Aufstandsausrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"21"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"8494"
+],
+[
+"TP",
+"600"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Sprengstoff +10, AUS +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_erweiterte-aufstandsausruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "christines-cos-aufklaerungsruestung",
+"name": "Christines COS-Aufklärungsrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"19"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"9500"
+],
+[
+"TP",
+"500"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Schleichen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_christines-cos-aufklaerungsruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Christines_COS-Aufkl%C3%A4rungsr%C3%BCstung"
+},
+{
+"id": "kampfruestung",
+"name": "Kampfrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"15"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"6500"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kampfruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Kampfr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "kampfruestung-verstaerkt",
+"name": "Kampfrüstung, verstärkt",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"17"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"8000"
+],
+[
+"TP",
+"650"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kampfruestung-verstaerkt.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Kampfr%C3%BCstung%2C_verst%C3%A4rkt"
+},
+{
+"id": "kampfruestung-verstaerkt-mark-2",
+"name": "Kampfrüstung, verstärkt (Mark 2)",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"20"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"8000"
+],
+[
+"TP",
+"650"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kampfruestung-verstaerkt-mark-2.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Kampfr%C3%BCstung%2C_verst%C3%A4rkt_(Mark_2)"
+},
+{
+"id": "wuestenranger-kampfruestung",
+"name": "Wüstenranger-Kampfrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"22"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Wert (Kronkorken)",
+"8000"
+],
+[
+"TP",
+"600"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_wuestenranger-kampfruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/W%C3%BCstenranger-Kampfr%C3%BCstung"
+},
+{
+"id": "elite-aufstandsausruestung",
+"name": "Elite Aufstandsausrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"22"
+],
+[
+"Gewicht",
+"23"
+],
+[
+"Wert (Kronkorken)",
+"12500"
+],
+[
+"TP",
+"750"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Kritische Chance +5%, Schusswaffen +10, CHA +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_elite-aufstandsausruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "teslaruestung-der-familie-gannon",
+"name": "Teslarüstung der Familie Gannon",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"26"
+],
+[
+"Gewicht",
+"35"
+],
+[
+"Wert (Kronkorken)",
+"8200"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Power- Rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"Energiewaffen +10, Strahlungsresistenz +20"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_teslaruestung-der-familie-gannon.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Teslar%C3%BCstung_der_Familie_Gannon"
+},
+{
+"id": "legionszenturioruestung",
+"name": "Legionszenturiorüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"18"
+],
+[
+"Gewicht",
+"35"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"TP",
+"450"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"3+"
+],
+[
+"Fraktion",
+"Legion"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_legionszenturioruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Legionszenturior%C3%BCstung"
+},
+{
+"id": "legionsvexillariusruestung",
+"name": "Legionsvexillariusrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"14"
+],
+[
+"Gewicht",
+"26"
+],
+[
+"Wert (Kronkorken)",
+"600"
+],
+[
+"TP",
+"350"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"Legion"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_legionsvexillariusruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Legionsvexillariusr%C3%BCstung"
+},
+{
+"id": "leichte-metall-ruestung",
+"name": "Leichte Metall-Rüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"12"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"460"
+],
+[
+"TP",
+"500"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"BEW -1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_leichte-metall-ruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Leichte_Metall-R%C3%BCstung"
+},
+{
+"id": "ruestung-der-gezeichneten-patrouille",
+"name": "Rüstung der gezeichneten Patrouille",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"12"
+],
+[
+"Gewicht",
+"22"
+],
+[
+"Wert (Kronkorken)",
+"2900"
+],
+[
+"TP",
+"375"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Energiewaffen +2, WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_ruestung-der-gezeichneten-patrouille.webp",
+"t": "Lonesome Road ist das vierte Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks. Eigentlich sollte es im Juli 2011 erscheinen, [ 2 ] doch die Veröffentlichung wurde auf August verschoben. [ 3 ] Dann wurde bekanntgegeben, dass die Veröffentlichung sich ein zweites Mal verzögert. [ 4 ] Schließlich wurde Lonesome Road am 20. September 2012 für alle Plattformen gleichzeitig released. [ 5 ].",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "ruestung-des-gezeichneten-soldaten",
+"name": "Rüstung des gezeichneten Soldaten",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"8"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"2248"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Schusswaffen +2, AUS +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_ruestung-des-gezeichneten-soldaten.webp",
+"t": "Lonesome Road ist das vierte Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks. Eigentlich sollte es im Juli 2011 erscheinen, [ 2 ] doch die Veröffentlichung wurde auf August verschoben. [ 3 ] Dann wurde bekanntgegeben, dass die Veröffentlichung sich ein zweites Mal verzögert. [ 4 ] Schließlich wurde Lonesome Road am 20. September 2012 für alle Plattformen gleichzeitig released. [ 5 ].",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "ruestung-des-gezeichneten-stammesangehoerigen",
+"name": "Rüstung des gezeichneten Stammesangehörigen",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"26"
+],
+[
+"Wert (Kronkorken)",
+"2750"
+],
+[
+"TP",
+"325"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Nahkampfwaffen +2, STÄ +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_ruestung-des-gezeichneten-stammesangehoerigen.webp",
+"t": "Lonesome Road ist das vierte Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks. Eigentlich sollte es im Juli 2011 erscheinen, [ 2 ] doch die Veröffentlichung wurde auf August verschoben. [ 3 ] Dann wurde bekanntgegeben, dass die Veröffentlichung sich ein zweites Mal verzögert. [ 4 ] Schließlich wurde Lonesome Road am 20. September 2012 für alle Plattformen gleichzeitig released. [ 5 ].",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "rnk-patronengurtruestung",
+"name": "RNK-Patronengurtrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"26"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rnk-patronengurtruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/RNK-Patronengurtr%C3%BCstung"
+},
+{
+"id": "rnk-vermummungsruestung",
+"name": "RNK-Vermummungsrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"26"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rnk-vermummungsruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/RNK-Vermummungsr%C3%BCstung"
+},
+{
+"id": "rnk-soldatenruestung",
+"name": "RNK-Soldatenrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"26"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rnk-soldatenruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/RNK-Soldatenr%C3%BCstung"
+},
+{
+"id": "rnk-feldjaeger-ruestung",
+"name": "RNK-Feldjäger-Rüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"26"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rnk-feldjaeger-ruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/RNK-Feldj%C3%A4ger-R%C3%BCstung"
+},
+{
+"id": "rnk-ranger-kampfruestung",
+"name": "RNK-Ranger-Kampfrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"20"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Wert (Kronkorken)",
+"7500"
+],
+[
+"TP",
+"600"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rnk-ranger-kampfruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/RNK-Ranger-Kampfr%C3%BCstung"
+},
+{
+"id": "rnk-ranger-patrouillenruestung",
+"name": "RNK-Ranger-Patrouillenrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"15"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"390"
+],
+[
+"TP",
+"500"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rnk-ranger-patrouillenruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/RNK-Ranger-Patrouillenr%C3%BCstung"
+},
+{
+"id": "rnk-soldatenruestung-2",
+"name": "RNK-Soldatenrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"10"
+],
+[
+"Gewicht",
+"26"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rnk-soldatenruestung-2.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/RNK-Soldatenr%C3%BCstung"
+},
+{
+"id": "spaeherruestung",
+"name": "Späherrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"17"
+],
+[
+"Gewicht",
+"20"
+],
+[
+"Wert (Kronkorken)",
+"7200"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Schleichen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_spaeherruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Sp%C3%A4herr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "aufstandsausruestung",
+"name": "Aufstandsausrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"20"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Wert (Kronkorken)",
+"7994"
+],
+[
+"TP",
+"500"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Schusswaffen +5, BEW +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_aufstandsausruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Aufstandsausr%C3%BCstung"
+},
+{
+"id": "tarnanzug-mk-ii",
+"name": "Tarnanzug Mk II",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"14"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"7500"
+],
+[
+"TP",
+"500"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"von Schleichen +15 bis Schleichen +25, WAH +1, BEW +1, Crouch-Speed +20%"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_tarnanzug-mk-ii.webp",
+"t": "Tarnanzug Mk II wurde von Dr. Klein als Psychoanalytischer-Herzschlagdämpfender-Tarnanzug entwickelt. Er ist eine einzigartige mittlere Rüstung aus dem Fallout: New Vegas Add-On Old World Blues.",
+"f": "Der Tarnanzug Mk II besteht aus 3 Einzelteilen, welche in 3 Laboratorien einige Schritte nach dem Betreten der X-13 Anlage zu finden sind. Die X-13 Anlage befindet sich westlich des Beckens.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Tarnanzug_Mk_II"
+},
+{
+"id": "us-army-kampfruestung",
+"name": "US-Army-Kampfrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer · Add-On",
+"w": [
+[
+"SW",
+"18"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"8494"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Schusswaffen +3, Überleben +3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_us-army-kampfruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "van-graff-kampfruestung",
+"name": "Van-Graff-Kampfrüstung",
+"g": "mittelschwer",
+"k": "Mittelschwer",
+"w": [
+[
+"SW",
+"16"
+],
+[
+"Gewicht",
+"25"
+],
+[
+"Wert (Kronkorken)",
+"6500"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Power- Rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_van-graff-kampfruestung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Van-Graff-Kampfr%C3%BCstung"
+},
+{
+"id": "ruestung-des-87-stammes",
+"name": "Rüstung des 87. Stammes",
+"g": "schwer",
+"k": "Schwer · Add-On",
+"w": [
+[
+"SW",
+"22"
+],
+[
+"Gewicht",
+"35"
+],
+[
+"Wert (Kronkorken)",
+"6500"
+],
+[
+"TP",
+"3000"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"AP +10, Kritische Chance +3, CHA +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_ruestung-des-87-stammes.webp",
+"t": "Lonesome Road ist das vierte Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks. Eigentlich sollte es im Juli 2011 erscheinen, [ 2 ] doch die Veröffentlichung wurde auf August verschoben. [ 3 ] Dann wurde bekanntgegeben, dass die Veröffentlichung sich ein zweites Mal verzögert. [ 4 ] Schließlich wurde Lonesome Road am 20. September 2012 für alle Plattformen gleichzeitig released. [ 5 ].",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "t-45d-powerruestung-der-bruderschaft",
+"name": "T-45d-Powerrüstung der Bruderschaft",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"22"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Wert (Kronkorken)",
+"4500"
+],
+[
+"TP",
+"1000"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"3"
+],
+[
+"Effekt",
+"STÄ +2, BEW -2, Strahlungsresistenz +10"
+],
+[
+"Fraktion",
+"Stählerne Bruderschaft"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/T-45d-Powerr%C3%BCstung_der_Bruderschaft"
+},
+{
+"id": "t-51b-powerruestung-der-bruderschaft",
+"name": "T-51b-Powerrüstung der Bruderschaft",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"25"
+],
+[
+"Gewicht",
+"40"
+],
+[
+"Wert (Kronkorken)",
+"5200"
+],
+[
+"TP",
+"2000"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"STÄ +1, Strahlungsresistenz +25"
+],
+[
+"Fraktion",
+"Stählerne Bruderschaft"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/T-51b-Powerr%C3%BCstung_der_Bruderschaft"
+},
+{
+"id": "geckobeschlagene-metallruestung",
+"name": "Geckobeschlagene Metallrüstung",
+"g": "schwer",
+"k": "Schwer · Add-On",
+"w": [
+[
+"SW",
+"17"
+],
+[
+"Gewicht",
+"33"
+],
+[
+"Wert (Kronkorken)",
+"2000"
+],
+[
+"TP",
+"200"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW -1 Feuerresistenz +15 Giftresistenz +15 Strahlungsresistenz +15"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_geckobeschlagene-metallruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Geckobeschlagene_Metallr%C3%BCstung"
+},
+{
+"id": "geckobeschlagene-metallruestung-verstaerkt",
+"name": "Geckobeschlagene Metallrüstung, verstärkt",
+"g": "schwer",
+"k": "Schwer · Add-On",
+"w": [
+[
+"SW",
+"20"
+],
+[
+"Gewicht",
+"35"
+],
+[
+"Wert (Kronkorken)",
+"5750"
+],
+[
+"TP",
+"425"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW -1 Feuerresistenz +15 Giftresistenz +15 Strahlungsresistenz +15"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_geckobeschlagene-metallruestung-verstaerkt.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Geckobeschlagene_Metallr%C3%BCstung%2C_verst%C3%A4rkt"
+},
+{
+"id": "legatenruestung",
+"name": "Legatenrüstung",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"15"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Fraktion",
+"Legion"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/Legatenr%C3%BCstung"
+},
+{
+"id": "merallruestung",
+"name": "Merallrüstung",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"12"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Wert (Kronkorken)",
+"1100"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW -1"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/Metallr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "metallruestung-verstaerkt",
+"name": "Metallrüstung, verstärkt",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"16"
+],
+[
+"Gewicht",
+"30"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"TP",
+"250"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW -1"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/Metallr%C3%BCstung%2C_verst%C3%A4rkt"
+},
+{
+"id": "geborgene-rnk-powerruestung",
+"name": "Geborgene RNK-Powerrüstung",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"20"
+],
+[
+"Gewicht",
+"40"
+],
+[
+"Wert (Kronkorken)",
+"3000"
+],
+[
+"TP",
+"1000"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"BEW -2"
+],
+[
+"Fraktion",
+"RNK"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/Geborgene_RNK-Powerr%C3%BCstung"
+},
+{
+"id": "powerruestung-der-versprengten",
+"name": "Powerrüstung der Versprengten",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"28"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Wert (Kronkorken)",
+"6500"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"4"
+],
+[
+"Effekt",
+"STÄ +1, Strahlungsresistenz +15"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/Powerr%C3%BCstung_der_Versprengten"
+},
+{
+"id": "teslaruestung-der-versprengten",
+"name": "Teslarüstung der Versprengten",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"25"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Wert (Kronkorken)",
+"8200"
+],
+[
+"TP",
+"400"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekt",
+"Energiewaffen +10, Strahlungsresistenz +20"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_teslaruestung-der-versprengten.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Teslar%C3%BCstung_der_Versprengten"
+},
+{
+"id": "versengte-sierra-powerruestung",
+"name": "Versengte Sierra-Powerrüstung",
+"g": "schwer",
+"k": "Schwer · Add-On",
+"w": [
+[
+"SW",
+"24"
+],
+[
+"Gewicht",
+"40"
+],
+[
+"Wert (Kronkorken)",
+"6500"
+],
+[
+"TP",
+"1600"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekt",
+"TP +2, Feuerresistenz +25, STÄ +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_versengte-sierra-powerruestung.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "t-45d-powerruestung",
+"name": "T-45d-Powerrüstung",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"22"
+],
+[
+"Gewicht",
+"45"
+],
+[
+"Wert (Kronkorken)",
+"4500"
+],
+[
+"TP",
+"1000"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"6+"
+],
+[
+"Effekt",
+"STÄ +2, BEW -2, Strahlungsresistenz +10"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/T-45d-Powerr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "t-51b-powerruestung",
+"name": "T-51b Powerrüstung",
+"g": "schwer",
+"k": "Schwer",
+"w": [
+[
+"SW",
+"25"
+],
+[
+"Gewicht",
+"40"
+],
+[
+"Wert (Kronkorken)",
+"5200"
+],
+[
+"TP",
+"2000"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"3"
+],
+[
+"Effekt",
+"STÄ +1, Strahlungsresistenz +25"
+]
+],
+"wiki": "https://fallout.fandom.com/de/wiki/T-51b-Powerr%C3%BCstung_(Fallout__New_Vegas)"
+},
+{
+"id": "autoritaere-brille",
+"name": "Autoritäre Brille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_autoritaere-brille.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Autorit%C3%A4re_Brille"
+},
+{
+"id": "brille",
+"name": "Brille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_brille.webp",
+"f": "Pikzehn, Arcade Gannon, Emily Ortal, Mike Lawson und Doktor Henry tragen diese Brille Olivers Bereich Sunset Sarsaparilla-Hauptquartier HELIOS One Pumpstation West",
+"wiki": "https://fallout.fandom.com/de/wiki/Brille_(Fallout__New_Vegas)"
+},
+{
+"id": "dr-kleins-brille-2",
+"name": "Dr. Kleins Brille",
+"g": "brillen",
+"k": "Brillen · Add-On",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"0.25"
+],
+[
+"Wert (Kronkorken)",
+"1200"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Reparieren +5 INT +1 WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_dr-kleins-brille-2.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "dr-moebius-brille-2",
+"name": "Dr. Möbius' Brille",
+"g": "brillen",
+"k": "Brillen · Add-On",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"0.25"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Sprengstoff +10 INT +2 WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_dr-moebius-brille-2.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "getoente-lesebrille",
+"name": "Getönte Lesebrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"12"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_getoente-lesebrille.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Get%C3%B6nte_Lesebrille_(Fallout__New_Vegas)"
+},
+{
+"id": "gluecksbrille",
+"name": "Glücksbrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"GLÜ +1 WAH +3 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_gluecksbrille.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Gl%C3%BCcksbrille_(Fallout__New_Vegas)"
+},
+{
+"id": "lesebrille",
+"name": "Lesebrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"12"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_lesebrille.webp",
+"t": "Die Lesebrille ist eine Brillenvariante aus Fallout: New Vegas.",
+"wiki": "https://fallout.fandom.com/de/wiki/Lesebrille_(Fallout__New_Vegas)"
+},
+{
+"id": "schildpattbrille",
+"name": "Schildpattbrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schildpattbrille.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Schildpattbrille_(Fallout__New_Vegas)"
+},
+{
+"id": "sonnenbrille",
+"name": "Sonnenbrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sonnenbrille.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Sonnenbrille_(Fallout__New_Vegas)"
+},
+{
+"id": "sonnenbrille-2",
+"name": "Sonnenbrille",
+"g": "brillen",
+"k": "Brillen",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"12"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sonnenbrille-2.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Sonnenbrille_(Fallout__New_Vegas)"
+},
+{
+"id": "barett-der-1-aufklaerung",
+"name": "Barett der 1. Aufklärung",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1, Kritische Chance +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_barett-der-1-aufklaerung.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Barett_der_1._Aufkl%C3%A4rung"
+},
+{
+"id": "schirmmuetze-mit-brille",
+"name": "Schirmmütze mit Brille",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schirmmuetze-mit-brille.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Schirmm%C3%BCtze_mit_Brille"
+},
+{
+"id": "rumserkappe",
+"name": "Rumserkappe",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rumserkappe.webp",
+"f": "Nellis Air Force Base : Einige der Rumser tragen die Kappe",
+"wiki": "https://fallout.fandom.com/de/wiki/Rumserkappe"
+},
+{
+"id": "rumserhelm",
+"name": "Rumserhelm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rumserhelm.webp",
+"f": "Kann zufällig an Rumsern in der Nellis Air Force Base gefunden werden. Kann als Belohnung für die Quest Volare! erhalten werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Rumserhelm"
+},
+{
+"id": "rumserhut",
+"name": "Rumserhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rumserhut.webp",
+"f": "Nellis Air Force Base : verschieden Rumser tragen den Hut. Bekommt man als Belohnung für Volare!",
+"wiki": "https://fallout.fandom.com/de/wiki/Rumserhut"
+},
+{
+"id": "boones-barett",
+"name": "Boones Barett",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0.1"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_boones-barett.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Boones_Barett"
+},
+{
+"id": "bandana",
+"name": "Bandana",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_bandana.webp",
+"f": "Barton Thorn in der Näher der Goodsprings-Quelle trägt eins. Manchmal tragen Mitglieder der Schakale oder der Vipern Bandanas. McMurphy im Großkhan-Versteck in Boulder City trägt eins. Bert Gunnarsson im Aerotech-Bürokomplex trägt eins.",
+"wiki": "https://fallout.fandom.com/de/wiki/Bandana_(Fallout__New_Vegas)"
+},
+{
+"id": "barett",
+"name": "Barett",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0.1"
+],
+[
+"Wert (Kronkorken)",
+"25"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_barett.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Barett"
+},
+{
+"id": "caleb-mccafferys-hut",
+"name": "Caleb McCafferys Hut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"0"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_caleb-mccafferys-hut.webp",
+"f": "Er kann nur von Caleb McCaffery am New Vegas Strip während der Qest Schuldeneintreiber erhalten werden. Entweder, indem Caleb getötet wird, oder er davon überzeugt wird, den Hut freiwillig abzugeben.",
+"wiki": "https://fallout.fandom.com/de/wiki/Caleb_McCafferys_Hut"
+},
+{
+"id": "rindzuechter-cowboyhut",
+"name": "Rindzüchter-Cowboyhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rindzuechter-cowboyhut.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Rindz%C3%BCchter-Cowboyhut"
+},
+{
+"id": "folgt-kreides-kopfschmuck",
+"name": "Folgt-Kreides Kopfschmuck",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Nahkampfwaffen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_folgt-kreides-kopfschmuck.webp",
+"f": "Am Ende des Add-Ons Honest Hearts kann der Kopfschmuck in der Kiste gefunden werden, die vor dem Ausgang aus dem Zion-Tal erscheint.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Folgt-Kreides_Kopfschmuck"
+},
+{
+"id": "bauhelm",
+"name": "Bauhelm",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"2 (+4) (+3) (+3)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_bauhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Bauhelm"
+},
+{
+"id": "spielerhut",
+"name": "Spielerhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_spielerhut.webp",
+"f": "Einige der Spieler am New Vegas Strip und in Freeside tragen diesen Hut. Vulpes Inculta (oder Alerio) tragen den Hut, wenn er den Kurier am Strip trifft. Man bekommt ihn als Belohnung im Atomic Wrangler, nachdem man dort 2500 Chips gewonnen hat. Carlitos Wayne trägt diesen Hut in der Vault 21.",
+"wiki": "https://fallout.fandom.com/de/wiki/Spielerhut"
+},
+{
+"id": "daniels-hut",
+"name": "Daniels Hut",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"350"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"WAH +1, Sprache +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_daniels-hut.webp",
+"t": "Daniels Outfit ist ein einzigartiges Set von Kleidung aus dem Fallout: New Vegas Add-On Honest Hearts.",
+"f": "Das Outfit wird von Daniel, der sich normalerweise im Lager des Tränenvolkes aufhält, getragen. Es kann in der Truhe vor dem Ausgang aus dem Zion-Tal, welche erscheint, wenn man das Add-On Honest Hearts abgeschlossen hat, gefunden werden.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Daniels_Outfit"
+},
+{
+"id": "desperado-cowboyhut",
+"name": "Desperado-Cowboyhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_desperado-cowboyhut.webp",
+"f": "Auf einem Tisch in dem geheimen Raum im Mick & Ralph's (muss gestohlen werden). Meyers trägt einen. Er wird manchmal von Blake verkauft. Einer der Pulverbanditen die während Schiesserei in der Geisterstadt angreifen hat einen auf. Ein toter Söldner der nördlich der Verlassenen Hütte liegt, hat einen auf. Einer der Pulverbanditen die auf der Whittaker-Farm leben hat einen auf.",
+"wiki": "https://fallout.fandom.com/de/wiki/Desperado-Cowboyhut"
+},
+{
+"id": "partyhut-zerstoert",
+"name": "Partyhut zerstört",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"5"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_partyhut-zerstoert.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Partyhut_zerst%C3%B6rt"
+},
+{
+"id": "offiziersmuetze-der-enklave",
+"name": "Offiziersmütze der Enklave",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Energiewaffen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_offiziersmuetze-der-enklave.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Offiziersm%C3%BCtze_der_Enklave_(Fallout__New_Vegas)"
+},
+{
+"id": "spieler-pillboxhut-02",
+"name": "Spieler-Pillboxhut 02",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_spieler-pillboxhut-02.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Spieler-Pillboxhut_02"
+},
+{
+"id": "fedora",
+"name": "Fedora",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_fedora.webp",
+"f": "Detective Jay Barnes trägt diesen Hut im Ultra-Luxe. Er befindet sich nicht dort, wenn das Wildes Ödland Extra aktiv ist.",
+"wiki": "https://fallout.fandom.com/de/wiki/Fedora_(nicht_spielbar)"
+},
+{
+"id": "kopftuch",
+"name": "Kopftuch",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"0"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"f": "Mrs. Weathers und Kenny Weathers tragen eins. Manchmal tragen Händler rund um den 188-Handelsposten welche. Manchmal tragen Reisende am New Vegas Strip eins.",
+"wiki": "https://fallout.fandom.com/de/wiki/Kopftuch_(Fallout__New_Vegas)"
+},
+{
+"id": "jessup-s-bandana",
+"name": "Jessup's Bandana",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_jessup-s-bandana.webp",
+"f": "Das Bandana wird von Jessup getragen, der sich im Großkhan-Versteck in Boulder City aufhält. Es kann entweder gestohlen oder seiner Leiche entnommen werden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Jessups_Bandana"
+},
+{
+"id": "alter-cowboyhut",
+"name": "Alter Cowboyhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_alter-cowboyhut.webp",
+"f": "Bei Mick & Ralph's gibt es manchmal welche zu kaufen. Im Zellenblock B der RNK-Justizvollzugsanstalt liegt einer (muss gestohlen werden). Er wird manchmal von Blake verkauft. Ein RNK Soldat auf dem Strip hat manchmal einen auf.",
+"wiki": "https://fallout.fandom.com/de/wiki/Alter_Cowboyhut"
+},
+{
+"id": "park-ranger-hut",
+"name": "Park-Ranger-Hut",
+"g": "huete",
+"k": "Hüte · Add-On",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"4"
+],
+[
+"Effekte",
+"WAH +1, Überleben +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_park-ranger-hut.webp",
+"f": "Normalerweise im Inneren von Gebäuden überall im Zion-Tal.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Park-Ranger-Hut"
+},
+{
+"id": "partyhut",
+"name": "Partyhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"5"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_partyhut.webp",
+"t": "Der Partyhut ist eine Kopfbekleidung, die von Menschen verwendet wird, um soziale Gemeinschaften zu feiern. Es handelt sich um einen roten Papierhut mit blauen Luftschlangen am Ende und gelben Punkten. Es gibt eine Version für Kinder, die \"Kinder-Partyhut\" heißt.",
+"wiki": "https://fallout.fandom.com/de/wiki/Partyhut"
+},
+{
+"id": "polizeimuetze",
+"name": "Polizeimütze",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1+"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_polizeimuetze.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Polizeim%C3%BCtze_(Fallout__New_Vegas)"
+},
+{
+"id": "vorkriegs-baseballmuetze",
+"name": "Vorkriegs-Baseballmütze",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vorkriegs-baseballmuetze.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vorkriegs-Baseballm%C3%BCtze_(Fallout__New_Vegas)"
+},
+{
+"id": "vorkriegs-muetze",
+"name": "Vorkriegs-Mütze",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vorkriegs-muetze.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vorkriegs-M%C3%BCtze_(Fallout__New_Vegas)"
+},
+{
+"id": "vorkriegs-hut",
+"name": "Vorkriegs-Hut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vorkriegs-hut.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vorkriegs-Hut_(Fallout__New_Vegas)"
+},
+{
+"id": "brauner-rangerhut",
+"name": "Brauner Rangerhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_brauner-rangerhut.webp",
+"f": "Jackson im Mojave Outpost trägt einen. Der unbenannte Ranger, der dem Spieler den RNK-Notfallsender übergibt, trägt auch einen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Brauner_Rangerhut"
+},
+{
+"id": "grauer-rangerhut",
+"name": "Grauer Rangerhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_grauer-rangerhut.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Grauer_Rangerhut"
+},
+{
+"id": "rangerhut",
+"name": "Rangerhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"0"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rangerhut.webp",
+"f": "Jackson im Mojave Outpost trägt einen. Der unbenannte Ranger, der dem Spieler den RNK-Notfallsender übergibt, trägt auch einen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Rangerhut"
+},
+{
+"id": "hellbrauner-rangerhut",
+"name": "Hellbrauner Rangerhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_hellbrauner-rangerhut.webp",
+"f": "Hin und wieder findet er sich an Leichen von RNK-Rangern.",
+"wiki": "https://fallout.fandom.com/de/wiki/Hellbrauner_Rangerhut"
+},
+{
+"id": "stroh-cowboyhut",
+"name": "Stroh-Cowboyhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_stroh-cowboyhut.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Stroh-Cowboyhut"
+},
+{
+"id": "rohleder-cowboyhut",
+"name": "Rohleder-Cowboyhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rohleder-cowboyhut.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Rohleder-Cowboyhut"
+},
+{
+"id": "wanderhaendlerhut",
+"name": "Wanderhändlerhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"Feilschen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_wanderhaendlerhut.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Wanderh%C3%A4ndlerhut_(Fallout__New_Vegas)"
+},
+{
+"id": "sheriffshut",
+"name": "Sheriffshut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"35"
+],
+[
+"TP",
+"40"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sheriffshut.webp",
+"f": "Der Einsame Fremde, östlich der Eldorado-Tankstelle trägt ihn. In Sheriffsbüro von Primm befindet sich ein Hut. Dusty McBride ind Novac trägt diesen Hut.",
+"wiki": "https://fallout.fandom.com/de/wiki/Sheriffshut_(Fallout__New_Vegas)"
+},
+{
+"id": "sturmjaegerhut",
+"name": "Sturmjägerhut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sturmjaegerhut.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Sturmj%C3%A4gerhut_(Fallout__New_Vegas)"
+},
+{
+"id": "spieler-pillboxhut-01",
+"name": "Spieler-Pillboxhut 01",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_spieler-pillboxhut-01.webp",
+"f": "Er wird oft von Spielern am New Vegas Strip getragen. Wird von den beiden Ex-Prostituierten getragen, die Joana bei der Flucht begleiten.",
+"wiki": "https://fallout.fandom.com/de/wiki/Spieler-Pillboxhut_01"
+},
+{
+"id": "spielerhut-2",
+"name": "Spielerhut 2",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_spielerhut-2.webp",
+"f": "Der Hut kann nur mit dem Wildes Ödland Merkmal erhalten werden. Er befindet sich in einem Kühlschrank zwischen Goodsprings und Jean-Fallschirmspringen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Spielerhut_2"
+},
+{
+"id": "zylinder",
+"name": "Zylinder",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_zylinder.webp",
+"f": "Mortimer im Ultra-Luxe trägt den Hut.",
+"wiki": "https://fallout.fandom.com/de/wiki/Zylinder"
+},
+{
+"id": "vances-glueckshut",
+"name": "Vances Glückshut",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vances-glueckshut.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Vances_Gl%C3%BCckshut"
+},
+{
+"id": "vikkis-haube",
+"name": "Vikkis Haube",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vikkis-haube.webp",
+"f": "Die Haube wird von Pauline Wins im Wins Versteck getragen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Vikkis_Haube"
+},
+{
+"id": "fedora-2",
+"name": "Fedora",
+"g": "huete",
+"k": "Hüte",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_fedora-2.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Fedora"
+},
+{
+"id": "aufstandsausruestung-verbesserter-helm",
+"name": "Aufstandsausrüstung - verbesserter Helm",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"TP",
+"85"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Schleichsicht, WAH +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_aufstandsausruestung-verbesserter-helm.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "zenturiohelm",
+"name": "Zenturiohelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"3+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_zenturiohelm.webp",
+"f": "Caesars Legions-Unterschlupf Cottonwood Cove - Aurelius von Phönix trägt diesen Helm. Hin und wieder tragen die Legionsattentäter diesen Helm.",
+"wiki": "https://fallout.fandom.com/de/wiki/Zenturiohelm"
+},
+{
+"id": "kampfhelm",
+"name": "Kampfhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kampfhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Kampfhelm_(Fallout__New_Vegas)"
+},
+{
+"id": "kampfhelm-verstaerkt",
+"name": "Kampfhelm, verstärkt",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kampfhelm-verstaerkt.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Kampfhelm%2C_verst%C3%A4rkt"
+},
+{
+"id": "kampfhelm-verstaerkt-mark-2",
+"name": "Kampfhelm, verstärkt (Mark 2)",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"2.5"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kampfhelm-verstaerkt-mark-2.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Kampfhelm%2C_verst%C3%A4rkt_(Mark_2)"
+},
+{
+"id": "wuestenranger-kampfhelm",
+"name": "Wüstenranger-Kampfhelm",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"2500"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_wuestenranger-kampfhelm.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/W%C3%BCstenranger-Kampfr%C3%BCstung"
+},
+{
+"id": "aufstandsausruestung-elitehelm",
+"name": "Aufstandsausrüstung - Elitehelm",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"1500"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Schleichsicht, Sprache +5, WAH +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_aufstandsausruestung-elitehelm.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "unhold-kampfhelm",
+"name": "Unhold-Kampfhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_unhold-kampfhelm.webp",
+"f": "Dieser Helm wird von verschiedenen Unholden im Mojave-Ödland getragen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Unhold-Kampfhelm"
+},
+{
+"id": "unholdhelm",
+"name": "Unholdhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_unholdhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Unholdhelm"
+},
+{
+"id": "unhold-kriegerhelm",
+"name": "Unhold-Kriegerhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_unhold-kriegerhelm.webp",
+"f": "Dieser Helm wird von verschiedenen Unholden im Mojave-Ödland getragen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Unhold-Kriegerhelm"
+},
+{
+"id": "feuerwehrhelm",
+"name": "Feuerwehrhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"3+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_feuerwehrhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Feuerwehrhelm"
+},
+{
+"id": "teslahelm-der-familie-gannon",
+"name": "Teslahelm der Familie Gannon",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"120"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"CHA -1, Strahlungsresistenz +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_teslahelm-der-familie-gannon.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Teslar%C3%BCstung_der_Familie_Gannon"
+},
+{
+"id": "brillenhelm",
+"name": "Brillenhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_brillenhelm.webp",
+"f": "RNK-Soldaten und Pulverbanditen tragen den Helm manchmal. In Primm im RNK-Zelt. Manchmal verkauft Chet im Goodsprings-Gemischtwarenladen den Helm. Im Nipton Hotel an den RNK-Soldaten Leichen. Manche der Gezeichneten tragen den Helm.",
+"wiki": "https://fallout.fandom.com/de/wiki/Brillenhelm"
+},
+{
+"id": "grosskhan-stachelhelm",
+"name": "Großkhan-Stachelhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"3+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_grosskhan-stachelhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Gro%C3%9Fkhan-Stachelhelm"
+},
+{
+"id": "abc-schwarzlichtkutte",
+"name": "ABC-Schwarzlichtkutte",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Nachtsicht"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_abc-schwarzlichtkutte.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "kinderpolizeihut",
+"name": "Kinderpolizeihut",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kinderpolizeihut.webp"
+},
+{
+"id": "legatenhelm",
+"name": "Legatenhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_legatenhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Legatenr%C3%BCstung"
+},
+{
+"id": "feldjaeger-soldatenhelm",
+"name": "Feldjäger-Soldatenhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_feldjaeger-soldatenhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Feldj%C3%A4ger-Soldatenhelm"
+},
+{
+"id": "augenhelm-der-gezeichneten-bestie",
+"name": "Augenhelm der gezeichneten Bestie",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Nahkampfwaffen +3, TP +10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_augenhelm-der-gezeichneten-bestie.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "gesichtshelm-der-gezeichneten-bestie",
+"name": "Gesichtshelm der gezeichneten Bestie",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Nahkampfwaffen +3, Kritische Chance +2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_gesichtshelm-der-gezeichneten-bestie.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "helm-der-gezeichneten-bestie",
+"name": "Helm der gezeichneten Bestie",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Energiewaffen +2, Energieresistenz +10"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_helm-der-gezeichneten-bestie.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "stammeshelm-der-gezeichneten-bestie",
+"name": "Stammeshelm der gezeichneten Bestie",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Nahkampfwaffen +3, Unbewaffnet +3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_stammeshelm-der-gezeichneten-bestie.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "metallhelm",
+"name": "Metallhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_metallhelm.webp",
+"f": "Die Waffenschieber verkaufen ihn manchmal In Miguels Pfandhaus liegt einer in der Auslage. Überfallene Farm - unter Umständen trägt einer der angreifenden Vipern diesen Helm nebst Metallrüstung. Blake von der Karminrote Karawane verkauft ihn manchmal.",
+"wiki": "https://fallout.fandom.com/de/wiki/Metallhelm_(Fallout__New_Vegas)"
+},
+{
+"id": "metallhelm-verstaerkt",
+"name": "Metallhelm, verstärkt",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"280"
+],
+[
+"TP",
+"150"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_metallhelm-verstaerkt.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Metallhelm%2C_verst%C3%A4rkt"
+},
+{
+"id": "motor-runners-helm",
+"name": "Motor-Runners Helm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Nahkampfwaffen +5, WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_motor-runners-helm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Motor-Runners_Helm"
+},
+{
+"id": "motorradhelm",
+"name": "Motorradhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"6"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_motorradhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Motorradhelm_(Fallout__New_Vegas)"
+},
+{
+"id": "papa-khans-helm",
+"name": "Papa Khans Helm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"7"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_papa-khans-helm.webp",
+"t": "Papa Khans Helm ist eine Kopfbedeckung in Fallout: New Vegas. Er wurde aus dem fertigen Spiel entfernt.",
+"f": "Der Helm wurde aus dem fertigen Spiel entfernt und kann nur mittels Konsolenkommandos erhalten werden.mmands.",
+"wiki": "https://fallout.fandom.com/de/wiki/Papa_Khans_Helm"
+},
+{
+"id": "primusdecanushelm",
+"name": "Primusdecanushelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"110"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_primusdecanushelm.webp",
+"f": "Einige Legionäre südlich der Techatticup-Mine tragen den Helm. Decanus Severus und Totes Meer tragen den Helm. Hin und wieder tragen die Legionsattentäter den Helm.",
+"wiki": "https://fallout.fandom.com/de/wiki/Primusdecanushelm"
+},
+{
+"id": "primushelm",
+"name": "Primushelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"80"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+]
+},
+{
+"id": "raider-lichtbogenhelm",
+"name": "Raider-Lichtbogenhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_raider-lichtbogenhelm.webp",
+"f": "Die Unholde tragen alle Varianten der Helme Alle vier Helme werden von Quartiermeister Bardon verkauft. Cook-Cook trägt einen Lichtbogenhelm",
+"wiki": "https://fallout.fandom.com/de/wiki/Raider-Helm_(Fallout__New_Vegas)"
+},
+{
+"id": "raider-blastmasterhelm",
+"name": "Raider-Blastmasterhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"Schusswaffen +5, Sprengstoff +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_raider-blastmasterhelm.webp",
+"f": "Die Unholde tragen alle Varianten der Helme Alle vier Helme werden von Quartiermeister Bardon verkauft. Cook-Cook trägt einen Lichtbogenhelm",
+"wiki": "https://fallout.fandom.com/de/wiki/Raider-Helm_(Fallout__New_Vegas)"
+},
+{
+"id": "raider-psycho-tic-helm",
+"name": "Raider-Psycho-Tic-Helm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_raider-psycho-tic-helm.webp",
+"f": "Die Unholde tragen alle Varianten der Helme Alle vier Helme werden von Quartiermeister Bardon verkauft. Cook-Cook trägt einen Lichtbogenhelm",
+"wiki": "https://fallout.fandom.com/de/wiki/Raider-Helm_(Fallout__New_Vegas)"
+},
+{
+"id": "raider-oedhundhelm",
+"name": "Raider-Ödhundhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_raider-oedhundhelm.webp",
+"f": "Die Unholde tragen alle Varianten der Helme Alle vier Helme werden von Quartiermeister Bardon verkauft. Cook-Cook trägt einen Lichtbogenhelm",
+"wiki": "https://fallout.fandom.com/de/wiki/Raider-Helm_(Fallout__New_Vegas)"
+},
+{
+"id": "aufstandsausruestung-helm",
+"name": "Aufstandsausrüstung - Helm",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"6"
+],
+[
+"Wert (Kronkorken)",
+"800"
+],
+[
+"TP",
+"75"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"Schleichsicht, WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_aufstandsausruestung-helm.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "ranger-helm",
+"name": "Ranger-Helm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"1000"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_ranger-helm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/RNK-Ranger-Kampfr%C3%BCstung"
+},
+{
+"id": "spaeherruestungshelm",
+"name": "Späherrüstungshelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"40"
+],
+[
+"TP",
+"40"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+]
+},
+{
+"id": "rekrutendekanushelm",
+"name": "Rekrutendekanushelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"90"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rekrutendekanushelm.webp",
+"f": "Alexus trägt einen. Überfalllager der Legion",
+"wiki": "https://fallout.fandom.com/de/wiki/Rekrutendecanushelm"
+},
+{
+"id": "rekrutenhelm",
+"name": "Rekrutenhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"70"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_rekrutenhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Rekrutenhelm"
+},
+{
+"id": "powerhelm-der-versprengten",
+"name": "Powerhelm der Versprengten",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"8"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"2800"
+],
+[
+"TP",
+"75"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"3"
+],
+[
+"Effekte",
+"CHA -1, Strahlungsresistenz +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_powerhelm-der-versprengten.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Powerr%C3%BCstung_der_Versprengten"
+},
+{
+"id": "teslahelm-der-versprengten",
+"name": "Teslahelm der Versprengten",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"2800"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"CHA -1, Strahlungsresistenz +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_teslahelm-der-versprengten.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Teslar%C3%BCstung_der_Versprengten"
+},
+{
+"id": "salz-in-der-wundes-helm",
+"name": "Salz-in-der-Wundes Helm",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"300"
+],
+[
+"TP",
+"120"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Kritische Chance +2, Schleichen +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_salz-in-der-wundes-helm.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Salz-in-der-Wundes_Helm"
+},
+{
+"id": "geborgener-powerhelm",
+"name": "Geborgener Powerhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"1200"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_geborgener-powerhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Geborgene_RNK-Powerr%C3%BCstung"
+},
+{
+"id": "sierra-madre-helm",
+"name": "Sierra Madre-Helm",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"500"
+],
+[
+"TP",
+"45"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sierra-madre-helm.webp",
+"t": "Dead Money ist das erste Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Dead_Money"
+},
+{
+"id": "sierra-madre-helm-verstaerkt",
+"name": "Sierra Madre-Helm, verstärkt",
+"g": "helme",
+"k": "Helme · Add-On",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"850"
+],
+[
+"TP",
+"45"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sierra-madre-helm-verstaerkt.webp",
+"t": "Dead Money ist das erste Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks.",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Dead_Money"
+},
+{
+"id": "sklaventuch",
+"name": "Sklaventuch",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"8"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"WAH +1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_sklaventuch.webp",
+"f": "Söldner und Karawanenwachen tragen es oft. Ein Sklave im Cottonwood Cove HQ trägt es. Die meisten Sklaven im Fort tragen es. Einige der Pulverbanditen in der Vault 19 tragen eins.",
+"wiki": "https://fallout.fandom.com/de/wiki/Sklaventuch"
+},
+{
+"id": "raumanzugshelm",
+"name": "Raumanzugshelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"200"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"6"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_raumanzugshelm.webp",
+"f": "Dieser Anzug, nebst Helm kann im REPCONN-Testgelände während der Quest Flieger, grüß mir die Sonne gefunden werden. Er befindet sich im Keller der Anlage. Der Anzug und der dazugehörige Raumanzugshelm befinden sich in einem Regal links neben der Tür.",
+"wiki": "https://fallout.fandom.com/de/wiki/Weltraumanzug_(Fallout__New_Vegas)"
+},
+{
+"id": "t-45d-powerhelm",
+"name": "T-45d-Powerhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"1300"
+],
+[
+"TP",
+"75"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"Strahlungsresistenz +3"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_t-45d-powerhelm.webp",
+"t": "Der T-45d-Powerhelm ist eine Kopfbedeckung in Fallout: New Vegas. Er gehört zur T-45d-Powerrüstung.",
+"wiki": "https://fallout.fandom.com/de/wiki/T-45d-Powerhelm_(Fallout__New_Vegas)"
+},
+{
+"id": "t-51b-powerhelm",
+"name": "T-51b-Powerhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"6"
+],
+[
+"Gewicht",
+"4"
+],
+[
+"Wert (Kronkorken)",
+"2000"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"3+"
+],
+[
+"Effekte",
+"CHA +1, Strahlungsresistenz +8"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_t-51b-powerhelm.webp",
+"t": "Der T-51b-Powerhelm ist eine Kopfbedeckung in Fallout: New Vegas und Bestandteil der T-51b Powerrüstung und der T-51b-Powerrüstung der Bruderschaft.",
+"f": "Hidden Valley Bunker - kann bei Ritter Torres gekauft werden. Todeskrallen-Vorgebirge - bei einem toten Prospektor Bruderschafts-Unterschlupf - nach dem Patch 1.2.0.31x",
+"wiki": "https://fallout.fandom.com/de/wiki/T-51b-Powerhelm_(Fallout__New_Vegas)"
+},
+{
+"id": "soldatenhelm",
+"name": "Soldatenhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_soldatenhelm.webp",
+"f": "Die meisten der einfachen RNK-Soldaten tragen diesen Helm. Einige der abtrünnigen Pulverbanditen in Primm targen ihn auch.",
+"wiki": "https://fallout.fandom.com/de/wiki/Soldatenhelm"
+},
+{
+"id": "vault-34-sicherheitshelm",
+"name": "Vault-34-Sicherheitshelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"30"
+],
+[
+"TP",
+"25"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"3+"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vault-34-sicherheitshelm.webp"
+},
+{
+"id": "veteranendecanushelm",
+"name": "Veteranendecanushelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_veteranendecanushelm.webp",
+"f": "Zwei Stück befinden sich im Fort Im Überfalllager der Legion",
+"wiki": "https://fallout.fandom.com/de/wiki/Veteranendecanushelm"
+},
+{
+"id": "veteranenhelm",
+"name": "Veteranenhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"100"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_veteranenhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Veteranenhelm"
+},
+{
+"id": "vexillariushelm",
+"name": "Vexillariushelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"TP",
+"30"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_vexillariushelm.webp",
+"f": "Vulpes Inculta trägt einen. Manche des Legionsattentäter tragen den Helm. Caesars Legions-Unterschlupf",
+"wiki": "https://fallout.fandom.com/de/wiki/Vexillariushelm"
+},
+{
+"id": "schweisserhelm",
+"name": "Schweißerhelm",
+"g": "helme",
+"k": "Helme",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"3"
+],
+[
+"Wert (Kronkorken)",
+"20"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Power- rüstung",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"4"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_schweisserhelm.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Schwei%C3%9Ferhelm"
+},
+{
+"id": "atomarvalenz-triradius-oszillator",
+"name": "Atomarvalenz-Triradius-Oszillator",
+"g": "sonstiges",
+"k": "Sonstiges · Add-On",
+"w": [
+[
+"SW",
+"4"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"5000"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"3"
+],
+[
+"Effekte",
+"AUS +1, Gesundheitsregeneration"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_atomarvalenz-triradius-oszillator.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Atomarvalenz-Triradius-Oszillator"
+},
+{
+"id": "motorradbrille",
+"name": "Motorradbrille",
+"g": "sonstiges",
+"k": "Sonstiges",
+"w": [
+[
+"SW",
+"N/A"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"3"
+],
+[
+"TP",
+"10"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_motorradbrille.webp",
+"f": "Wird von Vipern getragen. Manchmal trägt einer der toten Prospektoren im Rathaus von Nipton eine. Manchmal tragen die Freeside Schläger eine. Wird manchmal in Miguels Pfandhaus verkauft.",
+"wiki": "https://fallout.fandom.com/de/wiki/Motorradbrille_(Fallout__New_Vegas)"
+},
+{
+"id": "atemmaske",
+"name": "Atemmaske",
+"g": "sonstiges",
+"k": "Sonstiges · Add-On",
+"w": [
+[
+"SW",
+"2"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"Strahlungsresistenz +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_atemmaske.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Atemmaske"
+},
+{
+"id": "zerstoertes-halsband",
+"name": "Zerstörtes Halsband",
+"g": "sonstiges",
+"k": "Sonstiges",
+"w": [
+[
+"SW",
+"N/A"
+],
+[
+"Gewicht",
+"5"
+],
+[
+"Wert (Kronkorken)",
+"1"
+],
+[
+"TP",
+"1"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"2"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_zerstoertes-halsband.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Zerst%C3%B6rtes_Halsband"
+},
+{
+"id": "kundschafterkapuze",
+"name": "Kundschafterkapuze",
+"g": "sonstiges",
+"k": "Sonstiges",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"15"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_kundschafterkapuze.webp",
+"f": "Eine der Kapuzen kann im Inneren der Techatticup-Mine, hinter einem verschlossen Gatter, gefunden werden. Wird hin und wieder von Legionskundschaftern, besonders um Cottonwood Cove herum, getragen.",
+"wiki": "https://fallout.fandom.com/de/wiki/Kundschafterkapuze"
+},
+{
+"id": "hockeymaske",
+"name": "Hockeymaske",
+"g": "sonstiges",
+"k": "Sonstiges",
+"w": [
+[
+"SW",
+"1"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"Unbewaffnet +5"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_hockeymaske.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Hockeymaske_(Fallout__New_Vegas)"
+},
+{
+"id": "lobotomisierten-brille",
+"name": "Lobotomisierten-Brille",
+"g": "sonstiges",
+"k": "Sonstiges · Add-On",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"125"
+],
+[
+"TP",
+"75"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"INT -2 WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_lobotomisierten-brille.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "lobotomisierten-maske",
+"name": "Lobotomisierten-Maske",
+"g": "sonstiges",
+"k": "Sonstiges · Add-On",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"150"
+],
+[
+"TP",
+"85"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_lobotomisierten-maske.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "lobotomisierten-maske-und-brille",
+"name": "Lobotomisierten-Maske und Brille",
+"g": "sonstiges",
+"k": "Sonstiges · Add-On",
+"w": [
+[
+"SW",
+"5"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"INT -2 WAH +2 (mit Brillenschlange)"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_lobotomisierten-maske-und-brille.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Old_World_Blues_(Add-On)"
+},
+{
+"id": "pimp-boy-3-milliarden",
+"name": "Pimp-Boy 3 Milliarden",
+"g": "sonstiges",
+"k": "Sonstiges",
+"w": [
+[
+"SW",
+"0"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"0"
+],
+[
+"TP",
+"1"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_pimp-boy-3-milliarden.webp",
+"t": "Der Pimp-Boy 3 Milliarden ist ein Kleidungsstück aus Fallout: New Vegas.",
+"f": "In Mick & Ralph's. Zuerst muss man mit Mick darüber reden, wie das Geschäft so läuft. Danach muss man die Quest Schweigen ist Gold absolvieren. Hat man das geschafft, muss man mit Big Sal darüber reden, dass die Omertas wieder bei Mick & Ralph's kaufen sollten. Dazu braucht man aber mindestens Sprache 50. Zu guter Letzt muss man zurück zu Mick gehen und ihm sagen, dass die Omertas wieder kaufen. Danach erhält man den Pimp-Boy 3 Milliarden.",
+"wiki": "https://fallout.fandom.com/de/wiki/Pimp-Boy_3_Milliarden"
+},
+{
+"id": "atemgeraet",
+"name": "Atemgerät",
+"g": "sonstiges",
+"k": "Sonstiges",
+"w": [
+[
+"SW",
+"3 SR"
+],
+[
+"Gewicht",
+"0"
+],
+[
+"Wert (Kronkorken)",
+"50"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Ja"
+],
+[
+"Anzahl im Spiel",
+"1"
+],
+[
+"Effekte",
+"Unterwasseratmung"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_atemgeraet.webp",
+"wiki": "https://fallout.fandom.com/de/wiki/Atemger%C3%A4t"
+},
+{
+"id": "ulysses-maske",
+"name": "Ulysses' Maske",
+"g": "sonstiges",
+"k": "Sonstiges · Add-On",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"2"
+],
+[
+"Wert (Kronkorken)",
+"250"
+],
+[
+"TP",
+"100"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"1+"
+],
+[
+"Effekte",
+"Strahlungsresistenz +50"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_ulysses-maske.webp",
+"t": "Lonesome Road ist das vierte Add-On für Fallout: New Vegas, entwickelt von Obsidian Entertainment, veröffentlicht von Bethesda Softworks. Eigentlich sollte es im Juli 2011 erscheinen, [ 2 ] doch die Veröffentlichung wurde auf August verschoben. [ 3 ] Dann wurde bekanntgegeben, dass die Veröffentlichung sich ein zweites Mal verzögert. [ 4 ] Schließlich wurde Lonesome Road am 20. September 2012 für alle Plattformen gleichzeitig released. [ 5 ].",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Lonesome_Road_(Add-On)"
+},
+{
+"id": "valenzradii-akzentuator",
+"name": "Valenzradii-Akzentuator",
+"g": "sonstiges",
+"k": "Sonstiges · Add-On",
+"w": [
+[
+"SW",
+"3"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"3500"
+],
+[
+"TP",
+"50"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"AUS +1, Gesundheitsregeneration"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_valenzradii-akzentuator.webp",
+"dlc": 1,
+"wiki": "https://fallout.fandom.com/de/wiki/Valenzradii-Akzentuator"
+},
+{
+"id": "maske-der-feinschmecker-gesellschaft",
+"name": "Maske der Feinschmecker-Gesellschaft",
+"g": "sonstiges",
+"k": "Sonstiges",
+"w": [
+[
+"SW",
+"N/A"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+],
+[
+"Effekte",
+"Feinschmecker *"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_maske-der-feinschmecker-gesellschaft.webp"
+},
+{
+"id": "weisse-maske",
+"name": "Weiße Maske",
+"g": "sonstiges",
+"k": "Sonstiges",
+"w": [
+[
+"SW",
+"N/A"
+],
+[
+"Gewicht",
+"1"
+],
+[
+"Wert (Kronkorken)",
+"10"
+],
+[
+"TP",
+"15"
+],
+[
+"Quest",
+"Nein"
+],
+[
+"Anzahl im Spiel",
+"Nein"
+]
+],
+"b": "/inhalt/falloutnv/kodex/bilder/r_weisse-maske.webp"
+}
+]
+}

@@ -1,5 +1,12 @@
 # Änderungen
 
+## 1.22.0 – 03.12.2026
+- Neues Spiel: Fallout: New Vegas (PS3, Xbox 360, PC) – Infoseite im Pip-Boy-Bernstein-Design.
+- Platin-Leitfaden auf Deutsch (trophies.de; Namen und Stufen laut deutschem Fallout-Wiki): Enden-Roadmap mit Speicherständen, alle 51 Hauptspiel- plus 25 DLC-Trophäen (Dead Money, Honest Hearts, Old World Blues, Lonesome Road, Gun Runners’ Arsenal) mit Voraussetzungen und Tipps.
+- Platin-Checkliste: 8 Gefährten, 7 Schneekugeln, 50 Sternkronkorken-Fundorte, Enden, Tops-Stars-Künstler, Mod-Händler, 21 Zähler und DLC-Zähler.
+- Interaktive Karte des Mojave-Ödlands mit 541 Markern (wand.com, deutsch) in 24 Kategorien – vorerst mit Übersichtsbild, hochauflösende Kacheln folgen.
+- Kodex „Waffen & Rüstungen“ aus dem deutschen Fallout-Wiki: 247 Waffen und 311 Rüstungen/Kleidungsstücke mit Bild und Werten.
+
 ## 1.21.0 – 03.12.2026
 - Neues Spiel: Dragon Age: Inquisition (PS4, PS3, Xbox, PC) – Infoseite im Inquisitions-Design (Dunkelgrün/Gold, Riss-Grün).
 - Platin-Leitfaden auf Deutsch nach trophies.de: Roadmap (Platin in einem Durchgang auf Alptraum), alle 51 Hauptspiel-Trophäen plus 19 DLC-Trophäen (Hakkons Fänge, Der Abstieg, Eindringling inkl. aller Prüfungen) mit Voraussetzungen und Tipps.

@@ -1,0 +1,14 @@
+{
+"kategorien": [
+{
+"id": "waffen",
+"titel": "Waffen",
+"anzahl": 247
+},
+{
+"id": "ruestung",
+"titel": "Rüstung & Kleidung",
+"anzahl": 311
+}
+]
+}
