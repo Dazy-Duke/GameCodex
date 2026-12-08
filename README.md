@@ -27,6 +27,7 @@ Der Hub hat ein modernes Design, jedes Spielmodul sein eigenes Theme. Der Fortsc
 | **Fallout: New Vegas** | Infoseite (PS3, Xbox 360, PC) · Platin-Leitfaden (51 + 25 DLC-Trophäen) · Platin-Checkliste · Interaktive Karte (541 Marker) · Kodex (247 Waffen, 311 Rüstungen) |
 | **Dead Space** | Infoseite (PS3, Xbox 360, PC) · Platin-Leitfaden (49 Trophäen) · Platin-Checkliste (36 Energieknoten, 15 Schemata, Zähler) |
 | **Dead Space 2** | Infoseite (PS3, Xbox 360, PC) · Platin-Leitfaden (51 + 8 DLC-Trophäen) · Platin-Checkliste (53 Energieknoten, 25 Schaltpläne, Halbleiter, Zähler) |
+| **Risen** | Infoseite (PS4, Xbox One, Xbox 360) · Platin-Leitfaden (51 Trophäen) · Interaktive Karte (196 Marker + 9 Detailkarten) · Platin-Checkliste |
 
 ## Installation (einmalig vom isos-Share)
 1. Ordner `GameCodex` aus der Release-ZIP nach `\\TOWER\isos\GameCodex` kopieren.

@@ -1,0 +1,2609 @@
+{
+"quelle": "Grundkarte: Steam-Guide „Risen Collector Map“ · Orte 1–80: mikesrpgcenter.com (übersetzt) · Pflanzen, Tafeln, Bücher, Schätze: risen.fandom.com (CC BY-SA)",
+"kategorien": [
+{
+"id": "orte",
+"name": "Orte 1–80 (mikesrpgcenter)",
+"kurz": "#",
+"farbe": "#ff3b2f",
+"orte": [
+{
+"id": "mk_01",
+"name": "1) Startpunkt",
+"text": "Strand nach dem Schiffbruch.",
+"pos": {
+"k": "insel",
+"x": 0.16726,
+"y": 0.66649,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_02",
+"name": "2) Sara",
+"text": "Quest „Rette Sara“.",
+"pos": {
+"k": "insel",
+"x": 0.1853,
+"y": 0.66649,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_03",
+"name": "3) Ertrunkener",
+"text": "Jagdmesser.",
+"pos": {
+"k": "insel",
+"x": 0.22139,
+"y": 0.70601,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_04",
+"name": "4) Ausrüstung am Strand",
+"text": "Rostiges Schwert, kleiner Schild.",
+"pos": {
+"k": "insel",
+"x": 0.1621,
+"y": 0.6057,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_05",
+"name": "5) Verlassenes Haus",
+"text": "Schlüssel unter dem Bett; Truhe: Bratpfanne.",
+"pos": {
+"k": "insel",
+"x": 0.23686,
+"y": 0.55704,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_06",
+"name": "6) Südwestlicher Tempel",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.3142,
+"y": 0.51751,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_07",
+"name": "7) Verlassenes Haus (Jan)",
+"text": "Schlüssel im Schrank; Truhe: Schwert und kleine Inselkarte – Trophäe „Kartenleser“.",
+"pos": {
+"k": "insel",
+"x": 0.3258,
+"y": 0.44911,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_08",
+"name": "8) Westtempel",
+"text": "Schalter an der Decke per Telekinese oder Fernwaffe treffen. Schlosstruhe (RRLL): Lebenstrank.",
+"pos": {
+"k": "insel",
+"x": 0.30131,
+"y": 0.38071,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_09",
+"name": "9) Rudolf",
+"text": "Quest „Verlorene Sache“.",
+"pos": {
+"k": "insel",
+"x": 0.33225,
+"y": 0.34727,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_10",
+"name": "10) Friedhof",
+"text": "Vergrabene Schatztruhe (Pattys Generalschlüssel): alte Schatulle.",
+"pos": {
+"k": "insel",
+"x": 0.21882,
+"y": 0.39593,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_11",
+"name": "11) Banditenlager",
+"text": "Don, Brogar, Belschwur – Kapitel 1.",
+"pos": {
+"k": "insel",
+"x": 0.29101,
+"y": 0.2348,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_12",
+"name": "12) Novizenhof (Tristans Hof)",
+"text": "Tristan (Händler), Thomas, Henson, Tellur (Geleit in die Hafenstadt); Kornfeld für „Feldarbeiter“.",
+"pos": {
+"k": "insel",
+"x": 0.43278,
+"y": 0.42325,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_13",
+"name": "13) Strandhaus",
+"text": "Bett zum Schlafen; Truhe: Perlenkette.",
+"pos": {
+"k": "insel",
+"x": 0.45598,
+"y": 0.43237,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_14",
+"name": "14) Höhle der hungrigen Wölfe",
+"text": "Eingang.",
+"pos": {
+"k": "insel",
+"x": 0.47918,
+"y": 0.39588,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_15",
+"name": "15) Kleiner Diamant",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.47918,
+"y": 0.3746,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_16",
+"name": "16) Hafenstadt",
+"text": "Fraktionsquests für Orden oder Banditen.",
+"pos": {
+"k": "insel",
+"x": 0.47401,
+"y": 0.785,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_17",
+"name": "17) Haupttor (Magnus)",
+"text": "Lässt dich erst ab Kapitel 2 hinein – oder mit dem Dokument von Kommandant Carlos.",
+"pos": {
+"k": "insel",
+"x": 0.38637,
+"y": 0.76678,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_18",
+"name": "18) Hintertor (Leto)",
+"text": "100 Gold Eintritt, dafür Stadtkarte (für Ordensmitglieder gratis).",
+"pos": {
+"k": "insel",
+"x": 0.59002,
+"y": 0.77586,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_19",
+"name": "19) Geheimer Stadtzugang",
+"text": "Kanalschlüssel nötig.",
+"pos": {
+"k": "insel",
+"x": 0.3709,
+"y": 0.79414,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_20",
+"name": "20) Stan",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.51011,
+"y": 0.56916,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_21",
+"name": "21) Hildas Hof",
+"text": "Severin, Ruben (Händler), Sirius, Derry („Flatternde Grabmotten“); vergrabene Truhe hinter der Scheune.",
+"pos": {
+"k": "insel",
+"x": 0.523,
+"y": 0.48708,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_22",
+"name": "22) Grabmotten",
+"text": "Für „Das tapfere Schneiderlein“.",
+"pos": {
+"k": "insel",
+"x": 0.49207,
+"y": 0.48404,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_23",
+"name": "23) Diebische Gnome",
+"text": "Schlosstruhe (LRLR): kleiner Saphir.",
+"pos": {
+"k": "insel",
+"x": 0.53847,
+"y": 0.44603,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_24",
+"name": "24) Bryn",
+"text": "„Ein Bier für Bryn“, „Bryns gefährliche Monster“.",
+"pos": {
+"k": "insel",
+"x": 0.5591,
+"y": 0.34419,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_25",
+"name": "25) Gerissene Gnome",
+"text": "Truhe: Ring der Energie; Schlosstruhe (RRLL) am Klippenfuß: Rezept Novizeneintopf.",
+"pos": {
+"k": "insel",
+"x": 0.54621,
+"y": 0.32899,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_26",
+"name": "26) Santiago",
+"text": "Bringt dich in die Vulkanfestung (Dokument von Carlos oder als Bandit).",
+"pos": {
+"k": "insel",
+"x": 0.57972,
+"y": 0.35027,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_27",
+"name": "27) Vulkanfestung",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.61581,
+"y": 0.30466,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_28",
+"name": "28) Nordtempel",
+"text": "Truhe: kleiner Rubin; Nathan: Feuerkristall.",
+"pos": {
+"k": "insel",
+"x": 0.4895,
+"y": 0.32292,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_29",
+"name": "29) Kraybans Leiche",
+"text": "„Die Prüfung von Meister Abrax“: Kraybans Ring.",
+"pos": {
+"k": "insel",
+"x": 0.59518,
+"y": 0.55698,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_30",
+"name": "30) Ring des Duellanten",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.28584,
+"y": 0.68471,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_31",
+"name": "31) Plateau (Levitation)",
+"text": "Aus der Gnomenhöhle im Süden hinüberschweben: Rune Mittlere Heilung, feines Schwert, kleiner Smaragd.",
+"pos": {
+"k": "insel",
+"x": 0.25233,
+"y": 0.6148,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_32",
+"name": "32) Patty",
+"text": "Nur Kapitel 2 – lehrt Akrobatik und Schlösser öffnen bis Stufe 3.",
+"pos": {
+"k": "insel",
+"x": 0.35286,
+"y": 0.79414,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_33",
+"name": "33) Ghulhöhle",
+"text": "Truhe: Rune Kleine Heilung, Ogerwurzel.",
+"pos": {
+"k": "insel",
+"x": 0.49723,
+"y": 0.45668,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_34",
+"name": "34) Truhe",
+"text": "Amulett des Lebens.",
+"pos": {
+"k": "insel",
+"x": 0.51011,
+"y": 0.71508,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_35",
+"name": "35) Höhle",
+"text": "Witz-Rune, Rezept starker Heiltrank, kleiner Bernstein.",
+"pos": {
+"k": "insel",
+"x": 0.56166,
+"y": 0.71507,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_36",
+"name": "36) Truhe",
+"text": "Rezept herzhafter Fleischeintopf.",
+"pos": {
+"k": "insel",
+"x": 0.5926,
+"y": 0.70594,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_37",
+"name": "37) Truhe",
+"text": "Kleiner Bernstein, Ring des Duellanten.",
+"pos": {
+"k": "insel",
+"x": 0.56424,
+"y": 0.66947,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_38",
+"name": "38) Leon",
+"text": "Quest „Die verfluchten Burgherren“ (Vasallenringe); Truhe: Rezept Fleischeintopf.",
+"pos": {
+"k": "insel",
+"x": 0.59776,
+"y": 0.62386,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_39",
+"name": "39) Vergrabene Truhe",
+"text": "Pattys Generalschlüssel: Brief von Kapitän Stahlbart, Trank der Geschicklichkeit.",
+"pos": {
+"k": "insel",
+"x": 0.59775,
+"y": 0.63906,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_40",
+"name": "40) Turmruine",
+"text": "Untoter Burgherr: Vasallenring; Trank der Magie; Schlosstruhe (RRLLRL): kleiner Bernstein.",
+"pos": {
+"k": "insel",
+"x": 0.68024,
+"y": 0.82753,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_41",
+"name": "41) Höhle",
+"text": "Schatztruhe (LLLLRRRR): zerbrochenes Bastardschwert, Smaragd.",
+"pos": {
+"k": "insel",
+"x": 0.64415,
+"y": 0.93697,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_42",
+"name": "42) Vergrabene Truhe",
+"text": "Brief von Kapitän Stahlbart.",
+"pos": {
+"k": "insel",
+"x": 0.63383,
+"y": 0.95217,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_43",
+"name": "43) Verlassenes Haus",
+"text": "Truhe: kleiner Rubin.",
+"pos": {
+"k": "insel",
+"x": 0.67252,
+"y": 0.52201,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_44",
+"name": "44) Turmruine",
+"text": "Untoter Burgherr: Vasallenring; Truhe: Eisschutzamulett; Schlosstruhe (LLRR): Lederhelm.",
+"pos": {
+"k": "insel",
+"x": 0.63385,
+"y": 0.46882,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_45",
+"name": "45) Schlosstruhe & Ghulhöhle",
+"text": "Truhe (LLRR): Jagdamulett; Ghulhöhle: Ring des Schwertkämpfers, Schlosstruhe (RLLRLLRR): Eisschutzamulett.",
+"pos": {
+"k": "insel",
+"x": 0.60807,
+"y": 0.3837,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_46",
+"name": "46) Osttempel",
+"text": "Eingang.",
+"pos": {
+"k": "insel",
+"x": 0.80141,
+"y": 0.46271,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_47",
+"name": "47) Osttempel",
+"text": "Ausgang.",
+"pos": {
+"k": "insel",
+"x": 0.78852,
+"y": 0.40191,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_48",
+"name": "48) Schlosstruhe",
+"text": "(RLLRLR): Lebenstrank.",
+"pos": {
+"k": "insel",
+"x": 0.6983,
+"y": 0.39889,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_49",
+"name": "49) Schlosstruhe",
+"text": "(RRRRLLLL): kleiner Antimagie-Kristall, Kiefermeißel.",
+"pos": {
+"k": "insel",
+"x": 0.7099,
+"y": 0.30313,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_50",
+"name": "50) Lord Patroscon",
+"text": "Rune Skelett beschwören, altes Dokument, Runenschild.",
+"pos": {
+"k": "insel",
+"x": 0.75501,
+"y": 0.52352,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_51",
+"name": "51) Schatztruhe",
+"text": "(RLRRRLLL): Ring des Schwertkämpfers.",
+"pos": {
+"k": "insel",
+"x": 0.77563,
+"y": 0.50527,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_52",
+"name": "52) Hendrik",
+"text": "Lehrt Geschick und Bogen.",
+"pos": {
+"k": "insel",
+"x": 0.85039,
+"y": 0.42318,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_53",
+"name": "53) Jasmin",
+"text": "Händlerin für Bögen und Jagdzubehör; Schlosstruhe (RRLL): Hornsäge.",
+"pos": {
+"k": "insel",
+"x": 0.81172,
+"y": 0.35631,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_54",
+"name": "54) Burgruine",
+"text": "Gyrger (Goldene Kristallscheibe, „Tod einer Legende“), Gnomenhäuptling (Rune Schlösser öffnen), untoter Burgherr (Vasallenring, Verräterklinge), viele Truhen u. a. Feenhut; Romanov.",
+"pos": {
+"k": "insel",
+"x": 0.88133,
+"y": 0.18302,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_55",
+"name": "55) Eldrics Hütte",
+"text": "Ärmel, Rezept Trank der Magie; Eldrics Truhe (Schlüssel nötig): Magiekristall.",
+"pos": {
+"k": "insel",
+"x": 0.79884,
+"y": 0.20431,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_56",
+"name": "56) Steintafel",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.74986,
+"y": 0.23472,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_57",
+"name": "57) Druidenstab",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.74728,
+"y": 0.2712,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_58",
+"name": "58) Nordosttempel",
+"text": "Echsengefängnis mit Dork („Ogerfreund“).",
+"pos": {
+"k": "insel",
+"x": 0.66995,
+"y": 0.20433,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_59",
+"name": "59) Schlosstruhe",
+"text": "(LLLRRR): Bernstein.",
+"pos": {
+"k": "insel",
+"x": 0.71893,
+"y": 0.18912,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_60",
+"name": "60) Vergrabene Truhe (Levitation)",
+"text": "Von der Klippe aus hinüberschweben: Brief von Kapitän Stahlbart.",
+"pos": {
+"k": "insel",
+"x": 0.46114,
+"y": 0.37157,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_61",
+"name": "61) Vergrabene Truhe",
+"text": "Brief von Kapitän Stahlbart.",
+"pos": {
+"k": "insel",
+"x": 0.30388,
+"y": 0.73639,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_62",
+"name": "62) Trank der Geschicklichkeit",
+"text": "Dauertrank.",
+"pos": {
+"k": "insel",
+"x": 0.18016,
+"y": 0.20746,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_63",
+"name": "63) Truhe",
+"text": "Ring der Geschicklichkeit.",
+"pos": {
+"k": "insel",
+"x": 0.18016,
+"y": 0.38073,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_64",
+"name": "64) Vergrabene Truhe",
+"text": "Brief von Kapitän Stahlbart.",
+"pos": {
+"k": "insel",
+"x": 0.15438,
+"y": 0.37162,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_65",
+"name": "65) Ruinen",
+"text": "Untoter Burgherr: Vasallenring; Rezept Stärketrank.",
+"pos": {
+"k": "insel",
+"x": 0.07962,
+"y": 0.37163,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_66",
+"name": "66) Gefängniszelle",
+"text": "Pattys Zellenschlüssel nötig.",
+"pos": {
+"k": "insel",
+"x": 0.07447,
+"y": 0.35339,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_67",
+"name": "67) Schlosstruhe",
+"text": "(LLRR): Telekinese-Rune.",
+"pos": {
+"k": "insel",
+"x": 0.1518,
+"y": 0.2865,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_68",
+"name": "68) Ruinen",
+"text": "Untoter Burgherr: Vasallenring; Schlosstruhe (RLLRLRLR): Amulett der Holzhaut, Rune Magieschutz.",
+"pos": {
+"k": "insel",
+"x": 0.0719,
+"y": 0.15579,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_69",
+"name": "69) Stahlbarts Höhle",
+"text": "Dillingers Schatztruhe: Goldene Kristallscheibe, Stahlbarts Seekarte.",
+"pos": {
+"k": "insel",
+"x": 0.05772,
+"y": 0.13452,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_70",
+"name": "70) Boot",
+"text": "Lebenstrank.",
+"pos": {
+"k": "insel",
+"x": 0.03323,
+"y": 0.19532,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_71",
+"name": "71) Schlosstruhe",
+"text": "(LLRLRR): Schwertspitze, Ring der Energie.",
+"pos": {
+"k": "insel",
+"x": 0.03323,
+"y": 0.17404,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_72",
+"name": "72) Schlosstruhe",
+"text": "(LLRR): kleiner Diamant.",
+"pos": {
+"k": "insel",
+"x": 0.06674,
+"y": 0.25307,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_73",
+"name": "73) Ebenentempel",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.51269,
+"y": 0.45668,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_74",
+"name": "74) Wasserfall",
+"text": "Zum Priestergrab hinter dem Wasserfall.",
+"pos": {
+"k": "insel",
+"x": 0.16212,
+"y": 0.2257,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_75",
+"name": "75) Plateau über dem Wasserfall",
+"text": "Mit Levitation erreichbar.",
+"pos": {
+"k": "insel",
+"x": 0.37092,
+"y": 0.1527,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_76",
+"name": "76) Truhe",
+"text": "Levitations-Rune, Ring des Axtkämpfers.",
+"pos": {
+"k": "insel",
+"x": 0.43021,
+"y": 0.13445,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_77",
+"name": "77) Vulkanhöhlen (West)",
+"text": "Ein- und Ausgang.",
+"pos": {
+"k": "insel",
+"x": 0.40701,
+"y": 0.08278,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_78",
+"name": "78) Vulkanhöhlen (Ost)",
+"text": "Ein- und Ausgang.",
+"pos": {
+"k": "insel",
+"x": 0.65706,
+"y": 0.05538,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_79",
+"name": "79) Schatztruhe",
+"text": "(LLRRLR): Amulett der Macht, zerbrochener Zweihänder.",
+"pos": {
+"k": "insel",
+"x": 0.71378,
+"y": 0.06449,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+},
+{
+"id": "mk_80",
+"name": "80) Schnelligkeits-Rune",
+"text": "Mit Levitation von der Turmruine (Nr. 40) aus.",
+"pos": {
+"k": "insel",
+"x": 0.69828,
+"y": 0.83664,
+"ca": true,
+"genau": true
+},
+"karte": "insel"
+}
+]
+},
+{
+"id": "heldenkrone",
+"name": "Heldenkrone",
+"kurz": "H",
+"farbe": "#f5e400",
+"orte": [
+{
+"id": "fd_1_01",
+"name": "Heldenkrone 1",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.11711,
+"y": 0.21003,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_02",
+"name": "Heldenkrone 2",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.38173,
+"y": 0.18241,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_03",
+"name": "Heldenkrone 3",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.23589,
+"y": 0.32535,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_04",
+"name": "Heldenkrone 4",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.43752,
+"y": 0.2998,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_05",
+"name": "Heldenkrone 5",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.42647,
+"y": 0.37092,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_06",
+"name": "Heldenkrone 6",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.46901,
+"y": 0.36609,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_07",
+"name": "Heldenkrone 7",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.55795,
+"y": 0.36195,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_08",
+"name": "Heldenkrone 8",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.64648,
+"y": 0.43262,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_09",
+"name": "Heldenkrone 9",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.69805,
+"y": 0.35889,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_10",
+"name": "Heldenkrone 10",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.72148,
+"y": 0.30225,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_11",
+"name": "Heldenkrone 11",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.73672,
+"y": 0.14648,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_12",
+"name": "Heldenkrone 12",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.78711,
+"y": 0.41357,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_13",
+"name": "Heldenkrone 13",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.96016,
+"y": 0.31543,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_14",
+"name": "Heldenkrone 14",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.66367,
+"y": 0.55664,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_15",
+"name": "Heldenkrone 15",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.60859,
+"y": 0.57715,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_16",
+"name": "Heldenkrone 16",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.63281,
+"y": 0.63037,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_17",
+"name": "Heldenkrone 17",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.66758,
+"y": 0.69336,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_18",
+"name": "Heldenkrone 18",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.69102,
+"y": 0.81006,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_19",
+"name": "Heldenkrone 19",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.67539,
+"y": 0.94629,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_1_20",
+"name": "Heldenkrone 20",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.38047,
+"y": 0.66113,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+}
+]
+},
+{
+"id": "ogerwurzel",
+"name": "Ogerwurzel",
+"kurz": "O",
+"farbe": "#3fae45",
+"orte": [
+{
+"id": "fd_2_01",
+"name": "Ogerwurzel 1",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.05856,
+"y": 0.19,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_02",
+"name": "Ogerwurzel 2",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.0674,
+"y": 0.34606,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_03",
+"name": "Ogerwurzel 3",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.1928,
+"y": 0.39924,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_04",
+"name": "Ogerwurzel 4",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.19722,
+"y": 0.17412,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_05",
+"name": "Ogerwurzel 5",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.4215,
+"y": 0.19,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_06",
+"name": "Ogerwurzel 6",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.43034,
+"y": 0.3509,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_07",
+"name": "Ogerwurzel 7",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.46404,
+"y": 0.39509,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_08",
+"name": "Ogerwurzel 8",
+"text": "In einer Höhle, Eingang im Sumpf weiter westlich.",
+"pos": {
+"k": "insel",
+"x": 0.52204,
+"y": 0.4897,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_09",
+"name": "Ogerwurzel 9",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.5469,
+"y": 0.33916,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_10",
+"name": "Ogerwurzel 10",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.63032,
+"y": 0.47381,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_11",
+"name": "Ogerwurzel 11",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.57121,
+"y": 0.58154,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_12",
+"name": "Ogerwurzel 12",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.45244,
+"y": 0.64783,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_13",
+"name": "Ogerwurzel 13",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.58778,
+"y": 0.71067,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_14",
+"name": "Ogerwurzel 14",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.66512,
+"y": 0.94545,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_15",
+"name": "Ogerwurzel 15",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.6839,
+"y": 0.88882,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_16",
+"name": "Ogerwurzel 16",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.74412,
+"y": 0.62849,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_17",
+"name": "Ogerwurzel 17",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.65573,
+"y": 0.55461,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_18",
+"name": "Ogerwurzel 18",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.73528,
+"y": 0.46622,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_19",
+"name": "Ogerwurzel 19",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.6828,
+"y": 0.40338,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_20",
+"name": "Ogerwurzel 20",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.6828,
+"y": 0.21555,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_21",
+"name": "Ogerwurzel 21",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.6933,
+"y": 0.09333,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_22",
+"name": "Ogerwurzel 22",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.79273,
+"y": 0.23696,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_23",
+"name": "Ogerwurzel 23",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.81593,
+"y": 0.34192,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_24",
+"name": "Ogerwurzel 24",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.88996,
+"y": 0.36471,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_25",
+"name": "Ogerwurzel 25",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.89217,
+"y": 0.25768,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_2_26",
+"name": "Ogerwurzel 26",
+"text": "In Truhe/Leiche der Ruine – Zugang von den Ostruinen.",
+"pos": {
+"k": "insel",
+"x": 0.83803,
+"y": 0.18793,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+}
+]
+},
+{
+"id": "feenhut",
+"name": "Feenhut",
+"kurz": "F",
+"farbe": "#4f7df0",
+"orte": [
+{
+"id": "fd_3_01",
+"name": "Feenhut 1",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.1718,
+"y": 0.26596,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_02",
+"name": "Feenhut 2",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.31599,
+"y": 0.11819,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_03",
+"name": "Feenhut 3",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.29334,
+"y": 0.27287,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_04",
+"name": "Feenhut 4",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.39057,
+"y": 0.27356,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_05",
+"name": "Feenhut 5",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.42095,
+"y": 0.3509,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_06",
+"name": "Feenhut 6",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.48448,
+"y": 0.37783,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_07",
+"name": "Feenhut 7",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.48227,
+"y": 0.43238,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_08",
+"name": "Feenhut 8",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.42261,
+"y": 0.49591,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_09",
+"name": "Feenhut 9",
+"text": "In einer Truhe nahe dem zerstörten Haus.",
+"pos": {
+"k": "insel",
+"x": 0.22705,
+"y": 0.59811,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_10",
+"name": "Feenhut 10",
+"text": "Mit Levitation von Feenhut 11 aus erreichbar.",
+"pos": {
+"k": "insel",
+"x": 0.26351,
+"y": 0.60709,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_11",
+"name": "Feenhut 11",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.30218,
+"y": 0.71343,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_12",
+"name": "Feenhut 12",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.39443,
+"y": 0.73,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_13",
+"name": "Feenhut 13",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.46128,
+"y": 0.59604,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_14",
+"name": "Feenhut 14",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.56016,
+"y": 0.44964,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_15",
+"name": "Feenhut 15",
+"text": "Am Ende der Brücke.",
+"pos": {
+"k": "insel",
+"x": 0.59828,
+"y": 0.55046,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_16",
+"name": "Feenhut 16",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.56624,
+"y": 0.63333,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_17",
+"name": "Feenhut 17",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.6143,
+"y": 0.79905,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_18",
+"name": "Feenhut 18",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.68611,
+"y": 0.62297,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_19",
+"name": "Feenhut 19",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.84466,
+"y": 0.44964,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_20",
+"name": "Feenhut 20",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.88112,
+"y": 0.3578,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_21",
+"name": "Feenhut 21",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.94244,
+"y": 0.2632,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_22",
+"name": "Feenhut 22",
+"text": "In einer Truhe oder bei einer Leiche.",
+"pos": {
+"k": "insel",
+"x": 0.88388,
+"y": 0.19277,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_23",
+"name": "Feenhut 23",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.83582,
+"y": 0.23696,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_24",
+"name": "Feenhut 24",
+"text": "Oben am Wasserfall.",
+"pos": {
+"k": "insel",
+"x": 0.6944,
+"y": 0.19553,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_3_25",
+"name": "Feenhut 25",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.65905,
+"y": 0.12026,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+}
+]
+},
+{
+"id": "steintafeln",
+"name": "Steintafeln",
+"kurz": "T",
+"farbe": "#f0306e",
+"orte": [
+{
+"id": "fd_4_01",
+"name": "Steintafel treasure",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.06182,
+"y": 0.17517,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_02",
+"name": "Steintafel prison",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.08203,
+"y": 0.38184,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_03",
+"name": "Steintafel drawbridge",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.14667,
+"y": 0.23834,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_04",
+"name": "Steintafel door",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.15247,
+"y": 0.2266,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_05",
+"name": "Steintafel field",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.15578,
+"y": 0.23765,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_06",
+"name": "Steintafel cemetary",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.23589,
+"y": 0.40683,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_07",
+"name": "Steintafel altar",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.26434,
+"y": 0.18379,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_08",
+"name": "Steintafel chamber",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.2845,
+"y": 0.18517,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_09",
+"name": "Steintafel armor",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.41211,
+"y": 0.09264,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_10",
+"name": "Steintafel gate",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.38891,
+"y": 0.10645,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_11",
+"name": "Steintafel bust",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.5125,
+"y": 0.32715,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_12",
+"name": "Steintafel up)",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.49531,
+"y": 0.32031,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_13",
+"name": "Steintafel cave",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.66016,
+"y": 0.91113,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_14",
+"name": "Steintafel cave",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.70937,
+"y": 0.45215,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_15",
+"name": "Steintafel canal",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.7125,
+"y": 0.47852,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_16",
+"name": "Steintafel down",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.73281,
+"y": 0.43359,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_17",
+"name": "Steintafel room",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.65,
+"y": 0.26562,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_18",
+"name": "Steintafel Gyrger",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.85703,
+"y": 0.15039,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_19",
+"name": "Steintafel carpet",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.89687,
+"y": 0.21777,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_20",
+"name": "Steintafel prison",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.70391,
+"y": 0.16016,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_21",
+"name": "Steintafel table",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.71719,
+"y": 0.17188,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_22",
+"name": "Steintafel beast",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.6375,
+"y": 0.07422,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_23",
+"name": "Steintafel trap",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.62813,
+"y": 0.10156,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_4_24",
+"name": "Steintafel Area",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.61094,
+"y": 0.18359,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+}
+]
+},
+{
+"id": "buecher",
+"name": "Buchständer & Bücher",
+"kurz": "B",
+"farbe": "#d93fd7",
+"orte": [
+{
+"id": "fd_5_01",
+"name": "Bücher 1 – Tempelruine mit Inquisitoren",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.33984,
+"y": 0.3291,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_5_02",
+"name": "Bücher 2 – Tristans Haus",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.43672,
+"y": 0.41699,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_5_03",
+"name": "Bücher 3 – Zimmer von Kommandant Carlos",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.43828,
+"y": 0.74609,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_5_04",
+"name": "Bücher 4 – Haus des Don – Geheimraum",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.45156,
+"y": 0.78613,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_5_05",
+"name": "Bücher 5 – In der Gruft",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.86562,
+"y": 0.18359,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_5_06",
+"name": "Bücher 6 – 23 Bücherregale im Kloster",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.62259,
+"y": 0.32604,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+}
+]
+},
+{
+"id": "schaetze",
+"name": "Schätze",
+"kurz": "✦",
+"farbe": "#f2ede2",
+"orte": [
+{
+"id": "fd_6_01",
+"name": "Schatz 1",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.08086,
+"y": 0.1748,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_02",
+"name": "Schatz 2",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.13359,
+"y": 0.21289,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_03",
+"name": "Schatz 3",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.21641,
+"y": 0.40039,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_04",
+"name": "Schatz 4 – from Trinstan´s farm down the cave",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.60547,
+"y": 0.38867,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_05",
+"name": "Schatz 5 – Im Sumpf",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.72656,
+"y": 0.33203,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_06",
+"name": "Schatz 6",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.58668,
+"y": 0.64092,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_07",
+"name": "Schatz 7 – Beim Aschebiest",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.67562,
+"y": 0.82184,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_08",
+"name": "Schatz 8 – Vom Turm hinabschweben (Levitation)",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.68943,
+"y": 0.82806,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_09",
+"name": "Schatz 9 – Pattys Schatz",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.63828,
+"y": 0.93066,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_10",
+"name": "Schatz 10 – Schatz in der Höhle",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.67891,
+"y": 0.91797,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_11",
+"name": "Schatz 11 – Truhe im Schrein",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.50313,
+"y": 0.78711,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_12",
+"name": "Schatz 12 – Am Steg",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.47969,
+"y": 0.84375,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_13",
+"name": "Schatz 13 – Händler Konrad",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.41875,
+"y": 0.75977,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_14",
+"name": "Schatz 14 – Haus des Don",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.41719,
+"y": 0.81641,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+},
+{
+"id": "fd_6_15",
+"name": "Schatz 15 – Pattys Truhe",
+"text": "",
+"pos": {
+"k": "insel",
+"x": 0.33125,
+"y": 0.74609,
+"ca": true,
+"genau": false
+},
+"karte": "insel"
+}
+]
+}
+]
+}

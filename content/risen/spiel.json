@@ -1,0 +1,159 @@
+{
+ "id": "risen",
+ "titel": "Risen",
+ "kurztitel": "Risen",
+ "theme": "risen",
+ "genre": "Action-Rollenspiel (Open World)",
+ "entwickler": "Piranha Bytes · Publisher Deep Silver (Konsole 2023: THQ Nordic)",
+ "release": "2009",
+ "plattformen": [
+  "PS4",
+  "Xbox One",
+  "Xbox 360"
+ ],
+ "beschreibung": "Schiffbrüchig auf der Vulkaninsel Faranga gerät der namenlose Held zwischen den Orden der Inquisition und die Banditen im Sumpf – während uralte Tempel aus der Erde brechen und die Titanen erwachen.",
+ "kennzahlen_liste": [
+  [
+   "Trophäen",
+   51,
+   "1 Platin · 3 Gold · 5 Silber · 42 Bronze"
+  ],
+  [
+   "Kartenmarker",
+   196,
+   "Orte 1–80 + Sammelobjekte"
+  ],
+  [
+   "Detailkarten",
+   9
+  ],
+  [
+   "Durchgänge",
+   "≈1,5",
+   "Orden + Banditen"
+  ],
+  [
+   "Verpassbar",
+   28,
+   "laut Leitfaden"
+  ]
+ ],
+ "hinweis": "Vor dem Fraktionsbeitritt in der Hafenstadt einen eigenen Spielstand behalten – Orden und Banditen haben exklusive Trophäen. Gold-Exploit bei Rhobart vor dem Feuertitan erledigen.",
+ "cover": {
+  "igdb_suche": "Risen"
+ },
+ "igdb_suche": "Risen",
+ "versionen": [
+  {
+   "id": "ps4",
+   "name": "PS4 (2023)",
+   "info": "51 Trophäen inkl. Platin",
+   "art": "platin"
+  },
+  {
+   "id": "xone",
+   "name": "Xbox One",
+   "info": "Erfolge (abwärtskompatibel)",
+   "art": "erfolge"
+  },
+  {
+   "id": "x360",
+   "name": "Xbox 360",
+   "info": "Erfolge",
+   "art": "erfolge"
+  }
+ ],
+ "bildkarten": [
+  {
+   "id": "insel",
+   "name": "Insel Faranga",
+   "anleitung": "Sammler-Karte der ganzen Insel mit 196 abhakbaren Markern: Orte 1–80, Heldenkrone, Ogerwurzel, Feenhut, Steintafeln, Bücher und Schätze. Die eingezeichneten Nummern der Legende (Runen, Erzadern, Dauertränke …) stehen direkt im Bild."
+  },
+  {
+   "id": "hafenstadt",
+   "name": "Hafenstadt",
+   "anleitung": "Detailkarte der Hafenstadt mit Sammelobjekten (Steam-Guide)."
+  },
+  {
+   "id": "banditenlager",
+   "name": "Banditenlager",
+   "anleitung": "Detailkarte des Banditenlagers im Sumpf."
+  },
+  {
+   "id": "vulkanfestung",
+   "name": "Vulkanfestung",
+   "anleitung": "Detailkarte von Kloster und Festung am Vulkan."
+  },
+  {
+   "id": "osttempel",
+   "name": "Osttempel",
+   "anleitung": "Detailkarte des Osttempels („Archäologe“)."
+  },
+  {
+   "id": "nordosttempel",
+   "name": "Echsengefängnis (Nordosttempel)",
+   "anleitung": "Detailkarte – hier sitzt Dork („Ogerfreund“)."
+  },
+  {
+   "id": "priestergrab_wasserfall",
+   "name": "Priestergrab hinter dem Wasserfall",
+   "anleitung": "Detailkarte des Grabs (Zugang Nr. 74)."
+  },
+  {
+   "id": "priestergrab_vulkan",
+   "name": "Priestergrab in der östlichen Vulkanhöhle",
+   "anleitung": "Detailkarte."
+  },
+  {
+   "id": "vulkanhoehlen",
+   "name": "Höhlen unter dem Vulkan",
+   "anleitung": "Detailkarte (Zugänge Nr. 77/78)."
+  },
+  {
+   "id": "vulkan_befestigungen",
+   "name": "Höhlen und Befestigungen unter dem Vulkan",
+   "anleitung": "Detailkarte bis zum Titanen."
+  }
+ ],
+ "module": [
+  {
+   "id": "trophaeen",
+   "titel": "Platin-Leitfaden",
+   "kicker": "Leitfaden",
+   "text": "Deutscher Leitfaden mit Fraktions-Roadmap (Orden + Banditen) und allen 51 Trophäen samt Voraussetzungen – Fortschritt aus deiner PSN API.",
+   "url": "trophaeen.html"
+  },
+  {
+   "id": "sammeln",
+   "titel": "Platin-Checkliste",
+   "kicker": "Checkliste",
+   "text": "Verpassbares, Vasallenringe, Heldenkrone, Ogerwurzel, Feenhut, Steintafeln, Bücher, Schätze, Runen, Dauertränke, Lehrer und 17 Zähler.",
+   "url": "sammeln.html"
+  },
+  {
+   "id": "karte",
+   "titel": "Interaktive Karte",
+   "kicker": "Karte",
+   "text": "Sammler-Karte der Insel mit 196 abhakbaren Markern plus 9 Detailkarten (Hafenstadt, Banditenlager, Tempel, Vulkanhöhlen).",
+   "url": "karte.html"
+  }
+ ],
+ "links": [
+  [
+   "Trophäen-Leitfaden (trophies.de)",
+   "https://www.trophies.de/forum/thema/182017-troph%C3%A4en-leitfaden-risen/"
+  ],
+  [
+   "Inselkarte 1–80 (mikesrpgcenter.com)",
+   "https://mikesrpgcenter.com/risen/maps/island.html"
+  ],
+  [
+   "Interaktive Karte (risen.fandom.com)",
+   "https://risen.fandom.com/wiki/Map:Map_of_the_island"
+  ],
+  [
+   "Collector Map (Steam-Guide)",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3398857462"
+  ]
+ ]
+}

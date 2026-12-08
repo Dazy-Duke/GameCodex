@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.25.0 – 08.12.2026
+- Neues Spiel: Risen (PS4, Xbox One, Xbox 360) – Infoseite im Vulkan-Design (Glutorange, Cinzel).
+- Platin-Leitfaden auf Deutsch (trophies.de): Fraktions-Roadmap (neutral → Spielstand → Orden → Banditen über alten Spielstand), alle 51 Trophäen mit Voraussetzungen und Tipps inkl. Gold-Exploit.
+- Interaktive Karte: Sammler-Karte der Insel (Steam-Guide) mit 196 abhakbaren Markern – Orte 1–80 von mikesrpgcenter.com (übersetzt) sowie Heldenkrone, Ogerwurzel, Feenhut, Steintafeln, Bücher und Schätze (risen.fandom.com); dazu 9 Detailkarten (Hafenstadt, Banditenlager, Vulkanfestung, Tempel, Priestergräber, Vulkanhöhlen).
+- Platin-Checkliste: Verpassbares, Vasallenringe, Dauerpflanzen, Steintafeln, Bücher, Schätze, 16 Runen, Dauertränke/Rezepte, Lehrer und 17 Zähler.
+
 ## 1.24.2 – 03.12.2026
 - PC-Versionen bei allen Spielen entfernt – Infoseiten zeigen nur noch PlayStation- und Xbox-Versionen (auch Plattformliste und Erscheinungsdaten). Die Inhalts-Generatoren erzeugen keine PC-Versionen mehr.
 

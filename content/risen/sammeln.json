@@ -1,0 +1,1253 @@
+{
+"spiel": "risen",
+"kategorien": [
+{
+"id": "verpassbar",
+"name": "Verpassbares & Speicherpunkte",
+"kurz": "!",
+"farbe": "#ff5c3c",
+"trophaee": null,
+"quelle": "trophies.de",
+"beschreibung": "Stellen, an denen du dir Trophäen verbauen kannst.",
+"eintraege": [
+{
+"id": "vp_1",
+"name": "Machtgerangel (Brogar)",
+"ort": "Kapitel 1, vor der Fraktionswahl",
+"hinweis": "Trophäe: Abserviert"
+},
+{
+"id": "vp_2",
+"name": "Rette Sara",
+"ort": "Kapitel 1",
+"hinweis": "Trophäe: Menschenfreund"
+},
+{
+"id": "vp_3",
+"name": "Medizin für alle",
+"ort": "Banditenlager",
+"hinweis": "Trophäe: Samariter"
+},
+{
+"id": "vp_4",
+"name": "Spielstand vor der Hafenstadt anlegen",
+"ort": "Kapitel 1",
+"hinweis": "Trophäe: Hehler · Ordnungshüter · Freiheitskämpfer"
+},
+{
+"id": "vp_5",
+"name": "Mörder von Hemlar (Bronco)",
+"ort": "Orden",
+"hinweis": "Trophäe: Meisterdetektiv"
+},
+{
+"id": "vp_6",
+"name": "Prüfung von Meister Ignatius",
+"ort": "Orden",
+"hinweis": "Trophäe: Der Weise"
+},
+{
+"id": "vp_7",
+"name": "Stab bei Mendoza lernen",
+"ort": "Orden, vor dem Titanengefängnis",
+"hinweis": "Trophäe: Gladiator"
+},
+{
+"id": "vp_8",
+"name": "Feuer-/Frostkristall behalten",
+"ort": "nicht an Eldric geben",
+"hinweis": "Trophäe: Magier"
+},
+{
+"id": "vp_9",
+"name": "20 Werkzeugbeutel gleichzeitig",
+"ort": "vor Walters Quest",
+"hinweis": "Trophäe: Heimwerkerkönig"
+},
+{
+"id": "vp_10",
+"name": "Rhobart am Leben lassen",
+"ort": "Gold-Exploit",
+"hinweis": "Trophäe: Goldene Nase · Dagobert"
+},
+{
+"id": "vp_11",
+"name": "Alles vor dem Feuertitan",
+"ort": "Spielende",
+"hinweis": "Trophäe: alle offenen"
+}
+]
+},
+{
+"id": "vasallen",
+"name": "Vasallenringe",
+"kurz": "◎",
+"farbe": "#c0a060",
+"trophaee": "Geisterjäger",
+"quelle": "mikesrpgcenter.com / trophies.de",
+"beschreibung": "Sechs Ringe für Leon. Fällt ein Burgherr in den Abgrund, ist sein Ring verloren.",
+"eintraege": [
+{
+"id": "vr_1",
+"name": "Ring 1 – Karte Nr. 40",
+"ort": "Turmruine – untoter Burgherr",
+"hinweis": ""
+},
+{
+"id": "vr_2",
+"name": "Ring 2 – Karte Nr. 44",
+"ort": "Turmruine – untoter Burgherr",
+"hinweis": ""
+},
+{
+"id": "vr_3",
+"name": "Ring 3 – Karte Nr. 54",
+"ort": "Burgruine – untoter Burgherr",
+"hinweis": ""
+},
+{
+"id": "vr_4",
+"name": "Ring 4 – Karte Nr. 65",
+"ort": "Ruinen – untoter Burgherr",
+"hinweis": ""
+},
+{
+"id": "vr_5",
+"name": "Ring 5 – Karte Nr. 68",
+"ort": "Ruinen – untoter Burgherr",
+"hinweis": ""
+},
+{
+"id": "vr_6",
+"name": "Ring 6",
+"ort": "Der sechste Ring stammt nicht von einem Burgherrn – Fundort siehe trophies.de-Leitfaden.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "heldenkrone",
+"name": "Heldenkrone",
+"kurz": "H",
+"farbe": "#f5e400",
+"trophaee": "Meister der Klassen",
+"quelle": "risen.fandom.com",
+"beschreibung": "Zutat für die Dauertränke.",
+"eintraege": [
+{
+"id": "fd_1_01",
+"name": "Heldenkrone 1",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_02",
+"name": "Heldenkrone 2",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_03",
+"name": "Heldenkrone 3",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_04",
+"name": "Heldenkrone 4",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_05",
+"name": "Heldenkrone 5",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_06",
+"name": "Heldenkrone 6",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_07",
+"name": "Heldenkrone 7",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_08",
+"name": "Heldenkrone 8",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_09",
+"name": "Heldenkrone 9",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_10",
+"name": "Heldenkrone 10",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_11",
+"name": "Heldenkrone 11",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_12",
+"name": "Heldenkrone 12",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_13",
+"name": "Heldenkrone 13",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_14",
+"name": "Heldenkrone 14",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_15",
+"name": "Heldenkrone 15",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_16",
+"name": "Heldenkrone 16",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_17",
+"name": "Heldenkrone 17",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_18",
+"name": "Heldenkrone 18",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_19",
+"name": "Heldenkrone 19",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_1_20",
+"name": "Heldenkrone 20",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+}
+]
+},
+{
+"id": "ogerwurzel",
+"name": "Ogerwurzel",
+"kurz": "O",
+"farbe": "#3fae45",
+"trophaee": "Meister der Klassen",
+"quelle": "risen.fandom.com",
+"beschreibung": "+1 Stärke.",
+"eintraege": [
+{
+"id": "fd_2_01",
+"name": "Ogerwurzel 1",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_02",
+"name": "Ogerwurzel 2",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_03",
+"name": "Ogerwurzel 3",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_04",
+"name": "Ogerwurzel 4",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_05",
+"name": "Ogerwurzel 5",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_06",
+"name": "Ogerwurzel 6",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_07",
+"name": "Ogerwurzel 7",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_08",
+"name": "Ogerwurzel 8",
+"ort": "In einer Höhle, Eingang im Sumpf weiter westlich.",
+"hinweis": ""
+},
+{
+"id": "fd_2_09",
+"name": "Ogerwurzel 9",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_10",
+"name": "Ogerwurzel 10",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_11",
+"name": "Ogerwurzel 11",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_12",
+"name": "Ogerwurzel 12",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_13",
+"name": "Ogerwurzel 13",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_14",
+"name": "Ogerwurzel 14",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_15",
+"name": "Ogerwurzel 15",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_16",
+"name": "Ogerwurzel 16",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_17",
+"name": "Ogerwurzel 17",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_18",
+"name": "Ogerwurzel 18",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_19",
+"name": "Ogerwurzel 19",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_20",
+"name": "Ogerwurzel 20",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_21",
+"name": "Ogerwurzel 21",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_22",
+"name": "Ogerwurzel 22",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_23",
+"name": "Ogerwurzel 23",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_24",
+"name": "Ogerwurzel 24",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_25",
+"name": "Ogerwurzel 25",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_2_26",
+"name": "Ogerwurzel 26",
+"ort": "In Truhe/Leiche der Ruine – Zugang von den Ostruinen.",
+"hinweis": ""
+}
+]
+},
+{
+"id": "feenhut",
+"name": "Feenhut",
+"kurz": "F",
+"farbe": "#4f7df0",
+"trophaee": "Meister der Klassen",
+"quelle": "risen.fandom.com",
+"beschreibung": "+1 Geschick.",
+"eintraege": [
+{
+"id": "fd_3_01",
+"name": "Feenhut 1",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_02",
+"name": "Feenhut 2",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_03",
+"name": "Feenhut 3",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_04",
+"name": "Feenhut 4",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_05",
+"name": "Feenhut 5",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_06",
+"name": "Feenhut 6",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_07",
+"name": "Feenhut 7",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_08",
+"name": "Feenhut 8",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_09",
+"name": "Feenhut 9",
+"ort": "In einer Truhe nahe dem zerstörten Haus.",
+"hinweis": ""
+},
+{
+"id": "fd_3_10",
+"name": "Feenhut 10",
+"ort": "Mit Levitation von Feenhut 11 aus erreichbar.",
+"hinweis": ""
+},
+{
+"id": "fd_3_11",
+"name": "Feenhut 11",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_12",
+"name": "Feenhut 12",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_13",
+"name": "Feenhut 13",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_14",
+"name": "Feenhut 14",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_15",
+"name": "Feenhut 15",
+"ort": "Am Ende der Brücke.",
+"hinweis": ""
+},
+{
+"id": "fd_3_16",
+"name": "Feenhut 16",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_17",
+"name": "Feenhut 17",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_18",
+"name": "Feenhut 18",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_19",
+"name": "Feenhut 19",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_20",
+"name": "Feenhut 20",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_21",
+"name": "Feenhut 21",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_22",
+"name": "Feenhut 22",
+"ort": "In einer Truhe oder bei einer Leiche.",
+"hinweis": ""
+},
+{
+"id": "fd_3_23",
+"name": "Feenhut 23",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_3_24",
+"name": "Feenhut 24",
+"ort": "Oben am Wasserfall.",
+"hinweis": ""
+},
+{
+"id": "fd_3_25",
+"name": "Feenhut 25",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+}
+]
+},
+{
+"id": "steintafeln",
+"name": "Steintafeln",
+"kurz": "T",
+"farbe": "#f0306e",
+"trophaee": "Meister der Runen",
+"quelle": "risen.fandom.com",
+"beschreibung": "+4 Weisheit je Tafel.",
+"eintraege": [
+{
+"id": "fd_4_01",
+"name": "Steintafel treasure",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_02",
+"name": "Steintafel prison",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_03",
+"name": "Steintafel drawbridge",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_04",
+"name": "Steintafel door",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_05",
+"name": "Steintafel field",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_06",
+"name": "Steintafel cemetary",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_07",
+"name": "Steintafel altar",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_08",
+"name": "Steintafel chamber",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_09",
+"name": "Steintafel armor",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_10",
+"name": "Steintafel gate",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_11",
+"name": "Steintafel bust",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_12",
+"name": "Steintafel up)",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_13",
+"name": "Steintafel cave",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_14",
+"name": "Steintafel cave",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_15",
+"name": "Steintafel canal",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_16",
+"name": "Steintafel down",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_17",
+"name": "Steintafel room",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_18",
+"name": "Steintafel Gyrger",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_19",
+"name": "Steintafel carpet",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_20",
+"name": "Steintafel prison",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_21",
+"name": "Steintafel table",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_22",
+"name": "Steintafel beast",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_23",
+"name": "Steintafel trap",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_4_24",
+"name": "Steintafel Area",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+}
+]
+},
+{
+"id": "buecher",
+"name": "Buchständer & Bücher",
+"kurz": "B",
+"farbe": "#d93fd7",
+"trophaee": "Meister der Runen",
+"quelle": "risen.fandom.com",
+"beschreibung": "+3 Weisheit je Buchständer.",
+"eintraege": [
+{
+"id": "fd_5_01",
+"name": "Bücher 1 – Tempelruine mit Inquisitoren",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_5_02",
+"name": "Bücher 2 – Tristans Haus",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_5_03",
+"name": "Bücher 3 – Zimmer von Kommandant Carlos",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_5_04",
+"name": "Bücher 4 – Haus des Don – Geheimraum",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_5_05",
+"name": "Bücher 5 – In der Gruft",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_5_06",
+"name": "Bücher 6 – 23 Bücherregale im Kloster",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+}
+]
+},
+{
+"id": "schaetze",
+"name": "Schätze",
+"kurz": "✦",
+"farbe": "#e8dcc0",
+"trophaee": "Der vierte Drilling",
+"quelle": "risen.fandom.com",
+"beschreibung": "10 von 15 reichen. Vergrabene Truhen brauchen Pattys Generalschlüssel.",
+"eintraege": [
+{
+"id": "fd_6_01",
+"name": "Schatz 1",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_02",
+"name": "Schatz 2",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_03",
+"name": "Schatz 3",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_04",
+"name": "Schatz 4 – from Trinstan´s farm down the cave",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_05",
+"name": "Schatz 5 – Im Sumpf",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_06",
+"name": "Schatz 6",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_07",
+"name": "Schatz 7 – Beim Aschebiest",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_08",
+"name": "Schatz 8 – Vom Turm hinabschweben (Levitation)",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_09",
+"name": "Schatz 9 – Pattys Schatz",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_10",
+"name": "Schatz 10 – Schatz in der Höhle",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_11",
+"name": "Schatz 11 – Truhe im Schrein",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_12",
+"name": "Schatz 12 – Am Steg",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_13",
+"name": "Schatz 13 – Händler Konrad",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_14",
+"name": "Schatz 14 – Haus des Don",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+},
+{
+"id": "fd_6_15",
+"name": "Schatz 15 – Pattys Truhe",
+"ort": "Auf der Karte markiert",
+"hinweis": ""
+}
+]
+},
+{
+"id": "runen",
+"name": "Runen zum Finden",
+"kurz": "ᚱ",
+"farbe": "#7fd0ff",
+"trophaee": null,
+"quelle": "Steam-Guide 3398857462",
+"beschreibung": "16 Runen liegen in der Welt (Licht gibt es nur von Illumar). Fundorte in der Inselkarte (hellblau).",
+"eintraege": [
+{
+"id": "ru_01",
+"name": "Aschebiest-Verwandlung",
+"ort": "Inselkarte, hellblaue Nummer 1",
+"hinweis": ""
+},
+{
+"id": "ru_02",
+"name": "Berserker",
+"ort": "Inselkarte, hellblaue Nummer 2",
+"hinweis": ""
+},
+{
+"id": "ru_03",
+"name": "Starke magische Heilung",
+"ort": "Inselkarte, hellblaue Nummer 3",
+"hinweis": ""
+},
+{
+"id": "ru_04",
+"name": "Witz",
+"ort": "Inselkarte, hellblaue Nummer 4",
+"hinweis": ""
+},
+{
+"id": "ru_05",
+"name": "Mittlere magische Heilung",
+"ort": "Inselkarte, hellblaue Nummer 5",
+"hinweis": ""
+},
+{
+"id": "ru_06",
+"name": "Nautilus-Verwandlung",
+"ort": "Inselkarte, hellblaue Nummer 6",
+"hinweis": ""
+},
+{
+"id": "ru_07",
+"name": "Schnelligkeit",
+"ort": "Inselkarte, hellblaue Nummer 7",
+"hinweis": ""
+},
+{
+"id": "ru_08",
+"name": "Skelett beschwören",
+"ort": "Inselkarte, hellblaue Nummer 8",
+"hinweis": ""
+},
+{
+"id": "ru_09",
+"name": "Illusion",
+"ort": "Inselkarte, hellblaue Nummer 9",
+"hinweis": ""
+},
+{
+"id": "ru_10",
+"name": "Blaue Magiebarriere brechen",
+"ort": "Inselkarte, hellblaue Nummer 10",
+"hinweis": ""
+},
+{
+"id": "ru_11",
+"name": "Inferno",
+"ort": "Inselkarte, hellblaue Nummer 11",
+"hinweis": ""
+},
+{
+"id": "ru_12",
+"name": "Levitation",
+"ort": "Inselkarte, hellblaue Nummer 12",
+"hinweis": ""
+},
+{
+"id": "ru_13",
+"name": "Magieschutz",
+"ort": "Inselkarte, hellblaue Nummer 13",
+"hinweis": ""
+},
+{
+"id": "ru_14",
+"name": "Schlösser öffnen",
+"ort": "Inselkarte, hellblaue Nummer 14",
+"hinweis": ""
+},
+{
+"id": "ru_15",
+"name": "Kleine magische Heilung",
+"ort": "Inselkarte, hellblaue Nummer 15",
+"hinweis": ""
+},
+{
+"id": "ru_16",
+"name": "Telekinese",
+"ort": "Inselkarte, hellblaue Nummer 16",
+"hinweis": ""
+}
+]
+},
+{
+"id": "dauertraenke",
+"name": "Dauertränke & Rezepte",
+"kurz": "⚗",
+"farbe": "#2fd08a",
+"trophaee": "Meister der Klassen · Experte",
+"quelle": "Steam-Guide 3398857462",
+"beschreibung": "13 Dauertränke liegen herum; weitere gibt es von Don (Kap. 3), Leonardo („Alles, was heilt“) und Meister Vitus.",
+"eintraege": [
+{
+"id": "dt_1",
+"name": "Dauertrank: Gesundheit",
+"ort": "6× in der Welt (Inselkarte, grüne Nummern)",
+"hinweis": ""
+},
+{
+"id": "dt_2",
+"name": "Dauertrank: Mana",
+"ort": "3× in der Welt (Inselkarte, grüne Nummern)",
+"hinweis": ""
+},
+{
+"id": "dt_3",
+"name": "Dauertrank: Stärke",
+"ort": "1× in der Welt (Inselkarte, grüne Nummern)",
+"hinweis": ""
+},
+{
+"id": "dt_4",
+"name": "Dauertrank: Geschick",
+"ort": "2× in der Welt (Inselkarte, grüne Nummern)",
+"hinweis": ""
+},
+{
+"id": "dt_5",
+"name": "Dauertrank: Reisender (Erfahrung)",
+"ort": "1× in der Welt (Inselkarte, grüne Nummern)",
+"hinweis": ""
+},
+{
+"id": "rz_1",
+"name": "Rezept: Manatrank",
+"ort": "Inselkarte, pinke Nummern",
+"hinweis": ""
+},
+{
+"id": "rz_2",
+"name": "Rezept: Stärketrank",
+"ort": "Inselkarte, pinke Nummern",
+"hinweis": ""
+},
+{
+"id": "rz_3",
+"name": "Rezept: Geschicklichkeitstrank",
+"ort": "Inselkarte, pinke Nummern",
+"hinweis": ""
+},
+{
+"id": "rz_4",
+"name": "Rezept: Trank des Reisenden",
+"ort": "Inselkarte, pinke Nummern",
+"hinweis": ""
+},
+{
+"id": "rz_5",
+"name": "Rezept: Jägerpfanne (Geschick)",
+"ort": "Inselkarte, pinke Nummern",
+"hinweis": ""
+},
+{
+"id": "rz_6",
+"name": "Rezept: Fleischgefülltes Brot (Gesundheit)",
+"ort": "Inselkarte, pinke Nummern",
+"hinweis": ""
+},
+{
+"id": "rz_7",
+"name": "Rezept: Schollen-Auflauf (Mana)",
+"ort": "Inselkarte, pinke Nummern",
+"hinweis": ""
+}
+]
+},
+{
+"id": "lehrer",
+"name": "Wichtige Lehrer",
+"kurz": "L",
+"farbe": "#f0a040",
+"trophaee": "Gladiator · Meisterschütze · Panzerknacker",
+"quelle": "trophies.de / mikesrpgcenter.com",
+"beschreibung": "Wer was beibringt.",
+"eintraege": [
+{
+"id": "le_1",
+"name": "Patty: Akrobatik, Schlösser öffnen bis 3",
+"ort": "Kapitel 2 (Nr. 32)",
+"hinweis": ""
+},
+{
+"id": "le_2",
+"name": "Hendrik: Geschick, Bogen",
+"ort": "Nr. 52",
+"hinweis": ""
+},
+{
+"id": "le_3",
+"name": "Sam: Bogen",
+"ort": "Banditen",
+"hinweis": ""
+},
+{
+"id": "le_4",
+"name": "Edgar: Armbrust",
+"ort": "Banditen",
+"hinweis": ""
+},
+{
+"id": "le_5",
+"name": "Mendoza: Stab",
+"ort": "Orden, nur vor dem Titanengefängnis",
+"hinweis": ""
+}
+]
+},
+{
+"id": "zaehler",
+"name": "Zähler",
+"kurz": "#",
+"typ": "zaehler",
+"farbe": "#a09080",
+"trophaee": null,
+"quelle": "eigener Leitfaden",
+"beschreibung": "Fortschritt selbst mitzählen.",
+"eintraege": [
+{
+"id": "z_monster",
+"name": "Monster getötet",
+"ziel": 2000,
+"ort": "Anfänger · Wildtöter · Großwildjäger",
+"hinweis": ""
+},
+{
+"id": "z_quests",
+"name": "Quests abgeschlossen",
+"ziel": 250,
+"ort": "Der Fleißige",
+"hinweis": ""
+},
+{
+"id": "z_tele",
+"name": "Teleportsteine",
+"ziel": 14,
+"ort": "Der Reisende",
+"hinweis": ""
+},
+{
+"id": "z_korn",
+"name": "Kornpflanzen",
+"ziel": 10,
+"ort": "Feldarbeiter",
+"hinweis": ""
+},
+{
+"id": "z_motten",
+"name": "Grabmotten",
+"ziel": 7,
+"ort": "Das tapfere Schneiderlein",
+"hinweis": ""
+},
+{
+"id": "z_schwein",
+"name": "Wildschweine",
+"ziel": 20,
+"ort": "Aggressive Wildschweine",
+"hinweis": ""
+},
+{
+"id": "z_huhn",
+"name": "Hühner",
+"ziel": 20,
+"ort": "Hühnerschreck",
+"hinweis": ""
+},
+{
+"id": "z_wurm",
+"name": "Gezeitenwürmer",
+"ziel": 10,
+"ort": "Freischwimmer",
+"hinweis": ""
+},
+{
+"id": "z_sturz",
+"name": "Sturztode",
+"ziel": 3,
+"ort": "Idiot",
+"hinweis": ""
+},
+{
+"id": "z_witz",
+"name": "Witze",
+"ziel": 25,
+"ort": "Witzbold",
+"hinweis": ""
+},
+{
+"id": "z_schloss",
+"name": "Geknackte Schlösser",
+"ziel": 100,
+"ort": "Panzerknacker",
+"hinweis": ""
+},
+{
+"id": "z_waffen",
+"name": "Geschmiedete Waffen",
+"ziel": 100,
+"ort": "Waffenschmied",
+"hinweis": ""
+},
+{
+"id": "z_dieb",
+"name": "Taschendiebstähle",
+"ziel": 50,
+"ort": "Meisterdieb",
+"hinweis": ""
+},
+{
+"id": "z_beutel",
+"name": "Werkzeugbeutel gleichzeitig",
+"ziel": 20,
+"ort": "Heimwerkerkönig",
+"hinweis": ""
+},
+{
+"id": "z_hafen_o",
+"name": "Hafenstadt-Quests für den Orden",
+"ziel": 4,
+"ort": "Ordnungshüter",
+"hinweis": ""
+},
+{
+"id": "z_hafen_b",
+"name": "Hafenstadt-Quests für die Banditen",
+"ziel": 4,
+"ort": "Hehler",
+"hinweis": ""
+},
+{
+"id": "z_schatz",
+"name": "Schätze",
+"ziel": 10,
+"ort": "Der vierte Drilling",
+"hinweis": ""
+}
+]
+}
+]
+}
